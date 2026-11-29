@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T01:32:00.244535+00:00",
+ "updated": "2026-11-29T01:34:40.915296+00:00",
  "verified_on": "2026-11-29",
  "origins": [
   {
@@ -268,12 +268,6 @@
      "en": "Migration and asylum – European Commission",
      "url": "https://home-affairs.ec.europa.eu/",
      "eu": true
-    },
-    {
-     "es": "Portal de Inmigración de la UE",
-     "en": "EU Immigration Portal",
-     "url": "https://immigration-portal.ec.europa.eu/",
-     "eu": true
     }
    ]
   },
@@ -499,12 +493,6 @@
      "en": "Migration and asylum – European Commission",
      "url": "https://home-affairs.ec.europa.eu/",
      "eu": true
-    },
-    {
-     "es": "Portal de Inmigración de la UE",
-     "en": "EU Immigration Portal",
-     "url": "https://immigration-portal.ec.europa.eu/",
-     "eu": true
     }
    ]
   },
@@ -553,12 +541,6 @@
      "en": "Migration and asylum – European Commission",
      "url": "https://home-affairs.ec.europa.eu/",
      "eu": true
-    },
-    {
-     "es": "Portal de Inmigración de la UE",
-     "en": "EU Immigration Portal",
-     "url": "https://immigration-portal.ec.europa.eu/",
-     "eu": true
     }
    ]
   },
@@ -601,12 +583,6 @@
      "es": "Migración y asilo – Comisión Europea",
      "en": "Migration and asylum – European Commission",
      "url": "https://home-affairs.ec.europa.eu/",
-     "eu": true
-    },
-    {
-     "es": "Portal de Inmigración de la UE",
-     "en": "EU Immigration Portal",
-     "url": "https://immigration-portal.ec.europa.eu/",
      "eu": true
     }
    ]
@@ -658,12 +634,6 @@
      "en": "Migration and asylum – European Commission",
      "url": "https://home-affairs.ec.europa.eu/",
      "eu": true
-    },
-    {
-     "es": "Portal de Inmigración de la UE",
-     "en": "EU Immigration Portal",
-     "url": "https://immigration-portal.ec.europa.eu/",
-     "eu": true
     }
    ]
   },
@@ -707,12 +677,6 @@
      "en": "Migration and asylum – European Commission",
      "url": "https://home-affairs.ec.europa.eu/",
      "eu": true
-    },
-    {
-     "es": "Portal de Inmigración de la UE",
-     "en": "EU Immigration Portal",
-     "url": "https://immigration-portal.ec.europa.eu/",
-     "eu": true
     }
    ]
   },
@@ -754,12 +718,6 @@
      "en": "Migration and asylum – European Commission",
      "url": "https://home-affairs.ec.europa.eu/",
      "eu": true
-    },
-    {
-     "es": "Portal de Inmigración de la UE",
-     "en": "EU Immigration Portal",
-     "url": "https://immigration-portal.ec.europa.eu/",
-     "eu": true
     }
    ]
   },
@@ -788,7 +746,7 @@
     {
      "es": "SEM – Secretaría de Estado de Migración",
      "en": "SEM – State Secretariat for Migration",
-     "url": "https://www.sem.admin.ch/sem/en/home/themen.html"
+     "url": "https://www.sem.admin.ch/"
     },
     {
      "es": "Sistema de Entradas y Salidas (EES) y ETIAS – web oficial UE",
@@ -800,12 +758,6 @@
      "es": "Migración y asilo – Comisión Europea",
      "en": "Migration and asylum – European Commission",
      "url": "https://home-affairs.ec.europa.eu/",
-     "eu": true
-    },
-    {
-     "es": "Portal de Inmigración de la UE",
-     "en": "EU Immigration Portal",
-     "url": "https://immigration-portal.ec.europa.eu/",
      "eu": true
     }
    ]

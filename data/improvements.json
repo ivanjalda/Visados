@@ -1,11 +1,23 @@
 {
- "updated": "2026-11-29T15:37:23.929292+00:00",
+ "updated": "2026-11-29T16:46:41.365611+00:00",
  "pairs": [
+  "CO-AE",
+  "CO-AR",
+  "CO-AU",
+  "CO-BR",
   "CO-CA",
+  "CO-CH",
+  "CO-CL",
   "CO-DE",
   "CO-ES",
+  "CO-FR",
   "CO-GB",
+  "CO-IE",
   "CO-IT",
+  "CO-MX",
+  "CO-NL",
+  "CO-NZ",
+  "CO-PT",
   "CO-US",
   "MX-AE",
   "MX-AR",
@@ -27,16 +39,40 @@
   "MX-US"
  ],
  "urls": [
+  "https://ivanjalda.github.io/Visados/guias/es/de-colombia-a-emiratos-arabes-unidos.html",
+  "https://ivanjalda.github.io/Visados/guias/en/from-colombia-to-united-arab-emirates.html",
+  "https://ivanjalda.github.io/Visados/guias/es/de-colombia-a-argentina.html",
+  "https://ivanjalda.github.io/Visados/guias/en/from-colombia-to-argentina.html",
+  "https://ivanjalda.github.io/Visados/guias/es/de-colombia-a-australia.html",
+  "https://ivanjalda.github.io/Visados/guias/en/from-colombia-to-australia.html",
+  "https://ivanjalda.github.io/Visados/guias/es/de-colombia-a-brasil.html",
+  "https://ivanjalda.github.io/Visados/guias/en/from-colombia-to-brazil.html",
   "https://ivanjalda.github.io/Visados/guias/es/de-colombia-a-canada.html",
   "https://ivanjalda.github.io/Visados/guias/en/from-colombia-to-canada.html",
+  "https://ivanjalda.github.io/Visados/guias/es/de-colombia-a-suiza.html",
+  "https://ivanjalda.github.io/Visados/guias/en/from-colombia-to-switzerland.html",
+  "https://ivanjalda.github.io/Visados/guias/es/de-colombia-a-chile.html",
+  "https://ivanjalda.github.io/Visados/guias/en/from-colombia-to-chile.html",
   "https://ivanjalda.github.io/Visados/guias/es/de-colombia-a-alemania.html",
   "https://ivanjalda.github.io/Visados/guias/en/from-colombia-to-germany.html",
   "https://ivanjalda.github.io/Visados/guias/es/de-colombia-a-espana.html",
   "https://ivanjalda.github.io/Visados/guias/en/from-colombia-to-spain.html",
+  "https://ivanjalda.github.io/Visados/guias/es/de-colombia-a-francia.html",
+  "https://ivanjalda.github.io/Visados/guias/en/from-colombia-to-france.html",
   "https://ivanjalda.github.io/Visados/guias/es/de-colombia-a-reino-unido.html",
   "https://ivanjalda.github.io/Visados/guias/en/from-colombia-to-united-kingdom.html",
+  "https://ivanjalda.github.io/Visados/guias/es/de-colombia-a-irlanda.html",
+  "https://ivanjalda.github.io/Visados/guias/en/from-colombia-to-ireland.html",
   "https://ivanjalda.github.io/Visados/guias/es/de-colombia-a-italia.html",
   "https://ivanjalda.github.io/Visados/guias/en/from-colombia-to-italy.html",
+  "https://ivanjalda.github.io/Visados/guias/es/de-colombia-a-mexico.html",
+  "https://ivanjalda.github.io/Visados/guias/en/from-colombia-to-mexico.html",
+  "https://ivanjalda.github.io/Visados/guias/es/de-colombia-a-paises-bajos.html",
+  "https://ivanjalda.github.io/Visados/guias/en/from-colombia-to-netherlands.html",
+  "https://ivanjalda.github.io/Visados/guias/es/de-colombia-a-nueva-zelanda.html",
+  "https://ivanjalda.github.io/Visados/guias/en/from-colombia-to-new-zealand.html",
+  "https://ivanjalda.github.io/Visados/guias/es/de-colombia-a-portugal.html",
+  "https://ivanjalda.github.io/Visados/guias/en/from-colombia-to-portugal.html",
   "https://ivanjalda.github.io/Visados/guias/es/de-colombia-a-estados-unidos.html",
   "https://ivanjalda.github.io/Visados/guias/en/from-colombia-to-united-states.html",
   "https://ivanjalda.github.io/Visados/guias/es/de-mexico-a-emiratos-arabes-unidos.html",
@@ -74,18 +110,28 @@
   "https://ivanjalda.github.io/Visados/guias/es/de-mexico-a-portugal.html",
   "https://ivanjalda.github.io/Visados/guias/en/from-mexico-to-portugal.html",
   "https://ivanjalda.github.io/Visados/guias/es/de-mexico-a-estados-unidos.html",
-  "https://ivanjalda.github.io/Visados/guias/en/from-mexico-to-united-states.html"
+  "https://ivanjalda.github.io/Visados/guias/en/from-mexico-to-united-states.html",
+  "https://ivanjalda.github.io/Visados/guias/es/noticias-2026-11-29.html",
+  "https://ivanjalda.github.io/Visados/guias/en/news-2026-11-29.html"
  ],
- "remaining": 740,
+ "remaining": 728,
  "quality_issues": [],
+ "digests": [
+  "https://ivanjalda.github.io/Visados/guias/es/noticias-2026-11-29.html",
+  "https://ivanjalda.github.io/Visados/guias/en/news-2026-11-29.html"
+ ],
+ "score": 71,
  "log": [
   {
    "date": "2026-11-29",
    "actions": [
-    "+24 páginas nuevas de rutas (MX-NZ, MX-AR, MX-CL, MX-BR, MX-AE, MX-JP…)",
-    "Calidad revisada en 86 páginas, 0 corregidas automáticamente"
+    "+24 páginas nuevas de rutas (CO-PT, CO-AU, CO-FR, CO-MX, CO-CH, CO-NL…)",
+    "Calidad revisada en 110 páginas, 0 corregidas automáticamente",
+    "Nueva página de noticias del día (español e inglés)",
+    "Puntuación de la web: 71/100"
    ],
-   "new_pages": 24
+   "new_pages": 24,
+   "score": 71
   }
  ]
 }

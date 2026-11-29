@@ -261,17 +261,18 @@ es:{nav_home:"Inicio",nav_guides:"Guías por país",nav_rights:"Derechos y leyes
 en:{nav_home:"Home",nav_guides:"Country guides",nav_rights:"Rights & laws",nav_help:"Lawyers & help",nav_res:"Tips & resources",nav_comm:"Community",nav_plans:"Plans",nav_account:"My space",hero_tag:"Official sources · Checked daily",hero_h:"Migrant life is hard enough. <em>Let's make it easier.</em>",hero_p:"Pick where you're from and where you want to go: we show you the legal routes, the steps, the official links, your rights and where to find legal help, for free.",from:"I'm from",to:"I want to go to",search:"See my guide",news_h:"Visa breaking news",k_dest:"destination countries with official guide",k_pairs:"origin → destination combinations",k_links:"official links checked today",k_news:"news collected today",c1h:"Your rights",c1p:"International laws that protect you, wherever you are.",c2h:"Lawyers & free help",c2p:"Official lawyer directories and support organisations.",c3h:"You're not alone",c3p:"Connect with people who've been through the same.",g_h:"Guides by destination country",g_p:"Legal routes to enter, live and work, with each government's official portals. Tap ☆ to save to favourites.",r_h:"Rights and laws that protect migrants",r_p:"International and national rules. Each card links to the official text.",h_h:"Lawyers, specialists and free help",h_p:"Only official directories and recognised organisations. Always check your adviser is licensed or registered.",t_h:"Legal tips to speed up your paperwork",t_p:"The most common mistakes that delay an application, and how to avoid them.",alt_h:"Difficult situations: legal alternatives",a1h:"Overstay or expired papers",a1p:"Many countries have regularisation routes (e.g. 'arraigo' in Spain). Talk to a licensed lawyer or an NGO before taking any step.",a2h:"Persecution or danger at home",a2p:"You have the right to seek international protection. UNHCR informs for free by country.",a3h:"Lost contact with your family",a3p:"The Red Cross helps for free to trace and reunite separated families.",see_help:"See legal help →",cm_h:"Community: connecting migrants",cm_p:"A place to share experiences, solve doubts and support each other. Moderated and respectful.",cm1:"Main group",cm1p:"Open conversation in Spanish and English, moderated.",cm2:"By destination country",cm2p:"Meet people already living where you want to go.",cm3:"Community rules",n1:"Respect always. No discrimination.",n2:"Never share passports or personal data.",n3:"Nobody can sell visas: report any offer.",pl_h:"Choose your plan",pl_p:"All essential information is free. Premium brings it to your phone every day and alerts you to what affects you.",free:"Free",f1:"Origin → destination finder",f2:"Guides with official links",f3:"Rights, lawyers and help",f4:"Community and favourites",f5:"Virtual assistant",start:"Start for free",month:"/month",p1:"Daily Telegram alerts (ES/EN)",p2:"Alerts on your favourite countries",p3:"Weekly email summary",p4:"Personalised document checklist",p5:"Priority in assistant and community",pl_note:"Cancel anytime. Secure payment handled by Stripe.",ft_p:"Official-source information for migrants. Not a substitute for advice from a lawyer.",ft_s:"Sections",ft_l:"Legal",ft_c:"Contact",privacy:"Privacy policy",notice:"Legal notice",as_h:"Visa assistant"}};
 const S={es:{},en:{}};
 const qs=new URLSearchParams(location.search);
-let L=qs.get("lang")||localStorage.getItem("gvh_lang")||((navigator.language||"es").startsWith("es")?"es":"en");
 let D={countries:null,guides:null,news:null,status:null,cfg:null,links:null};
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const tr=(es,en)=>L==="es"?es:en;
 const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+let L=qs.get("lang")||store.get("gvh_lang",null)||((navigator.language||"es").startsWith("es")?"es":"en");
+if(L!=="es"&&L!=="en")L="es";
 
 async function j(u){try{const r=await fetch(u+"?v="+Date.now());return r.ok?r.json():null}catch(e){return null}}
-async function boot(){
+async function boot(){try{
  [D.countries,D.guides,D.news,D.status,D.cfg,D.links]=await Promise.all(["data/countries.json","data/global_guides.json","data/news_feed.json","data/status.json","data/site_config.json","data/link_check.json"].map(j));
- applyLang();route();
+ applyLang();}catch(e){console.error(e)}route();
 }
 function applyLang(){
  document.documentElement.lang=L;store.set("gvh_lang",L);
@@ -283,7 +284,7 @@ function applyLang(){
 }
 $("#langBtn").onclick=()=>{L=L==="es"?"en":"es";applyLang()};
 
-function renderAll(){renderFinder();renderNews();renderKpis();renderDest();renderRights();renderHelp();renderTips();renderComm();renderPlans();renderFooter();renderAccount();renderTicker();if(!$("#msgs").children.length)botHello()}
+function renderAll(){[renderFinder,renderNews,renderKpis,renderDest,renderRights,renderHelp,renderTips,renderComm,renderPlans,renderFooter,renderAccount,renderTicker].forEach(f=>{try{f()}catch(e){console.error(f.name,e)}});if(!$("#msgs").children.length)botHello()}
 
 function renderFinder(){
  const c=D.countries;if(!c)return;

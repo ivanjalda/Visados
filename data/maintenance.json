@@ -1,15 +1,20 @@
 {
- "updated": "2026-11-29T01:59:57.832131+00:00",
- "broken_streak": {
-  "https://exteriores.gob.es/es/ServiciosAlCiudadano/PublicacionesOficiales/Los-Visados-en-el-Derecho-Espanol-y-de-la-Union-Europea_web.pdf": 1
- },
- "fixes": [],
+ "updated": "2026-11-29T15:37:24.613497+00:00",
+ "broken_streak": {},
+ "fixes": [
+  "Enlace recuperado y visible de nuevo: https://exteriores.gob.es/es/ServiciosAlCiudadano/PublicacionesOficiales/Los-Visados-en-el-Derecho-Espanol-y-de-la-Union-Europea_web.pdf"
+ ],
  "warnings": [],
  "live": true,
  "history": [
   {
    "date": "2026-11-29",
    "fixes": 0,
+   "warnings": 0
+  },
+  {
+   "date": "2026-11-29",
+   "fixes": 1,
    "warnings": 0
   }
  ]

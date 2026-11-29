@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-29T01:53:31.222687+00:00",
- "seconds": 8.3,
+ "updated": "2026-11-29T01:59:45.152939+00:00",
+ "seconds": 11.8,
  "engines": [
   {
    "id": "data",
@@ -22,9 +22,9 @@
    "id": "links",
    "es": "Revisor de enlaces oficiales",
    "en": "Official link checker",
-   "ok": true,
-   "detail_es": "51/51 enlaces correctos",
-   "detail_en": "51/51 links working"
+   "ok": false,
+   "detail_es": "50/51 enlaces correctos",
+   "detail_en": "50/51 links working"
   },
   {
    "id": "assistant",
@@ -33,6 +33,46 @@
    "ok": true,
    "detail_es": "Responde con la base oficial de la web",
    "detail_en": "Answers from the site's official base"
+  },
+  {
+   "id": "seo",
+   "es": "Escaparate: páginas para Google y Bing",
+   "en": "Showcase: pages for Google & Bing",
+   "ok": true,
+   "detail_es": "62 páginas de guías + mapa del sitio",
+   "detail_en": "62 guide pages + sitemap"
+  },
+  {
+   "id": "social",
+   "es": "Distribución: publicación diaria para redes",
+   "en": "Distribution: daily social post",
+   "ok": true,
+   "detail_es": "Hoy: Agiliza tus trámites · 1 en archivo",
+   "detail_en": "Today: Speed up your paperwork · 1 archived"
+  },
+  {
+   "id": "search",
+   "es": "Aviso diario a Bing (IndexNow)",
+   "en": "Daily Bing ping (IndexNow)",
+   "ok": true,
+   "detail_es": "Bing avisado hoy",
+   "detail_en": "Bing notified today"
+  },
+  {
+   "id": "improve",
+   "es": "Mejora diaria automática",
+   "en": "Daily auto-improvement",
+   "ok": true,
+   "detail_es": "Hoy +24 páginas · 24 páginas de rutas · quedan 752 rutas",
+   "detail_en": "Today +24 pages · 24 route pages · 752 routes left"
+  },
+  {
+   "id": "maint",
+   "es": "Mantenimiento automático",
+   "en": "Automatic maintenance",
+   "ok": true,
+   "detail_es": "0 arreglos automáticos · 0 avisos · web en línea",
+   "detail_en": "0 auto-fixes · 0 warnings · site online"
   }
  ],
  "news_errors": [],
@@ -66,6 +106,12 @@
    "ok": true,
    "news": 40,
    "broken": 0
+  },
+  {
+   "date": "2026-11-29",
+   "ok": false,
+   "news": 40,
+   "broken": 1
   }
  ],
  "totals": {
@@ -74,6 +120,9 @@
   "pairs": 779,
   "rights": 6,
   "legal": 11,
-  "news": 40
+  "news": 40,
+  "pages": 62,
+  "posts": 1,
+  "route_pages": 24
  }
 }

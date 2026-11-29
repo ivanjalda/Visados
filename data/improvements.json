@@ -1,0 +1,55 @@
+{
+ "updated": "2026-11-29T01:59:57.059670+00:00",
+ "pairs": [
+  "MX-AU",
+  "MX-CA",
+  "MX-CH",
+  "MX-DE",
+  "MX-ES",
+  "MX-FR",
+  "MX-GB",
+  "MX-IE",
+  "MX-IT",
+  "MX-NL",
+  "MX-PT",
+  "MX-US"
+ ],
+ "urls": [
+  "https://ivanjalda.github.io/Visados/guias/es/de-mexico-a-australia.html",
+  "https://ivanjalda.github.io/Visados/guias/en/from-mexico-to-australia.html",
+  "https://ivanjalda.github.io/Visados/guias/es/de-mexico-a-canada.html",
+  "https://ivanjalda.github.io/Visados/guias/en/from-mexico-to-canada.html",
+  "https://ivanjalda.github.io/Visados/guias/es/de-mexico-a-suiza.html",
+  "https://ivanjalda.github.io/Visados/guias/en/from-mexico-to-switzerland.html",
+  "https://ivanjalda.github.io/Visados/guias/es/de-mexico-a-alemania.html",
+  "https://ivanjalda.github.io/Visados/guias/en/from-mexico-to-germany.html",
+  "https://ivanjalda.github.io/Visados/guias/es/de-mexico-a-espana.html",
+  "https://ivanjalda.github.io/Visados/guias/en/from-mexico-to-spain.html",
+  "https://ivanjalda.github.io/Visados/guias/es/de-mexico-a-francia.html",
+  "https://ivanjalda.github.io/Visados/guias/en/from-mexico-to-france.html",
+  "https://ivanjalda.github.io/Visados/guias/es/de-mexico-a-reino-unido.html",
+  "https://ivanjalda.github.io/Visados/guias/en/from-mexico-to-united-kingdom.html",
+  "https://ivanjalda.github.io/Visados/guias/es/de-mexico-a-irlanda.html",
+  "https://ivanjalda.github.io/Visados/guias/en/from-mexico-to-ireland.html",
+  "https://ivanjalda.github.io/Visados/guias/es/de-mexico-a-italia.html",
+  "https://ivanjalda.github.io/Visados/guias/en/from-mexico-to-italy.html",
+  "https://ivanjalda.github.io/Visados/guias/es/de-mexico-a-paises-bajos.html",
+  "https://ivanjalda.github.io/Visados/guias/en/from-mexico-to-netherlands.html",
+  "https://ivanjalda.github.io/Visados/guias/es/de-mexico-a-portugal.html",
+  "https://ivanjalda.github.io/Visados/guias/en/from-mexico-to-portugal.html",
+  "https://ivanjalda.github.io/Visados/guias/es/de-mexico-a-estados-unidos.html",
+  "https://ivanjalda.github.io/Visados/guias/en/from-mexico-to-united-states.html"
+ ],
+ "remaining": 752,
+ "quality_issues": [],
+ "log": [
+  {
+   "date": "2026-11-29",
+   "actions": [
+    "+24 páginas nuevas de rutas (MX-ES, MX-US, MX-CA, MX-DE, MX-GB, MX-IT…)",
+    "Calidad revisada en 24 páginas, 0 corregidas automáticamente"
+   ],
+   "new_pages": 24
+  }
+ ]
+}

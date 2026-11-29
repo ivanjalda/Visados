@@ -1,0 +1,359 @@
+# -*- coding: utf-8 -*-
+"""
+Motor de crecimiento (escaparate + distribución), solo librería estándar.
+
+Cada día, después del motor de datos:
+  1. ESCAPARATE: crea una página propia por país y por idioma (guias/es/..., guias/en/...)
+     para que Google y Bing las encuentren, y actualiza sitemap.xml.
+  2. DISTRIBUCIÓN: crea la publicación del día para redes (imagen con logo 1080x1350
+     y textos en español e inglés con hashtags) en social/, y el canal RSS feed.xml
+     (Pinterest e Instagram/Facebook vía herramientas gratuitas publican solos desde él).
+  3. AVISO A BUSCADORES: avisa a Bing (IndexNow) de las páginas nuevas o cambiadas.
+  4. Añade sus motores al panel del dueño (data/status.json).
+"""
+import json
+import os
+import re
+import shutil
+import subprocess
+import sys
+import unicodedata
+import urllib.request
+from datetime import datetime, timezone, date
+from xml.sax.saxutils import escape as xesc
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+DATA = os.path.join(ROOT, "data")
+NOW = datetime.now(timezone.utc)
+TODAY = NOW.strftime("%Y-%m-%d")
+INDEXNOW_KEY = "c16visa7f3a9d2e41b8"
+
+
+def load(name, default=None):
+    try:
+        with open(os.path.join(DATA, name), encoding="utf-8") as f:
+            return json.load(f)
+    except Exception:
+        return default
+
+
+def write(rel, text):
+    path = os.path.join(ROOT, rel)
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    with open(path, "w", encoding="utf-8") as f:
+        f.write(text)
+
+
+def slug(t):
+    t = unicodedata.normalize("NFD", t.lower())
+    t = "".join(c for c in t if unicodedata.category(c) != "Mn")
+    return re.sub(r"[^a-z0-9]+", "-", t).strip("-")
+
+
+def h(t):
+    return (str(t).replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;").replace('"', "&quot;"))
+
+
+CFG = load("site_config.json", {}) or {}
+SITE = (CFG.get("site_url") or "https://ivanjalda.github.io/Visados/").rstrip("/") + "/"
+BRAND = CFG.get("brand", "Global Visa Hub")
+
+TX = {
+    "es": {"guide": "Guía de visados y residencia", "routes": "Vías legales para entrar, vivir y trabajar",
+           "links": "Enlaces oficiales", "steps": "Pasos recomendados", "verified": "Verificado el",
+           "note": "La normativa cambia: la fuente oficial siempre manda. Esta web no sustituye a un abogado colegiado.",
+           "open": "Abrir el buscador completo", "help": "Abogados y ayuda gratuita", "share": "Compartir",
+           "other": "Otros países", "desc": "Cómo emigrar a {c}: vías legales, pasos y enlaces oficiales del gobierno, revisados cada día.",
+           "s": ["Elige la vía que encaja con tu objetivo (turismo, estudios, trabajo, familia).",
+                 "Abre el portal oficial y descarga la lista de documentos actualizada.",
+                 "Prepara pasaporte vigente, antecedentes, solvencia y seguro, legalizados o apostillados.",
+                 "Pide cita en el consulado o en la plataforma oficial y paga solo las tasas oficiales.",
+                 "Si tu caso es complejo, consulta a un abogado colegiado o a una ONG."],
+           "schengen": "{c} forma parte del espacio Schengen: las estancias cortas permiten hasta 90 días en cualquier periodo de 180 días, con o sin visado según tu nacionalidad."},
+    "en": {"guide": "Visa & residence guide", "routes": "Legal routes to enter, live and work",
+           "links": "Official links", "steps": "Recommended steps", "verified": "Verified on",
+           "note": "Rules change: the official source always prevails. This site is not a substitute for a licensed lawyer.",
+           "open": "Open the full finder", "help": "Lawyers & free help", "share": "Share",
+           "other": "Other countries", "desc": "How to move to {c}: legal routes, steps and official government links, checked daily.",
+           "s": ["Pick the route that fits your goal (tourism, study, work, family).",
+                 "Open the official portal and download the current document list.",
+                 "Prepare valid passport, criminal record, proof of funds and insurance, legalised or apostilled.",
+                 "Book at the consulate or official platform and pay only official fees.",
+                 "If your case is complex, consult a licensed lawyer or an NGO."],
+           "schengen": "{c} is part of the Schengen area: short stays allow up to 90 days in any 180-day period, with or without a visa depending on your nationality."},
+}
+
+CSS = """:root{--bg:#0b1118;--card:#131f2c;--line:#1f3042;--txt:#e7eef6;--mut:#8ea3b8;--acc:#2ee6a6;--acc2:#1fa3ff;--gold:#f5c451}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.65 Inter,system-ui,sans-serif}
+a{color:var(--acc2)}.w{width:100%;padding:0 clamp(16px,3vw,48px)}
+header{border-bottom:1px solid var(--line);padding:14px 0}header a.b{display:flex;gap:10px;align-items:center;color:var(--txt);text-decoration:none;font-weight:800;font-size:18px}
+header img{width:34px}main{padding:28px 0 50px}h1{font-size:clamp(28px,4vw,44px);line-height:1.15;margin:.2em 0}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:18px}.c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.t{display:inline-block;font-size:13px;font-weight:600;padding:4px 10px;border-radius:999px;background:#0d2238;color:var(--acc2);margin:3px}
+ol li,ul li{padding:6px 0}.n{border-left:3px solid var(--gold);background:#1a1708;padding:12px 14px;border-radius:8px;color:#efe2b5;font-size:14px}
+.btn{display:inline-block;padding:11px 16px;border-radius:10px;font-weight:700;text-decoration:none;margin:4px 6px 4px 0;background:var(--card);border:1px solid var(--line);color:var(--txt)}
+.btn.p{background:linear-gradient(135deg,var(--acc),var(--acc2));color:#04121a;border:0}
+footer{border-top:1px solid var(--line);padding:24px 0;color:var(--mut);font-size:14px}"""
+
+
+def share_links(url, text):
+    from urllib.parse import quote
+    u, t = quote(url, safe=""), quote(text, safe="")
+    return [("WhatsApp", f"https://wa.me/?text={t}%20{u}"), ("Telegram", f"https://t.me/share/url?url={u}&text={t}"),
+            ("Facebook", f"https://www.facebook.com/sharer/sharer.php?u={u}"), ("X", f"https://x.com/intent/tweet?url={u}&text={t}"),
+            ("Pinterest", f"https://pinterest.com/pin/create/button/?url={u}&description={t}")]
+
+
+def page_url(lang, d):
+    return f"{SITE}guias/{lang}/{slug(d['es' if lang == 'es' else 'en'])}.html"
+
+
+def build_guide_pages(countries, guides):
+    urls = []
+    dests = countries["destinations"]
+    for lang in ("es", "en"):
+        tx = TX[lang]
+        for d in dests:
+            name = d[lang]
+            url = page_url(lang, d)
+            other = "en" if lang == "es" else "es"
+            title = f"{tx['guide']}: {name} | {BRAND}"
+            desc = tx["desc"].format(c=name)
+            routes = "".join(f'<span class="t">{h(r)}</span>' for r in d["routes_" + lang])
+            links = "".join(f'<li><a href="{h(l["url"])}" target="_blank" rel="noopener">{h(l[lang])}</a></li>' for l in d["links"])
+            steps = "".join(f"<li>{h(s)}</li>" for s in tx["s"])
+            schengen = f'<p>{h(tx["schengen"].format(c=name))}</p>' if d["schengen"] else ""
+            helps = [x for x in guides["legal_help"] if x["c"] in (d["code"], "INT")]
+            help_html = "".join(f'<li><a href="{h(x["url"])}" target="_blank" rel="noopener">{h(x[lang])}</a></li>' for x in helps)
+            shares = "".join(f'<a class="btn" href="{h(u)}" target="_blank" rel="noopener">{n}</a>' for n, u in share_links(url, title))
+            others = " · ".join(f'<a href="{h(page_url(lang, o))}">{h(o[lang])}</a>' for o in dests if o["code"] != d["code"])
+            ld = json.dumps({"@context": "https://schema.org", "@type": "Article", "headline": title, "inLanguage": lang,
+                             "dateModified": NOW.isoformat(), "publisher": {"@type": "Organization", "name": BRAND,
+                             "logo": {"@type": "ImageObject", "url": SITE + "logo.png"}}}, ensure_ascii=False)
+            html = f"""<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{h(title)}</title><meta name="description" content="{h(desc)}"><link rel="canonical" href="{h(url)}">
+<link rel="alternate" hreflang="{lang}" href="{h(url)}"><link rel="alternate" hreflang="{other}" href="{h(page_url(other, d))}">
+<link rel="icon" href="../../logo.svg"><meta property="og:title" content="{h(title)}"><meta property="og:description" content="{h(desc)}">
+<meta property="og:image" content="{SITE}logo.png"><meta property="og:url" content="{h(url)}">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">{ld}</script><style>{CSS}</style></head><body>
+<header><div class="w"><a class="b" href="../../?lang={lang}"><img src="../../logo.svg" alt="{h(BRAND)}">{h(BRAND)}</a></div></header>
+<main class="w"><small>{h(tx['guide'])}</small><h1>{d['flag']} {h(name)}</h1><p style="color:var(--mut)">{h(desc)}</p>
+<a class="btn p" href="../../?lang={lang}#guias">{h(tx['open'])}</a> <a class="btn" href="{h(page_url(other, d))}">{'English' if lang == 'es' else 'Español'}</a>
+<div class="g" style="margin-top:20px"><div class="c"><h2>{h(tx['routes'])}</h2>{routes}{schengen}</div>
+<div class="c"><h2>{h(tx['steps'])}</h2><ol>{steps}</ol></div>
+<div class="c"><h2>{h(tx['links'])}</h2><ul>{links}</ul></div>
+<div class="c"><h2>{h(tx['help'])}</h2><ul>{help_html}</ul></div></div>
+<p class="n" style="margin-top:20px">{h(tx['verified'])} {h(countries['verified_on'])}. {h(tx['note'])}</p>
+<h3>{h(tx['share'])}</h3>{shares}<h3>{h(tx['other'])}</h3><p>{others}</p></main>
+<footer><div class="w">© {NOW.year} {h(CFG.get('company', 'Community16 LLC'))} · <a href="../../#legal-privacidad">Privacidad / Privacy</a> · <a href="../../#legal-aviso">Aviso legal / Legal notice</a></div></footer>
+</body></html>"""
+            write(f"guias/{lang}/{slug(d['es' if lang == 'es' else 'en'])}.html", html)
+            urls.append(url)
+    return urls
+
+
+def build_sitemap(urls):
+    items = [f"<url><loc>{SITE}</loc><lastmod>{TODAY}</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>"]
+    items += [f"<url><loc>{xesc(u)}</loc><lastmod>{TODAY}</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>" for u in urls]
+    write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+          + "\n".join(items) + "\n</urlset>\n")
+
+
+# ---------- Publicación diaria para redes ----------
+def wrap(text, width):
+    words, lines, cur = text.split(), [], ""
+    for w in words:
+        if len(cur) + len(w) + 1 > width:
+            lines.append(cur)
+            cur = w
+        else:
+            cur = (cur + " " + w).strip()
+    if cur:
+        lines.append(cur)
+    return lines
+
+
+def pick_topic(countries, guides, news):
+    """Rota cada día entre: país, derecho, consejo, ayuda legal y noticia."""
+    n = (date.today() - date(2026, 1, 1)).days
+    kind = ["country", "right", "tip", "help", "news"][n % 5]
+    dests, rights, tips, helps = countries["destinations"], guides["rights"], guides["tips"], guides["legal_help"]
+    items = (news or {}).get("items") or []
+    if kind == "news" and not items:
+        kind = "tip"
+    if kind == "country":
+        d = dests[(n // 5) % len(dests)]
+        return {"kind": kind, "label_es": "GUÍA DEL DÍA", "label_en": "GUIDE OF THE DAY",
+                "title_es": f"¿Quieres vivir en {d['es']}?", "title_en": f"Want to live in {d['en']}?",
+                "body_es": f"{len(d['routes_es'])} vías legales: " + ", ".join(d["routes_es"][:4]) + ".",
+                "body_en": f"{len(d['routes_en'])} legal routes: " + ", ".join(d["routes_en"][:4]) + ".",
+                "url_es": page_url("es", d), "url_en": page_url("en", d), "tags": [slug(d["en"]).replace("-", "")]}
+    if kind == "right":
+        r = rights[(n // 5) % len(rights)]
+        return {"kind": kind, "label_es": "TUS DERECHOS", "label_en": "YOUR RIGHTS",
+                "title_es": r["es_t"], "title_en": r["en_t"], "body_es": r["es_d"], "body_en": r["en_d"],
+                "url_es": SITE + "?lang=es#derechos", "url_en": SITE + "?lang=en#derechos", "tags": ["humanrights"]}
+    if kind == "help":
+        x = helps[(n // 5) % len(helps)]
+        return {"kind": kind, "label_es": "AYUDA LEGAL", "label_en": "LEGAL HELP",
+                "title_es": x["es"], "title_en": x["en"],
+                "body_es": ("Servicio gratuito. " if x["free"] else "Profesionales regulados. ") + "Enlace oficial en nuestra web.",
+                "body_en": ("Free service. " if x["free"] else "Regulated professionals. ") + "Official link on our site.",
+                "url_es": SITE + "?lang=es#ayuda", "url_en": SITE + "?lang=en#ayuda", "tags": ["immigrationlawyer"]}
+    if kind == "news":
+        it = items[(n // 5) % min(len(items), 10)]
+        t = it["title"]
+        return {"kind": kind, "label_es": "ÚLTIMA HORA", "label_en": "BREAKING",
+                "title_es": t, "title_en": t, "body_es": f"Fuente: {it.get('source', '')}. Resumen y guías oficiales en nuestra web.",
+                "body_en": f"Source: {it.get('source', '')}. Summary and official guides on our site.",
+                "url_es": SITE + "?lang=es", "url_en": SITE + "?lang=en", "tags": ["visanews"]}
+    tp = tips[(n // 5) % len(tips)]
+    return {"kind": "tip", "label_es": "TRUCO LEGAL", "label_en": "LEGAL TIP",
+            "title_es": "Agiliza tus trámites", "title_en": "Speed up your paperwork",
+            "body_es": tp["es"], "body_en": tp["en"],
+            "url_es": SITE + "?lang=es#recursos", "url_en": SITE + "?lang=en#recursos", "tags": ["visatips"]}
+
+
+def post_svg(t, lang):
+    title = wrap(t["title_" + lang], 24)[:4]
+    body = wrap(t["body_" + lang], 38)[:7]
+    y = 430
+    tl = ""
+    for line in title:
+        tl += f'<text x="80" y="{y}" font-size="68" font-weight="800" fill="#e7eef6">{xesc(line)}</text>'
+        y += 84
+    y += 30
+    bl = ""
+    for line in body:
+        bl += f'<text x="80" y="{y}" font-size="40" fill="#b9c8d8">{xesc(line)}</text>'
+        y += 58
+    host = SITE.replace("https://", "").rstrip("/")
+    cta = "Guía gratis con enlaces oficiales" if lang == "es" else "Free guide with official links"
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2ee6a6"/><stop offset="1" stop-color="#1fa3ff"/></linearGradient></defs>
+<rect width="1080" height="1350" fill="#0b1118"/><rect x="0" y="0" width="1080" height="12" fill="url(#g)"/>
+<circle cx="980" cy="1180" r="320" fill="none" stroke="#13202d" stroke-width="60"/>
+<g transform="translate(80,90) scale(0.27)"><rect width="512" height="512" rx="112" fill="#101924"/>
+<circle cx="256" cy="256" r="150" fill="none" stroke="url(#g)" stroke-width="22"/><ellipse cx="256" cy="256" rx="62" ry="150" fill="none" stroke="url(#g)" stroke-width="16"/>
+<path d="M112 206h288M112 306h288" stroke="url(#g)" stroke-width="16" stroke-linecap="round"/>
+<path d="M300 372l92-92m0 0h-64m64 0v64" fill="none" stroke="#f5c451" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="240" y="150" font-size="46" font-weight="800" fill="#e7eef6" font-family="DejaVu Sans, Arial, sans-serif">Global <tspan fill="#2ee6a6">Visa</tspan> Hub</text>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<rect x="80" y="280" rx="26" width="{40 + 26 * len(t['label_' + lang])}" height="56" fill="#0f2a24"/>
+<text x="100" y="319" font-size="30" font-weight="700" fill="#2ee6a6" letter-spacing="2">{xesc(t['label_' + lang])}</text>
+{tl}{bl}
+<rect x="80" y="1150" rx="20" width="920" height="110" fill="url(#g)"/>
+<text x="120" y="1200" font-size="34" font-weight="800" fill="#04121a">{xesc(cta)}</text>
+<text x="120" y="1240" font-size="28" fill="#04121a">{xesc(host)}</text></g></svg>"""
+
+
+def build_social(countries, guides, news):
+    os.makedirs(os.path.join(ROOT, "social"), exist_ok=True)
+    t = pick_topic(countries, guides, news)
+    tags_es = ["#visados", "#inmigracion", "#emigrar", "#extranjeria", "#residencia"] + ["#" + x for x in t["tags"]]
+    tags_en = ["#visa", "#immigration", "#moveabroad", "#expat", "#residency"] + ["#" + x for x in t["tags"]]
+    png_ok = True
+    files = {}
+    for lang in ("es", "en"):
+        base = f"social/{TODAY}-{lang}"
+        write(base + ".svg", post_svg(t, lang))
+        files[lang] = base + ".svg"
+        if shutil.which("rsvg-convert"):
+            r = subprocess.run(["rsvg-convert", "-w", "1080", "-h", "1350", os.path.join(ROOT, base + ".svg"),
+                                "-o", os.path.join(ROOT, base + ".png")], capture_output=True)
+            if r.returncode == 0:
+                files[lang] = base + ".png"
+            else:
+                png_ok = False
+        else:
+            png_ok = False
+    post = {
+        "date": TODAY, "kind": t["kind"],
+        "image_es": files["es"], "image_en": files["en"],
+        "caption_es": f"{t['title_es']}\n\n{t['body_es']}\n\n👉 {t['url_es']}\n\n" + " ".join(tags_es),
+        "caption_en": f"{t['title_en']}\n\n{t['body_en']}\n\n👉 {t['url_en']}\n\n" + " ".join(tags_en),
+        "url_es": t["url_es"], "url_en": t["url_en"], "title_es": t["title_es"], "title_en": t["title_en"],
+    }
+    hist = load("social_posts.json", {"posts": []}) or {"posts": []}
+    posts = [p for p in hist.get("posts", []) if p.get("date") != TODAY]
+    posts.insert(0, post)
+    posts = posts[:30]
+    keep = set()
+    for p in posts:
+        for k in ("image_es", "image_en"):
+            keep.add(os.path.basename(p[k]).rsplit(".", 1)[0])
+    for f in os.listdir(os.path.join(ROOT, "social")):  # se guardan solo 30 días
+        if f.rsplit(".", 1)[0] not in keep:
+            os.remove(os.path.join(ROOT, "social", f))
+    with open(os.path.join(DATA, "social_posts.json"), "w", encoding="utf-8") as f:
+        json.dump({"updated": NOW.isoformat(), "posts": posts}, f, ensure_ascii=False, indent=1)
+    return posts, png_ok
+
+
+def build_feed(posts):
+    """Canal RSS con imagen: Pinterest lo publica solo (Ajustes > Publicación automática)."""
+    items = ""
+    for p in posts:
+        for lang in ("es", "en"):
+            img = SITE + p["image_" + lang]
+            items += f"""<item><title>{xesc(p['title_' + lang])}</title><link>{xesc(p['url_' + lang])}</link>
+<guid isPermaLink="false">{p['date']}-{lang}</guid><pubDate>{datetime.strptime(p['date'], '%Y-%m-%d').strftime('%a, %d %b %Y 08:00:00 +0000')}</pubDate>
+<description>{xesc(p['caption_' + lang])}</description><enclosure url="{xesc(img)}" type="{'image/png' if img.endswith('.png') else 'image/svg+xml'}" length="0"/>
+<media:content url="{xesc(img)}" medium="image"/></item>\n"""
+    write("feed.xml", f"""<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/"><channel>
+<title>{xesc(BRAND)}</title><link>{SITE}</link><description>Visados, residencia y derechos del inmigrante · Visas, residency and migrant rights</description>
+<image><url>{SITE}logo.png</url><title>{xesc(BRAND)}</title><link>{SITE}</link></image>
+{items}</channel></rss>
+""")
+
+
+def ping_indexnow(urls):
+    host = SITE.split("/")[2]
+    body = json.dumps({"host": host, "key": INDEXNOW_KEY, "keyLocation": SITE + INDEXNOW_KEY + ".txt",
+                       "urlList": [SITE] + urls[:9999]}).encode()
+    try:
+        req = urllib.request.Request("https://api.indexnow.org/indexnow", data=body,
+                                     headers={"Content-Type": "application/json; charset=utf-8"})
+        with urllib.request.urlopen(req, timeout=20) as r:
+            return r.status in (200, 202)
+    except Exception as e:
+        print("IndexNow:", e)
+        return False
+
+
+def main():
+    countries, guides, news = load("countries.json"), load("global_guides.json"), load("news_feed.json")
+    urls = build_guide_pages(countries, guides)
+    build_sitemap(urls)
+    write(INDEXNOW_KEY + ".txt", INDEXNOW_KEY)
+    posts, png_ok = build_social(countries, guides, news)
+    build_feed(posts)
+    pinged = False if os.environ.get("VISA_OFFLINE") == "1" else ping_indexnow(urls)
+
+    st = load("status.json", {}) or {}
+    engines = [e for e in st.get("engines", []) if e["id"] not in ("seo", "social", "search")]
+    engines += [
+        {"id": "seo", "es": "Escaparate: páginas para Google y Bing", "en": "Showcase: pages for Google & Bing", "ok": True,
+         "detail_es": f"{len(urls)} páginas de guías + mapa del sitio", "detail_en": f"{len(urls)} guide pages + sitemap"},
+        {"id": "social", "es": "Distribución: publicación diaria para redes", "en": "Distribution: daily social post", "ok": png_ok,
+         "detail_es": f"Hoy: {posts[0]['title_es'][:60]} · {len(posts)} en archivo", "detail_en": f"Today: {posts[0]['title_en'][:60]} · {len(posts)} archived"},
+        {"id": "search", "es": "Aviso diario a Bing (IndexNow)", "en": "Daily Bing ping (IndexNow)",
+         "ok": pinged or os.environ.get("VISA_OFFLINE") == "1",
+         "detail_es": "Bing avisado hoy" if pinged else "Se reintenta mañana", "detail_en": "Bing notified today" if pinged else "Retrying tomorrow"},
+    ]
+    st["engines"] = engines
+    st.setdefault("totals", {})["pages"] = len(urls)
+    st["totals"]["posts"] = len(posts)
+    if st.get("history"):
+        st["history"][-1]["ok"] = all(e["ok"] for e in engines)
+    with open(os.path.join(DATA, "status.json"), "w", encoding="utf-8") as f:
+        json.dump(st, f, ensure_ascii=False, indent=1)
+    print("Growth OK:", len(urls), "pages,", posts[0]["image_es"], "pinged:", pinged)
+
+
+if __name__ == "__main__":
+    main()

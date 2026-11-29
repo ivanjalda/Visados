@@ -1,0 +1,173 @@
+# -*- coding: utf-8 -*-
+"""
+Motor de MEJORA DIARIA (crecimiento continuo), solo librería estándar.
+
+Cada día, sin intervención:
+  1. Crea nuevas páginas "De [país] a [país]" (hasta 24 al día, en español e inglés),
+     empezando por las rutas migratorias más buscadas. Solo usa datos verificados
+     (reglas estables + enlaces oficiales), nunca inventa requisitos.
+  2. Revisa la calidad de todas las páginas (título, descripción, enlaces) y corrige
+     solo lo que se pueda corregir de forma segura.
+  3. Guarda un diario de mejoras (data/improvements.json) que se ve en el panel del dueño.
+"""
+import json
+import os
+import re
+import sys
+from datetime import datetime, timezone
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import growth_engine as G  # reutiliza estilos, slug y textos  # noqa: E402
+
+ROOT, DATA, NOW = G.ROOT, G.DATA, G.NOW
+PER_DAY = 12  # parejas por día (x2 idiomas = 24 páginas nuevas)
+
+# Rutas con más demanda primero (origen, destino)
+PRIORITY_ORIGINS = ["MX", "CO", "VE", "AR", "PE", "EC", "CU", "DO", "HN", "GT", "SV", "NI", "BO",
+                    "CL", "UY", "PY", "BR", "MA", "IN", "PH", "NG", "PK", "SN", "DZ", "UA", "RU",
+                    "CN", "ES", "US", "GB", "IT", "FR", "DE", "PT", "RO", "CA", "AU", "IE", "NL", "PA", "CR"]
+PRIORITY_DESTS = ["ES", "US", "CA", "DE", "GB", "IT", "PT", "AU", "FR", "MX", "CH", "NL", "IE",
+                  "NZ", "AR", "CL", "BR", "AE", "JP"]
+
+RULES = {
+    "free_movement": ("Como ciudadano de {o}, tienes libre circulación en {d} (normas de la UE/EEE/Suiza): puedes vivir y trabajar sin visado. Para estancias de más de 3 meses suele exigirse registrarte como residente.",
+                      "As a citizen of {o}, you have free movement in {d} (EU/EEA/Swiss rules): you can live and work without a visa. Stays over 3 months usually require registering as a resident."),
+    "schengen_check": ("{d} forma parte del espacio Schengen. Las estancias cortas permiten hasta 90 días en cualquier periodo de 180 días, con o sin visado según tu nacionalidad: compruébalo en el enlace oficial antes de viajar.",
+                       "{d} is part of the Schengen area. Short stays allow up to 90 days in any 180-day period, with or without a visa depending on your nationality: check the official link before travelling."),
+    "official_check": ("Los requisitos para ciudadanos de {o} los publica el gobierno de {d} en su portal oficial (enlaces abajo). Es la única fuente válida y cambia con frecuencia.",
+                       "Requirements for citizens of {o} are published by the government of {d} on its official portal (links below). It is the only valid source and changes often."),
+}
+
+
+def load(name, default):
+    try:
+        with open(os.path.join(DATA, name), encoding="utf-8") as f:
+            return json.load(f)
+    except Exception:
+        return default
+
+
+def pair_rel(lang, o, d):
+    if lang == "es":
+        return f"guias/es/de-{G.slug(o['es'])}-a-{G.slug(d['es'])}.html"
+    return f"guias/en/from-{G.slug(o['en'])}-to-{G.slug(d['en'])}.html"
+
+
+def pair_page(lang, o, d, rule, guides, verified):
+    tx = G.TX[lang]
+    other = "en" if lang == "es" else "es"
+    url = G.SITE + pair_rel(lang, o, d)
+    if lang == "es":
+        title = f"De {o['es']} a {d['es']}: visados y residencia | {G.BRAND}"
+        h1 = f"De {o['es']} a {d['es']}"
+        desc = f"Guía para personas de {o['es']} que quieren ir a {d['es']}: vías legales, pasos y enlaces oficiales revisados cada día."
+    else:
+        title = f"From {o['en']} to {d['en']}: visas & residence | {G.BRAND}"
+        h1 = f"From {o['en']} to {d['en']}"
+        desc = f"Guide for people from {o['en']} moving to {d['en']}: legal routes, steps and official links checked daily."
+    rtxt = RULES[rule][0 if lang == "es" else 1].format(o=o[lang], d=d[lang])
+    routes = "".join(f'<span class="t">{G.h(r)}</span>' for r in d["routes_" + lang])
+    links = "".join(f'<li><a href="{G.h(l["url"])}" target="_blank" rel="noopener">{G.h(l[lang])}</a></li>' for l in d["links"])
+    steps = "".join(f"<li>{G.h(s)}</li>" for s in tx["s"])
+    helps = [x for x in guides["legal_help"] if x["c"] in (d["code"], "INT")]
+    help_html = "".join(f'<li><a href="{G.h(x["url"])}" target="_blank" rel="noopener">{G.h(x[lang])}</a></li>' for x in helps)
+    shares = "".join(f'<a class="btn" href="{G.h(u)}" target="_blank" rel="noopener">{n}</a>' for n, u in G.share_links(url, h1))
+    country_page = G.page_url(lang, d)
+    return f"""<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{G.h(title)}</title><meta name="description" content="{G.h(desc)}"><link rel="canonical" href="{G.h(url)}">
+<link rel="alternate" hreflang="{other}" href="{G.h(G.SITE + pair_rel(other, o, d))}"><link rel="icon" href="../../logo.svg">
+<meta property="og:title" content="{G.h(title)}"><meta property="og:description" content="{G.h(desc)}"><meta property="og:image" content="{G.SITE}logo.png">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet"><style>{G.CSS}</style></head><body>
+<header><div class="w"><a class="b" href="../../?lang={lang}"><img src="../../logo.svg" alt="{G.h(G.BRAND)}">{G.h(G.BRAND)}</a></div></header>
+<main class="w"><small>{G.h(tx['guide'])}</small><h1>{d['flag']} {G.h(h1)}</h1><p style="color:var(--mut)">{G.h(desc)}</p>
+<a class="btn p" href="../../?lang={lang}">{G.h(tx['open'])}</a> <a class="btn" href="{G.h(country_page)}">{G.h(d[lang])}</a>
+<div class="c" style="margin-top:18px"><p style="margin:0;font-size:17px">{G.h(rtxt)}</p></div>
+<div class="g" style="margin-top:18px"><div class="c"><h2>{G.h(tx['routes'])}</h2>{routes}</div>
+<div class="c"><h2>{G.h(tx['steps'])}</h2><ol>{steps}</ol></div>
+<div class="c"><h2>{G.h(tx['links'])}</h2><ul>{links}</ul></div>
+<div class="c"><h2>{G.h(tx['help'])}</h2><ul>{help_html}</ul></div></div>
+<p class="n" style="margin-top:20px">{G.h(tx['verified'])} {G.h(verified)}. {G.h(tx['note'])}</p>
+<h3>{G.h(tx['share'])}</h3>{shares}</main>
+<footer><div class="w">© {NOW.year} {G.h(G.CFG.get('company', 'Community16 LLC'))}</div></footer></body></html>"""
+
+
+def quality_audit():
+    """Revisa todas las páginas generadas y corrige lo seguro."""
+    fixed, issues, total = 0, [], 0
+    base = os.path.join(ROOT, "guias")
+    for lang in ("es", "en"):
+        folder = os.path.join(base, lang)
+        if not os.path.isdir(folder):
+            continue
+        for fn in os.listdir(folder):
+            p = os.path.join(folder, fn)
+            total += 1
+            html = open(p, encoding="utf-8").read()
+            orig = html
+            m = re.search(r"<title>(.*?)</title>", html)
+            if not m or not m.group(1).strip():
+                issues.append(f"{lang}/{fn}: sin título")
+            if 'name="description"' not in html:
+                issues.append(f"{lang}/{fn}: sin descripción")
+            if 'target="_blank"' in html and 'rel="noopener"' not in html:
+                html = html.replace('target="_blank"', 'target="_blank" rel="noopener"')
+            if html != orig:
+                open(p, "w", encoding="utf-8").write(html)
+                fixed += 1
+    return total, fixed, issues
+
+
+def main():
+    countries, guides = load("countries.json", None), load("global_guides.json", None)
+    matrix = (load("visa_matrix.json", {}) or {}).get("matrix", {})
+    if not countries or not guides:
+        print("Sin datos base: el mantenimiento lo restaurará.")
+        return
+    reg = load("improvements.json", {"pairs": [], "log": []})
+    done = set(reg.get("pairs", []))
+    O = {o["code"]: o for o in countries["origins"]}
+    D = {d["code"]: d for d in countries["destinations"]}
+    queue = [(o, d) for d in PRIORITY_DESTS for o in PRIORITY_ORIGINS
+             if o in O and d in D and o != d and f"{o}-{d}" not in done]
+    # intercalar destinos para variedad diaria
+    queue.sort(key=lambda x: (PRIORITY_ORIGINS.index(x[0]), PRIORITY_DESTS.index(x[1])))
+    new = []
+    for oc, dc in queue[:PER_DAY]:
+        rule = matrix.get(f"{oc}-{dc}", "official_check")
+        if rule == "own":
+            continue
+        for lang in ("es", "en"):
+            G.write(pair_rel(lang, O[oc], D[dc]), pair_page(lang, O[oc], D[dc], rule, guides, countries["verified_on"]))
+        new.append(f"{oc}-{dc}")
+    # regenera las ya creadas (así heredan cada día los enlaces y datos actualizados)
+    for key in done:
+        oc, dc = key.split("-")
+        if oc in O and dc in D:
+            rule = matrix.get(key, "official_check")
+            for lang in ("es", "en"):
+                G.write(pair_rel(lang, O[oc], D[dc]), pair_page(lang, O[oc], D[dc], rule, guides, countries["verified_on"]))
+    pairs = sorted(done | set(new))
+    total, fixed, issues = quality_audit()
+    actions = []
+    if new:
+        actions.append(f"+{len(new) * 2} páginas nuevas de rutas ({', '.join(new[:6])}{'…' if len(new) > 6 else ''})")
+    actions.append(f"Calidad revisada en {total} páginas, {fixed} corregidas automáticamente")
+    if issues:
+        actions.append(f"{len(issues)} avisos de calidad para revisar")
+    log = [l for l in reg.get("log", []) if l.get("date") != G.TODAY][-59:]
+    log.append({"date": G.TODAY, "actions": actions, "new_pages": len(new) * 2})
+    remaining = len([1 for o in PRIORITY_ORIGINS for d in PRIORITY_DESTS
+                     if o in O and d in D and o != d and f"{o}-{d}" not in pairs])
+    urls = []
+    for key in pairs:
+        oc, dc = key.split("-")
+        if oc in O and dc in D:
+            urls += [G.SITE + pair_rel("es", O[oc], D[dc]), G.SITE + pair_rel("en", O[oc], D[dc])]
+    with open(os.path.join(DATA, "improvements.json"), "w", encoding="utf-8") as f:
+        json.dump({"updated": NOW.isoformat(), "pairs": pairs, "urls": urls, "remaining": remaining,
+                   "quality_issues": issues[:30], "log": log}, f, ensure_ascii=False, indent=1)
+    print(f"Mejora diaria: {len(new)} rutas nuevas, {len(pairs)} en total, quedan {remaining}")
+
+
+if __name__ == "__main__":
+    main()

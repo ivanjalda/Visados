@@ -328,6 +328,7 @@ def ping_indexnow(urls):
 def main():
     countries, guides, news = load("countries.json"), load("global_guides.json"), load("news_feed.json")
     urls = build_guide_pages(countries, guides)
+    urls += (load("improvements.json", {}) or {}).get("urls", [])  # páginas de rutas del motor de mejora
     build_sitemap(urls)
     write(INDEXNOW_KEY + ".txt", INDEXNOW_KEY)
     posts, png_ok = build_social(countries, guides, news)

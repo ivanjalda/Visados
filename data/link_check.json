@@ -1,6 +1,31 @@
 {
- "checked": 0,
- "ok": 0,
- "broken": [],
- "date": null
+ "checked": 52,
+ "ok": 46,
+ "broken": [
+  {
+   "url": "https://aima.gov.pt/",
+   "code": "URLError"
+  },
+  {
+   "url": "https://home.oisc.gov.uk/adviser_finder",
+   "code": "URLError"
+  },
+  {
+   "url": "https://immigration-portal.ec.europa.eu/",
+   "code": "URLError"
+  },
+  {
+   "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Visados.aspx",
+   "code": "404"
+  },
+  {
+   "url": "https://www.gov.br/mre/pt-br/assuntos/portal-consular/vistos",
+   "code": "URLError"
+  },
+  {
+   "url": "https://www.sem.admin.ch/sem/en/home.html",
+   "code": "404"
+  }
+ ],
+ "date": "2026-11-29T01:30:07.251667+00:00"
 }

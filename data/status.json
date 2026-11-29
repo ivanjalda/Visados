@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-29T01:23:26.563910+00:00",
- "seconds": 0.4,
+ "updated": "2026-11-29T01:30:07.251667+00:00",
+ "seconds": 31.2,
  "engines": [
   {
    "id": "data",
@@ -14,17 +14,17 @@
    "id": "news",
    "es": "Motor de noticias",
    "en": "News engine",
-   "ok": false,
-   "detail_es": "0 noticias (se mantienen las de ayer)",
-   "detail_en": "0 news (keeping yesterday's)"
+   "ok": true,
+   "detail_es": "40 noticias",
+   "detail_en": "40 news"
   },
   {
    "id": "links",
    "es": "Revisor de enlaces oficiales",
    "en": "Official link checker",
-   "ok": true,
-   "detail_es": "0/0 enlaces correctos",
-   "detail_en": "0/0 links working"
+   "ok": false,
+   "detail_es": "46/52 enlaces correctos",
+   "detail_en": "46/52 links working"
   },
   {
    "id": "assistant",
@@ -35,17 +35,19 @@
    "detail_en": "Answers from the site's official base"
   }
  ],
- "news_errors": [
-  "GOV.UK (en): URLError",
-  "Google News (es): URLError",
-  "Google News (en): URLError"
- ],
+ "news_errors": [],
  "history": [
   {
    "date": "2026-11-29",
    "ok": false,
    "news": 0,
    "broken": 0
+  },
+  {
+   "date": "2026-11-29",
+   "ok": false,
+   "news": 40,
+   "broken": 6
   }
  ],
  "totals": {
@@ -54,6 +56,6 @@
   "pairs": 779,
   "rights": 6,
   "legal": 11,
-  "news": 0
+  "news": 40
  }
 }

@@ -29,11 +29,27 @@ jobs:
       - name: Instalar conversor de imágenes (gratis)
         run: sudo apt-get install -y -q librsvg2-bin fonts-dejavu-core >/dev/null
 
-      - name: Generar datos, noticias y revisión de enlaces
-        run: python scripts/visa_engine.py
+      - name: Motor de datos, noticias y revisión de enlaces
+        id: data
+        continue-on-error: true
+        run: python scripts/visa_engine.py || (sleep 30 && python scripts/visa_engine.py)
+
+      - name: Motor de mejora diaria (páginas nuevas y calidad)
+        id: improve
+        continue-on-error: true
+        run: python scripts/improve_engine.py
 
       - name: Escaparate, publicación diaria para redes y aviso a Bing
-        run: python scripts/growth_engine.py
+        id: growth
+        continue-on-error: true
+        run: python scripts/growth_engine.py || (sleep 20 && python scripts/growth_engine.py)
+
+      - name: Motor de mantenimiento (detecta y corrige errores)
+        env:
+          OUT_DATA: ${{ steps.data.outcome }}
+          OUT_IMPROVE: ${{ steps.improve.outcome }}
+          OUT_GROWTH: ${{ steps.growth.outcome }}
+        run: python scripts/maintenance_engine.py
 
       - name: Guardar los datos nuevos en la web
         run: |

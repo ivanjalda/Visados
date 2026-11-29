@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-29T01:30:07.251667+00:00",
- "seconds": 31.2,
+ "updated": "2026-11-29T01:32:00.244535+00:00",
+ "seconds": 41.0,
  "engines": [
   {
    "id": "data",
@@ -23,8 +23,8 @@
    "es": "Revisor de enlaces oficiales",
    "en": "Official link checker",
    "ok": false,
-   "detail_es": "46/52 enlaces correctos",
-   "detail_en": "46/52 links working"
+   "detail_es": "49/52 enlaces correctos",
+   "detail_en": "49/52 links working"
   },
   {
    "id": "assistant",
@@ -48,6 +48,12 @@
    "ok": false,
    "news": 40,
    "broken": 6
+  },
+  {
+   "date": "2026-11-29",
+   "ok": false,
+   "news": 40,
+   "broken": 3
   }
  ],
  "totals": {

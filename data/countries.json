@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T01:30:07.251667+00:00",
+ "updated": "2026-11-29T01:32:00.244535+00:00",
  "verified_on": "2026-11-29",
  "origins": [
   {
@@ -238,9 +238,9 @@
    ],
    "links": [
     {
-     "es": "Visados (Ministerio de Asuntos Exteriores)",
-     "en": "Visas (Ministry of Foreign Affairs)",
-     "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Visados.aspx"
+     "es": "Guía oficial de visados de España y la UE (Ministerio de Exteriores)",
+     "en": "Official guide to Spanish & EU visas (Foreign Ministry)",
+     "url": "https://exteriores.gob.es/es/ServiciosAlCiudadano/PublicacionesOficiales/Los-Visados-en-el-Derecho-Espanol-y-de-la-Union-Europea_web.pdf"
     },
     {
      "es": "Portal de Inmigración (Extranjería)",
@@ -788,7 +788,7 @@
     {
      "es": "SEM – Secretaría de Estado de Migración",
      "en": "SEM – State Secretariat for Migration",
-     "url": "https://www.sem.admin.ch/sem/en/home.html"
+     "url": "https://www.sem.admin.ch/sem/en/home/themen.html"
     },
     {
      "es": "Sistema de Entradas y Salidas (EES) y ETIAS – web oficial UE",

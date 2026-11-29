@@ -26,14 +26,20 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Instalar conversor de imágenes (gratis)
+        run: sudo apt-get install -y -q librsvg2-bin fonts-dejavu-core >/dev/null
+
       - name: Generar datos, noticias y revisión de enlaces
         run: python scripts/visa_engine.py
+
+      - name: Escaparate, publicación diaria para redes y aviso a Bing
+        run: python scripts/growth_engine.py
 
       - name: Guardar los datos nuevos en la web
         run: |
           git config user.name "visa-engine-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data/
+          git add data/ guias/ social/ feed.xml sitemap.xml *.txt
           git diff --cached --quiet || git commit -m "Datos diarios $(date -u +%F)"
           for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
 

@@ -1,0 +1,10 @@
+{
+ "updated": null,
+ "stale": true,
+ "errors": [
+  "GOV.UK (en): URLError",
+  "Google News (es): URLError",
+  "Google News (en): URLError"
+ ],
+ "items": []
+}

@@ -1,0 +1,169 @@
+{
+ "updated": "2026-11-29T01:23:26.563910+00:00",
+ "verified_on": "2026-11-29",
+ "tips": [
+  {
+   "es": "Legaliza o apostilla tus documentos antes de salir: es lo que más retrasa los expedientes.",
+   "en": "Legalise or apostille your documents before leaving: it is the most common cause of delays.",
+   "url": "https://www.hcch.net/es/instruments/conventions/specialised-sections/apostille"
+  },
+  {
+   "es": "Usa siempre traducciones juradas u oficiales cuando el país las exija.",
+   "en": "Always use sworn or official translations when the country requires them.",
+   "url": ""
+  },
+  {
+   "es": "Escribe tu nombre exactamente igual que en el pasaporte en todos los formularios.",
+   "en": "Write your name exactly as in your passport on every form.",
+   "url": ""
+  },
+  {
+   "es": "Pide cita en cuanto la necesites: en muchos consulados hay semanas de espera.",
+   "en": "Book appointments as soon as you need them: many consulates have weeks of waiting time.",
+   "url": ""
+  },
+  {
+   "es": "Guarda copias digitales y en papel de todo lo que presentes, con fecha y sello.",
+   "en": "Keep digital and paper copies of everything you submit, dated and stamped.",
+   "url": ""
+  },
+  {
+   "es": "Comprueba la validez del pasaporte: muchos países piden 3 a 6 meses más allá de la estancia.",
+   "en": "Check passport validity: many countries require 3 to 6 months beyond your stay.",
+   "url": ""
+  },
+  {
+   "es": "Desconfía de quien garantice un visado o pida pagos fuera de los canales oficiales.",
+   "en": "Be wary of anyone guaranteeing a visa or asking for payments outside official channels.",
+   "url": "https://www.uscis.gov/scams-fraud-and-misconduct"
+  },
+  {
+   "es": "Las tasas oficiales se pagan solo en la web del gobierno o del centro autorizado.",
+   "en": "Official fees are paid only on the government site or authorised centre.",
+   "url": ""
+  }
+ ],
+ "rights": [
+  {
+   "es_t": "Declaración Universal de los Derechos Humanos (art. 13 y 14)",
+   "en_t": "Universal Declaration of Human Rights (arts. 13 and 14)",
+   "es_d": "Derecho a salir de cualquier país, incluido el propio, y a buscar asilo en caso de persecución.",
+   "en_d": "Right to leave any country, including your own, and to seek asylum from persecution.",
+   "url": "https://www.un.org/es/about-us/universal-declaration-of-human-rights"
+  },
+  {
+   "es_t": "Convención sobre el Estatuto de los Refugiados (1951)",
+   "en_t": "Convention Relating to the Status of Refugees (1951)",
+   "es_d": "Principio de no devolución: nadie puede ser devuelto a un país donde su vida o libertad corran peligro.",
+   "en_d": "Non-refoulement: no one may be returned to a country where their life or freedom is threatened.",
+   "url": "https://www.acnur.org/convencion-de-1951"
+  },
+  {
+   "es_t": "Convención Internacional sobre los Trabajadores Migratorios (1990)",
+   "en_t": "International Convention on Migrant Workers (1990)",
+   "es_d": "Protege los derechos laborales y humanos de las personas trabajadoras migrantes y sus familias.",
+   "en_d": "Protects the labour and human rights of migrant workers and their families.",
+   "url": "https://www.ohchr.org/es/instruments-mechanisms/instruments/international-convention-protection-rights-all-migrant-workers"
+  },
+  {
+   "es_t": "Convención de Viena sobre Relaciones Consulares (art. 36)",
+   "en_t": "Vienna Convention on Consular Relations (art. 36)",
+   "es_d": "Si te detienen en el extranjero, tienes derecho a pedir que se avise a tu consulado.",
+   "en_d": "If detained abroad, you have the right to ask that your consulate be notified.",
+   "url": "https://legal.un.org/ilc/texts/instruments/english/conventions/9_2_1963.pdf"
+  },
+  {
+   "es_t": "Carta de los Derechos Fundamentales de la UE (art. 18 y 19)",
+   "en_t": "EU Charter of Fundamental Rights (arts. 18 and 19)",
+   "es_d": "Garantiza el derecho de asilo y prohíbe las expulsiones colectivas.",
+   "en_d": "Guarantees the right to asylum and prohibits collective expulsions.",
+   "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:12012P/TXT"
+  },
+  {
+   "es_t": "Conoce tus derechos (EE. UU.) – ACLU",
+   "en_t": "Know your rights (USA) – ACLU",
+   "es_d": "Guía práctica sobre qué hacer ante controles migratorios en Estados Unidos.",
+   "en_d": "Practical guide on what to do during immigration encounters in the US.",
+   "url": "https://www.aclu.org/know-your-rights/immigrants-rights"
+  }
+ ],
+ "legal_help": [
+  {
+   "c": "US",
+   "es": "AILA – Buscador de abogados de inmigración",
+   "en": "AILA – Immigration lawyer search",
+   "url": "https://www.ailalawyer.com/",
+   "free": false
+  },
+  {
+   "c": "US",
+   "es": "Directorio nacional de ayuda legal sin ánimo de lucro",
+   "en": "National nonprofit legal services directory",
+   "url": "https://www.immigrationadvocates.org/legaldirectory/",
+   "free": true
+  },
+  {
+   "c": "US",
+   "es": "Lista oficial de abogados gratuitos (EOIR, Dpto. de Justicia)",
+   "en": "Official pro bono providers list (EOIR, DOJ)",
+   "url": "https://www.justice.gov/eoir/list-pro-bono-legal-service-providers",
+   "free": true
+  },
+  {
+   "c": "ES",
+   "es": "Consejo General de la Abogacía – asistencia jurídica gratuita",
+   "en": "Spanish Bar Council – free legal aid",
+   "url": "https://www.abogacia.es/",
+   "free": true
+  },
+  {
+   "c": "ES",
+   "es": "CEAR – Comisión Española de Ayuda al Refugiado",
+   "en": "CEAR – Spanish Commission for Refugees",
+   "url": "https://www.cear.es/",
+   "free": true
+  },
+  {
+   "c": "GB",
+   "es": "OISC – asesores de inmigración regulados",
+   "en": "OISC – regulated immigration advisers",
+   "url": "https://home.oisc.gov.uk/adviser_finder",
+   "free": false
+  },
+  {
+   "c": "CA",
+   "es": "CICC – consultores de inmigración con licencia",
+   "en": "CICC – licensed immigration consultants",
+   "url": "https://college-ic.ca/",
+   "free": false
+  },
+  {
+   "c": "AU",
+   "es": "OMARA – agentes de migración registrados",
+   "en": "OMARA – registered migration agents",
+   "url": "https://www.mara.gov.au/",
+   "free": false
+  },
+  {
+   "c": "INT",
+   "es": "ACNUR – ayuda para personas refugiadas por país",
+   "en": "UNHCR – help for refugees by country",
+   "url": "https://help.unhcr.org/",
+   "free": true
+  },
+  {
+   "c": "INT",
+   "es": "OIM – Organización Internacional para las Migraciones",
+   "en": "IOM – International Organization for Migration",
+   "url": "https://www.iom.int/",
+   "free": true
+  },
+  {
+   "c": "INT",
+   "es": "Cruz Roja – Restablecimiento del contacto familiar",
+   "en": "Red Cross – Restoring Family Links",
+   "url": "https://familylinks.icrc.org/",
+   "free": true
+  }
+ ]
+}

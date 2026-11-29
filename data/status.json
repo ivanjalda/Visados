@@ -1,0 +1,59 @@
+{
+ "updated": "2026-11-29T01:23:26.563910+00:00",
+ "seconds": 0.4,
+ "engines": [
+  {
+   "id": "data",
+   "es": "Motor de datos y guías",
+   "en": "Data & guides engine",
+   "ok": true,
+   "detail_es": "19 destinos, 41 orígenes, 779 combinaciones",
+   "detail_en": "19 destinations, 41 origins, 779 combinations"
+  },
+  {
+   "id": "news",
+   "es": "Motor de noticias",
+   "en": "News engine",
+   "ok": false,
+   "detail_es": "0 noticias (se mantienen las de ayer)",
+   "detail_en": "0 news (keeping yesterday's)"
+  },
+  {
+   "id": "links",
+   "es": "Revisor de enlaces oficiales",
+   "en": "Official link checker",
+   "ok": true,
+   "detail_es": "0/0 enlaces correctos",
+   "detail_en": "0/0 links working"
+  },
+  {
+   "id": "assistant",
+   "es": "Asistente virtual",
+   "en": "Virtual assistant",
+   "ok": true,
+   "detail_es": "Responde con la base oficial de la web",
+   "detail_en": "Answers from the site's official base"
+  }
+ ],
+ "news_errors": [
+  "GOV.UK (en): URLError",
+  "Google News (es): URLError",
+  "Google News (en): URLError"
+ ],
+ "history": [
+  {
+   "date": "2026-11-29",
+   "ok": false,
+   "news": 0,
+   "broken": 0
+  }
+ ],
+ "totals": {
+  "destinations": 19,
+  "origins": 41,
+  "pairs": 779,
+  "rights": 6,
+  "legal": 11,
+  "news": 0
+ }
+}

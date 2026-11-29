@@ -1,0 +1,1013 @@
+{
+ "updated": "2026-11-29T01:23:26.563910+00:00",
+ "verified_on": "2026-11-29",
+ "origins": [
+  {
+   "code": "AR",
+   "es": "Argentina",
+   "en": "Argentina"
+  },
+  {
+   "code": "BO",
+   "es": "Bolivia",
+   "en": "Bolivia"
+  },
+  {
+   "code": "BR",
+   "es": "Brasil",
+   "en": "Brazil"
+  },
+  {
+   "code": "CA",
+   "es": "Canadá",
+   "en": "Canada"
+  },
+  {
+   "code": "CL",
+   "es": "Chile",
+   "en": "Chile"
+  },
+  {
+   "code": "CN",
+   "es": "China",
+   "en": "China"
+  },
+  {
+   "code": "CO",
+   "es": "Colombia",
+   "en": "Colombia"
+  },
+  {
+   "code": "CR",
+   "es": "Costa Rica",
+   "en": "Costa Rica"
+  },
+  {
+   "code": "CU",
+   "es": "Cuba",
+   "en": "Cuba"
+  },
+  {
+   "code": "DO",
+   "es": "República Dominicana",
+   "en": "Dominican Republic"
+  },
+  {
+   "code": "EC",
+   "es": "Ecuador",
+   "en": "Ecuador"
+  },
+  {
+   "code": "SV",
+   "es": "El Salvador",
+   "en": "El Salvador"
+  },
+  {
+   "code": "ES",
+   "es": "España",
+   "en": "Spain"
+  },
+  {
+   "code": "US",
+   "es": "Estados Unidos",
+   "en": "United States"
+  },
+  {
+   "code": "PH",
+   "es": "Filipinas",
+   "en": "Philippines"
+  },
+  {
+   "code": "FR",
+   "es": "Francia",
+   "en": "France"
+  },
+  {
+   "code": "DE",
+   "es": "Alemania",
+   "en": "Germany"
+  },
+  {
+   "code": "GT",
+   "es": "Guatemala",
+   "en": "Guatemala"
+  },
+  {
+   "code": "HN",
+   "es": "Honduras",
+   "en": "Honduras"
+  },
+  {
+   "code": "IN",
+   "es": "India",
+   "en": "India"
+  },
+  {
+   "code": "IT",
+   "es": "Italia",
+   "en": "Italy"
+  },
+  {
+   "code": "MA",
+   "es": "Marruecos",
+   "en": "Morocco"
+  },
+  {
+   "code": "MX",
+   "es": "México",
+   "en": "Mexico"
+  },
+  {
+   "code": "NI",
+   "es": "Nicaragua",
+   "en": "Nicaragua"
+  },
+  {
+   "code": "NG",
+   "es": "Nigeria",
+   "en": "Nigeria"
+  },
+  {
+   "code": "PA",
+   "es": "Panamá",
+   "en": "Panama"
+  },
+  {
+   "code": "PY",
+   "es": "Paraguay",
+   "en": "Paraguay"
+  },
+  {
+   "code": "PE",
+   "es": "Perú",
+   "en": "Peru"
+  },
+  {
+   "code": "PT",
+   "es": "Portugal",
+   "en": "Portugal"
+  },
+  {
+   "code": "GB",
+   "es": "Reino Unido",
+   "en": "United Kingdom"
+  },
+  {
+   "code": "RO",
+   "es": "Rumanía",
+   "en": "Romania"
+  },
+  {
+   "code": "RU",
+   "es": "Rusia",
+   "en": "Russia"
+  },
+  {
+   "code": "SN",
+   "es": "Senegal",
+   "en": "Senegal"
+  },
+  {
+   "code": "UA",
+   "es": "Ucrania",
+   "en": "Ukraine"
+  },
+  {
+   "code": "UY",
+   "es": "Uruguay",
+   "en": "Uruguay"
+  },
+  {
+   "code": "VE",
+   "es": "Venezuela",
+   "en": "Venezuela"
+  },
+  {
+   "code": "PK",
+   "es": "Pakistán",
+   "en": "Pakistan"
+  },
+  {
+   "code": "DZ",
+   "es": "Argelia",
+   "en": "Algeria"
+  },
+  {
+   "code": "NL",
+   "es": "Países Bajos",
+   "en": "Netherlands"
+  },
+  {
+   "code": "IE",
+   "es": "Irlanda",
+   "en": "Ireland"
+  },
+  {
+   "code": "AU",
+   "es": "Australia",
+   "en": "Australia"
+  }
+ ],
+ "destinations": [
+  {
+   "code": "ES",
+   "es": "España",
+   "en": "Spain",
+   "flag": "🇪🇸",
+   "region": "europe",
+   "schengen": true,
+   "routes_es": [
+    "Estancia de corta duración (Schengen)",
+    "Estudios",
+    "Trabajo por cuenta ajena y propia",
+    "Profesional altamente cualificado",
+    "Teletrabajo de carácter internacional (nómada digital)",
+    "Reagrupación familiar",
+    "Arraigo (social, laboral, familiar, sociolaboral, socioformativo)",
+    "Protección internacional (asilo)"
+   ],
+   "routes_en": [
+    "Short stay (Schengen)",
+    "Studies",
+    "Employment and self-employment",
+    "Highly qualified professional",
+    "International remote work (digital nomad)",
+    "Family reunification",
+    "Settlement 'arraigo' routes",
+    "International protection (asylum)"
+   ],
+   "links": [
+    {
+     "es": "Visados (Ministerio de Asuntos Exteriores)",
+     "en": "Visas (Ministry of Foreign Affairs)",
+     "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Visados.aspx"
+    },
+    {
+     "es": "Portal de Inmigración (Extranjería)",
+     "en": "Immigration Portal",
+     "url": "https://www.inclusion.gob.es/web/migraciones"
+    },
+    {
+     "es": "Cita previa de Extranjería",
+     "en": "Immigration appointments",
+     "url": "https://sede.administracionespublicas.gob.es/icpplus/index.html"
+    },
+    {
+     "es": "Ley Orgánica 4/2000 de Extranjería (BOE)",
+     "en": "Organic Law 4/2000 on Foreigners (BOE)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2000-544"
+    },
+    {
+     "es": "Sistema de Entradas y Salidas (EES) y ETIAS – web oficial UE",
+     "en": "Entry/Exit System (EES) and ETIAS – official EU site",
+     "url": "https://travel-europe.europa.eu/",
+     "eu": true
+    },
+    {
+     "es": "Migración y asilo – Comisión Europea",
+     "en": "Migration and asylum – European Commission",
+     "url": "https://home-affairs.ec.europa.eu/",
+     "eu": true
+    },
+    {
+     "es": "Portal de Inmigración de la UE",
+     "en": "EU Immigration Portal",
+     "url": "https://immigration-portal.ec.europa.eu/",
+     "eu": true
+    }
+   ]
+  },
+  {
+   "code": "US",
+   "es": "Estados Unidos",
+   "en": "United States",
+   "flag": "🇺🇸",
+   "region": "america",
+   "schengen": false,
+   "routes_es": [
+    "Turismo y negocios (B1/B2 o ESTA)",
+    "Estudiantes (F/M/J)",
+    "Trabajo temporal (H, L, O)",
+    "Residencia por familia",
+    "Residencia por empleo",
+    "Lotería de visas de diversidad",
+    "Asilo y refugio"
+   ],
+   "routes_en": [
+    "Tourism & business (B1/B2 or ESTA)",
+    "Students (F/M/J)",
+    "Temporary work (H, L, O)",
+    "Family-based green card",
+    "Employment-based green card",
+    "Diversity Visa lottery",
+    "Asylum & refugee"
+   ],
+   "links": [
+    {
+     "es": "Visados (Departamento de Estado)",
+     "en": "Visas (State Department)",
+     "url": "https://travel.state.gov/content/travel/en/us-visas.html"
+    },
+    {
+     "es": "USCIS – Inmigración y ciudadanía",
+     "en": "USCIS – Immigration & citizenship",
+     "url": "https://www.uscis.gov/"
+    },
+    {
+     "es": "ESTA (Programa de Exención de Visado)",
+     "en": "ESTA (Visa Waiver Program)",
+     "url": "https://esta.cbp.dhs.gov/"
+    },
+    {
+     "es": "Evitar estafas de inmigración (USCIS)",
+     "en": "Avoid immigration scams (USCIS)",
+     "url": "https://www.uscis.gov/scams-fraud-and-misconduct"
+    }
+   ]
+  },
+  {
+   "code": "GB",
+   "es": "Reino Unido",
+   "en": "United Kingdom",
+   "flag": "🇬🇧",
+   "region": "europe",
+   "schengen": false,
+   "routes_es": [
+    "Visitante estándar",
+    "Estudiante",
+    "Trabajador cualificado",
+    "Salud y cuidados",
+    "Talento global",
+    "Familia",
+    "Asilo"
+   ],
+   "routes_en": [
+    "Standard Visitor",
+    "Student",
+    "Skilled Worker",
+    "Health and Care",
+    "Global Talent",
+    "Family",
+    "Asylum"
+   ],
+   "links": [
+    {
+     "es": "Visados e inmigración (GOV.UK)",
+     "en": "Visas and immigration (GOV.UK)",
+     "url": "https://www.gov.uk/browse/visas-immigration"
+    },
+    {
+     "es": "¿Necesito visado? (comprobador oficial)",
+     "en": "Check if you need a visa",
+     "url": "https://www.gov.uk/check-uk-visa"
+    },
+    {
+     "es": "Autorización electrónica de viaje (ETA)",
+     "en": "Electronic Travel Authorisation (ETA)",
+     "url": "https://www.gov.uk/guidance/apply-for-an-electronic-travel-authorisation-eta"
+    },
+    {
+     "es": "Buscador de asesores regulados (OISC)",
+     "en": "Find a regulated adviser (OISC)",
+     "url": "https://home.oisc.gov.uk/adviser_finder"
+    }
+   ]
+  },
+  {
+   "code": "CA",
+   "es": "Canadá",
+   "en": "Canada",
+   "flag": "🇨🇦",
+   "region": "america",
+   "schengen": false,
+   "routes_es": [
+    "Visitante / eTA",
+    "Estudiante",
+    "Permiso de trabajo",
+    "Express Entry (residencia permanente)",
+    "Programas provinciales",
+    "Patrocinio familiar",
+    "Refugio"
+   ],
+   "routes_en": [
+    "Visitor / eTA",
+    "Study permit",
+    "Work permit",
+    "Express Entry (permanent residence)",
+    "Provincial Nominee Programs",
+    "Family sponsorship",
+    "Refugee protection"
+   ],
+   "links": [
+    {
+     "es": "Inmigración y ciudadanía (IRCC)",
+     "en": "Immigration and citizenship (IRCC)",
+     "url": "https://www.canada.ca/en/immigration-refugees-citizenship.html"
+    },
+    {
+     "es": "¿Necesito visado o eTA? (herramienta oficial)",
+     "en": "Find out if you need a visa (official tool)",
+     "url": "https://ircc.canada.ca/english/visit/visas.asp"
+    },
+    {
+     "es": "Consultores regulados (CICC)",
+     "en": "Regulated consultants (CICC)",
+     "url": "https://college-ic.ca/"
+    }
+   ]
+  },
+  {
+   "code": "AU",
+   "es": "Australia",
+   "en": "Australia",
+   "flag": "🇦🇺",
+   "region": "oceania",
+   "schengen": false,
+   "routes_es": [
+    "Visitante / ETA / eVisitor",
+    "Working Holiday",
+    "Estudiante",
+    "Trabajo cualificado",
+    "Familia y pareja",
+    "Protección humanitaria"
+   ],
+   "routes_en": [
+    "Visitor / ETA / eVisitor",
+    "Working Holiday",
+    "Student",
+    "Skilled work",
+    "Family and partner",
+    "Humanitarian protection"
+   ],
+   "links": [
+    {
+     "es": "Inmigración y ciudadanía (Home Affairs)",
+     "en": "Immigration and citizenship (Home Affairs)",
+     "url": "https://immi.homeaffairs.gov.au/"
+    },
+    {
+     "es": "Agentes de migración registrados (OMARA)",
+     "en": "Registered migration agents (OMARA)",
+     "url": "https://www.mara.gov.au/"
+    }
+   ]
+  },
+  {
+   "code": "DE",
+   "es": "Alemania",
+   "en": "Germany",
+   "flag": "🇩🇪",
+   "region": "europe",
+   "schengen": true,
+   "routes_es": [
+    "Estancia corta (Schengen)",
+    "Tarjeta Azul UE",
+    "Tarjeta de Oportunidad (Chancenkarte)",
+    "Profesionales cualificados",
+    "Estudios",
+    "Reagrupación familiar",
+    "Asilo"
+   ],
+   "routes_en": [
+    "Short stay (Schengen)",
+    "EU Blue Card",
+    "Opportunity Card",
+    "Skilled workers",
+    "Studies",
+    "Family reunification",
+    "Asylum"
+   ],
+   "links": [
+    {
+     "es": "Make it in Germany (portal oficial)",
+     "en": "Make it in Germany (official portal)",
+     "url": "https://www.make-it-in-germany.com/"
+    },
+    {
+     "es": "Visados (Ministerio Federal de Exteriores)",
+     "en": "Visas (Federal Foreign Office)",
+     "url": "https://www.auswaertiges-amt.de/en/visa-service"
+    },
+    {
+     "es": "Sistema de Entradas y Salidas (EES) y ETIAS – web oficial UE",
+     "en": "Entry/Exit System (EES) and ETIAS – official EU site",
+     "url": "https://travel-europe.europa.eu/",
+     "eu": true
+    },
+    {
+     "es": "Migración y asilo – Comisión Europea",
+     "en": "Migration and asylum – European Commission",
+     "url": "https://home-affairs.ec.europa.eu/",
+     "eu": true
+    },
+    {
+     "es": "Portal de Inmigración de la UE",
+     "en": "EU Immigration Portal",
+     "url": "https://immigration-portal.ec.europa.eu/",
+     "eu": true
+    }
+   ]
+  },
+  {
+   "code": "FR",
+   "es": "Francia",
+   "en": "France",
+   "flag": "🇫🇷",
+   "region": "europe",
+   "schengen": true,
+   "routes_es": [
+    "Estancia corta (Schengen)",
+    "Estudiante",
+    "Talento (Passeport Talent)",
+    "Asalariado",
+    "Familia",
+    "Asilo"
+   ],
+   "routes_en": [
+    "Short stay (Schengen)",
+    "Student",
+    "Talent Passport",
+    "Employee",
+    "Family",
+    "Asylum"
+   ],
+   "links": [
+    {
+     "es": "France-Visas (portal oficial)",
+     "en": "France-Visas (official portal)",
+     "url": "https://france-visas.gouv.fr/"
+    },
+    {
+     "es": "Extranjeros en Francia (trámites oficiales)",
+     "en": "Foreigners in France (official procedures)",
+     "url": "https://www.service-public.fr/particuliers/vosdroits/N19804"
+    },
+    {
+     "es": "Sistema de Entradas y Salidas (EES) y ETIAS – web oficial UE",
+     "en": "Entry/Exit System (EES) and ETIAS – official EU site",
+     "url": "https://travel-europe.europa.eu/",
+     "eu": true
+    },
+    {
+     "es": "Migración y asilo – Comisión Europea",
+     "en": "Migration and asylum – European Commission",
+     "url": "https://home-affairs.ec.europa.eu/",
+     "eu": true
+    },
+    {
+     "es": "Portal de Inmigración de la UE",
+     "en": "EU Immigration Portal",
+     "url": "https://immigration-portal.ec.europa.eu/",
+     "eu": true
+    }
+   ]
+  },
+  {
+   "code": "IT",
+   "es": "Italia",
+   "en": "Italy",
+   "flag": "🇮🇹",
+   "region": "europe",
+   "schengen": true,
+   "routes_es": [
+    "Estancia corta (Schengen)",
+    "Estudio",
+    "Trabajo (Decreto Flussi)",
+    "Nómada digital",
+    "Familia",
+    "Asilo"
+   ],
+   "routes_en": [
+    "Short stay (Schengen)",
+    "Study",
+    "Work (Flussi Decree)",
+    "Digital nomad",
+    "Family",
+    "Asylum"
+   ],
+   "links": [
+    {
+     "es": "Visados para Italia (Ministerio de Exteriores)",
+     "en": "Visas for Italy (Foreign Ministry)",
+     "url": "https://vistoperitalia.esteri.it/"
+    },
+    {
+     "es": "Sistema de Entradas y Salidas (EES) y ETIAS – web oficial UE",
+     "en": "Entry/Exit System (EES) and ETIAS – official EU site",
+     "url": "https://travel-europe.europa.eu/",
+     "eu": true
+    },
+    {
+     "es": "Migración y asilo – Comisión Europea",
+     "en": "Migration and asylum – European Commission",
+     "url": "https://home-affairs.ec.europa.eu/",
+     "eu": true
+    },
+    {
+     "es": "Portal de Inmigración de la UE",
+     "en": "EU Immigration Portal",
+     "url": "https://immigration-portal.ec.europa.eu/",
+     "eu": true
+    }
+   ]
+  },
+  {
+   "code": "PT",
+   "es": "Portugal",
+   "en": "Portugal",
+   "flag": "🇵🇹",
+   "region": "europe",
+   "schengen": true,
+   "routes_es": [
+    "Estancia corta (Schengen)",
+    "Búsqueda de trabajo",
+    "Trabajo",
+    "Rentas pasivas (D7)",
+    "Nómada digital",
+    "Estudio",
+    "Familia"
+   ],
+   "routes_en": [
+    "Short stay (Schengen)",
+    "Job seeker",
+    "Work",
+    "Passive income (D7)",
+    "Digital nomad",
+    "Study",
+    "Family"
+   ],
+   "links": [
+    {
+     "es": "Visados (Ministerio de Negocios Extranjeros)",
+     "en": "Visas (Foreign Ministry)",
+     "url": "https://vistos.mne.gov.pt/"
+    },
+    {
+     "es": "AIMA – Agencia de Integración, Migraciones y Asilo",
+     "en": "AIMA – Integration, Migration and Asylum Agency",
+     "url": "https://aima.gov.pt/"
+    },
+    {
+     "es": "Sistema de Entradas y Salidas (EES) y ETIAS – web oficial UE",
+     "en": "Entry/Exit System (EES) and ETIAS – official EU site",
+     "url": "https://travel-europe.europa.eu/",
+     "eu": true
+    },
+    {
+     "es": "Migración y asilo – Comisión Europea",
+     "en": "Migration and asylum – European Commission",
+     "url": "https://home-affairs.ec.europa.eu/",
+     "eu": true
+    },
+    {
+     "es": "Portal de Inmigración de la UE",
+     "en": "EU Immigration Portal",
+     "url": "https://immigration-portal.ec.europa.eu/",
+     "eu": true
+    }
+   ]
+  },
+  {
+   "code": "NL",
+   "es": "Países Bajos",
+   "en": "Netherlands",
+   "flag": "🇳🇱",
+   "region": "europe",
+   "schengen": true,
+   "routes_es": [
+    "Estancia corta (Schengen)",
+    "Migrante altamente cualificado",
+    "Estudio",
+    "Emprendedor",
+    "Familia",
+    "Asilo"
+   ],
+   "routes_en": [
+    "Short stay (Schengen)",
+    "Highly skilled migrant",
+    "Study",
+    "Start-up",
+    "Family",
+    "Asylum"
+   ],
+   "links": [
+    {
+     "es": "IND – Servicio de Inmigración y Naturalización",
+     "en": "IND – Immigration and Naturalisation Service",
+     "url": "https://ind.nl/en"
+    },
+    {
+     "es": "Sistema de Entradas y Salidas (EES) y ETIAS – web oficial UE",
+     "en": "Entry/Exit System (EES) and ETIAS – official EU site",
+     "url": "https://travel-europe.europa.eu/",
+     "eu": true
+    },
+    {
+     "es": "Migración y asilo – Comisión Europea",
+     "en": "Migration and asylum – European Commission",
+     "url": "https://home-affairs.ec.europa.eu/",
+     "eu": true
+    },
+    {
+     "es": "Portal de Inmigración de la UE",
+     "en": "EU Immigration Portal",
+     "url": "https://immigration-portal.ec.europa.eu/",
+     "eu": true
+    }
+   ]
+  },
+  {
+   "code": "IE",
+   "es": "Irlanda",
+   "en": "Ireland",
+   "flag": "🇮🇪",
+   "region": "europe",
+   "schengen": false,
+   "routes_es": [
+    "Visita",
+    "Estudio",
+    "Permisos de trabajo",
+    "Familia",
+    "Protección internacional"
+   ],
+   "routes_en": [
+    "Visit",
+    "Study",
+    "Employment permits",
+    "Family",
+    "International protection"
+   ],
+   "links": [
+    {
+     "es": "Servicio de Inmigración de Irlanda",
+     "en": "Irish Immigration Service",
+     "url": "https://www.irishimmigration.ie/"
+    },
+    {
+     "es": "Sistema de Entradas y Salidas (EES) y ETIAS – web oficial UE",
+     "en": "Entry/Exit System (EES) and ETIAS – official EU site",
+     "url": "https://travel-europe.europa.eu/",
+     "eu": true
+    },
+    {
+     "es": "Migración y asilo – Comisión Europea",
+     "en": "Migration and asylum – European Commission",
+     "url": "https://home-affairs.ec.europa.eu/",
+     "eu": true
+    },
+    {
+     "es": "Portal de Inmigración de la UE",
+     "en": "EU Immigration Portal",
+     "url": "https://immigration-portal.ec.europa.eu/",
+     "eu": true
+    }
+   ]
+  },
+  {
+   "code": "CH",
+   "es": "Suiza",
+   "en": "Switzerland",
+   "flag": "🇨🇭",
+   "region": "europe",
+   "schengen": true,
+   "routes_es": [
+    "Estancia corta (Schengen)",
+    "Trabajo",
+    "Estudio",
+    "Familia",
+    "Asilo"
+   ],
+   "routes_en": [
+    "Short stay (Schengen)",
+    "Work",
+    "Study",
+    "Family",
+    "Asylum"
+   ],
+   "links": [
+    {
+     "es": "SEM – Secretaría de Estado de Migración",
+     "en": "SEM – State Secretariat for Migration",
+     "url": "https://www.sem.admin.ch/sem/en/home.html"
+    },
+    {
+     "es": "Sistema de Entradas y Salidas (EES) y ETIAS – web oficial UE",
+     "en": "Entry/Exit System (EES) and ETIAS – official EU site",
+     "url": "https://travel-europe.europa.eu/",
+     "eu": true
+    },
+    {
+     "es": "Migración y asilo – Comisión Europea",
+     "en": "Migration and asylum – European Commission",
+     "url": "https://home-affairs.ec.europa.eu/",
+     "eu": true
+    },
+    {
+     "es": "Portal de Inmigración de la UE",
+     "en": "EU Immigration Portal",
+     "url": "https://immigration-portal.ec.europa.eu/",
+     "eu": true
+    }
+   ]
+  },
+  {
+   "code": "MX",
+   "es": "México",
+   "en": "Mexico",
+   "flag": "🇲🇽",
+   "region": "america",
+   "schengen": false,
+   "routes_es": [
+    "Visitante",
+    "Residente temporal",
+    "Residente permanente",
+    "Refugio (COMAR)"
+   ],
+   "routes_en": [
+    "Visitor",
+    "Temporary resident",
+    "Permanent resident",
+    "Refugee status (COMAR)"
+   ],
+   "links": [
+    {
+     "es": "Instituto Nacional de Migración",
+     "en": "National Migration Institute",
+     "url": "https://www.gob.mx/inm"
+    }
+   ]
+  },
+  {
+   "code": "AR",
+   "es": "Argentina",
+   "en": "Argentina",
+   "flag": "🇦🇷",
+   "region": "america",
+   "schengen": false,
+   "routes_es": [
+    "Turista",
+    "Residencia MERCOSUR",
+    "Trabajo",
+    "Estudio",
+    "Rentista / pensionado"
+   ],
+   "routes_en": [
+    "Tourist",
+    "MERCOSUR residence",
+    "Work",
+    "Study",
+    "Investor / pensioner"
+   ],
+   "links": [
+    {
+     "es": "Dirección Nacional de Migraciones",
+     "en": "National Migration Directorate",
+     "url": "https://www.argentina.gob.ar/interior/migraciones"
+    }
+   ]
+  },
+  {
+   "code": "CL",
+   "es": "Chile",
+   "en": "Chile",
+   "flag": "🇨🇱",
+   "region": "america",
+   "schengen": false,
+   "routes_es": [
+    "Turista",
+    "Residencia temporal",
+    "Residencia definitiva",
+    "Refugio"
+   ],
+   "routes_en": [
+    "Tourist",
+    "Temporary residence",
+    "Permanent residence",
+    "Refugee status"
+   ],
+   "links": [
+    {
+     "es": "Servicio Nacional de Migraciones",
+     "en": "National Migration Service",
+     "url": "https://serviciomigraciones.cl/"
+    }
+   ]
+  },
+  {
+   "code": "BR",
+   "es": "Brasil",
+   "en": "Brazil",
+   "flag": "🇧🇷",
+   "region": "america",
+   "schengen": false,
+   "routes_es": [
+    "Visita",
+    "Residencia MERCOSUR",
+    "Trabajo",
+    "Nómada digital",
+    "Estudio"
+   ],
+   "routes_en": [
+    "Visit",
+    "MERCOSUR residence",
+    "Work",
+    "Digital nomad",
+    "Study"
+   ],
+   "links": [
+    {
+     "es": "Vistos – Ministerio de Relaciones Exteriores",
+     "en": "Visas – Ministry of Foreign Affairs",
+     "url": "https://www.gov.br/mre/pt-br/assuntos/portal-consular/vistos"
+    }
+   ]
+  },
+  {
+   "code": "NZ",
+   "es": "Nueva Zelanda",
+   "en": "New Zealand",
+   "flag": "🇳🇿",
+   "region": "oceania",
+   "schengen": false,
+   "routes_es": [
+    "Visitante / NZeTA",
+    "Working Holiday",
+    "Trabajo cualificado",
+    "Estudio",
+    "Familia"
+   ],
+   "routes_en": [
+    "Visitor / NZeTA",
+    "Working Holiday",
+    "Skilled work",
+    "Study",
+    "Family"
+   ],
+   "links": [
+    {
+     "es": "Immigration New Zealand",
+     "en": "Immigration New Zealand",
+     "url": "https://www.immigration.govt.nz/"
+    }
+   ]
+  },
+  {
+   "code": "JP",
+   "es": "Japón",
+   "en": "Japan",
+   "flag": "🇯🇵",
+   "region": "asia",
+   "schengen": false,
+   "routes_es": [
+    "Estancia corta",
+    "Trabajo cualificado",
+    "Estudio",
+    "Working Holiday",
+    "Familia"
+   ],
+   "routes_en": [
+    "Short stay",
+    "Skilled work",
+    "Study",
+    "Working Holiday",
+    "Family"
+   ],
+   "links": [
+    {
+     "es": "Visados (Ministerio de Exteriores de Japón)",
+     "en": "Visas (Ministry of Foreign Affairs of Japan)",
+     "url": "https://www.mofa.go.jp/j_info/visit/visa/index.html"
+    }
+   ]
+  },
+  {
+   "code": "AE",
+   "es": "Emiratos Árabes Unidos",
+   "en": "United Arab Emirates",
+   "flag": "🇦🇪",
+   "region": "asia",
+   "schengen": false,
+   "routes_es": [
+    "Visita",
+    "Trabajo",
+    "Visado Dorado (Golden Visa)",
+    "Teletrabajo",
+    "Familia"
+   ],
+   "routes_en": [
+    "Visit",
+    "Employment",
+    "Golden Visa",
+    "Remote work",
+    "Family"
+   ],
+   "links": [
+    {
+     "es": "ICP – Autoridad Federal de Identidad y Ciudadanía",
+     "en": "ICP – Federal Authority for Identity & Citizenship",
+     "url": "https://icp.gov.ae/en/"
+    }
+   ]
+  }
+ ]
+}

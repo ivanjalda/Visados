@@ -1,0 +1,47 @@
+name: Motor diario de visados
+
+on:
+  schedule:
+    - cron: "17 6 * * *"   # cada día a las 06:17 UTC
+  workflow_dispatch: {}     # botón "Run workflow" para lanzarlo a mano
+  push:
+    paths:
+      - "scripts/**"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: visa-engine
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generar datos, noticias y revisión de enlaces
+        run: python scripts/visa_engine.py
+
+      - name: Guardar los datos nuevos en la web
+        run: |
+          git config user.name "visa-engine-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/
+          git diff --cached --quiet || git commit -m "Datos diarios $(date -u +%F)"
+          for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
+
+      - name: Enviar resumen a Telegram
+        if: github.event_name != 'push'
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ES: ${{ secrets.TELEGRAM_CHAT_ES }}
+          TELEGRAM_CHAT_EN: ${{ secrets.TELEGRAM_CHAT_EN }}
+          TELEGRAM_ADMIN_CHAT: ${{ secrets.TELEGRAM_ADMIN_CHAT }}
+        run: python scripts/telegram_notifier.py

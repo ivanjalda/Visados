@@ -117,6 +117,40 @@ def quality_audit():
     return total, fixed, issues
 
 
+def build_digest(news):
+    """Página diaria de noticias reales (archivo que crece cada día, con fuente y enlace)."""
+    items = (news or {}).get("items") or []
+    if not items:
+        return []
+    urls = []
+    for lang in ("es", "en"):
+        mine = [i for i in items if i.get("lang") == lang] or items
+        title = (f"Noticias de visados e inmigración — {G.TODAY}" if lang == "es"
+                 else f"Visa & immigration news — {G.TODAY}")
+        rel = f"guias/{lang}/{'noticias' if lang == 'es' else 'news'}-{G.TODAY}.html"
+        lis = "".join(f'<li><a href="{G.h(i["url"])}" target="_blank" rel="noopener">{G.h(i["title"])}</a>'
+                      f' <small style="color:var(--mut)">— {G.h(i.get("source", ""))}</small></li>' for i in mine[:25])
+        note = ("Titulares recogidos automáticamente de medios y fuentes oficiales. Abre cada enlace para leer la noticia completa en su fuente."
+                if lang == "es" else "Headlines collected automatically from media and official sources. Open each link to read the full story at its source.")
+        G.write(rel, f"""<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{G.h(title)} | {G.h(G.BRAND)}</title><meta name="description" content="{G.h(title)}"><link rel="canonical" href="{G.SITE}{rel}">
+<link rel="icon" href="../../logo.svg"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet"><style>{G.CSS}</style></head><body>
+<header><div class="w"><a class="b" href="../../?lang={lang}"><img src="../../logo.svg" alt="{G.h(G.BRAND)}">{G.h(G.BRAND)}</a></div></header>
+<main class="w"><h1>{G.h(title)}</h1><p class="n">{G.h(note)}</p><div class="c"><ol>{lis}</ol></div>
+<p><a class="btn p" href="../../?lang={lang}">{'Ir a las guías oficiales' if lang == 'es' else 'Go to official guides'}</a></p></main>
+<footer><div class="w">© {NOW.year} {G.h(G.CFG.get('company', 'Community16 LLC'))}</div></footer></body></html>""")
+        urls.append(G.SITE + rel)
+    return urls
+
+
+def site_score(pages, news, links):
+    """Puntuación diaria 0-100 para ver si la web crece y mejora."""
+    ok = links.get("ok", 0)
+    checked = max(links.get("checked", 0), 1)
+    s = min(pages / 400, 1) * 40 + (ok / checked) * 35 + min(len((news or {}).get("items") or []) / 30, 1) * 25
+    return round(s)
+
+
 def main():
     countries, guides = load("countries.json", None), load("global_guides.json", None)
     matrix = (load("visa_matrix.json", {}) or {}).get("matrix", {})
@@ -163,9 +197,20 @@ def main():
         oc, dc = key.split("-")
         if oc in O and dc in D:
             urls += [G.SITE + pair_rel("es", O[oc], D[dc]), G.SITE + pair_rel("en", O[oc], D[dc])]
+    prev_digests = reg.get("digests", [])
+    new_digests = build_digest(load("news_feed.json", {}))
+    digests = (new_digests + [u for u in prev_digests if u not in new_digests])[:180]
+    if new_digests:
+        log[-1]["actions"].append("Nueva página de noticias del día (español e inglés)")
+    urls += digests
+    total_pages = total + len(digests)
+    score = site_score(total_pages, load("news_feed.json", {}), load("link_check.json", {}))
+    prev_score = (reg.get("log") or [{}])[-1].get("score") if reg.get("log") else None
+    log[-1]["score"] = score
+    log[-1]["actions"].append(f"Puntuación de la web: {score}/100" + (f" (ayer {prev_score})" if prev_score is not None else ""))
     with open(os.path.join(DATA, "improvements.json"), "w", encoding="utf-8") as f:
         json.dump({"updated": NOW.isoformat(), "pairs": pairs, "urls": urls, "remaining": remaining,
-                   "quality_issues": issues[:30], "log": log}, f, ensure_ascii=False, indent=1)
+                   "quality_issues": issues[:30], "digests": digests, "score": score, "log": log}, f, ensure_ascii=False, indent=1)
     print(f"Mejora diaria: {len(new)} rutas nuevas, {len(pairs)} en total, quedan {remaining}")
 
 

@@ -41,7 +41,7 @@ DESTINATIONS = {
     "ES": {
         "es": "España", "en": "Spain", "flag": "🇪🇸", "region": "europe",
         "links": [
-            ("Visados (Ministerio de Asuntos Exteriores)", "Visas (Ministry of Foreign Affairs)", "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Visados.aspx"),
+            ("Guía oficial de visados de España y la UE (Ministerio de Exteriores)", "Official guide to Spanish & EU visas (Foreign Ministry)", "https://exteriores.gob.es/es/ServiciosAlCiudadano/PublicacionesOficiales/Los-Visados-en-el-Derecho-Espanol-y-de-la-Union-Europea_web.pdf"),
             ("Portal de Inmigración (Extranjería)", "Immigration Portal", "https://www.inclusion.gob.es/web/migraciones"),
             ("Cita previa de Extranjería", "Immigration appointments", "https://sede.administracionespublicas.gob.es/icpplus/index.html"),
             ("Ley Orgánica 4/2000 de Extranjería (BOE)", "Organic Law 4/2000 on Foreigners (BOE)", "https://www.boe.es/buscar/act.php?id=BOE-A-2000-544"),
@@ -139,7 +139,7 @@ DESTINATIONS = {
     },
     "CH": {
         "es": "Suiza", "en": "Switzerland", "flag": "🇨🇭", "region": "europe",
-        "links": [("SEM – Secretaría de Estado de Migración", "SEM – State Secretariat for Migration", "https://www.sem.admin.ch/sem/en/home.html")],
+        "links": [("SEM – Secretaría de Estado de Migración", "SEM – State Secretariat for Migration", "https://www.sem.admin.ch/sem/en/home/themen.html")],
         "routes_es": ["Estancia corta (Schengen)", "Trabajo", "Estudio", "Familia", "Asilo"],
         "routes_en": ["Short stay (Schengen)", "Work", "Study", "Family", "Asylum"],
     },

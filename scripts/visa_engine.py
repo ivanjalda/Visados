@@ -16,6 +16,7 @@ import re
 import sys
 import time
 import html
+import ssl
 import urllib.request
 import urllib.error
 import xml.etree.ElementTree as ET
@@ -154,6 +155,23 @@ def all_links(dests):
     return sorted(urls)
 
 
+def reachable_lenient(url):
+    """Algunas webs oficiales tienen certificados mal encadenados o bloquean
+    servidores en la nube. Solo para comprobar que la web existe (no se envía
+    ningún dato), se reintenta sin validar el certificado."""
+    ctx = ssl.create_default_context()
+    ctx.check_hostname = False
+    ctx.verify_mode = ssl.CERT_NONE
+    req = urllib.request.Request(url, headers={"User-Agent": UA})
+    try:
+        with urllib.request.urlopen(req, timeout=25, context=ctx) as r:
+            return r.status
+    except urllib.error.HTTPError as e:
+        return e.code if e.code in (401, 403, 405, 406, 429) else None
+    except Exception:
+        return None
+
+
 def check(url):
     for attempt in range(2):
         try:
@@ -167,6 +185,10 @@ def check(url):
         except Exception as e:
             last = type(e).__name__
         time.sleep(2)
+    if not isinstance(last, int):
+        code = reachable_lenient(url)
+        if code:
+            return url, code, True
     return url, last, False
 
 

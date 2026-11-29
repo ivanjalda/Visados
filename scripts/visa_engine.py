@@ -173,6 +173,9 @@ def reachable_lenient(url):
 
 
 def check(url):
+    from urllib.parse import urlparse
+    if urlparse(url).hostname in getattr(C, "BOT_BLOCKED", []):
+        return url, "manual", True
     for attempt in range(2):
         try:
             code, _ = fetch(url, timeout=25)

@@ -139,7 +139,7 @@ DESTINATIONS = {
     },
     "CH": {
         "es": "Suiza", "en": "Switzerland", "flag": "🇨🇭", "region": "europe",
-        "links": [("SEM – Secretaría de Estado de Migración", "SEM – State Secretariat for Migration", "https://www.sem.admin.ch/sem/en/home/themen.html")],
+        "links": [("SEM – Secretaría de Estado de Migración", "SEM – State Secretariat for Migration", "https://www.sem.admin.ch/")],
         "routes_es": ["Estancia corta (Schengen)", "Trabajo", "Estudio", "Familia", "Asilo"],
         "routes_en": ["Short stay (Schengen)", "Work", "Study", "Family", "Asylum"],
     },
@@ -191,8 +191,10 @@ DESTINATIONS = {
 EU_COMMON = [
     ("Sistema de Entradas y Salidas (EES) y ETIAS – web oficial UE", "Entry/Exit System (EES) and ETIAS – official EU site", "https://travel-europe.europa.eu/"),
     ("Migración y asilo – Comisión Europea", "Migration and asylum – European Commission", "https://home-affairs.ec.europa.eu/"),
-    ("Portal de Inmigración de la UE", "EU Immigration Portal", "https://immigration-portal.ec.europa.eu/"),
 ]
+
+# Webs oficiales verificadas a mano que bloquean a los robots de la nube
+BOT_BLOCKED = ["www.gov.br"]
 
 # Derechos y leyes que amparan a la persona migrante
 RIGHTS = [

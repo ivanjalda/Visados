@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-29T16:46:31.532465+00:00",
- "seconds": 9.7,
+ "updated": "2026-11-30T19:18:54.965729+00:00",
+ "seconds": 9.2,
  "engines": [
   {
    "id": "data",
@@ -39,16 +39,16 @@
    "es": "Escaparate: páginas para Google y Bing",
    "en": "Showcase: pages for Google & Bing",
    "ok": true,
-   "detail_es": "112 páginas de guías + mapa del sitio",
-   "detail_en": "112 guide pages + sitemap"
+   "detail_es": "138 páginas de guías + mapa del sitio",
+   "detail_en": "138 guide pages + sitemap"
   },
   {
    "id": "social",
    "es": "Distribución: publicación diaria para redes",
    "en": "Distribution: daily social post",
    "ok": true,
-   "detail_es": "Hoy: Agiliza tus trámites · 1 en archivo",
-   "detail_en": "Today: Speed up your paperwork · 1 archived"
+   "detail_es": "Hoy: AILA – Buscador de abogados de inmigración · 2 en archivo",
+   "detail_en": "Today: AILA – Immigration lawyer search · 2 archived"
   },
   {
    "id": "search",
@@ -63,8 +63,8 @@
    "es": "Mejora diaria automática",
    "en": "Daily auto-improvement",
    "ok": true,
-   "detail_es": "Hoy +24 páginas · 72 páginas de rutas · quedan 728 rutas",
-   "detail_en": "Today +24 pages · 72 route pages · 728 routes left"
+   "detail_es": "Hoy +24 páginas · 96 páginas de rutas · quedan 716 rutas",
+   "detail_en": "Today +24 pages · 96 route pages · 716 routes left"
   },
   {
    "id": "maint",
@@ -124,6 +124,12 @@
    "ok": false,
    "news": 40,
    "broken": 0
+  },
+  {
+   "date": "2026-11-30",
+   "ok": false,
+   "news": 40,
+   "broken": 0
   }
  ],
  "totals": {
@@ -133,8 +139,8 @@
   "rights": 6,
   "legal": 11,
   "news": 40,
-  "pages": 112,
-  "posts": 1,
-  "route_pages": 72
+  "pages": 138,
+  "posts": 2,
+  "route_pages": 96
  }
 }

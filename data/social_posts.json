@@ -1,6 +1,18 @@
 {
- "updated": "2026-11-30T19:19:04.448389+00:00",
+ "updated": "2026-12-02T02:39:15.687222+00:00",
  "posts": [
+  {
+   "date": "2026-12-02",
+   "kind": "country",
+   "image_es": "social/2026-12-02-es.png",
+   "image_en": "social/2026-12-02-en.png",
+   "caption_es": "¿Quieres vivir en Irlanda?\n\n5 vías legales: Visita, Estudio, Permisos de trabajo, Familia.\n\n👉 https://ivanjalda.github.io/Visados/guias/es/irlanda.html\n\n#visados #inmigracion #emigrar #extranjeria #residencia #ireland",
+   "caption_en": "Want to live in Ireland?\n\n5 legal routes: Visit, Study, Employment permits, Family.\n\n👉 https://ivanjalda.github.io/Visados/guias/en/ireland.html\n\n#visa #immigration #moveabroad #expat #residency #ireland",
+   "url_es": "https://ivanjalda.github.io/Visados/guias/es/irlanda.html",
+   "url_en": "https://ivanjalda.github.io/Visados/guias/en/ireland.html",
+   "title_es": "¿Quieres vivir en Irlanda?",
+   "title_en": "Want to live in Ireland?"
+  },
   {
    "date": "2026-11-30",
    "kind": "help",

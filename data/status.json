@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T02:39:06.693091+00:00",
- "seconds": 8.8,
+ "updated": "2026-12-03T07:28:23.363139+00:00",
+ "seconds": 19.6,
  "engines": [
   {
    "id": "data",
@@ -39,16 +39,16 @@
    "es": "Escaparate: páginas para Google y Bing",
    "en": "Showcase: pages for Google & Bing",
    "ok": true,
-   "detail_es": "164 páginas de guías + mapa del sitio",
-   "detail_en": "164 guide pages + sitemap"
+   "detail_es": "190 páginas de guías + mapa del sitio",
+   "detail_en": "190 guide pages + sitemap"
   },
   {
    "id": "social",
    "es": "Distribución: publicación diaria para redes",
    "en": "Distribution: daily social post",
    "ok": true,
-   "detail_es": "Hoy: ¿Quieres vivir en Irlanda? · 3 en archivo",
-   "detail_en": "Today: Want to live in Ireland? · 3 archived"
+   "detail_es": "Hoy: Convención sobre el Estatuto de los Refugiados (1951) · 4 en archivo",
+   "detail_en": "Today: Convention Relating to the Status of Refugees (1951) · 4 archived"
   },
   {
    "id": "search",
@@ -63,8 +63,8 @@
    "es": "Mejora diaria automática",
    "en": "Daily auto-improvement",
    "ok": true,
-   "detail_es": "Hoy +24 páginas · 120 páginas de rutas · quedan 704 rutas",
-   "detail_en": "Today +24 pages · 120 route pages · 704 routes left"
+   "detail_es": "Hoy +24 páginas · 144 páginas de rutas · quedan 692 rutas",
+   "detail_en": "Today +24 pages · 144 route pages · 692 routes left"
   },
   {
    "id": "maint",
@@ -136,6 +136,12 @@
    "ok": false,
    "news": 40,
    "broken": 0
+  },
+  {
+   "date": "2026-12-03",
+   "ok": false,
+   "news": 40,
+   "broken": 0
   }
  ],
  "totals": {
@@ -145,8 +151,8 @@
   "rights": 6,
   "legal": 11,
   "news": 40,
-  "pages": 164,
-  "posts": 3,
-  "route_pages": 120
+  "pages": 190,
+  "posts": 4,
+  "route_pages": 144
  }
 }

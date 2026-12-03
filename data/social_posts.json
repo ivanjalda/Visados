@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-02T02:39:15.687222+00:00",
+ "updated": "2026-12-03T07:28:43.200234+00:00",
  "posts": [
+  {
+   "date": "2026-12-03",
+   "kind": "right",
+   "image_es": "social/2026-12-03-es.png",
+   "image_en": "social/2026-12-03-en.png",
+   "caption_es": "Convención sobre el Estatuto de los Refugiados (1951)\n\nPrincipio de no devolución: nadie puede ser devuelto a un país donde su vida o libertad corran peligro.\n\n👉 https://ivanjalda.github.io/Visados/?lang=es#derechos\n\n#visados #inmigracion #emigrar #extranjeria #residencia #humanrights",
+   "caption_en": "Convention Relating to the Status of Refugees (1951)\n\nNon-refoulement: no one may be returned to a country where their life or freedom is threatened.\n\n👉 https://ivanjalda.github.io/Visados/?lang=en#derechos\n\n#visa #immigration #moveabroad #expat #residency #humanrights",
+   "url_es": "https://ivanjalda.github.io/Visados/?lang=es#derechos",
+   "url_en": "https://ivanjalda.github.io/Visados/?lang=en#derechos",
+   "title_es": "Convención sobre el Estatuto de los Refugiados (1951)",
+   "title_en": "Convention Relating to the Status of Refugees (1951)"
+  },
   {
    "date": "2026-12-02",
    "kind": "country",

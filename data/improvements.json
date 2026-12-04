@@ -1,6 +1,7 @@
 {
- "updated": "2026-12-03T07:28:43.124091+00:00",
+ "updated": "2026-12-04T14:54:19.244915+00:00",
  "pairs": [
+  "AR-AE",
   "AR-AU",
   "AR-BR",
   "AR-CA",
@@ -12,6 +13,7 @@
   "AR-GB",
   "AR-IE",
   "AR-IT",
+  "AR-JP",
   "AR-MX",
   "AR-NL",
   "AR-NZ",
@@ -54,6 +56,16 @@
   "MX-NZ",
   "MX-PT",
   "MX-US",
+  "PE-AU",
+  "PE-CA",
+  "PE-DE",
+  "PE-ES",
+  "PE-FR",
+  "PE-GB",
+  "PE-IT",
+  "PE-MX",
+  "PE-PT",
+  "PE-US",
   "VE-AE",
   "VE-AR",
   "VE-AU",
@@ -75,6 +87,8 @@
   "VE-US"
  ],
  "urls": [
+  "https://ivanjalda.github.io/Visados/guias/es/de-argentina-a-emiratos-arabes-unidos.html",
+  "https://ivanjalda.github.io/Visados/guias/en/from-argentina-to-united-arab-emirates.html",
   "https://ivanjalda.github.io/Visados/guias/es/de-argentina-a-australia.html",
   "https://ivanjalda.github.io/Visados/guias/en/from-argentina-to-australia.html",
   "https://ivanjalda.github.io/Visados/guias/es/de-argentina-a-brasil.html",
@@ -97,6 +111,8 @@
   "https://ivanjalda.github.io/Visados/guias/en/from-argentina-to-ireland.html",
   "https://ivanjalda.github.io/Visados/guias/es/de-argentina-a-italia.html",
   "https://ivanjalda.github.io/Visados/guias/en/from-argentina-to-italy.html",
+  "https://ivanjalda.github.io/Visados/guias/es/de-argentina-a-japon.html",
+  "https://ivanjalda.github.io/Visados/guias/en/from-argentina-to-japan.html",
   "https://ivanjalda.github.io/Visados/guias/es/de-argentina-a-mexico.html",
   "https://ivanjalda.github.io/Visados/guias/en/from-argentina-to-mexico.html",
   "https://ivanjalda.github.io/Visados/guias/es/de-argentina-a-paises-bajos.html",
@@ -181,6 +197,26 @@
   "https://ivanjalda.github.io/Visados/guias/en/from-mexico-to-portugal.html",
   "https://ivanjalda.github.io/Visados/guias/es/de-mexico-a-estados-unidos.html",
   "https://ivanjalda.github.io/Visados/guias/en/from-mexico-to-united-states.html",
+  "https://ivanjalda.github.io/Visados/guias/es/de-peru-a-australia.html",
+  "https://ivanjalda.github.io/Visados/guias/en/from-peru-to-australia.html",
+  "https://ivanjalda.github.io/Visados/guias/es/de-peru-a-canada.html",
+  "https://ivanjalda.github.io/Visados/guias/en/from-peru-to-canada.html",
+  "https://ivanjalda.github.io/Visados/guias/es/de-peru-a-alemania.html",
+  "https://ivanjalda.github.io/Visados/guias/en/from-peru-to-germany.html",
+  "https://ivanjalda.github.io/Visados/guias/es/de-peru-a-espana.html",
+  "https://ivanjalda.github.io/Visados/guias/en/from-peru-to-spain.html",
+  "https://ivanjalda.github.io/Visados/guias/es/de-peru-a-francia.html",
+  "https://ivanjalda.github.io/Visados/guias/en/from-peru-to-france.html",
+  "https://ivanjalda.github.io/Visados/guias/es/de-peru-a-reino-unido.html",
+  "https://ivanjalda.github.io/Visados/guias/en/from-peru-to-united-kingdom.html",
+  "https://ivanjalda.github.io/Visados/guias/es/de-peru-a-italia.html",
+  "https://ivanjalda.github.io/Visados/guias/en/from-peru-to-italy.html",
+  "https://ivanjalda.github.io/Visados/guias/es/de-peru-a-mexico.html",
+  "https://ivanjalda.github.io/Visados/guias/en/from-peru-to-mexico.html",
+  "https://ivanjalda.github.io/Visados/guias/es/de-peru-a-portugal.html",
+  "https://ivanjalda.github.io/Visados/guias/en/from-peru-to-portugal.html",
+  "https://ivanjalda.github.io/Visados/guias/es/de-peru-a-estados-unidos.html",
+  "https://ivanjalda.github.io/Visados/guias/en/from-peru-to-united-states.html",
   "https://ivanjalda.github.io/Visados/guias/es/de-venezuela-a-emiratos-arabes-unidos.html",
   "https://ivanjalda.github.io/Visados/guias/en/from-venezuela-to-united-arab-emirates.html",
   "https://ivanjalda.github.io/Visados/guias/es/de-venezuela-a-argentina.html",
@@ -219,6 +255,8 @@
   "https://ivanjalda.github.io/Visados/guias/en/from-venezuela-to-portugal.html",
   "https://ivanjalda.github.io/Visados/guias/es/de-venezuela-a-estados-unidos.html",
   "https://ivanjalda.github.io/Visados/guias/en/from-venezuela-to-united-states.html",
+  "https://ivanjalda.github.io/Visados/guias/es/noticias-2026-12-04.html",
+  "https://ivanjalda.github.io/Visados/guias/en/news-2026-12-04.html",
   "https://ivanjalda.github.io/Visados/guias/es/noticias-2026-12-03.html",
   "https://ivanjalda.github.io/Visados/guias/en/news-2026-12-03.html",
   "https://ivanjalda.github.io/Visados/guias/es/noticias-2026-12-02.html",
@@ -228,9 +266,11 @@
   "https://ivanjalda.github.io/Visados/guias/es/noticias-2026-11-29.html",
   "https://ivanjalda.github.io/Visados/guias/en/news-2026-11-29.html"
  ],
- "remaining": 692,
+ "remaining": 680,
  "quality_issues": [],
  "digests": [
+  "https://ivanjalda.github.io/Visados/guias/es/noticias-2026-12-04.html",
+  "https://ivanjalda.github.io/Visados/guias/en/news-2026-12-04.html",
   "https://ivanjalda.github.io/Visados/guias/es/noticias-2026-12-03.html",
   "https://ivanjalda.github.io/Visados/guias/en/news-2026-12-03.html",
   "https://ivanjalda.github.io/Visados/guias/es/noticias-2026-12-02.html",
@@ -240,7 +280,7 @@
   "https://ivanjalda.github.io/Visados/guias/es/noticias-2026-11-29.html",
   "https://ivanjalda.github.io/Visados/guias/en/news-2026-11-29.html"
  ],
- "score": 80,
+ "score": 82,
  "log": [
   {
    "date": "2026-11-29",
@@ -285,6 +325,17 @@
    ],
    "new_pages": 24,
    "score": 80
+  },
+  {
+   "date": "2026-12-04",
+   "actions": [
+    "+24 páginas nuevas de rutas (AR-AE, AR-JP, PE-ES, PE-US, PE-CA, PE-DE…)",
+    "Calidad revisada en 214 páginas, 0 corregidas automáticamente",
+    "Nueva página de noticias del día (español e inglés)",
+    "Puntuación de la web: 82/100 (ayer 80)"
+   ],
+   "new_pages": 24,
+   "score": 82
   }
  ]
 }

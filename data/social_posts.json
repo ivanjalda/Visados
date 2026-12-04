@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-03T07:28:43.200234+00:00",
+ "updated": "2026-12-04T14:54:19.342590+00:00",
  "posts": [
+  {
+   "date": "2026-12-04",
+   "kind": "tip",
+   "image_es": "social/2026-12-04-es.png",
+   "image_en": "social/2026-12-04-en.png",
+   "caption_es": "Agiliza tus trámites\n\nPide cita en cuanto la necesites: en muchos consulados hay semanas de espera.\n\n👉 https://ivanjalda.github.io/Visados/?lang=es#recursos\n\n#visados #inmigracion #emigrar #extranjeria #residencia #visatips",
+   "caption_en": "Speed up your paperwork\n\nBook appointments as soon as you need them: many consulates have weeks of waiting time.\n\n👉 https://ivanjalda.github.io/Visados/?lang=en#recursos\n\n#visa #immigration #moveabroad #expat #residency #visatips",
+   "url_es": "https://ivanjalda.github.io/Visados/?lang=es#recursos",
+   "url_en": "https://ivanjalda.github.io/Visados/?lang=en#recursos",
+   "title_es": "Agiliza tus trámites",
+   "title_en": "Speed up your paperwork"
+  },
   {
    "date": "2026-12-03",
    "kind": "right",

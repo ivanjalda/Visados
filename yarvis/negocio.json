@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "repo": "Visados",
+  "url": "https://ivanjalda.github.io/Visados/",
+  "nombre": "Global Visa Hub",
+  "marca": {
+    "nombre": "Global Visa Hub",
+    "logo": "logo.svg",
+    "colores": [
+      "#0b1118",
+      "#101924",
+      "#131f2c",
+      "#1f3042",
+      "#e7eef6",
+      "#8ea3b8",
+      "#2ee6a6",
+      "#1fa3ff",
+      "#f5c451",
+      "#ff6b6b"
+    ]
+  },
+  "tipo": "suscripcion",
+  "descripcion": "Plataforma de guías de visados, residencia y derechos para inmigrantes con enlaces oficiales y alertas diarias en Telegram.",
+  "productos": [
+    {
+      "nombre": "Gratis",
+      "precio": 0,
+      "moneda": "EUR",
+      "periodo": "",
+      "enlace_pago": ""
+    },
+    {
+      "nombre": "Premium",
+      "precio": 5,
+      "moneda": "EUR",
+      "periodo": "mes",
+      "enlace_pago": ""
+    }
+  ],
+  "enlaces_pago": [],
+  "idiomas": [
+    "es",
+    "en"
+  ],
+  "paises": [],
+  "publico": "Inmigrantes y personas que desean cambiar de país o tramitar visados.",
+  "llamada_a_la_accion": "Hazte Premium",
+  "objetivo_mensual_eur": null,
+  "stripe": {
+    "productos": [],
+    "palabras": [
+      "visados"
+    ]
+  },
+  "autonomia": {
+    "mejora_diaria": true,
+    "arreglos_automaticos": true,
+    "cambios_grandes": "pedir_permiso",
+    "publicar_redes": "pedir_permiso"
+  },
+  "motores_propios": [
+    "visa_update.yml"
+  ],
+  "creada": "2026-12-04",
+  "revisada_por_dueno": false
+}

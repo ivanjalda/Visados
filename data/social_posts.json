@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-04T14:54:19.342590+00:00",
+ "updated": "2026-12-05T15:41:50.104839+00:00",
  "posts": [
+  {
+   "date": "2026-12-05",
+   "kind": "help",
+   "image_es": "social/2026-12-05-es.png",
+   "image_en": "social/2026-12-05-en.png",
+   "caption_es": "Directorio nacional de ayuda legal sin ánimo de lucro\n\nServicio gratuito. Enlace oficial en nuestra web.\n\n👉 https://ivanjalda.github.io/Visados/?lang=es#ayuda\n\n#visados #inmigracion #emigrar #extranjeria #residencia #immigrationlawyer",
+   "caption_en": "National nonprofit legal services directory\n\nFree service. Official link on our site.\n\n👉 https://ivanjalda.github.io/Visados/?lang=en#ayuda\n\n#visa #immigration #moveabroad #expat #residency #immigrationlawyer",
+   "url_es": "https://ivanjalda.github.io/Visados/?lang=es#ayuda",
+   "url_en": "https://ivanjalda.github.io/Visados/?lang=en#ayuda",
+   "title_es": "Directorio nacional de ayuda legal sin ánimo de lucro",
+   "title_en": "National nonprofit legal services directory"
+  },
   {
    "date": "2026-12-04",
    "kind": "tip",

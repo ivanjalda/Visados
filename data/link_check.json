@@ -1,6 +1,11 @@
 {
  "checked": 51,
- "ok": 51,
- "broken": [],
- "date": "2026-12-04T14:54:02.971327+00:00"
+ "ok": 50,
+ "broken": [
+  {
+   "url": "https://sede.administracionespublicas.gob.es/icpplus/index.html",
+   "code": "URLError"
+  }
+ ],
+ "date": "2026-12-05T15:40:26.995618+00:00"
 }

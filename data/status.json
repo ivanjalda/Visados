@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04T14:54:02.971327+00:00",
- "seconds": 16.1,
+ "updated": "2026-12-05T15:40:26.995618+00:00",
+ "seconds": 82.9,
  "engines": [
   {
    "id": "data",
@@ -22,9 +22,9 @@
    "id": "links",
    "es": "Revisor de enlaces oficiales",
    "en": "Official link checker",
-   "ok": true,
-   "detail_es": "51/51 enlaces correctos",
-   "detail_en": "51/51 links working"
+   "ok": false,
+   "detail_es": "50/51 enlaces correctos",
+   "detail_en": "50/51 links working"
   },
   {
    "id": "assistant",
@@ -39,16 +39,16 @@
    "es": "Escaparate: páginas para Google y Bing",
    "en": "Showcase: pages for Google & Bing",
    "ok": true,
-   "detail_es": "216 páginas de guías + mapa del sitio",
-   "detail_en": "216 guide pages + sitemap"
+   "detail_es": "242 páginas de guías + mapa del sitio",
+   "detail_en": "242 guide pages + sitemap"
   },
   {
    "id": "social",
    "es": "Distribución: publicación diaria para redes",
    "en": "Distribution: daily social post",
    "ok": true,
-   "detail_es": "Hoy: Agiliza tus trámites · 5 en archivo",
-   "detail_en": "Today: Speed up your paperwork · 5 archived"
+   "detail_es": "Hoy: Directorio nacional de ayuda legal sin ánimo de lucro · 6 en archivo",
+   "detail_en": "Today: National nonprofit legal services directory · 6 archived"
   },
   {
    "id": "search",
@@ -63,8 +63,8 @@
    "es": "Mejora diaria automática",
    "en": "Daily auto-improvement",
    "ok": true,
-   "detail_es": "Hoy +24 páginas · 168 páginas de rutas · quedan 680 rutas",
-   "detail_en": "Today +24 pages · 168 route pages · 680 routes left"
+   "detail_es": "Hoy +24 páginas · 192 páginas de rutas · quedan 668 rutas",
+   "detail_en": "Today +24 pages · 192 route pages · 668 routes left"
   },
   {
    "id": "maint",
@@ -148,6 +148,12 @@
    "ok": false,
    "news": 40,
    "broken": 0
+  },
+  {
+   "date": "2026-12-05",
+   "ok": false,
+   "news": 40,
+   "broken": 1
   }
  ],
  "totals": {
@@ -157,8 +163,8 @@
   "rights": 6,
   "legal": 11,
   "news": 40,
-  "pages": 216,
-  "posts": 5,
-  "route_pages": 168
+  "pages": 242,
+  "posts": 6,
+  "route_pages": 192
  }
 }

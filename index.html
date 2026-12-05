@@ -248,7 +248,7 @@ footer a{color:var(--mut);display:block;padding:2px 0}
    <p data-i="ft_p">Información con fuentes oficiales para personas migrantes. No sustituye el asesoramiento de un abogado.</p><div class="soc" id="socials"></div></div>
   <div><b data-i="ft_s">Secciones</b><a href="#guias" data-i="nav_guides">Guías por país</a><a href="#derechos" data-i="nav_rights">Derechos y leyes</a><a href="#ayuda" data-i="nav_help">Abogados y ayuda</a><a href="#planes" data-i="nav_plans">Planes</a></div>
   <div><b data-i="ft_l">Legal</b><a href="#legal-privacidad" data-i="privacy">Política de privacidad</a><a href="#legal-aviso" data-i="notice">Aviso legal</a></div>
-  <div><b data-i="ft_c">Contacto</b><a id="ftMail" href="#"></a><span id="ftCo"></span></div>
+  <div><b data-i="ft_c">Contacto y Empresa</b><span style="display:block;margin-top:4px;color:var(--txt);font-weight:600">Community16 LLC</span><span style="display:block;font-size:13px;line-height:1.4;margin:4px 0">500 4th St NW, Suite 102 #1327<br>Albuquerque, NM 87102, USA</span><a href="tel:+15054375675" style="display:block;color:var(--acc2);margin-top:4px">+1 505 437 5675</a><a id="ftMail" href="mailto:community16jalda@gmail.com" style="display:block;color:var(--acc2)">community16jalda@gmail.com</a><span id="ftCo" style="display:none"></span></div>
  </div>
 </footer>
 
@@ -365,7 +365,7 @@ function openDest(code){
 function renderRights(){const g=D.guides;if(!g)return;$("#rightsGrid").innerHTML=g.rights.map(r=>`<a class="card" href="${esc(r.url)}" target="_blank" rel="noopener"><h3>⚖️ ${esc(L==="es"?r.es_t:r.en_t)}</h3><p class="sub" style="margin:0">${esc(L==="es"?r.es_d:r.en_d)}</p></a>`).join("")}
 let helpF="ALL";
 function renderHelp(){
- const g=D.guides;if(!g)return;const names={ALL:tr("Todos","All"),INT:tr("Internacional","International"),US:"🇺🇸 EE. UU.",ES:"🇪🇸 España",GB:"🇬🇧 UK",CA:"🇨🇦 Canadá",AU:"🇦🇺 Australia",FREE:tr("Gratuito","Free")};
+ const g=D.guides;if(!g)return;const names={ALL:tr("Todos","All"),INT:tr("Internacional","International"),US:"🇺🇸 EE. UU.",ES:"🇪🇸 España",GB:"🇬🇧 UK",CA:"CAN Canadá",AU:"🇦🇺 Australia",FREE:tr("Gratuito","Free")};
  $("#helpFilter").innerHTML=Object.keys(names).map(k=>`<button onclick="helpF='${k}';renderHelp()" style="${helpF===k?"border-color:var(--acc)":""}">${names[k]}</button>`).join("");
  $("#helpGrid").innerHTML=g.legal_help.filter(h=>helpF==="ALL"||(helpF==="FREE"?h.free:h.c===helpF)).map(h=>`<a class="card" href="${esc(h.url)}" target="_blank" rel="noopener"><span class="tag ${h.free?"":"g"}">${h.free?tr("Gratuito","Free"):tr("Profesional regulado","Regulated professional")}</span><span class="tag b">${h.c==="INT"?"🌍":h.c}</span><h3 style="margin-top:8px">${esc(h[L])}</h3><small class="sub">${esc(new URL(h.url).hostname)}</small></a>`).join("");
 }

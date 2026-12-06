@@ -6,7 +6,7 @@
 <circle cx="256" cy="256" r="150" fill="none" stroke="url(#g)" stroke-width="22"/><ellipse cx="256" cy="256" rx="62" ry="150" fill="none" stroke="url(#g)" stroke-width="16"/>
 <path d="M112 206h288M112 306h288" stroke="url(#g)" stroke-width="16" stroke-linecap="round"/>
 <path d="M300 372l92-92m0 0h-64m64 0v64" fill="none" stroke="#f5c451" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/></g>
-<text x="240" y="150" font-size="46" font-weight="800" fill="#e7eef6" font-family="DejaVu Sans, Arial, sans-serif">Global <tspan fill="#2ee6a6">Visa</tspan> Hub</text>
+<text x="240" y="150" font-size="46" font-weight="800" fill="#e7eef6" font-family="DejaVu Sans, Arial, sans-serif">Visa<tspan fill="#2ee6a6">Globo</tspan></text>
 <g font-family="DejaVu Sans, Arial, sans-serif">
 <rect x="80" y="280" rx="26" width="326" height="56" fill="#0f2a24"/>
 <text x="100" y="319" font-size="30" font-weight="700" fill="#2ee6a6" letter-spacing="2">ÚLTIMA HORA</text>

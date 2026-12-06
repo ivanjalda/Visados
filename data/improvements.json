@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T15:42:53.533075+00:00",
+ "updated": "2026-12-06T20:53:10.696110+00:00",
  "pairs": [
   "AR-AE",
   "AR-AU",
@@ -38,16 +38,28 @@
   "CO-NZ",
   "CO-PT",
   "CO-US",
+  "CU-AU",
+  "CU-CA",
+  "CU-DE",
+  "CU-ES",
+  "CU-GB",
+  "CU-IT",
+  "CU-PT",
+  "CU-US",
+  "EC-AE",
   "EC-AR",
   "EC-AU",
+  "EC-BR",
   "EC-CA",
   "EC-CH",
+  "EC-CL",
   "EC-DE",
   "EC-ES",
   "EC-FR",
   "EC-GB",
   "EC-IE",
   "EC-IT",
+  "EC-JP",
   "EC-MX",
   "EC-NL",
   "EC-NZ",
@@ -185,14 +197,36 @@
   "https://visaglobo.com/guias/en/from-colombia-to-portugal.html",
   "https://visaglobo.com/guias/es/de-colombia-a-estados-unidos.html",
   "https://visaglobo.com/guias/en/from-colombia-to-united-states.html",
+  "https://visaglobo.com/guias/es/de-cuba-a-australia.html",
+  "https://visaglobo.com/guias/en/from-cuba-to-australia.html",
+  "https://visaglobo.com/guias/es/de-cuba-a-canada.html",
+  "https://visaglobo.com/guias/en/from-cuba-to-canada.html",
+  "https://visaglobo.com/guias/es/de-cuba-a-alemania.html",
+  "https://visaglobo.com/guias/en/from-cuba-to-germany.html",
+  "https://visaglobo.com/guias/es/de-cuba-a-espana.html",
+  "https://visaglobo.com/guias/en/from-cuba-to-spain.html",
+  "https://visaglobo.com/guias/es/de-cuba-a-reino-unido.html",
+  "https://visaglobo.com/guias/en/from-cuba-to-united-kingdom.html",
+  "https://visaglobo.com/guias/es/de-cuba-a-italia.html",
+  "https://visaglobo.com/guias/en/from-cuba-to-italy.html",
+  "https://visaglobo.com/guias/es/de-cuba-a-portugal.html",
+  "https://visaglobo.com/guias/en/from-cuba-to-portugal.html",
+  "https://visaglobo.com/guias/es/de-cuba-a-estados-unidos.html",
+  "https://visaglobo.com/guias/en/from-cuba-to-united-states.html",
+  "https://visaglobo.com/guias/es/de-ecuador-a-emiratos-arabes-unidos.html",
+  "https://visaglobo.com/guias/en/from-ecuador-to-united-arab-emirates.html",
   "https://visaglobo.com/guias/es/de-ecuador-a-argentina.html",
   "https://visaglobo.com/guias/en/from-ecuador-to-argentina.html",
   "https://visaglobo.com/guias/es/de-ecuador-a-australia.html",
   "https://visaglobo.com/guias/en/from-ecuador-to-australia.html",
+  "https://visaglobo.com/guias/es/de-ecuador-a-brasil.html",
+  "https://visaglobo.com/guias/en/from-ecuador-to-brazil.html",
   "https://visaglobo.com/guias/es/de-ecuador-a-canada.html",
   "https://visaglobo.com/guias/en/from-ecuador-to-canada.html",
   "https://visaglobo.com/guias/es/de-ecuador-a-suiza.html",
   "https://visaglobo.com/guias/en/from-ecuador-to-switzerland.html",
+  "https://visaglobo.com/guias/es/de-ecuador-a-chile.html",
+  "https://visaglobo.com/guias/en/from-ecuador-to-chile.html",
   "https://visaglobo.com/guias/es/de-ecuador-a-alemania.html",
   "https://visaglobo.com/guias/en/from-ecuador-to-germany.html",
   "https://visaglobo.com/guias/es/de-ecuador-a-espana.html",
@@ -205,6 +239,8 @@
   "https://visaglobo.com/guias/en/from-ecuador-to-ireland.html",
   "https://visaglobo.com/guias/es/de-ecuador-a-italia.html",
   "https://visaglobo.com/guias/en/from-ecuador-to-italy.html",
+  "https://visaglobo.com/guias/es/de-ecuador-a-japon.html",
+  "https://visaglobo.com/guias/en/from-ecuador-to-japan.html",
   "https://visaglobo.com/guias/es/de-ecuador-a-mexico.html",
   "https://visaglobo.com/guias/en/from-ecuador-to-mexico.html",
   "https://visaglobo.com/guias/es/de-ecuador-a-paises-bajos.html",
@@ -342,7 +378,7 @@
   "https://visaglobo.com/guias/es/noticias-2026-11-29.html",
   "https://visaglobo.com/guias/en/news-2026-11-29.html"
  ],
- "remaining": 656,
+ "remaining": 644,
  "quality_issues": [],
  "digests": [
   "https://visaglobo.com/guias/es/noticias-2026-12-06.html",
@@ -360,7 +396,7 @@
   "https://visaglobo.com/guias/es/noticias-2026-11-29.html",
   "https://visaglobo.com/guias/en/news-2026-11-29.html"
  ],
- "score": 88,
+ "score": 91,
  "log": [
   {
    "date": "2026-11-29",
@@ -431,13 +467,13 @@
   {
    "date": "2026-12-06",
    "actions": [
-    "+24 páginas nuevas de rutas (EC-DE, EC-GB, EC-IT, EC-PT, EC-AU, EC-FR…)",
-    "Calidad revisada en 266 páginas, 0 corregidas automáticamente",
+    "+24 páginas nuevas de rutas (EC-CL, EC-BR, EC-AE, EC-JP, CU-ES, CU-US…)",
+    "Calidad revisada en 292 páginas, 0 corregidas automáticamente",
     "Nueva página de noticias del día (español e inglés)",
-    "Puntuación de la web: 88/100 (ayer 85)"
+    "Puntuación de la web: 91/100 (ayer 88)"
    ],
    "new_pages": 24,
-   "score": 88
+   "score": 91
   }
  ]
 }

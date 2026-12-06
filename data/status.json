@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06T22:02:10.450274+00:00",
- "seconds": 99.5,
+ "updated": "2026-12-06T22:16:44.401943+00:00",
+ "seconds": 19.3,
  "engines": [
   {
    "id": "data",
@@ -22,9 +22,9 @@
    "id": "links",
    "es": "Revisor de enlaces oficiales",
    "en": "Official link checker",
-   "ok": false,
-   "detail_es": "130/133 enlaces correctos",
-   "detail_en": "130/133 links working"
+   "ok": true,
+   "detail_es": "133/133 enlaces correctos",
+   "detail_en": "133/133 links working"
   },
   {
    "id": "assistant",
@@ -39,8 +39,8 @@
    "es": "Escaparate: páginas para Google y Bing",
    "en": "Showcase: pages for Google & Bing",
    "ok": true,
-   "detail_es": "384 páginas de guías + mapa del sitio",
-   "detail_en": "384 guide pages + sitemap"
+   "detail_es": "424 páginas de guías + mapa del sitio",
+   "detail_en": "424 guide pages + sitemap"
   },
   {
    "id": "social",
@@ -63,16 +63,16 @@
    "es": "Mejora diaria automática",
    "en": "Daily auto-improvement",
    "ok": true,
-   "detail_es": "Hoy +24 páginas · 288 páginas de rutas · quedan 620 rutas",
-   "detail_en": "Today +24 pages · 288 route pages · 620 routes left"
+   "detail_es": "Hoy +24 páginas · 312 páginas de rutas · quedan 608 rutas",
+   "detail_en": "Today +24 pages · 312 route pages · 608 routes left"
   },
   {
    "id": "maint",
    "es": "Mantenimiento automático",
    "en": "Automatic maintenance",
    "ok": true,
-   "detail_es": "0 arreglos automáticos · 0 avisos · web en línea",
-   "detail_en": "0 auto-fixes · 0 warnings · site online"
+   "detail_es": "3 arreglos automáticos · 0 avisos · web en línea",
+   "detail_en": "3 auto-fixes · 0 warnings · site online"
   }
  ],
  "news_errors": [],
@@ -178,6 +178,12 @@
    "ok": false,
    "news": 40,
    "broken": 3
+  },
+  {
+   "date": "2026-12-06",
+   "ok": true,
+   "news": 40,
+   "broken": 0
   }
  ],
  "totals": {
@@ -187,8 +193,8 @@
   "rights": 6,
   "legal": 11,
   "news": 40,
-  "pages": 384,
+  "pages": 424,
   "posts": 7,
-  "route_pages": 288
+  "route_pages": 312
  }
 }

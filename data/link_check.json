@@ -1,19 +1,6 @@
 {
  "checked": 133,
- "ok": 130,
- "broken": [
-  {
-   "url": "https://211.ca/",
-   "code": "RemoteDisconnected"
-  },
-  {
-   "url": "https://www.gesetze-im-internet.de/aufenthg_2004/__27.html",
-   "code": "URLError"
-  },
-  {
-   "url": "https://www.servicesaustralia.gov.au/enrolling-medicare?context=60092",
-   "code": "TimeoutError"
-  }
- ],
- "date": "2026-12-06T22:02:10.450274+00:00"
+ "ok": 133,
+ "broken": [],
+ "date": "2026-12-06T22:16:44.401943+00:00"
 }

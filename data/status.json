@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-05T15:40:26.995618+00:00",
- "seconds": 82.9,
+ "updated": "2026-12-06T15:42:42.811895+00:00",
+ "seconds": 10.6,
  "engines": [
   {
    "id": "data",
@@ -22,9 +22,9 @@
    "id": "links",
    "es": "Revisor de enlaces oficiales",
    "en": "Official link checker",
-   "ok": false,
-   "detail_es": "50/51 enlaces correctos",
-   "detail_en": "50/51 links working"
+   "ok": true,
+   "detail_es": "51/51 enlaces correctos",
+   "detail_en": "51/51 links working"
   },
   {
    "id": "assistant",
@@ -39,16 +39,16 @@
    "es": "Escaparate: páginas para Google y Bing",
    "en": "Showcase: pages for Google & Bing",
    "ok": true,
-   "detail_es": "242 páginas de guías + mapa del sitio",
-   "detail_en": "242 guide pages + sitemap"
+   "detail_es": "268 páginas de guías + mapa del sitio",
+   "detail_en": "268 guide pages + sitemap"
   },
   {
    "id": "social",
    "es": "Distribución: publicación diaria para redes",
    "en": "Distribution: daily social post",
    "ok": true,
-   "detail_es": "Hoy: Directorio nacional de ayuda legal sin ánimo de lucro · 6 en archivo",
-   "detail_en": "Today: National nonprofit legal services directory · 6 archived"
+   "detail_es": "Hoy: Earned settlement · 7 en archivo",
+   "detail_en": "Today: Earned settlement · 7 archived"
   },
   {
    "id": "search",
@@ -63,16 +63,16 @@
    "es": "Mejora diaria automática",
    "en": "Daily auto-improvement",
    "ok": true,
-   "detail_es": "Hoy +24 páginas · 192 páginas de rutas · quedan 668 rutas",
-   "detail_en": "Today +24 pages · 192 route pages · 668 routes left"
+   "detail_es": "Hoy +24 páginas · 216 páginas de rutas · quedan 656 rutas",
+   "detail_en": "Today +24 pages · 216 route pages · 656 routes left"
   },
   {
    "id": "maint",
    "es": "Mantenimiento automático",
    "en": "Automatic maintenance",
    "ok": true,
-   "detail_es": "0 arreglos automáticos · 0 avisos · web en línea",
-   "detail_en": "0 auto-fixes · 0 warnings · site online"
+   "detail_es": "1 arreglos automáticos · 0 avisos · web en línea",
+   "detail_en": "1 auto-fixes · 0 warnings · site online"
   }
  ],
  "news_errors": [],
@@ -154,6 +154,12 @@
    "ok": false,
    "news": 40,
    "broken": 1
+  },
+  {
+   "date": "2026-12-06",
+   "ok": false,
+   "news": 40,
+   "broken": 0
   }
  ],
  "totals": {
@@ -163,8 +169,8 @@
   "rights": 6,
   "legal": 11,
   "news": 40,
-  "pages": 242,
-  "posts": 6,
-  "route_pages": 192
+  "pages": 268,
+  "posts": 7,
+  "route_pages": 216
  }
 }

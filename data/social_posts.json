@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-05T15:41:50.104839+00:00",
+ "updated": "2026-12-06T15:42:53.660587+00:00",
  "posts": [
+  {
+   "date": "2026-12-06",
+   "kind": "news",
+   "image_es": "social/2026-12-06-es.png",
+   "image_en": "social/2026-12-06-en.png",
+   "caption_es": "Earned settlement\n\nFuente: GOV.UK. Resumen y guías oficiales en nuestra web.\n\n👉 https://ivanjalda.github.io/Visados/?lang=es\n\n#visados #inmigracion #emigrar #extranjeria #residencia #visanews",
+   "caption_en": "Earned settlement\n\nSource: GOV.UK. Summary and official guides on our site.\n\n👉 https://ivanjalda.github.io/Visados/?lang=en\n\n#visa #immigration #moveabroad #expat #residency #visanews",
+   "url_es": "https://ivanjalda.github.io/Visados/?lang=es",
+   "url_en": "https://ivanjalda.github.io/Visados/?lang=en",
+   "title_es": "Earned settlement",
+   "title_en": "Earned settlement"
+  },
   {
    "date": "2026-12-05",
    "kind": "help",

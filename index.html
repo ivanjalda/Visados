@@ -3,25 +3,25 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Global Visa Hub · Visados, residencia y derechos del inmigrante</title>
+<title>VisaGlobo · Visados, residencia y derechos del inmigrante</title>
 <meta name="description" content="Guías de visados y residencia con enlaces oficiales, derechos del inmigrante, directorios de abogados y ayuda gratuita, noticias diarias y comunidad. En español e inglés.">
 <meta name="theme-color" content="#0b1118">
 <link rel="icon" href="logo.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="logo.png">
 <link rel="manifest" href="manifest.json">
-<link rel="alternate" type="application/rss+xml" title="Global Visa Hub" href="feed.xml">
+<link rel="alternate" type="application/rss+xml" title="VisaGlobo" href="feed.xml">
 <link rel="canonical" href="https://visaglobo.com/">
 <link rel="alternate" hreflang="es" href="https://visaglobo.com/?lang=es">
 <link rel="alternate" hreflang="en" href="https://visaglobo.com/?lang=en">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Global Visa Hub · Visados y residencia con fuentes oficiales">
+<meta property="og:title" content="VisaGlobo · Visados y residencia con fuentes oficiales">
 <meta property="og:description" content="Soy de un país y quiero ir a otro: pasos, enlaces oficiales, derechos y ayuda legal. Gratis.">
 <meta property="og:image" content="https://visaglobo.com/logo.png">
 <meta name="twitter:card" content="summary">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
- {"@type":"Organization","name":"Global Visa Hub","url":"https://visaglobo.com/","logo":"https://visaglobo.com/logo.png","parentOrganization":{"@type":"Organization","name":"Community16 LLC"},"email":"community16jalda@gmail.com"},
- {"@type":"WebSite","name":"Global Visa Hub","url":"https://visaglobo.com/","inLanguage":["es","en"]}
+ {"@type":"Organization","name":"VisaGlobo","url":"https://visaglobo.com/","logo":"https://visaglobo.com/logo.png","parentOrganization":{"@type":"Organization","name":"Community16 LLC"},"email":"community16jalda@gmail.com"},
+ {"@type":"WebSite","name":"VisaGlobo","url":"https://visaglobo.com/","inLanguage":["es","en"]}
 ]}
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -113,7 +113,7 @@ footer a{color:var(--mut);display:block;padding:2px 0}
 <body>
 <header>
  <div class="wrap bar">
-  <a class="brand" href="#inicio"><img src="logo.svg" alt="Global Visa Hub">Global <b>Visa</b> Hub</a>
+  <a class="brand" href="#inicio"><img src="logo.svg" alt="VisaGlobo">Global <b>Visa</b> Hub</a>
   <nav id="nav">
    <a href="#inicio" data-i="nav_home">Inicio</a>
    <a href="#guias" data-i="nav_guides">Guías por país</a>
@@ -244,7 +244,7 @@ footer a{color:var(--mut);display:block;padding:2px 0}
 
 <footer>
  <div class="wrap cols">
-  <div><a class="brand" href="#inicio" style="color:var(--txt)"><img src="logo.svg" alt="" style="width:30px">Global Visa Hub</a>
+  <div><a class="brand" href="#inicio" style="color:var(--txt)"><img src="logo.svg" alt="" style="width:30px">VisaGlobo</a>
    <p data-i="ft_p">Información con fuentes oficiales para personas migrantes. No sustituye el asesoramiento de un abogado.</p><div class="soc" id="socials"></div></div>
   <div><b data-i="ft_s">Secciones</b><a href="#guias" data-i="nav_guides">Guías por país</a><a href="#derechos" data-i="nav_rights">Derechos y leyes</a><a href="#ayuda" data-i="nav_help">Abogados y ayuda</a><a href="#planes" data-i="nav_plans">Planes</a></div>
   <div><b data-i="ft_l">Legal</b><a href="#legal-privacidad" data-i="privacy">Política de privacidad</a><a href="#legal-aviso" data-i="notice">Aviso legal</a></div>
@@ -428,8 +428,8 @@ function renderLegal(kind){
  const c=D.cfg||{};const co=esc(c.company),pl=esc(c.company_address||(L==="es"?c.company_place:c.company_place_en)),reg=esc(L==="es"?c.company_state_es:c.company_state_en),m=esc(c.contact_email),dt="29/11/2026";
  const P={es:`<h2>Política de privacidad</h2><p>Responsable: ${co}, ${pl}. Contacto: <a href="mailto:${m}">${m}</a>. Última actualización: ${dt}.</p><h3>Qué datos tratamos</h3><p>Si creas tu espacio, tu nombre, correo, favoritos y preferencias se guardan en tu propio navegador. Si te suscribes a Premium, el pago lo gestiona Stripe; nunca vemos tus datos de tarjeta. Para medir visitas usamos Cloudflare Web Analytics, que no usa cookies ni rastrea a personas.</p><h3>Para qué</h3><p>Para mostrarte tu espacio, enviarte los avisos que pidas y mejorar la web. No vendemos datos a terceros.</p><h3>Tus derechos</h3><p>Puedes pedir acceso, corrección o borrado de tus datos escribiendo a ${m}. También puedes borrarlos tú mismo pulsando «Salir» en Mi espacio.</p><h3>Datos sensibles</h3><p>Nunca te pediremos tu situación migratoria, pasaporte ni documentos de identidad. No los compartas en la web ni en la comunidad.</p>`,
  en:`<h2>Privacy policy</h2><p>Controller: ${co}, ${pl}. Contact: <a href="mailto:${m}">${m}</a>. Last updated: ${dt}.</p><h3>What data we process</h3><p>If you create your space, your name, email, favourites and preferences are stored in your own browser. If you subscribe to Premium, payment is handled by Stripe; we never see your card details. We use Cloudflare Web Analytics, which uses no cookies and does not track individuals.</p><h3>Why</h3><p>To show your space, send the alerts you request and improve the site. We do not sell data.</p><h3>Your rights</h3><p>You can request access, correction or deletion by writing to ${m}, or delete it yourself by tapping "Log out" in My space.</p><h3>Sensitive data</h3><p>We will never ask for your immigration status, passport or ID documents. Do not share them on the site or in the community.</p>`};
- const N={es:`<h2>Aviso legal</h2><p>Titular: ${co}. ${reg}. Domicilio: ${pl}. Contacto: <a href="mailto:${m}">${m}</a>.</p><h3>Naturaleza de la información</h3><p>Global Visa Hub ofrece información general recopilada de fuentes oficiales y enlaces a organismos públicos. No es un despacho de abogados, no tramita visados y no sustituye el asesoramiento de un profesional colegiado. La normativa migratoria cambia: la fuente oficial siempre prevalece.</p><h3>Responsabilidad</h3><p>Revisamos los enlaces cada día, pero no respondemos de cambios en webs de terceros. Nadie puede garantizar la concesión de un visado.</p><h3>Propiedad</h3><p>Diseño y textos propios © ${new Date().getFullYear()} ${co}.</p>`,
- en:`<h2>Legal notice</h2><p>Owner: ${co}. ${reg}. Address: ${pl}. Contact: <a href="mailto:${m}">${m}</a>.</p><h3>Nature of the information</h3><p>Global Visa Hub provides general information gathered from official sources and links to public bodies. It is not a law firm, does not process visas and is not a substitute for advice from a licensed professional. Immigration rules change: the official source always prevails.</p><h3>Liability</h3><p>We check links daily but are not responsible for changes on third-party sites. Nobody can guarantee a visa will be granted.</p><h3>Ownership</h3><p>Original design and texts © ${new Date().getFullYear()} ${co}.</p>`};
+ const N={es:`<h2>Aviso legal</h2><p>Titular: ${co}. ${reg}. Domicilio: ${pl}. Contacto: <a href="mailto:${m}">${m}</a>.</p><h3>Naturaleza de la información</h3><p>VisaGlobo ofrece información general recopilada de fuentes oficiales y enlaces a organismos públicos. No es un despacho de abogados, no tramita visados y no sustituye el asesoramiento de un profesional colegiado. La normativa migratoria cambia: la fuente oficial siempre prevalece.</p><h3>Responsabilidad</h3><p>Revisamos los enlaces cada día, pero no respondemos de cambios en webs de terceros. Nadie puede garantizar la concesión de un visado.</p><h3>Propiedad</h3><p>Diseño y textos propios © ${new Date().getFullYear()} ${co}.</p>`,
+ en:`<h2>Legal notice</h2><p>Owner: ${co}. ${reg}. Address: ${pl}. Contact: <a href="mailto:${m}">${m}</a>.</p><h3>Nature of the information</h3><p>VisaGlobo provides general information gathered from official sources and links to public bodies. It is not a law firm, does not process visas and is not a substitute for advice from a licensed professional. Immigration rules change: the official source always prevails.</p><h3>Liability</h3><p>We check links daily but are not responsible for changes on third-party sites. Nobody can guarantee a visa will be granted.</p><h3>Ownership</h3><p>Original design and texts © ${new Date().getFullYear()} ${co}.</p>`};
  $("#legalBox").innerHTML=(kind==="aviso"?N:P)[L];
 }
 
@@ -437,7 +437,7 @@ function renderLegal(kind){
 function toggleAsst(){$("#asst").classList.toggle("on")}
 $("#asst-btn").onclick=toggleAsst;
 function say(h,who="bot"){const d=document.createElement("div");d.className="m "+who;d.innerHTML=h;$("#msgs").appendChild(d);$("#msgs").scrollTop=1e6}
-function botHello(){say(tr("¡Hola! Soy el asistente de Global Visa Hub. Pregúntame por un país, por tus derechos o por ayuda legal gratuita.","Hi! I'm the Global Visa Hub assistant. Ask me about a country, your rights or free legal help.")+`<div class="chips" style="margin-top:8px"><button onclick="ask(this.textContent)">${tr("Quiero ir a España","I want to go to Spain")}</button><button onclick="ask(this.textContent)">${tr("Abogado gratis","Free lawyer")}</button><button onclick="ask(this.textContent)">${tr("Mis derechos","My rights")}</button><button onclick="ask(this.textContent)">${tr("Asilo","Asylum")}</button></div>`)}
+function botHello(){say(tr("¡Hola! Soy el asistente de VisaGlobo. Pregúntame por un país, por tus derechos o por ayuda legal gratuita.","Hi! I'm the VisaGlobo assistant. Ask me about a country, your rights or free legal help.")+`<div class="chips" style="margin-top:8px"><button onclick="ask(this.textContent)">${tr("Quiero ir a España","I want to go to Spain")}</button><button onclick="ask(this.textContent)">${tr("Abogado gratis","Free lawyer")}</button><button onclick="ask(this.textContent)">${tr("Mis derechos","My rights")}</button><button onclick="ask(this.textContent)">${tr("Asilo","Asylum")}</button></div>`)}
 function norm(s){return s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"")}
 function ask(q){$("#asstIn").value=q;$("#asstForm").requestSubmit()}
 $("#asstForm").onsubmit=e=>{e.preventDefault();const q=$("#asstIn").value.trim();if(!q)return;say(esc(q),"me");$("#asstIn").value="";setTimeout(()=>say(answer(q)),250)};

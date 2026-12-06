@@ -1,4 +1,4 @@
-# Global Visa Hub 🌍
+# VisaGlobo 🌍
 
 Plataforma bilingüe (español / inglés) para personas migrantes: guías de visados y residencia con **enlaces oficiales**, derechos y leyes que las amparan, directorios de abogados y ayuda gratuita, trucos legales para agilizar trámites, comunidad, asistente virtual y alertas diarias por Telegram.
 

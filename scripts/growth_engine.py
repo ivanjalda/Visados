@@ -58,7 +58,7 @@ def h(t):
 
 CFG = load("site_config.json", {}) or {}
 SITE = (CFG.get("site_url") or "https://visaglobo.com/").rstrip("/") + "/"
-BRAND = CFG.get("brand", "Global Visa Hub")
+BRAND = CFG.get("brand", "VisaGlobo")
 
 TX = {
     "es": {"guide": "Guía de visados y residencia", "routes": "Vías legales para entrar, vivir y trabajar",

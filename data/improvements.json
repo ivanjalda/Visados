@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T20:57:55.263524+00:00",
+ "updated": "2026-12-06T22:03:50.087869+00:00",
  "pairs": [
   "AR-AE",
   "AR-AU",
@@ -57,7 +57,19 @@
   "CU-NZ",
   "CU-PT",
   "CU-US",
+  "DO-AU",
+  "DO-CA",
+  "DO-CH",
+  "DO-DE",
   "DO-ES",
+  "DO-FR",
+  "DO-GB",
+  "DO-IE",
+  "DO-IT",
+  "DO-MX",
+  "DO-NL",
+  "DO-PT",
+  "DO-US",
   "EC-AE",
   "EC-AR",
   "EC-AU",
@@ -247,8 +259,32 @@
   "https://visaglobo.com/guias/en/from-cuba-to-portugal.html",
   "https://visaglobo.com/guias/es/de-cuba-a-estados-unidos.html",
   "https://visaglobo.com/guias/en/from-cuba-to-united-states.html",
+  "https://visaglobo.com/guias/es/de-republica-dominicana-a-australia.html",
+  "https://visaglobo.com/guias/en/from-dominican-republic-to-australia.html",
+  "https://visaglobo.com/guias/es/de-republica-dominicana-a-canada.html",
+  "https://visaglobo.com/guias/en/from-dominican-republic-to-canada.html",
+  "https://visaglobo.com/guias/es/de-republica-dominicana-a-suiza.html",
+  "https://visaglobo.com/guias/en/from-dominican-republic-to-switzerland.html",
+  "https://visaglobo.com/guias/es/de-republica-dominicana-a-alemania.html",
+  "https://visaglobo.com/guias/en/from-dominican-republic-to-germany.html",
   "https://visaglobo.com/guias/es/de-republica-dominicana-a-espana.html",
   "https://visaglobo.com/guias/en/from-dominican-republic-to-spain.html",
+  "https://visaglobo.com/guias/es/de-republica-dominicana-a-francia.html",
+  "https://visaglobo.com/guias/en/from-dominican-republic-to-france.html",
+  "https://visaglobo.com/guias/es/de-republica-dominicana-a-reino-unido.html",
+  "https://visaglobo.com/guias/en/from-dominican-republic-to-united-kingdom.html",
+  "https://visaglobo.com/guias/es/de-republica-dominicana-a-irlanda.html",
+  "https://visaglobo.com/guias/en/from-dominican-republic-to-ireland.html",
+  "https://visaglobo.com/guias/es/de-republica-dominicana-a-italia.html",
+  "https://visaglobo.com/guias/en/from-dominican-republic-to-italy.html",
+  "https://visaglobo.com/guias/es/de-republica-dominicana-a-mexico.html",
+  "https://visaglobo.com/guias/en/from-dominican-republic-to-mexico.html",
+  "https://visaglobo.com/guias/es/de-republica-dominicana-a-paises-bajos.html",
+  "https://visaglobo.com/guias/en/from-dominican-republic-to-netherlands.html",
+  "https://visaglobo.com/guias/es/de-republica-dominicana-a-portugal.html",
+  "https://visaglobo.com/guias/en/from-dominican-republic-to-portugal.html",
+  "https://visaglobo.com/guias/es/de-republica-dominicana-a-estados-unidos.html",
+  "https://visaglobo.com/guias/en/from-dominican-republic-to-united-states.html",
   "https://visaglobo.com/guias/es/de-ecuador-a-emiratos-arabes-unidos.html",
   "https://visaglobo.com/guias/en/from-ecuador-to-united-arab-emirates.html",
   "https://visaglobo.com/guias/es/de-ecuador-a-argentina.html",
@@ -414,7 +450,7 @@
   "https://visaglobo.com/guias/es/noticias-2026-11-29.html",
   "https://visaglobo.com/guias/en/news-2026-11-29.html"
  ],
- "remaining": 632,
+ "remaining": 620,
  "quality_issues": [],
  "digests": [
   "https://visaglobo.com/guias/es/noticias-2026-12-06.html",
@@ -432,7 +468,7 @@
   "https://visaglobo.com/guias/es/noticias-2026-11-29.html",
   "https://visaglobo.com/guias/en/news-2026-11-29.html"
  ],
- "score": 93,
+ "score": 95,
  "log": [
   {
    "date": "2026-11-29",
@@ -503,13 +539,13 @@
   {
    "date": "2026-12-06",
    "actions": [
-    "+24 páginas nuevas de rutas (CU-FR, CU-MX, CU-CH, CU-NL, CU-IE, CU-NZ…)",
-    "Calidad revisada en 316 páginas, 0 corregidas automáticamente",
+    "+24 páginas nuevas de rutas (DO-US, DO-CA, DO-DE, DO-GB, DO-IT, DO-PT…)",
+    "Calidad revisada en 340 páginas, 0 corregidas automáticamente",
     "Nueva página de noticias del día (español e inglés)",
-    "Puntuación de la web: 93/100 (ayer 91)"
+    "Puntuación de la web: 95/100 (ayer 93)"
    ],
    "new_pages": 24,
-   "score": 93
+   "score": 95
   }
  ]
 }

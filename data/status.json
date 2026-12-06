@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06T20:57:47.255223+00:00",
- "seconds": 7.9,
+ "updated": "2026-12-06T22:02:10.450274+00:00",
+ "seconds": 99.5,
  "engines": [
   {
    "id": "data",
@@ -22,9 +22,9 @@
    "id": "links",
    "es": "Revisor de enlaces oficiales",
    "en": "Official link checker",
-   "ok": true,
-   "detail_es": "51/51 enlaces correctos",
-   "detail_en": "51/51 links working"
+   "ok": false,
+   "detail_es": "130/133 enlaces correctos",
+   "detail_en": "130/133 links working"
   },
   {
    "id": "assistant",
@@ -39,8 +39,8 @@
    "es": "Escaparate: páginas para Google y Bing",
    "en": "Showcase: pages for Google & Bing",
    "ok": true,
-   "detail_es": "316 páginas de guías + mapa del sitio",
-   "detail_en": "316 guide pages + sitemap"
+   "detail_es": "384 páginas de guías + mapa del sitio",
+   "detail_en": "384 guide pages + sitemap"
   },
   {
    "id": "social",
@@ -63,8 +63,8 @@
    "es": "Mejora diaria automática",
    "en": "Daily auto-improvement",
    "ok": true,
-   "detail_es": "Hoy +24 páginas · 264 páginas de rutas · quedan 632 rutas",
-   "detail_en": "Today +24 pages · 264 route pages · 632 routes left"
+   "detail_es": "Hoy +24 páginas · 288 páginas de rutas · quedan 620 rutas",
+   "detail_en": "Today +24 pages · 288 route pages · 620 routes left"
   },
   {
    "id": "maint",
@@ -172,6 +172,12 @@
    "ok": true,
    "news": 40,
    "broken": 0
+  },
+  {
+   "date": "2026-12-06",
+   "ok": false,
+   "news": 40,
+   "broken": 3
   }
  ],
  "totals": {
@@ -181,8 +187,8 @@
   "rights": 6,
   "legal": 11,
   "news": 40,
-  "pages": 316,
+  "pages": 384,
   "posts": 7,
-  "route_pages": 264
+  "route_pages": 288
  }
 }

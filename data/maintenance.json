@@ -1,6 +1,10 @@
 {
- "updated": "2026-12-06T20:57:58.433362+00:00",
- "broken_streak": {},
+ "updated": "2026-12-06T22:03:51.317362+00:00",
+ "broken_streak": {
+  "https://www.gesetze-im-internet.de/aufenthg_2004/__27.html": 1,
+  "https://www.servicesaustralia.gov.au/enrolling-medicare?context=60092": 1,
+  "https://211.ca/": 1
+ },
  "fixes": [],
  "warnings": [],
  "live": true,
@@ -54,6 +58,11 @@
    "date": "2026-12-06",
    "fixes": 0,
    "warnings": 1
+  },
+  {
+   "date": "2026-12-06",
+   "fixes": 0,
+   "warnings": 0
   },
   {
    "date": "2026-12-06",

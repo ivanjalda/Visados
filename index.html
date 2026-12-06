@@ -55,7 +55,7 @@ section.page{display:none;padding:28px 0 60px}section.page.on{display:block}
 .hero h1 em{font-style:normal;background:linear-gradient(90deg,var(--acc),var(--acc2));-webkit-background-clip:text;color:transparent}
 .lead{color:var(--mut);font-size:17px;max-width:760px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px}
-.finder{display:grid;grid-template-columns:1fr 1fr auto;gap:10px;margin-top:18px}
+.finder{display:grid;grid-template-columns:1fr 1fr 1fr auto;gap:10px;margin-top:18px}
 select,input,textarea{width:100%;background:var(--bg2);border:1px solid var(--line);color:var(--txt);padding:12px;border-radius:10px;font:15px Inter}
 select:focus,input:focus,textarea:focus{outline:2px solid var(--acc);border-color:transparent}
 label{font-size:12px;color:var(--mut);text-transform:uppercase;letter-spacing:.06em;font-weight:700}
@@ -107,18 +107,27 @@ footer a{color:var(--mut);display:block;padding:2px 0}
 .m.bot{background:var(--card);align-self:flex-start}.m.me{background:#0f3a33;align-self:flex-end}
 #asst form{display:flex;gap:8px;padding:10px;border-top:1px solid var(--line)}
 .chips{display:flex;flex-wrap:wrap;gap:6px}.chips button{font:12px Inter;padding:6px 10px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--txt);cursor:pointer}
+.quick{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:18px}.quick a{display:flex;gap:10px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;color:var(--txt);font-weight:600;font-size:14px}.quick a:hover{border-color:var(--acc);text-decoration:none}.quick b{font-size:22px}@media(max-width:600px){.quick{grid-template-columns:repeat(2,1fr)}}
+.cta-row{display:flex;flex-wrap:wrap;gap:10px;margin:6px 0 4px}
+.pocket .pk{background:linear-gradient(135deg,#111c27,#0e1720);border:1px solid var(--line);border-radius:14px;padding:18px}
+.pocket ol{margin:8px 0 0;padding-left:20px}.pocket li{padding:4px 0}
+.steps2{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px}
+.src{font-size:12px;color:var(--mut)}
+@media print{header,footer,.ticker,#asst,#asst-btn,section.page:not(#p-derechos),#p-derechos>*:not(.card:first-of-type){display:none!important}body{background:#fff;color:#000}.pocket .pk{border:1px solid #000;background:#fff;color:#000}a{color:#000}}
 @media(max-width:900px){#postBox{grid-template-columns:1fr!important}.hero,.finder,footer .cols{grid-template-columns:1fr}.kpis{grid-template-columns:repeat(2,1fr)}.bar{height:auto;flex-wrap:wrap;padding:10px 0}nav{order:3;flex-basis:100%}}
 </style>
 </head>
 <body>
 <header>
  <div class="wrap bar">
-  <a class="brand" href="#inicio"><img src="logo.svg" alt="VisaGlobo">Global <b>Visa</b> Hub</a>
+  <a class="brand" href="#inicio"><img src="logo.svg" alt="VisaGlobo">Visa<b>Globo</b></a>
   <nav id="nav">
    <a href="#inicio" data-i="nav_home">Inicio</a>
    <a href="#guias" data-i="nav_guides">Guías por país</a>
+   <a href="#llegada" data-i="nav_arr">Al llegar</a>
    <a href="#derechos" data-i="nav_rights">Derechos y leyes</a>
    <a href="#ayuda" data-i="nav_help">Abogados y ayuda</a>
+   <a href="#parejas" data-i="nav_couples">Parejas</a>
    <a href="#recursos" data-i="nav_res">Trucos y recursos</a>
    <a href="#comunidad" data-i="nav_comm">Comunidad</a>
    <a href="#planes" data-i="nav_plans">Planes</a>
@@ -140,12 +149,22 @@ footer a{color:var(--mut);display:block;padding:2px 0}
    <span class="tag" data-i="hero_tag">Fuentes oficiales · Revisado a diario</span>
    <h1 data-i="hero_h">La vida del inmigrante ya es dura. <em>Vamos a facilitarla.</em></h1>
    <p class="lead" data-i="hero_p">Elige de dónde eres y adónde quieres ir: te mostramos las vías legales, los pasos, los enlaces oficiales, tus derechos y dónde encontrar ayuda legal, gratis.</p>
+   <div class="cta-row"><a class="btn pri" href="#cuenta" data-i="cta_free">Empieza gratis</a><a class="btn gold" href="#planes" data-i="cta_prem">Premium · 5 €/mes</a><span class="sub" style="margin:0;align-self:center;font-size:13px" data-i="cta_note">Sin tarjeta para el plan gratis</span></div>
    <div class="finder">
     <div><label data-i="from">Soy de</label><select id="fromSel"></select></div>
     <div><label data-i="to">Quiero ir a</label><select id="toSel"></select></div>
+    <div><label data-i="why">Para qué</label><select id="whySel"></select></div>
     <div style="align-self:end"><button class="btn pri" id="goBtn" data-i="search">Ver mi guía</button></div>
    </div>
    <div id="result" class="result"></div>
+   <div class="quick">
+    <a href="#llegada"><b>🛬</b><span data-i="q1">Qué sacar al llegar</span></a>
+    <a href="#derechos"><b>🪪</b><span data-i="q2">Ficha de derechos</span></a>
+    <a href="#parejas"><b>💍</b><span data-i="q3">Parejas reales</span></a>
+    <a href="#ayuda"><b>🧑‍⚖️</b><span data-i="q4">Abogados acreditados</span></a>
+    <a href="#comunidad"><b>🤝</b><span data-i="q5">Comunidad por países</span></a>
+    <a href="#cuenta"><b>📲</b><span data-i="q6">Tu Telegram personal</span></a>
+   </div>
   </div>
   <div class="card">
    <div class="sec-head" style="margin:0 0 6px"><h3 data-i="news_h">Última hora en visados</h3><small id="newsDate" class="mono"></small></div>
@@ -163,6 +182,8 @@ footer a{color:var(--mut);display:block;padding:2px 0}
  <div class="grid g3">
   <a class="card" href="#derechos"><h3>⚖️ <span data-i="c1h">Tus derechos</span></h3><p class="sub" data-i="c1p">Leyes internacionales que te amparan, estés donde estés.</p></a>
   <a class="card" href="#ayuda"><h3>🧑‍⚖️ <span data-i="c2h">Abogados y ayuda gratuita</span></h3><p class="sub" data-i="c2p">Directorios oficiales de abogados y organizaciones de apoyo.</p></a>
+  <a class="card" href="#llegada"><h3>🛬 <span data-i="c4h">Al llegar</span></h3><p class="sub" data-i="c4p">Qué documentos sacar en tus primeras semanas y dónde pedir ayuda para dormir.</p></a>
+  <a class="card" href="#parejas"><h3>💍 <span data-i="c5h">Parejas reales</span></h3><p class="sub" data-i="c5p">Vías oficiales para vivir juntos si os casáis o sois pareja de verdad.</p></a>
   <a class="card" href="#comunidad"><h3>🤝 <span data-i="c3h">No estás solo</span></h3><p class="sub" data-i="c3p">Conecta con otras personas que han pasado por lo mismo.</p></a>
  </div>
 </section>
@@ -180,6 +201,8 @@ footer a{color:var(--mut);display:block;padding:2px 0}
 <section class="page" id="p-derechos">
  <h2 data-i="r_h">Derechos y leyes que amparan al inmigrante</h2>
  <p class="sub" data-i="r_p">Normas internacionales y nacionales. Cada tarjeta enlaza al texto oficial.</p>
+ <div class="card" style="border-color:var(--gold);margin-bottom:22px"><div class="sec-head" style="margin:0 0 10px"><div><h3 style="margin:0">🪪 <span data-i="pk_h">Ficha de bolsillo: si te para la policía o inmigración</span></h3><p class="sub" style="margin:4px 0 0" data-i="pk_p">Guárdala en el móvil o imprímela. Información general, no es asesoramiento legal.</p></div><button class="btn" onclick="window.print()" data-i="pk_print">Imprimir / guardar PDF</button></div>
+ <div class="chips" id="pkTabs" style="margin-bottom:12px"></div><div id="pkBox" class="pocket"></div></div>
  <div class="grid g3" id="rightsGrid"></div>
 </section>
 
@@ -187,6 +210,7 @@ footer a{color:var(--mut);display:block;padding:2px 0}
 <section class="page" id="p-ayuda">
  <h2 data-i="h_h">Abogados, especialistas y ayuda gratuita</h2>
  <p class="sub" data-i="h_p">Solo directorios oficiales y organizaciones reconocidas. Comprueba siempre que tu asesor esté colegiado o registrado.</p>
+ <div class="card" style="border-color:var(--acc);margin-bottom:18px"><h3>🧑‍⚖️ <span data-i="adv_h">Asesor con conversación real</span></h3><p class="sub" style="margin:0 0 10px" data-i="adv_p">Las consultas personales las atienden solo abogados colegiados o representantes acreditados. Estamos sumando profesionales verificados; mientras tanto, usa los directorios oficiales de abajo o escríbenos y te orientamos.</p><a class="btn pri" id="advMail" href="mailto:info@visaglobo.com?subject=Consulta%20VisaGlobo" data-i="adv_btn">Escribir a VisaGlobo</a> <a class="btn" href="mailto:info@visaglobo.com?subject=Abogado%20o%20representante%20acreditado%20-%20VisaGlobo" data-i="adv_pro">¿Eres abogado o representante acreditado? Únete</a></div>
  <div class="chips" id="helpFilter" style="margin-bottom:16px"></div>
  <div class="grid g3" id="helpGrid"></div>
 </section>
@@ -231,6 +255,23 @@ footer a{color:var(--mut);display:block;padding:2px 0}
  <p class="sub" style="margin-top:16px;font-size:13px" data-i="pl_note">Cancela cuando quieras. Cobro seguro gestionado por Stripe.</p>
 </section>
 
+<!-- AL LLEGAR -->
+<section class="page" id="p-llegada">
+ <h2 data-i="ar_h">Al llegar: tus primeras semanas</h2>
+ <p class="sub" data-i="ar_p">Cada país funciona distinto. Aquí tienes qué sacar al llegar, con el enlace oficial, y dónde pedir ayuda para dormir los primeros días.</p>
+ <div class="chips" id="arrTabs" style="margin-bottom:16px"></div>
+ <div id="arrBox"></div>
+</section>
+
+<!-- PAREJAS -->
+<section class="page" id="p-parejas">
+ <h2 data-i="cp_h">Parejas que se casan de verdad</h2>
+ <p class="sub" data-i="cp_p">Vías oficiales para vivir juntos en otro país si sois pareja real. Solo caminos legales.</p>
+ <div class="notice" style="border-color:var(--bad);background:#22100f;color:#ffd6d2;margin-bottom:16px" data-i="cp_warn">Los matrimonios de conveniencia o "por papeles" son delito en casi todos los países y pueden acabar en expulsión y prohibición de entrada. VisaGlobo nunca ayuda con eso.</div>
+ <div class="chips" id="cpTabs" style="margin-bottom:16px"></div>
+ <div id="cpBox"></div>
+</section>
+
 <!-- MI ESPACIO -->
 <section class="page" id="p-cuenta">
  <div id="acctBox"></div>
@@ -246,9 +287,9 @@ footer a{color:var(--mut);display:block;padding:2px 0}
  <div class="wrap cols">
   <div><a class="brand" href="#inicio" style="color:var(--txt)"><img src="logo.svg" alt="" style="width:30px">VisaGlobo</a>
    <p data-i="ft_p">Información con fuentes oficiales para personas migrantes. No sustituye el asesoramiento de un abogado.</p><div class="soc" id="socials"></div></div>
-  <div><b data-i="ft_s">Secciones</b><a href="#guias" data-i="nav_guides">Guías por país</a><a href="#derechos" data-i="nav_rights">Derechos y leyes</a><a href="#ayuda" data-i="nav_help">Abogados y ayuda</a><a href="#planes" data-i="nav_plans">Planes</a></div>
+  <div><b data-i="ft_s">Secciones</b><a href="#guias" data-i="nav_guides">Guías por país</a><a href="#derechos" data-i="nav_rights">Derechos y leyes</a><a href="#ayuda" data-i="nav_help">Abogados y ayuda</a><a href="#llegada" data-i="nav_arr">Al llegar</a><a href="#parejas" data-i="nav_couples">Parejas</a><a href="#planes" data-i="nav_plans">Planes</a></div>
   <div><b data-i="ft_l">Legal</b><a href="#legal-privacidad" data-i="privacy">Política de privacidad</a><a href="#legal-aviso" data-i="notice">Aviso legal</a></div>
-  <div><b data-i="ft_c">Contacto y Empresa</b><span style="display:block;margin-top:4px;color:var(--txt);font-weight:600">Community16 LLC</span><span style="display:block;font-size:13px;line-height:1.4;margin:4px 0">500 4th St NW, Suite 102 #1327<br>Albuquerque, NM 87102, USA</span><a href="tel:+15054375675" style="display:block;color:var(--acc2);margin-top:4px">+1 505 437 5675</a><a id="ftMail" href="mailto:community16jalda@gmail.com" style="display:block;color:var(--acc2)">community16jalda@gmail.com</a><span id="ftCo" style="display:none"></span></div>
+  <div><b data-i="ft_c">Contacto y Empresa</b><span style="display:block;margin-top:4px;color:var(--txt);font-weight:600">Community16 LLC</span><span style="display:block;font-size:13px;line-height:1.4;margin:4px 0">500 4th St NW, Suite 102 #1327<br>Albuquerque, NM 87102, USA</span><a href="tel:+15054375675" style="display:block;color:var(--acc2);margin-top:4px">+1 505 437 5675</a><a id="ftMail" href="mailto:info@visaglobo.com" style="display:block;color:var(--acc2)">info@visaglobo.com</a><span id="ftCo" style="display:none"></span></div>
  </div>
 </footer>
 
@@ -261,11 +302,11 @@ footer a{color:var(--mut);display:block;padding:2px 0}
 
 <script>
 const T={
-es:{post_h:"Publicación de hoy",sc_h:"Alerta anti-estafas",sc1:"Nadie puede garantizarte un visado: solo lo concede el gobierno.",sc2:"Las citas consulares oficiales son gratuitas o tienen tasa oficial publicada.",sc3:"Desconfía de pagos por transferencia, criptomonedas o tarjetas regalo.",sc4:"Comprueba que tu asesor está colegiado o registrado (sección Abogados y ayuda).",share:"Compartir",fullpage:"Abrir página completa de la guía",nav_home:"Inicio",nav_guides:"Guías por país",nav_rights:"Derechos y leyes",nav_help:"Abogados y ayuda",nav_res:"Trucos y recursos",nav_comm:"Comunidad",nav_plans:"Planes",nav_account:"Mi espacio",hero_tag:"Fuentes oficiales · Revisado a diario",hero_h:"La vida del inmigrante ya es dura. <em>Vamos a facilitarla.</em>",hero_p:"Elige de dónde eres y adónde quieres ir: te mostramos las vías legales, los pasos, los enlaces oficiales, tus derechos y dónde encontrar ayuda legal, gratis.",from:"Soy de",to:"Quiero ir a",search:"Ver mi guía",news_h:"Última hora en visados",k_dest:"países de destino con guía oficial",k_pairs:"combinaciones origen → destino",k_links:"enlaces oficiales revisados hoy",k_news:"noticias recogidas hoy",c1h:"Tus derechos",c1p:"Leyes internacionales que te amparan, estés donde estés.",c2h:"Abogados y ayuda gratuita",c2p:"Directorios oficiales de abogados y organizaciones de apoyo.",c3h:"No estás solo",c3p:"Conecta con otras personas que han pasado por lo mismo.",g_h:"Guías por país de destino",g_p:"Vías legales para entrar, vivir y trabajar, con los portales oficiales de cada gobierno. Pulsa ☆ para guardar en favoritos.",r_h:"Derechos y leyes que amparan al inmigrante",r_p:"Normas internacionales y nacionales. Cada tarjeta enlaza al texto oficial.",h_h:"Abogados, especialistas y ayuda gratuita",h_p:"Solo directorios oficiales y organizaciones reconocidas. Comprueba siempre que tu asesor esté colegiado o registrado.",t_h:"Trucos legales para agilizar trámites",t_p:"Los errores más comunes que retrasan un expediente, y cómo evitarlos.",alt_h:"Situaciones difíciles: alternativas legales",a1h:"Estancia prolongada o papeles caducados",a1p:"Muchos países tienen vías de regularización (por ejemplo, el arraigo en España). Consulta a un abogado colegiado o a una ONG antes de dar ningún paso.",a2h:"Persecución o peligro en tu país",a2p:"Tienes derecho a pedir protección internacional. ACNUR informa gratis por país.",a3h:"Has perdido el contacto con tu familia",a3p:"La Cruz Roja ayuda gratis a localizar y reunir familias separadas.",see_help:"Ver ayuda legal →",cm_h:"Comunidad: conexión entre inmigrantes",cm_p:"Un espacio para compartir experiencias, resolver dudas y apoyarse. Moderado y respetuoso.",cm1:"Grupo general",cm1p:"Conversación abierta en español e inglés, con moderación.",cm2:"Por país de destino",cm2p:"Encuentra a quienes ya viven donde tú quieres ir.",cm3:"Normas de la comunidad",n1:"Respeto siempre. Sin discriminación.",n2:"Nunca compartas pasaportes ni datos personales.",n3:"Nadie puede vender visados: denuncia cualquier oferta.",pl_h:"Elige tu plan",pl_p:"Toda la información esencial es gratis. Premium te la lleva al móvil cada día y te avisa de lo que te afecta.",free:"Gratis",f1:"Buscador origen → destino",f2:"Guías con enlaces oficiales",f3:"Derechos, abogados y ayuda",f4:"Comunidad y favoritos",f5:"Asistente virtual",start:"Empezar gratis",month:"/mes",p1:"Alertas diarias por Telegram (ES/EN)",p2:"Avisos de cambios en tus países favoritos",p3:"Resumen semanal por correo",p4:"Lista de documentos personalizada",p5:"Prioridad en el asistente y en la comunidad",pl_note:"Cancela cuando quieras. Cobro seguro gestionado por Stripe.",ft_p:"Información con fuentes oficiales para personas migrantes. No sustituye el asesoramiento de un abogado.",ft_s:"Secciones",ft_l:"Legal",ft_c:"Contacto",privacy:"Política de privacidad",notice:"Aviso legal",as_h:"Asistente de visados"},
-en:{post_h:"Today's post",sc_h:"Anti-scam alert",sc1:"Nobody can guarantee you a visa: only the government grants it.",sc2:"Official consular appointments are free or have a published official fee.",sc3:"Be wary of payments by transfer, crypto or gift cards.",sc4:"Check your adviser is licensed or registered (Lawyers & help section).",share:"Share",fullpage:"Open full guide page",nav_home:"Home",nav_guides:"Country guides",nav_rights:"Rights & laws",nav_help:"Lawyers & help",nav_res:"Tips & resources",nav_comm:"Community",nav_plans:"Plans",nav_account:"My space",hero_tag:"Official sources · Checked daily",hero_h:"Migrant life is hard enough. <em>Let's make it easier.</em>",hero_p:"Pick where you're from and where you want to go: we show you the legal routes, the steps, the official links, your rights and where to find legal help, for free.",from:"I'm from",to:"I want to go to",search:"See my guide",news_h:"Visa breaking news",k_dest:"destination countries with official guide",k_pairs:"origin → destination combinations",k_links:"official links checked today",k_news:"news collected today",c1h:"Your rights",c1p:"International laws that protect you, wherever you are.",c2h:"Lawyers & free help",c2p:"Official lawyer directories and support organisations.",c3h:"You're not alone",c3p:"Connect with people who've been through the same.",g_h:"Guides by destination country",g_p:"Legal routes to enter, live and work, with each government's official portals. Tap ☆ to save to favourites.",r_h:"Rights and laws that protect migrants",r_p:"International and national rules. Each card links to the official text.",h_h:"Lawyers, specialists and free help",h_p:"Only official directories and recognised organisations. Always check your adviser is licensed or registered.",t_h:"Legal tips to speed up your paperwork",t_p:"The most common mistakes that delay an application, and how to avoid them.",alt_h:"Difficult situations: legal alternatives",a1h:"Overstay or expired papers",a1p:"Many countries have regularisation routes (e.g. 'arraigo' in Spain). Talk to a licensed lawyer or an NGO before taking any step.",a2h:"Persecution or danger at home",a2p:"You have the right to seek international protection. UNHCR informs for free by country.",a3h:"Lost contact with your family",a3p:"The Red Cross helps for free to trace and reunite separated families.",see_help:"See legal help →",cm_h:"Community: connecting migrants",cm_p:"A place to share experiences, solve doubts and support each other. Moderated and respectful.",cm1:"Main group",cm1p:"Open conversation in Spanish and English, moderated.",cm2:"By destination country",cm2p:"Meet people already living where you want to go.",cm3:"Community rules",n1:"Respect always. No discrimination.",n2:"Never share passports or personal data.",n3:"Nobody can sell visas: report any offer.",pl_h:"Choose your plan",pl_p:"All essential information is free. Premium brings it to your phone every day and alerts you to what affects you.",free:"Free",f1:"Origin → destination finder",f2:"Guides with official links",f3:"Rights, lawyers and help",f4:"Community and favourites",f5:"Virtual assistant",start:"Start for free",month:"/month",p1:"Daily Telegram alerts (ES/EN)",p2:"Alerts on your favourite countries",p3:"Weekly email summary",p4:"Personalised document checklist",p5:"Priority in assistant and community",pl_note:"Cancel anytime. Secure payment handled by Stripe.",ft_p:"Official-source information for migrants. Not a substitute for advice from a lawyer.",ft_s:"Sections",ft_l:"Legal",ft_c:"Contact",privacy:"Privacy policy",notice:"Legal notice",as_h:"Visa assistant"}};
+es:{why:"Para qué",q1:"Qué sacar al llegar",q2:"Ficha de derechos",q3:"Parejas reales",q4:"Abogados acreditados",q5:"Comunidad por países",q6:"Tu Telegram personal",nav_arr:"Al llegar",nav_couples:"Parejas",cta_free:"Empieza gratis",cta_prem:"Premium · 5 €/mes",cta_note:"Sin tarjeta para el plan gratis",c4h:"Al llegar",c4p:"Qué documentos sacar en tus primeras semanas y dónde pedir ayuda para dormir.",c5h:"Parejas reales",c5p:"Vías oficiales para vivir juntos si os casáis o sois pareja de verdad.",ar_h:"Al llegar: tus primeras semanas",ar_p:"Cada país funciona distinto. Aquí tienes qué sacar al llegar, con el enlace oficial, y dónde pedir ayuda para dormir los primeros días.",cp_h:"Parejas que se casan de verdad",cp_p:"Vías oficiales para vivir juntos en otro país si sois pareja real. Solo caminos legales.",cp_warn:"Los matrimonios de conveniencia o \"por papeles\" son delito en casi todos los países y pueden acabar en expulsión y prohibición de entrada. VisaGlobo nunca ayuda con eso.",pk_h:"Ficha de bolsillo: si te para la policía o inmigración",pk_p:"Guárdala en el móvil o imprímela. Información general, no es asesoramiento legal.",pk_print:"Imprimir / guardar PDF",adv_h:"Asesor con conversación real",adv_p:"Las consultas personales las atienden solo abogados colegiados o representantes acreditados. Estamos sumando profesionales verificados; mientras tanto, usa los directorios oficiales de abajo o escríbenos y te orientamos.",adv_btn:"Escribir a VisaGlobo",adv_pro:"¿Eres abogado o representante acreditado? Únete",post_h:"Publicación de hoy",sc_h:"Alerta anti-estafas",sc1:"Nadie puede garantizarte un visado: solo lo concede el gobierno.",sc2:"Las citas consulares oficiales son gratuitas o tienen tasa oficial publicada.",sc3:"Desconfía de pagos por transferencia, criptomonedas o tarjetas regalo.",sc4:"Comprueba que tu asesor está colegiado o registrado (sección Abogados y ayuda).",share:"Compartir",fullpage:"Abrir página completa de la guía",nav_home:"Inicio",nav_guides:"Guías por país",nav_rights:"Derechos y leyes",nav_help:"Abogados y ayuda",nav_res:"Trucos y recursos",nav_comm:"Comunidad",nav_plans:"Planes",nav_account:"Mi espacio",hero_tag:"Fuentes oficiales · Revisado a diario",hero_h:"La vida del inmigrante ya es dura. <em>Vamos a facilitarla.</em>",hero_p:"Elige de dónde eres y adónde quieres ir: te mostramos las vías legales, los pasos, los enlaces oficiales, tus derechos y dónde encontrar ayuda legal, gratis.",from:"Soy de",to:"Quiero ir a",search:"Ver mi guía",news_h:"Última hora en visados",k_dest:"países de destino con guía oficial",k_pairs:"combinaciones origen → destino",k_links:"enlaces oficiales revisados hoy",k_news:"noticias recogidas hoy",c1h:"Tus derechos",c1p:"Leyes internacionales que te amparan, estés donde estés.",c2h:"Abogados y ayuda gratuita",c2p:"Directorios oficiales de abogados y organizaciones de apoyo.",c3h:"No estás solo",c3p:"Conecta con otras personas que han pasado por lo mismo.",g_h:"Guías por país de destino",g_p:"Vías legales para entrar, vivir y trabajar, con los portales oficiales de cada gobierno. Pulsa ☆ para guardar en favoritos.",r_h:"Derechos y leyes que amparan al inmigrante",r_p:"Normas internacionales y nacionales. Cada tarjeta enlaza al texto oficial.",h_h:"Abogados, especialistas y ayuda gratuita",h_p:"Solo directorios oficiales y organizaciones reconocidas. Comprueba siempre que tu asesor esté colegiado o registrado.",t_h:"Trucos legales para agilizar trámites",t_p:"Los errores más comunes que retrasan un expediente, y cómo evitarlos.",alt_h:"Situaciones difíciles: alternativas legales",a1h:"Estancia prolongada o papeles caducados",a1p:"Muchos países tienen vías de regularización (por ejemplo, el arraigo en España). Consulta a un abogado colegiado o a una ONG antes de dar ningún paso.",a2h:"Persecución o peligro en tu país",a2p:"Tienes derecho a pedir protección internacional. ACNUR informa gratis por país.",a3h:"Has perdido el contacto con tu familia",a3p:"La Cruz Roja ayuda gratis a localizar y reunir familias separadas.",see_help:"Ver ayuda legal →",cm_h:"Comunidad: conexión entre inmigrantes",cm_p:"Un espacio para compartir experiencias, resolver dudas y apoyarse. Moderado y respetuoso.",cm1:"Grupo general",cm1p:"Conversación abierta en español e inglés, con moderación.",cm2:"Por país de destino",cm2p:"Encuentra a quienes ya viven donde tú quieres ir.",cm3:"Normas de la comunidad",n1:"Respeto siempre. Sin discriminación.",n2:"Nunca compartas pasaportes ni datos personales.",n3:"Nadie puede vender visados: denuncia cualquier oferta.",pl_h:"Elige tu plan",pl_p:"Toda la información esencial es gratis. Premium te la lleva al móvil cada día y te avisa de lo que te afecta.",free:"Gratis",f1:"Buscador origen → destino",f2:"Guías con enlaces oficiales",f3:"Derechos, abogados y ayuda",f4:"Comunidad y favoritos",f5:"Asistente virtual",start:"Empezar gratis",month:"/mes",p1:"Alertas diarias por Telegram (ES/EN)",p2:"Avisos de cambios en tus países favoritos",p3:"Resumen semanal por correo",p4:"Lista de documentos personalizada",p5:"Prioridad en el asistente y en la comunidad",pl_note:"Cancela cuando quieras. Cobro seguro gestionado por Stripe.",ft_p:"Información con fuentes oficiales para personas migrantes. No sustituye el asesoramiento de un abogado.",ft_s:"Secciones",ft_l:"Legal",ft_c:"Contacto",privacy:"Política de privacidad",notice:"Aviso legal",as_h:"Asistente de visados"},
+en:{why:"Purpose",q1:"What to get on arrival",q2:"Rights card",q3:"Real couples",q4:"Accredited lawyers",q5:"Community by country",q6:"Your personal Telegram",nav_arr:"On arrival",nav_couples:"Couples",cta_free:"Start for free",cta_prem:"Premium · €5/month",cta_note:"No card needed for the free plan",c4h:"On arrival",c4p:"Which documents to get in your first weeks and where to find a place to sleep.",c5h:"Real couples",c5p:"Official routes to live together if you marry or are a genuine couple.",ar_h:"On arrival: your first weeks",ar_p:"Every country works differently. Here is what to get when you arrive, with the official link, and where to find help to sleep the first days.",cp_h:"Couples who really marry",cp_p:"Official routes to live together in another country if you are a genuine couple. Legal paths only.",cp_warn:"Marriages of convenience or \"for papers\" are a crime in almost every country and can lead to removal and entry bans. VisaGlobo never helps with that.",pk_h:"Pocket card: if police or immigration stop you",pk_p:"Save it on your phone or print it. General information, not legal advice.",pk_print:"Print / save PDF",adv_h:"Adviser you can really talk to",adv_p:"Personal cases are handled only by licensed lawyers or accredited representatives. We are adding verified professionals; meanwhile use the official directories below or write to us and we will point you in the right direction.",adv_btn:"Write to VisaGlobo",adv_pro:"Are you a lawyer or accredited representative? Join",post_h:"Today's post",sc_h:"Anti-scam alert",sc1:"Nobody can guarantee you a visa: only the government grants it.",sc2:"Official consular appointments are free or have a published official fee.",sc3:"Be wary of payments by transfer, crypto or gift cards.",sc4:"Check your adviser is licensed or registered (Lawyers & help section).",share:"Share",fullpage:"Open full guide page",nav_home:"Home",nav_guides:"Country guides",nav_rights:"Rights & laws",nav_help:"Lawyers & help",nav_res:"Tips & resources",nav_comm:"Community",nav_plans:"Plans",nav_account:"My space",hero_tag:"Official sources · Checked daily",hero_h:"Migrant life is hard enough. <em>Let's make it easier.</em>",hero_p:"Pick where you're from and where you want to go: we show you the legal routes, the steps, the official links, your rights and where to find legal help, for free.",from:"I'm from",to:"I want to go to",search:"See my guide",news_h:"Visa breaking news",k_dest:"destination countries with official guide",k_pairs:"origin → destination combinations",k_links:"official links checked today",k_news:"news collected today",c1h:"Your rights",c1p:"International laws that protect you, wherever you are.",c2h:"Lawyers & free help",c2p:"Official lawyer directories and support organisations.",c3h:"You're not alone",c3p:"Connect with people who've been through the same.",g_h:"Guides by destination country",g_p:"Legal routes to enter, live and work, with each government's official portals. Tap ☆ to save to favourites.",r_h:"Rights and laws that protect migrants",r_p:"International and national rules. Each card links to the official text.",h_h:"Lawyers, specialists and free help",h_p:"Only official directories and recognised organisations. Always check your adviser is licensed or registered.",t_h:"Legal tips to speed up your paperwork",t_p:"The most common mistakes that delay an application, and how to avoid them.",alt_h:"Difficult situations: legal alternatives",a1h:"Overstay or expired papers",a1p:"Many countries have regularisation routes (e.g. 'arraigo' in Spain). Talk to a licensed lawyer or an NGO before taking any step.",a2h:"Persecution or danger at home",a2p:"You have the right to seek international protection. UNHCR informs for free by country.",a3h:"Lost contact with your family",a3p:"The Red Cross helps for free to trace and reunite separated families.",see_help:"See legal help →",cm_h:"Community: connecting migrants",cm_p:"A place to share experiences, solve doubts and support each other. Moderated and respectful.",cm1:"Main group",cm1p:"Open conversation in Spanish and English, moderated.",cm2:"By destination country",cm2p:"Meet people already living where you want to go.",cm3:"Community rules",n1:"Respect always. No discrimination.",n2:"Never share passports or personal data.",n3:"Nobody can sell visas: report any offer.",pl_h:"Choose your plan",pl_p:"All essential information is free. Premium brings it to your phone every day and alerts you to what affects you.",free:"Free",f1:"Origin → destination finder",f2:"Guides with official links",f3:"Rights, lawyers and help",f4:"Community and favourites",f5:"Virtual assistant",start:"Start for free",month:"/month",p1:"Daily Telegram alerts (ES/EN)",p2:"Alerts on your favourite countries",p3:"Weekly email summary",p4:"Personalised document checklist",p5:"Priority in assistant and community",pl_note:"Cancel anytime. Secure payment handled by Stripe.",ft_p:"Official-source information for migrants. Not a substitute for advice from a lawyer.",ft_s:"Sections",ft_l:"Legal",ft_c:"Contact",privacy:"Privacy policy",notice:"Legal notice",as_h:"Visa assistant"}};
 const S={es:{},en:{}};
 const qs=new URLSearchParams(location.search);
-let D={countries:null,guides:null,news:null,status:null,cfg:null,links:null,posts:null,maint:null,imp:null,hidden:null};
+let D={countries:null,guides:null,news:null,status:null,cfg:null,links:null,posts:null,maint:null,imp:null,hidden:null,arr:null,pk:null,cp:null};
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const tr=(es,en)=>L==="es"?es:en;
@@ -275,8 +316,9 @@ if(L!=="es"&&L!=="en")L="es";
 
 async function j(u){try{const r=await fetch(u+"?v="+Date.now());return r.ok?r.json():null}catch(e){return null}}
 async function boot(){try{
- [D.countries,D.guides,D.news,D.status,D.cfg,D.links,D.posts]=await Promise.all(["data/countries.json","data/global_guides.json","data/news_feed.json","data/status.json","data/site_config.json","data/link_check.json","data/social_posts.json","data/maintenance.json","data/improvements.json","data/hidden_links.json"].map(j));
+ [D.countries,D.guides,D.news,D.status,D.cfg,D.links,D.posts,D.maint,D.imp,D.hidden,D.arr,D.pk,D.cp]=await Promise.all(["data/countries.json","data/global_guides.json","data/news_feed.json","data/status.json","data/site_config.json","data/link_check.json","data/social_posts.json","data/maintenance.json","data/improvements.json","data/hidden_links.json","data/llegada.json","data/derechos_bolsillo.json","data/pareja.json"].map(j));
  const hid=new Set((D.hidden&&D.hidden.hidden)||[]);if(D.countries)D.countries.destinations.forEach(d=>d.links=d.links.filter(l=>!hid.has(l.url)));if(D.guides){D.guides.rights=D.guides.rights.filter(r=>!hid.has(r.url));D.guides.legal_help=D.guides.legal_help.filter(h=>!hid.has(h.url))}
+ [D.arr,D.pk,D.cp].forEach(x=>{if(x&&x.countries)Object.values(x.countries).forEach(c=>["steps","housing","points","do_not","routes"].forEach(k=>{if(c[k])c[k]=c[k].filter(i=>!hid.has(i.url))}))});
  applyLang();}catch(e){console.error(e)}route();
 }
 function applyLang(){
@@ -289,7 +331,7 @@ function applyLang(){
 }
 $("#langBtn").onclick=()=>{L=L==="es"?"en":"es";applyLang()};
 
-function renderAll(){[renderPost,renderFinder,renderNews,renderKpis,renderDest,renderRights,renderHelp,renderTips,renderComm,renderPlans,renderFooter,renderAccount,renderTicker].forEach(f=>{try{f()}catch(e){console.error(f.name,e)}});if(!$("#msgs").children.length)botHello()}
+function renderAll(){[renderWhy,renderArrival,renderPocket,renderCouples,renderPost,renderFinder,renderNews,renderKpis,renderDest,renderRights,renderHelp,renderTips,renderComm,renderPlans,renderFooter,renderAccount,renderTicker].forEach(f=>{try{f()}catch(e){console.error(f.name,e)}});if(!$("#msgs").children.length)botHello()}
 
 
 function slugify(t){return t.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"")}
@@ -301,6 +343,62 @@ function renderPost(){
  box.style.display="";const img=p["image_"+L],cap=p["caption_"+L];
  box.innerHTML=`<a href="${esc(img)}" target="_blank"><img src="${esc(img)}" alt="${esc(p["title_"+L])}" style="width:100%;border-radius:12px;border:1px solid var(--line)"></a><div><span class="tag">${esc(p.date)}</span><h3 style="margin-top:8px">${esc(p["title_"+L])}</h3><p style="white-space:pre-line;color:var(--mut)">${esc(cap)}</p>${shareBar(p["url_"+L],p["title_"+L])}</div>`;
 }
+
+/* ---------- País por defecto: el destino del usuario ---------- */
+function cname(c){const d=D.countries&&D.countries.destinations.find(x=>x.code===c);return d?d.flag+" "+d[L]:c}
+const SEL={arr:null,pk:null,cp:null};
+function tabs(el,codes,key,fn){const pref=store.get("gvh_to","US");if(!SEL[key])SEL[key]=codes.includes(pref)?pref:codes[0];$(el).innerHTML=codes.map(c=>`<button onclick="SEL.${key}='${c}';${fn}()" style="${SEL[key]===c?"border-color:var(--acc);color:var(--acc)":""}">${esc(cname(c))}</button>`).join("")}
+function verifiedLine(v){return `<p class="src" style="margin-top:12px">${tr("Fuentes oficiales comprobadas el ","Official sources checked on ")}${esc(v||"")}. ${tr("Las normas cambian: la fuente oficial siempre manda.","Rules change: the official source always prevails.")}</p>`}
+function soon(){return `<div class="card"><p class="sub" style="margin:0">${tr("Estamos verificando esta información con fuentes oficiales. Aparecerá aquí en cuanto esté comprobada.","We are verifying this information with official sources. It will appear here as soon as it is checked.")}</p></div>`}
+
+function renderArrival(){
+ const a=D.arr;if(!a||!a.countries){$("#arrBox").innerHTML=soon();return}
+ const codes=Object.keys(a.countries);tabs("#arrTabs",codes,"arr","renderArrival");const c=a.countries[SEL.arr];
+ const card=x=>`<a class="card" href="${esc(x.url)}" target="_blank" rel="noopener"><h3>${esc(x[L])}</h3><p class="sub" style="margin:0 0 8px">${esc(x[L+"_d"])}</p><span class="src">${esc(new URL(x.url).hostname)} ↗</span></a>`;
+ $("#arrBox").innerHTML=`<h3>📋 ${tr("Documentos y trámites al llegar a","Documents and paperwork on arrival in")} ${esc(cname(SEL.arr))}</h3><div class="steps2">${c.steps.map(card).join("")}</div>
+ <h3 style="margin-top:22px">🛏️ ${tr("Dónde pedir ayuda para dormir los primeros días","Where to get help with a place to sleep the first days")}</h3><div class="steps2">${(c.housing||[]).map(card).join("")}</div>
+ <p class="notice" style="margin-top:16px">🚨 ${tr("Emergencias en este país","Emergencies in this country")}: <b class="mono">${esc(c.emergency||"")}</b></p>${verifiedLine(a.verified)}`;
+}
+function renderPocket(){
+ const k=D.pk;if(!k||!k.countries){$("#pkBox").innerHTML=soon();return}
+ const codes=Object.keys(k.countries);tabs("#pkTabs",codes,"pk","renderPocket");const c=k.countries[SEL.pk];
+ $("#pkBox").innerHTML=`<div class="pk"><h3 style="margin:0">${esc(L==="es"?c.title_es:c.title_en)}</h3><b style="display:block;margin-top:10px">✅ ${tr("Puedes","You can")}</b><ol>${c.points.map(x=>`<li>${esc(x[L])} <a class="src" href="${esc(x.url)}" target="_blank" rel="noopener">[${esc(x.source||new URL(x.url).hostname)}]</a></li>`).join("")}</ol><b style="display:block;margin-top:10px">⛔ ${tr("Evita","Avoid")}</b><ol>${(c.do_not||[]).map(x=>`<li>${esc(x[L])} <a class="src" href="${esc(x.url)}" target="_blank" rel="noopener">↗</a></li>`).join("")}</ol><p style="margin:10px 0 0">🚨 ${tr("Emergencias","Emergencies")}: <b class="mono">${esc(c.emergency||"")}</b> · VisaGlobo.com</p></div>${verifiedLine(k.verified)}`;
+}
+function renderCouples(){
+ const k=D.cp;if(!k||!k.countries){$("#cpBox").innerHTML=soon();return}
+ const codes=Object.keys(k.countries);tabs("#cpTabs",codes,"cp","renderCouples");const c=k.countries[SEL.cp];
+ $("#cpBox").innerHTML=`<div class="steps2">${c.routes.map(r=>`<div class="card"><h3>${esc(r[L])}</h3><p class="sub" style="margin:0 0 8px">${esc(r["for_"+L])}</p>${(r["evidence_"+L]||[]).length?`<b style="font-size:13px">${tr("Pruebas que pide la página oficial","Evidence the official page asks for")}</b><ul style="margin:6px 0;padding-left:18px;font-size:14px">${r["evidence_"+L].map(e=>`<li>${esc(e)}</li>`).join("")}</ul>`:""}<a class="btn" href="${esc(r.url)}" target="_blank" rel="noopener">${tr("Página oficial","Official page")} ↗</a></div>`).join("")}</div>
+ ${c.warning?`<p class="notice" style="margin-top:16px">⚠️ ${esc(c.warning[L])} <a href="${esc(c.warning.url)}" target="_blank" rel="noopener">↗</a></p>`:""}${verifiedLine(k.verified)}`;
+}
+
+/* ---------- Alta gratis con Telegram personal ---------- */
+async function apiPost(path,body){const u=(D.cfg||{}).api_url;if(!u)return null;try{const r=await fetch(u.replace(/\/$/,"")+path,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(body)});return r.ok?await r.json():{ok:false}}catch(e){return {ok:false}}}
+async function signup(name,email){
+ store.set("gvh_profile",{name,email,since:new Date().toISOString(),plan:"free"});
+ const r=await apiPost("/api/alta",{email,lang:L,favs:favs()});
+ if(r&&r.ok){store.set("gvh_tg",r.telegram);store.set("gvh_code",r.code)}
+ renderAccount();
+}
+function tgBlock(){
+ const link=store.get("gvh_tg",null);
+ if(link)return `<a class="btn pri" href="${esc(link)}" target="_blank" rel="noopener">📲 ${tr("Activar mi Telegram personal","Activate my personal Telegram")}</a><p class="sub" style="font-size:12px;margin:8px 0 0">${tr("Es tu enlace privado: no lo compartas.","This is your private link: don't share it.")}</p>`;
+ return `<p class="sub" style="margin:0">${tr("Tu Telegram personal se activa aquí en cuanto el servicio de avisos esté en marcha. Te avisaremos por correo.","Your personal Telegram is activated here as soon as the alert service is live. We'll email you.")}</p>`;
+}
+
+/* ---------- Chat: pasar a una persona ---------- */
+function humanForm(){return `${tr("Cuéntanos tu duda y una persona del equipo te responderá. No compartas pasaporte ni datos sensibles.","Tell us your question and a team member will reply. Don't share passport or sensitive data.")}<form onsubmit="sendHuman(event)" style="display:grid;gap:6px;margin-top:8px"><input id="hContact" placeholder="${tr("Tu correo o Telegram","Your email or Telegram")}"><textarea id="hMsg" rows="3" required placeholder="${tr("Tu pregunta","Your question")}"></textarea><button class="btn pri">${tr("Enviar","Send")}</button></form>`}
+async function sendHuman(e){e.preventDefault();const msg=$("#hMsg").value.trim(),contact=$("#hContact").value.trim();if(!msg)return;
+ const r=await apiPost("/api/soporte",{msg,contact,lang:L});
+ if(r&&r.ok)say(tr("📩 Enviado. Te responderemos lo antes posible.","📩 Sent. We'll reply as soon as possible."));
+ else{location.href="mailto:info@visaglobo.com?subject="+encodeURIComponent("VisaGlobo — duda")+"&body="+encodeURIComponent(msg+"\n\n"+contact);say(tr("Abrimos tu correo para enviarlo a info@visaglobo.com.","We opened your email to send it to info@visaglobo.com."))}}
+
+const WHY={any:["Cualquier motivo","Any purpose",null],visit:["Turismo o visita","Tourism or visit",/visit|turis|short|corta|estancia corta|eta|esta|schengen/i],study:["Estudiar","Study",/stud|estudi/i],work:["Trabajar","Work",/work|trabaj|skilled|cualific|employ|talent|blue card|azul|nómada|nomad|opportunit|empleo/i],family:["Familia o pareja","Family or partner",/famil|partner|pareja|spouse|reagrup|cónyuge/i],protect:["Protección o asilo","Protection or asylum",/asyl|asilo|refug|protec|humanit/i]};
+function renderWhy(){const v=$("#whySel").value||store.get("gvh_why","any");$("#whySel").innerHTML=Object.entries(WHY).map(([k,x])=>`<option value="${k}">${L==="es"?x[0]:x[1]}</option>`).join("");$("#whySel").value=v}
+function whyExtra(d){const k=$("#whySel").value;store.set("gvh_why",k);const re=WHY[k]&&WHY[k][2];let h="";
+ if(re){const hits=d["routes_"+L].filter(r=>re.test(r));h+=`<p class="notice" style="margin-top:10px">🎯 ${tr("Para tu objetivo","For your goal")}: ${hits.length?hits.map(esc).join(", "):tr("revisa todas las vías de abajo en el portal oficial","check all routes below on the official portal")}</p>`}
+ if(k==="family")h+=`<p style="margin:8px 0 0"><a class="btn" href="#parejas">💍 ${tr("Vías oficiales para parejas","Official routes for couples")}</a></p>`;
+ if(k==="protect")h+=`<p style="margin:8px 0 0"><a class="btn" href="https://help.unhcr.org/" target="_blank" rel="noopener">ACNUR / UNHCR ↗</a></p>`;
+ return h}
 function renderFinder(){
  const c=D.countries;if(!c)return;
  const fv=$("#fromSel").value||store.get("gvh_from","MX"),tv=$("#toSel").value||store.get("gvh_to","ES");
@@ -321,7 +419,7 @@ async function showResult(){
  const o=D.countries.origins.find(x=>x.code===oc)||{code:oc,es:oc,en:oc},d=D.countries.destinations.find(x=>x.code===dc);
  const m=await j("data/visa_matrix.json");const rule=(m&&m.matrix[oc+"-"+dc])||"official_check";
  $("#result").innerHTML=`<div class="card"><h3>${d.flag} ${esc(o[L])} → ${esc(d[L])}</h3><p>${ruleText(rule,o,d)}</p>
- <h3 style="margin-top:14px">${tr("Vías legales disponibles","Available legal routes")}</h3><div>${d["routes_"+L].map(r=>`<span class="tag b">${esc(r)}</span>`).join(" ")}</div>
+ <h3 style="margin-top:14px">${tr("Vías legales disponibles","Available legal routes")}</h3><div>${d["routes_"+L].map(r=>`<span class="tag b">${esc(r)}</span>`).join(" ")}</div>${whyExtra(d)}
  <h3 style="margin-top:14px">${tr("Pasos recomendados","Recommended steps")}</h3><ol class="steps">
  <li>${tr("Elige la vía que encaja con tu objetivo (turismo, estudios, trabajo, familia).","Pick the route that fits your goal (tourism, study, work, family).")}</li>
  <li>${tr("Abre el portal oficial y descarga la lista de documentos actualizada.","Open the official portal and download the current document list.")}</li>
@@ -377,7 +475,7 @@ function renderComm(){
 }
 function renderPlans(){
  const cfg=D.cfg||{};$("#pPrice").textContent=cfg.premium_price_eur||5;
- $("#premiumBtn").innerHTML=cfg.premium_checkout_url?`<a class="btn gold" href="${esc(cfg.premium_checkout_url)}" target="_blank" rel="noopener">${tr("Hazte Premium","Go Premium")}</a>`:`<a class="btn gold" href="mailto:${esc(cfg.contact_email)}?subject=Premium%20Global%20Visa%20Hub">${tr("Reservar mi plaza Premium","Reserve my Premium spot")}</a>`;
+ $("#premiumBtn").innerHTML=cfg.premium_checkout_url?`<a class="btn gold" href="${esc(cfg.premium_checkout_url)}" target="_blank" rel="noopener">${tr("Hazte Premium","Go Premium")}</a>`:`<button class="btn gold" disabled style="opacity:.75;cursor:default">${tr("Próximamente","Coming soon")}</button> <a class="btn" href="#cuenta">${tr("Date de alta gratis y te avisamos","Sign up free and we'll notify you")}</a>`;
 }
 function renderFooter(){
  const cfg=D.cfg||{};$("#ftMail").textContent=cfg.contact_email||"";$("#ftMail").href="mailto:"+(cfg.contact_email||"");
@@ -394,14 +492,15 @@ function toggleDoc(i){let d=store.get("gvh_docs",[]);d=d.includes(i)?d.filter(x=
 function renderAccount(){
  const p=store.get("gvh_profile",null);const cfg=D.cfg||{};const box=$("#acctBox");
  if(!p){box.innerHTML=`<div class="card" style="max-width:560px"><h2>${tr("Crea tu espacio gratis","Create your free space")}</h2><p class="sub">${tr("Guarda países favoritos, tu ruta y tus avisos.","Save favourite countries, your route and your alerts.")}</p><form id="regForm" class="grid"><input id="rName" required placeholder="${tr("Tu nombre","Your name")}"><input id="rMail" type="email" required placeholder="${tr("Tu correo","Your email")}"><button class="btn pri">${tr("Entrar a mi espacio","Enter my space")}</button></form><p class="sub" style="font-size:12px;margin-top:10px">${tr("Al continuar aceptas la ","By continuing you accept the ")}<a href="#legal-privacidad">${tr("política de privacidad","privacy policy")}</a>.</p></div>`;
-  $("#regForm").onsubmit=e=>{e.preventDefault();store.set("gvh_profile",{name:$("#rName").value.trim(),email:$("#rMail").value.trim().toLowerCase(),since:new Date().toISOString(),plan:"free"});renderAccount()};return}
+  $("#regForm").onsubmit=e=>{e.preventDefault();signup($("#rName").value.trim(),$("#rMail").value.trim().toLowerCase())};return}
  const owner=cfg.owner_email&&p.email===cfg.owner_email.toLowerCase();
  const fv=favs().map(c=>D.countries&&D.countries.destinations.find(d=>d.code===c)).filter(Boolean);
- let html=`<div class="sec-head" style="margin-top:0"><div><h2>${tr("Hola","Hi")}, ${esc(p.name)} ${owner?'<span class="tag g">'+tr("DUEÑO","OWNER")+'</span>':""}</h2><p class="sub">${esc(p.email)} · ${tr("Plan","Plan")}: <b>${p.plan==="premium"?"Premium":tr("Gratis","Free")}</b></p></div><button class="btn" onclick="localStorage.removeItem('gvh_profile');renderAccount()">${tr("Salir","Log out")}</button></div>`;
+ let html=`<div class="sec-head" style="margin-top:0"><div><h2>${tr("Hola","Hi")}, ${esc(p.name)} ${owner?'<span class="tag g">'+tr("DUEÑO","OWNER")+'</span>':""}</h2><p class="sub">${esc(p.email)} · ${tr("Plan","Plan")}: <b>${p.plan==="premium"?"Premium":tr("Gratis","Free")}</b></p></div><button class="btn" onclick="["gvh_profile","gvh_tg","gvh_code"].forEach(k=>localStorage.removeItem(k));renderAccount()">${tr("Salir","Log out")}</button></div>`;
  if(owner)html+=ownerPanel();
  html+=`<div class="grid g3" style="margin-top:16px"><div class="card"><h3>★ ${tr("Mis favoritos","My favourites")}</h3>${fv.length?`<ul class="clean">${fv.map(d=>`<li><a href="#guias" onclick="setTimeout(()=>openDest('${d.code}'),50)">${d.flag} ${esc(d[L])}</a> <button class="fav on" onclick="toggleFav('${d.code}')">★</button></li>`).join("")}</ul>`:`<p class="sub">${tr("Pulsa ☆ en cualquier país para guardarlo aquí.","Tap ☆ on any country to save it here.")}</p><a class="btn" href="#guias">${tr("Ver países","See countries")}</a>`}</div>
  <div class="card"><h3>🧭 ${tr("Mi ruta","My route")}</h3><p>${esc(store.get("gvh_from","–"))} → ${esc(store.get("gvh_to","–"))}</p><a class="btn" href="#inicio">${tr("Cambiar mi ruta","Change my route")}</a></div>
  <div class="card"><h3>📋 ${tr("Mi lista de documentos","My document checklist")}</h3>${checklistHtml()}</div>
+ <div class="card"><h3>📲 ${tr("Mi Telegram personal","My personal Telegram")}</h3>${tgBlock()}</div>
  <div class="card"><h3>🔔 ${tr("Mis avisos","My alerts")}</h3><p class="sub">${p.plan==="premium"?tr("Recibes alertas diarias en Telegram.","You receive daily Telegram alerts."):tr("Con Premium recibes cada día los cambios de tus países favoritos en Telegram.","With Premium you get daily changes for your favourite countries on Telegram.")}</p>${p.plan==="premium"?"":`<a class="btn gold" href="#planes">${tr("Ver Premium","See Premium")}</a>`}</div></div>`;
  box.innerHTML=html;
 }
@@ -437,12 +536,18 @@ function renderLegal(kind){
 function toggleAsst(){$("#asst").classList.toggle("on")}
 $("#asst-btn").onclick=toggleAsst;
 function say(h,who="bot"){const d=document.createElement("div");d.className="m "+who;d.innerHTML=h;$("#msgs").appendChild(d);$("#msgs").scrollTop=1e6}
-function botHello(){say(tr("¡Hola! Soy el asistente de VisaGlobo. Pregúntame por un país, por tus derechos o por ayuda legal gratuita.","Hi! I'm the VisaGlobo assistant. Ask me about a country, your rights or free legal help.")+`<div class="chips" style="margin-top:8px"><button onclick="ask(this.textContent)">${tr("Quiero ir a España","I want to go to Spain")}</button><button onclick="ask(this.textContent)">${tr("Abogado gratis","Free lawyer")}</button><button onclick="ask(this.textContent)">${tr("Mis derechos","My rights")}</button><button onclick="ask(this.textContent)">${tr("Asilo","Asylum")}</button></div>`)}
+function botHello(){say(tr("¡Hola! Soy el asistente de VisaGlobo. Pregúntame por un país, por tus derechos o por ayuda legal gratuita.","Hi! I'm the VisaGlobo assistant. Ask me about a country, your rights or free legal help.")+`<div class="chips" style="margin-top:8px"><button onclick="ask(this.textContent)">${tr("Quiero ir a España","I want to go to Spain")}</button><button onclick="ask(this.textContent)">${tr("Abogado gratis","Free lawyer")}</button><button onclick="ask(this.textContent)">${tr("Mis derechos","My rights")}</button><button onclick="ask(this.textContent)">${tr("Asilo","Asylum")}</button><button onclick="ask(this.textContent)">${tr("Al llegar","On arrival")}</button><button onclick="ask(this.textContent)">${tr("Hablar con una persona","Talk to a person")}</button></div>`)}
 function norm(s){return s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"")}
 function ask(q){$("#asstIn").value=q;$("#asstForm").requestSubmit()}
 $("#asstForm").onsubmit=e=>{e.preventDefault();const q=$("#asstIn").value.trim();if(!q)return;say(esc(q),"me");$("#asstIn").value="";setTimeout(()=>say(answer(q)),250)};
 function answer(q){
- const n=norm(q);const c=D.countries,g=D.guides;if(!c||!g)return tr("Cargando datos…","Loading data…");
+ const n=norm(q);
+ if(/persona|humano|human|agente|agent|hablar con|talk to|contact/.test(n))return humanForm();
+ if(/papeles.*(casar|boda|matrimonio)|(casar|boda|matrimonio|marry|marriage).*(papeles|papers|convenien|fake|falso|arregl)/.test(n))return tr("Eso no: los matrimonios por papeles son delito y pueden acabar en expulsión. Si sois pareja de verdad, aquí tienes las vías oficiales: ","No: marriages for papers are a crime and can lead to removal. If you are a genuine couple, here are the official routes: ")+`<a href="#parejas">${tr("Parejas →","Couples →")}</a>`;
+ if(/casar|boda|matrimonio|pareja|prometid|novi|marry|marriage|spouse|fianc|partner/.test(n))return tr("Si sois pareja real, cada país tiene su vía oficial (prometido/a, cónyuge, pareja de hecho). ","If you are a genuine couple, each country has its official route (fiancé(e), spouse, partner). ")+`<a href="#parejas">${tr("Ver vías por país →","See routes by country →")}</a>`;
+ if(/polic|police|inmigracion|immigration officer|ice\b|me para|stopped|deten|arrest|redada|raid/.test(n))return tr("Ten a mano tu ficha de bolsillo con tus derechos si te para la policía o inmigración: ","Keep your pocket rights card handy in case police or immigration stop you: ")+`<a href="#derechos">${tr("Ver ficha →","See card →")}</a>`;
+ if(/dormir|alojamiento|albergue|refugio|donde vivir|sleep|shelter|hostel|housing|accommodation/.test(n))return tr("En la sección Al llegar tienes, por país, dónde pedir ayuda para dormir los primeros días: ","In On arrival you'll find, by country, where to get help with a place to sleep the first days: ")+`<a href="#llegada">${tr("Al llegar →","On arrival →")}</a>`;
+ if(/seguridad social|social security|ssn|nie|tie|padron|empadron|sin\b|national insurance|tfn|tax file|anmeldung|llegar|arrival|primeros dias|first weeks/.test(n))return tr("Qué documentos sacar al llegar a cada país (por ejemplo, el número de la Seguridad Social en EE. UU. o el NIE y el padrón en España), con enlaces oficiales: ","Which documents to get on arrival in each country (e.g. the Social Security number in the US or the NIE and padrón in Spain), with official links: ")+`<a href="#llegada">${tr("Al llegar →","On arrival →")}</a>`;const c=D.countries,g=D.guides;if(!c||!g)return tr("Cargando datos…","Loading data…");
  const d=c.destinations.find(x=>n.includes(norm(x.es))||n.includes(norm(x.en)));
  if(/asilo|asylum|refugi|persecu/.test(n))return tr("Si corres peligro en tu país, tienes derecho a pedir protección internacional (Convención de 1951). ACNUR informa gratis por país: ","If you are in danger at home, you have the right to seek international protection (1951 Convention). UNHCR informs for free by country: ")+`<a href="https://help.unhcr.org/" target="_blank">help.unhcr.org</a>`+(d?`<br>${tr("Portales oficiales de","Official portals for")} ${esc(d[L])}: `+d.links.slice(0,2).map(l=>`<a href="${esc(l.url)}" target="_blank">${esc(l[L])}</a>`).join(", "):"");
  if(/abogad|lawyer|attorney|legal|gratis|free|ong|ngo|ayuda|help/.test(n)){const list=g.legal_help.filter(h=>!d||h.c===d.code||h.c==="INT").slice(0,5);return tr("Estos directorios oficiales te pueden ayudar:","These official directories can help you:")+"<ul>"+list.map(h=>`<li><a href="${esc(h.url)}" target="_blank">${esc(h[L])}</a>${h.free?" ("+tr("gratuito","free")+")":""}</li>`).join("")+"</ul>"}

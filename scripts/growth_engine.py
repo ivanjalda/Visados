@@ -155,6 +155,78 @@ def build_guide_pages(countries, guides):
     return urls
 
 
+# ---------- Páginas de Al llegar, Derechos y Parejas por país (para Google y Bing) ----------
+SEC = {
+    "llegada.json": {"slug": {"es": "al-llegar-a", "en": "arriving-in"}, "hash": "llegada",
+                     "t": {"es": "Qué hacer al llegar a {c}: documentos y primeros días", "en": "Arriving in {c}: documents and first days"},
+                     "d": {"es": "Qué documentos sacar al llegar a {c} y dónde pedir ayuda para dormir los primeros días, con enlaces oficiales.",
+                           "en": "Which documents to get when you arrive in {c} and where to find help with a place to sleep, with official links."}},
+    "derechos_bolsillo.json": {"slug": {"es": "derechos-policia-inmigracion", "en": "rights-police-immigration"}, "hash": "derechos",
+                     "t": {"es": "Tus derechos si te para la policía o inmigración en {c}", "en": "Your rights if police or immigration stop you in {c}"},
+                     "d": {"es": "Ficha de bolsillo con tus derechos en {c}, con fuentes oficiales. Información general, no asesoramiento legal.",
+                           "en": "Pocket card with your rights in {c}, with official sources. General information, not legal advice."}},
+    "pareja.json": {"slug": {"es": "pareja-matrimonio", "en": "partner-spouse-visa"}, "hash": "parejas",
+                     "t": {"es": "Vivir en {c} con tu pareja: vías oficiales", "en": "Living in {c} with your partner: official routes"},
+                     "d": {"es": "Vías oficiales para parejas reales que quieren vivir juntas en {c}. Solo caminos legales.",
+                           "en": "Official routes for genuine couples who want to live together in {c}. Legal paths only."}},
+}
+
+
+def _items_html(c, lang):
+    out = ""
+    for key, label in (("steps", {"es": "Documentos y trámites", "en": "Documents and paperwork"}),
+                       ("housing", {"es": "Ayuda para dormir los primeros días", "en": "Help with a place to sleep"}),
+                       ("points", {"es": "Puedes", "en": "You can"}), ("do_not", {"es": "Evita", "en": "Avoid"})):
+        items = c.get(key) or []
+        if items:
+            lis = "".join(f'<li><b>{h(i.get(lang, ""))}</b> {h(i.get(lang + "_d", ""))} '
+                          f'<a href="{h(i["url"])}" target="_blank" rel="noopener">{h(i.get("source") or i["url"].split("/")[2])}</a></li>' for i in items)
+            out += f'<div class="c"><h2>{label[lang]}</h2><ul>{lis}</ul></div>'
+    for r in c.get("routes") or []:
+        ev = "".join(f"<li>{h(e)}</li>" for e in r.get("evidence_" + lang, []))
+        out += (f'<div class="c"><h2>{h(r.get(lang, ""))}</h2><p>{h(r.get("for_" + lang, ""))}</p>'
+                f'{"<ul>" + ev + "</ul>" if ev else ""}<a class="btn" href="{h(r["url"])}" target="_blank" rel="noopener">Official ↗</a></div>')
+    if c.get("warning"):
+        out += f'<p class="n">⚠️ {h(c["warning"].get(lang, ""))} <a href="{h(c["warning"]["url"])}" target="_blank" rel="noopener">↗</a></p>'
+    if c.get("emergency"):
+        out += f'<p class="n">🚨 {"Emergencias" if lang == "es" else "Emergencies"}: <b>{h(c["emergency"])}</b></p>'
+    return out
+
+
+def build_section_pages(countries):
+    names = {d["code"]: d for d in countries["destinations"]}
+    extra = {"MX": {"es": "México", "en": "Mexico", "flag": "🇲🇽"}}
+    urls = []
+    for fn, cfg in SEC.items():
+        data = load(fn, None)
+        if not data or not data.get("countries"):
+            continue
+        for code, c in data["countries"].items():
+            d = names.get(code) or extra.get(code)
+            if not d:
+                continue
+            for lang in ("es", "en"):
+                other = "en" if lang == "es" else "es"
+                rel = f"guias/{lang}/{cfg['slug'][lang]}-{slug(d[lang])}.html"
+                orel = f"guias/{other}/{cfg['slug'][other]}-{slug(d[other])}.html"
+                title = cfg["t"][lang].format(c=d[lang])
+                desc = cfg["d"][lang].format(c=d[lang])
+                body = _items_html(c, lang)
+                ver = ("Fuentes oficiales comprobadas el " if lang == "es" else "Official sources checked on ") + h(data.get("verified", ""))
+                write(rel, f"""<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{h(title)} | {h(BRAND)}</title><meta name="description" content="{h(desc)}"><link rel="canonical" href="{SITE}{rel}">
+<link rel="alternate" hreflang="{other}" href="{SITE}{orel}"><link rel="icon" href="../../logo.svg">
+<meta property="og:title" content="{h(title)}"><meta property="og:description" content="{h(desc)}"><meta property="og:image" content="{SITE}logo.png">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet"><style>{CSS}</style></head><body>
+<header><div class="w"><a class="b" href="../../?lang={lang}"><img src="../../logo.svg" alt="{h(BRAND)}">{h(BRAND)}</a></div></header>
+<main class="w"><h1>{d.get('flag', '')} {h(title)}</h1><p style="color:var(--mut)">{h(desc)}</p>
+<a class="btn p" href="../../?lang={lang}#{cfg['hash']}">{'Abrir en VisaGlobo' if lang == 'es' else 'Open in VisaGlobo'}</a> <a class="btn" href="../../?lang={lang}#cuenta">{'Alta gratis y Telegram personal' if lang == 'es' else 'Free sign-up and personal Telegram'}</a>
+<div class="g" style="margin-top:18px">{body}</div><p class="n" style="margin-top:18px">{ver}. {h(TX[lang]['note'])}</p></main>
+<footer><div class="w">© {NOW.year} {h(CFG.get('company', 'Community16 LLC'))} · <a href="mailto:{h(CFG.get('contact_email', ''))}">{h(CFG.get('contact_email', ''))}</a></div></footer></body></html>""")
+                urls.append(SITE + rel)
+    return urls
+
+
 def build_sitemap(urls):
     items = [f"<url><loc>{SITE}</loc><lastmod>{TODAY}</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>"]
     items += [f"<url><loc>{xesc(u)}</loc><lastmod>{TODAY}</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>" for u in urls]
@@ -240,7 +312,7 @@ def post_svg(t, lang):
 <circle cx="256" cy="256" r="150" fill="none" stroke="url(#g)" stroke-width="22"/><ellipse cx="256" cy="256" rx="62" ry="150" fill="none" stroke="url(#g)" stroke-width="16"/>
 <path d="M112 206h288M112 306h288" stroke="url(#g)" stroke-width="16" stroke-linecap="round"/>
 <path d="M300 372l92-92m0 0h-64m64 0v64" fill="none" stroke="#f5c451" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/></g>
-<text x="240" y="150" font-size="46" font-weight="800" fill="#e7eef6" font-family="DejaVu Sans, Arial, sans-serif">Global <tspan fill="#2ee6a6">Visa</tspan> Hub</text>
+<text x="240" y="150" font-size="46" font-weight="800" fill="#e7eef6" font-family="DejaVu Sans, Arial, sans-serif">Visa<tspan fill="#2ee6a6">Globo</tspan></text>
 <g font-family="DejaVu Sans, Arial, sans-serif">
 <rect x="80" y="280" rx="26" width="{40 + 26 * len(t['label_' + lang])}" height="56" fill="#0f2a24"/>
 <text x="100" y="319" font-size="30" font-weight="700" fill="#2ee6a6" letter-spacing="2">{xesc(t['label_' + lang])}</text>
@@ -328,6 +400,7 @@ def ping_indexnow(urls):
 def main():
     countries, guides, news = load("countries.json"), load("global_guides.json"), load("news_feed.json")
     urls = build_guide_pages(countries, guides)
+    urls += build_section_pages(countries)
     urls += (load("improvements.json", {}) or {}).get("urls", [])  # páginas de rutas del motor de mejora
     build_sitemap(urls)
     write(INDEXNOW_KEY + ".txt", INDEXNOW_KEY)

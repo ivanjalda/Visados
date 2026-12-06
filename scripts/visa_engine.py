@@ -152,6 +152,17 @@ def all_links(dests):
     for _, _, u in C.TIPS:
         if u:
             urls.add(u)
+    # Enlaces oficiales de Al llegar, fichas de derechos y parejas
+    for fn in ("llegada.json", "derechos_bolsillo.json", "pareja.json"):
+        data = load(fn, {}) or {}
+        for c in (data.get("countries") or {}).values():
+            for k in ("steps", "housing", "points", "do_not", "routes"):
+                for it in c.get(k, []) or []:
+                    if isinstance(it, dict) and str(it.get("url", "")).startswith("http"):
+                        urls.add(it["url"])
+            w = c.get("warning") or {}
+            if str(w.get("url", "")).startswith("http"):
+                urls.add(w["url"])
     return sorted(urls)
 
 

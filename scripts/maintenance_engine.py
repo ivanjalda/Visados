@@ -32,6 +32,9 @@ REQUIRED = {
     "news_feed.json": lambda j: isinstance(j.get("items"), list),
     "site_config.json": lambda j: bool(j.get("contact_email")),
     "status.json": lambda j: isinstance(j.get("engines"), list),
+    "llegada.json": lambda j: len(j.get("countries", {})) > 0,
+    "derechos_bolsillo.json": lambda j: len(j.get("countries", {})) > 0,
+    "pareja.json": lambda j: len(j.get("countries", {})) > 0,
 }
 
 

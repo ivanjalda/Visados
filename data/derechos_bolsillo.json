@@ -1,0 +1,384 @@
+{
+ "verified": "2026-12-06",
+ "countries": {
+  "US": {
+   "title_es": "Estados Unidos: si te para la policía o inmigración (ICE)",
+   "title_en": "United States: if stopped by police or immigration (ICE)",
+   "points": [
+    {
+     "es": "Tienes derecho a guardar silencio, tengas el estatus migratorio que tengas. Dilo en voz alta. En algunos estados debes dar tu nombre si te lo piden.",
+     "en": "You have the right to remain silent, whatever your immigration status. Say so out loud. In some states you must give your name if asked.",
+     "source": "ACLU – Immigrants' Rights",
+     "url": "https://www.aclu.org/know-your-rights/immigrants-rights"
+    },
+    {
+     "es": "No tienes que responder dónde naciste, si eres ciudadano ni cómo entraste (en fronteras y aeropuertos, y con ciertos visados, hay reglas distintas).",
+     "en": "You do not have to answer where you were born, whether you are a citizen or how you entered (different rules apply at borders, airports and for some visa holders).",
+     "source": "ACLU – Immigrants' Rights",
+     "url": "https://www.aclu.org/know-your-rights/immigrants-rights"
+    },
+    {
+     "es": "Puedes negarte a que te registren a ti o tus cosas; la policía puede cachearte por encima de la ropa si sospecha que llevas un arma.",
+     "en": "You can refuse consent to a search of yourself or your belongings; police may pat down your clothing if they suspect a weapon.",
+     "source": "ACLU – Immigrants' Rights",
+     "url": "https://www.aclu.org/know-your-rights/immigrants-rights"
+    },
+    {
+     "es": "En casa: no abras la puerta salvo que te muestren una orden firmada por un juez (pide que la pasen por debajo de la puerta). Una orden de deportación (formulario I-205) no permite entrar sin tu permiso.",
+     "en": "At home: do not open the door unless they show a warrant signed by a judge (ask them to slide it under the door). A removal warrant (Form I-205) does not allow entry without consent.",
+     "source": "ACLU – Immigrants' Rights",
+     "url": "https://www.aclu.org/know-your-rights/immigrants-rights"
+    },
+    {
+     "es": "Pide un abogado de inmediato. Si te arresta la policía, tienes derecho a un abogado de oficio; si te detiene ICE, puedes contratar uno y pedir una lista de servicios gratuitos o de bajo coste.",
+     "en": "Ask for a lawyer immediately. If police arrest you, you have the right to a government-appointed lawyer; if ICE detains you, you may hire one and ask for a list of free or low-cost services.",
+     "source": "ACLU – Immigrants' Rights",
+     "url": "https://www.aclu.org/know-your-rights/immigrants-rights"
+    },
+    {
+     "es": "No firmes nada sin hablar antes con un abogado; si no entiendes los papeles, pide un intérprete.",
+     "en": "Do not sign anything before talking to a lawyer; if you cannot understand the papers, ask for an interpreter.",
+     "source": "ACLU – Immigrants' Rights",
+     "url": "https://www.aclu.org/know-your-rights/immigrants-rights"
+    },
+    {
+     "es": "Si te detiene ICE, tienes derecho a contactar con tu consulado o a que se le informe de tu detención.",
+     "en": "If ICE detains you, you have the right to contact your consulate or have it informed of your detention.",
+     "source": "ACLU – Immigrants' Rights",
+     "url": "https://www.aclu.org/know-your-rights/immigrants-rights"
+    }
+   ],
+   "do_not": [
+    {
+     "es": "No corras, no discutas ni te resistas, aunque creas que vulneran tus derechos. Mantén las manos a la vista.",
+     "en": "Do not run, argue or resist, even if you believe your rights are being violated. Keep your hands visible.",
+     "url": "https://www.aclu.org/know-your-rights/immigrants-rights"
+    },
+    {
+     "es": "No mientas sobre tu estatus ni muestres documentos falsos.",
+     "en": "Do not lie about your status or show false documents.",
+     "url": "https://www.aclu.org/know-your-rights/immigrants-rights"
+    },
+    {
+     "es": "Si eres extranjero y un agente de inmigración te pide tus papeles migratorios, debes mostrarlos si los llevas encima.",
+     "en": "If you are not a citizen and an immigration agent asks for your immigration papers, you must show them if you have them with you.",
+     "url": "https://www.aclu.org/know-your-rights/immigrants-rights"
+    }
+   ],
+   "emergency": "911",
+   "extra_resource": {
+    "name": "ILRC Red Cards / Tarjetas Rojas",
+    "url": "https://www.ilrc.org/red-cards-tarjetas-rojas"
+   }
+  },
+  "ES": {
+   "title_es": "España: si te para la policía",
+   "title_en": "Spain: if stopped by police",
+   "points": [
+    {
+     "es": "La policía solo puede pedirte identificación si hay indicios de que participaste en una infracción o es razonablemente necesario para prevenir un delito, sin discriminación por nacionalidad u origen.",
+     "en": "Police may only ask for ID if there are signs you took part in an offence or it is reasonably necessary to prevent a crime, without discrimination by nationality or origin.",
+     "source": "LO 4/2015, art. 16.1",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-3442"
+    },
+    {
+     "es": "Tienen que explicarte de forma inmediata y comprensible por qué te piden identificarte. Si te llevan a comisaría solo para identificarte, no puede durar más de 6 horas y al salir te deben dar un justificante.",
+     "en": "They must tell you immediately and clearly why they ask for ID. If taken to a station only to be identified, it cannot exceed 6 hours and you must get a written record when you leave.",
+     "source": "LO 4/2015, art. 16.2 y 16.4",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-3442"
+    },
+    {
+     "es": "Si eres extranjero y no llevas tu documentación, puedes demostrar tu identidad por cualquier otro medio. Nadie puede quitarte tu documentación de origen salvo en una investigación judicial penal.",
+     "en": "If you are a foreigner without your documents on you, you may prove your identity by any other means. Your home-country documents cannot be taken away except in a criminal court investigation.",
+     "source": "LO 4/2015, art. 13",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-3442"
+    },
+    {
+     "es": "Si te detienen: derecho a guardar silencio, a no declarar contra ti mismo y a declarar solo ante el juez.",
+     "en": "If arrested: right to remain silent, not to incriminate yourself and to speak only before the judge.",
+     "source": "LECrim, art. 520.2",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1882-6036"
+    },
+    {
+     "es": "Derecho a abogado (si no eliges uno, te asignan uno de oficio) y a asistencia jurídica gratuita si cumples las condiciones.",
+     "en": "Right to a lawyer (a duty lawyer is assigned if you don't choose one) and to free legal aid if you qualify.",
+     "source": "LECrim, art. 520.2 y 520.5",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1882-6036"
+    },
+    {
+     "es": "Derecho a intérprete gratuito si no entiendes el castellano, y a recibir tus derechos por escrito en un idioma que entiendas.",
+     "en": "Right to a free interpreter if you don't understand Spanish, and to receive your rights in writing in a language you understand.",
+     "source": "LECrim, art. 520.2",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1882-6036"
+    },
+    {
+     "es": "Si eres extranjero, se debe avisar a tu consulado y puedes comunicarte con él y recibir su visita. La detención no puede superar 72 horas sin pasar al juez.",
+     "en": "If you are a foreigner, your consulate must be informed and you may communicate with and be visited by it. Detention cannot exceed 72 hours before you are brought to a judge.",
+     "source": "LECrim, art. 520.1-520.3",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1882-6036"
+    }
+   ],
+   "do_not": [
+    {
+     "es": "No te niegues a identificarte ni te resistas: puede tener consecuencias penales o administrativas.",
+     "en": "Do not refuse to identify yourself or resist: it can have criminal or administrative consequences.",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-3442"
+    },
+    {
+     "es": "Los extranjeros tienen la obligación de llevar su documentación y mostrarla si la autoridad la pide conforme a la ley.",
+     "en": "Foreigners must carry their documents and show them when lawfully requested by the authorities.",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-3442"
+    }
+   ],
+   "emergency": "112"
+  },
+  "GB": {
+   "title_es": "Reino Unido (Inglaterra y Gales): si te para la policía",
+   "title_en": "United Kingdom (England and Wales): if stopped by police",
+   "points": [
+    {
+     "es": "Si la policía te para y te pregunta (nombre, qué haces, adónde vas), no tienes que detenerte ni responder; eso por sí solo no es motivo para registrarte ni arrestarte.",
+     "en": "If police stop and question you (name, what you're doing, where you're going), you do not have to stop or answer; that alone cannot be a reason to search or arrest you.",
+     "source": "GOV.UK – Stop and search: your rights",
+     "url": "https://www.gov.uk/police-powers-to-stop-and-search-your-rights/print"
+    },
+    {
+     "es": "Un agente sin uniforme debe enseñarte su placa (warrant card).",
+     "en": "An officer not in uniform must show you their warrant card.",
+     "source": "GOV.UK – Stop and search: your rights",
+     "url": "https://www.gov.uk/police-powers-to-stop-and-search-your-rights/print"
+    },
+    {
+     "es": "Antes de registrarte deben decirte su nombre y comisaría, qué esperan encontrar, el motivo, la base legal, si te graban, y que puedes pedir una copia del registro.",
+     "en": "Before searching you they must tell you their name and station, what they expect to find, the reason, the legal power, whether they are recording, and that you can get a record of the search.",
+     "source": "GOV.UK – Stop and search: your rights",
+     "url": "https://www.gov.uk/police-powers-to-stop-and-search-your-rights/print"
+    },
+    {
+     "es": "Si quieren quitarte más que abrigo, calzado o guantes (o prendas religiosas), debe ser fuera de la vista del público y por un agente de tu mismo sexo.",
+     "en": "If they want to remove more than a coat, footwear or gloves (or religious clothing), it must be out of public view and by an officer of the same sex.",
+     "source": "GOV.UK – Stop and search: your rights",
+     "url": "https://www.gov.uk/police-powers-to-stop-and-search-your-rights/print"
+    },
+    {
+     "es": "Si te arrestan: derecho a asesoría legal gratuita en comisaría (abogado de guardia 24 h) y a avisar a alguien de dónde estás.",
+     "en": "If arrested: right to free legal advice at the police station (24-hour duty solicitor) and to tell someone where you are.",
+     "source": "GOV.UK – Being arrested: your rights",
+     "url": "https://www.gov.uk/arrested-your-rights/print"
+    },
+    {
+     "es": "Puedes pedir la hoja de derechos en tu idioma o un intérprete que te la explique, y atención médica si te encuentras mal.",
+     "en": "You can ask for the notice of rights in your language or an interpreter to explain it, and medical help if you feel ill.",
+     "source": "GOV.UK – Being arrested: your rights",
+     "url": "https://www.gov.uk/arrested-your-rights/print"
+    },
+    {
+     "es": "No estás obligado a responder en el interrogatorio, pero callar puede tener consecuencias: la policía debe leerte la advertencia oficial (caution). Una vez pides abogado, no pueden interrogarte hasta que lo tengas (salvo excepciones).",
+     "en": "You do not have to answer questions, but silence can have consequences: police must read you the caution. Once you ask for legal advice, they cannot question you until you get it (with some exceptions).",
+     "source": "GOV.UK – Being arrested: your rights",
+     "url": "https://www.gov.uk/arrested-your-rights/print"
+    }
+   ],
+   "do_not": [
+    {
+     "es": "No te niegues a un registro si hay 'motivos razonables': no puedes decir que no y el agente puede impedir que te vayas.",
+     "en": "Do not refuse a search when there are 'reasonable grounds': you cannot say no and the officer can stop you walking away.",
+     "url": "https://www.gov.uk/police-powers-to-stop-and-search-your-rights/print"
+    },
+    {
+     "es": "No te opongas a que te tomen fotos, huellas o muestra de ADN tras el arresto: no necesitan tu permiso (sangre u orina sí lo requieren, salvo en controles de conducción).",
+     "en": "Do not resist photos, fingerprints or a DNA swab after arrest: they do not need your permission (blood or urine do, except for drink/drug driving).",
+     "url": "https://www.gov.uk/arrested-your-rights/print"
+    }
+   ],
+   "emergency": "999 (101 no urgente / non-emergency)"
+  },
+  "CA": {
+   "title_es": "Canadá: si te para la policía",
+   "title_en": "Canada: if stopped by police",
+   "points": [
+    {
+     "es": "Pregunta con educación: '¿Estoy detenido?' o '¿Puedo irme?'. Si no te arrestan ni hay motivos para detenerte, deben dejarte ir.",
+     "en": "Ask politely: 'Am I under arrest?' or 'Am I free to go?'. If they don't arrest you or have no grounds to detain you, they must let you go.",
+     "source": "CCLA – Know Your Rights",
+     "url": "https://ccla.org/wp-content/uploads/2021/07/Know-Your-Rights-Booklet.pdf"
+    },
+    {
+     "es": "En la mayoría de los casos no tienes que responder preguntas ni dar tu nombre o identificación (salvo si conduces: licencia, registro y seguro son obligatorios).",
+     "en": "In most cases you do not have to answer questions or give your name or ID (except when driving: licence, registration and insurance are required).",
+     "source": "CCLA – Know Your Rights",
+     "url": "https://ccla.org/wp-content/uploads/2021/07/Know-Your-Rights-Booklet.pdf"
+    },
+    {
+     "es": "Todas las personas están protegidas frente a registros o incautaciones no razonables y frente a detenciones arbitrarias.",
+     "en": "Everyone is protected against unreasonable search or seizure and against arbitrary detention.",
+     "source": "Carta Canadiense de Derechos y Libertades, arts. 8 y 9",
+     "url": "https://laws-lois.justice.gc.ca/eng/const/page-12.html"
+    },
+    {
+     "es": "Si te detienen o arrestan: derecho a que te digan el motivo de inmediato y a contactar con un abogado sin demora, y a que te informen de ese derecho.",
+     "en": "On arrest or detention: right to be told the reason promptly and to retain and instruct a lawyer without delay, and to be informed of that right.",
+     "source": "Carta Canadiense, art. 10",
+     "url": "https://laws-lois.justice.gc.ca/eng/const/page-12.html"
+    },
+    {
+     "es": "Si te arrestan, puedes guardar silencio. La policía debe informarte de la asistencia jurídica gratuita (Legal Aid), darte un teléfono, dejar de interrogarte hasta que hables con el abogado, y puedes hablar con él en privado.",
+     "en": "If arrested, you can remain silent. Police must tell you about Legal Aid, give you a phone, stop questioning until you've had the chance to reach a lawyer, and you can speak to the lawyer in private.",
+     "source": "CCLA – Know Your Rights",
+     "url": "https://ccla.org/wp-content/uploads/2021/07/Know-Your-Rights-Booklet.pdf"
+    },
+    {
+     "es": "Derecho a intérprete si no entiendes o no hablas el idioma del procedimiento.",
+     "en": "Right to an interpreter if you do not understand or speak the language of the proceedings.",
+     "source": "Carta Canadiense, art. 14",
+     "url": "https://laws-lois.justice.gc.ca/eng/const/page-12.html"
+    },
+    {
+     "es": "En casa: no tienes que dejar entrar a la policía salvo que tenga orden de arresto o de registro, tu permiso o una emergencia. Si traen orden, pide verla y comprueba nombre y dirección.",
+     "en": "At home: you don't have to let police in unless they have an arrest or search warrant, your permission, or an emergency. If they have a warrant, ask to see it and check the name and address.",
+     "source": "CCLA – Know Your Rights",
+     "url": "https://ccla.org/wp-content/uploads/2021/07/Know-Your-Rights-Booklet.pdf"
+    }
+   ],
+   "do_not": [
+    {
+     "es": "No mientas sobre tu nombre o dirección: pueden acusarte de obstrucción a la justicia o a la policía.",
+     "en": "Do not lie about your name or address: you may be charged with obstructing justice or the police.",
+     "url": "https://ccla.org/wp-content/uploads/2021/07/Know-Your-Rights-Booklet.pdf"
+    },
+    {
+     "es": "No impidas la entrada si la policía tiene una orden de registro válida: debes dejarles pasar o pueden acusarte de obstrucción.",
+     "en": "Do not block entry if police have a valid search warrant: you must let them in or you may be charged with obstruction.",
+     "url": "https://ccla.org/wp-content/uploads/2021/07/Know-Your-Rights-Booklet.pdf"
+    },
+    {
+     "es": "Si te registran con base legal, debes permitirlo; si crees que es injusto, di que te opones y consulta luego con un abogado.",
+     "en": "If searched on a legal basis, you must allow it; if you believe it's wrong, say you object and speak to a lawyer afterwards.",
+     "url": "https://ccla.org/wp-content/uploads/2021/07/Know-Your-Rights-Booklet.pdf"
+    }
+   ],
+   "emergency": "911"
+  },
+  "AU": {
+   "title_es": "Australia (Nueva Gales del Sur): si te para la policía",
+   "title_en": "Australia (New South Wales): if stopped by police",
+   "points": [
+    {
+     "es": "Tienes derecho a guardar silencio en todas las fases; si te arrestan no tienes que participar en un interrogatorio. Hay casos en que la ley sí te obliga a dar algunos datos.",
+     "en": "You have a right to silence at every stage; if arrested you don't have to take part in an interview. In some cases the law does require you to give some information.",
+     "source": "Legal Aid NSW – Police powers",
+     "url": "https://www.legalaid.nsw.gov.au/ways-to-get-help/publications-and-resources/police-powers"
+    },
+    {
+     "es": "Al arrestarte deben decirte que estás arrestado y por qué, y el agente debe darte su nombre y comisaría.",
+     "en": "When arresting you they should tell you that you are under arrest and why, and the officer should give their name and place of duty.",
+     "source": "Legal Aid NSW – Police powers",
+     "url": "https://www.legalaid.nsw.gov.au/ways-to-get-help/publications-and-resources/police-powers"
+    },
+    {
+     "es": "En comisaría te darán un documento con tus derechos. Tienes derecho a contactar con un abogado y con un familiar o amigo.",
+     "en": "At the station you will be given a document setting out your rights. You have a right to contact a lawyer and a friend or family member.",
+     "source": "Legal Aid NSW – Police powers",
+     "url": "https://www.legalaid.nsw.gov.au/ways-to-get-help/publications-and-resources/police-powers"
+    },
+    {
+     "es": "No pueden arrestarte solo para interrogarte: si no estás arrestado, no tienes que acompañarles a comisaría.",
+     "en": "You cannot be arrested just for questioning: if you are not under arrest, you do not have to go to the station with them.",
+     "source": "Legal Aid NSW – Police powers",
+     "url": "https://www.legalaid.nsw.gov.au/ways-to-get-help/publications-and-resources/police-powers"
+    },
+    {
+     "es": "Solo pueden registrarte sin arresto si tienen sospechas razonables (drogas, objetos robados, armas…). Deben darte su nombre, comisaría y el motivo; el registro lo hará, en lo posible, un agente de tu mismo género.",
+     "en": "Without arrest they can only search you on reasonable suspicion (drugs, stolen goods, weapons…). They must give their name, place of duty and the reason; where practicable, an officer of the same gender searches you.",
+     "source": "Legal Aid NSW – Police powers",
+     "url": "https://www.legalaid.nsw.gov.au/ways-to-get-help/publications-and-resources/police-powers"
+    },
+    {
+     "es": "Si crees que la policía abusó de sus poderes, puedes quejarte al Ombudsman (1800 451 524) o a la LECC (1800 657 079).",
+     "en": "If you think police misused their powers, you can complain to the Ombudsman (1800 451 524) or the LECC (1800 657 079).",
+     "source": "Legal Aid NSW – Police powers",
+     "url": "https://www.legalaid.nsw.gov.au/ways-to-get-help/publications-and-resources/police-powers"
+    }
+   ],
+   "do_not": [
+    {
+     "es": "No te resistas al arresto aunque creas que es injusto: resistirse es delito. Podrás explicarte ante el tribunal.",
+     "en": "Do not resist arrest even if you think it's unfair: resisting is an offence. You can explain your case in court.",
+     "url": "https://www.legalaid.nsw.gov.au/ways-to-get-help/publications-and-resources/police-powers"
+    },
+    {
+     "es": "No te niegues a dar nombre y dirección cuando la ley lo exige (p. ej. si conduces): no hacerlo suele ser delito.",
+     "en": "Do not refuse to give your name and address when the law requires it (e.g. when driving): failing to do so is generally an offence.",
+     "url": "https://www.legalaid.nsw.gov.au/ways-to-get-help/publications-and-resources/police-powers"
+    },
+    {
+     "es": "No te niegues a un registro legal ni a que te tomen huellas y fotos tras el arresto.",
+     "en": "Do not refuse a lawful search or fingerprints and photos after arrest.",
+     "url": "https://www.legalaid.nsw.gov.au/ways-to-get-help/publications-and-resources/police-powers"
+    }
+   ],
+   "emergency": "000"
+  },
+  "MX": {
+   "title_es": "México: si te para la policía o migración (INM)",
+   "title_en": "Mexico: if stopped by police or immigration (INM)",
+   "points": [
+    {
+     "es": "Solo la autoridad migratoria competente, en los casos que marca la ley, puede pedirte comprobar tu nacionalidad o situación migratoria. Tu situación migratoria no te quita tus derechos.",
+     "en": "Only the competent immigration authority, in the cases set by law, may ask you to prove your nationality or immigration status. Your status does not take away your rights.",
+     "source": "Ley de Migración, arts. 7 y 66",
+     "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LMigra.pdf"
+    },
+    {
+     "es": "Una revisión migratoria debe basarse en una orden fundada y motivada del INM que indique responsable, duración y zona.",
+     "en": "An immigration check must be based on a reasoned INM order stating the officer in charge, duration and area.",
+     "source": "Ley de Migración, art. 97",
+     "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LMigra.pdf"
+    },
+    {
+     "es": "Si te 'presentan' (retienen) por situación irregular: no puede durar más de 36 horas desde que te ponen a disposición, y deben informarte de tus derechos, del motivo y de la posibilidad de regularizarte.",
+     "en": "If held ('presented') for irregular status: it cannot exceed 36 hours from being placed at their disposal, and they must tell you your rights, the reason and how you might regularise.",
+     "source": "Ley de Migración, arts. 68 y 69",
+     "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LMigra.pdf"
+    },
+    {
+     "es": "Deben avisar de inmediato a tu consulado (salvo que puedas pedir asilo o refugio).",
+     "en": "They must notify your consulate immediately (unless you may be eligible for asylum or refugee status).",
+     "source": "Ley de Migración, art. 69.IV",
+     "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LMigra.pdf"
+    },
+    {
+     "es": "Derecho a un representante legal que tú elijas y a traductor o intérprete si no hablas o no entiendes español.",
+     "en": "Right to a legal representative of your choice and to a translator or interpreter if you don't speak or understand Spanish.",
+     "source": "Ley de Migración, art. 70",
+     "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LMigra.pdf"
+    },
+    {
+     "es": "Nadie puede molestarte en tu persona o domicilio sin orden escrita de autoridad competente que funde y motive la causa; la orden de aprehensión solo la da un juez.",
+     "en": "No one may interfere with your person or home without a written, reasoned order from a competent authority; arrest warrants can only be issued by a judge.",
+     "source": "Constitución (CPEUM), art. 16",
+     "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CPEUM.pdf"
+    },
+    {
+     "es": "Si te detienen por un delito: derecho a guardar silencio (no puede usarse en tu contra), a saber el motivo y a un abogado desde la detención; si no tienes, te dan un defensor público.",
+     "en": "If arrested for a crime: right to remain silent (it can't be used against you), to know the reason and to a lawyer from the moment of arrest; a public defender if you have none.",
+     "source": "Constitución (CPEUM), art. 20 B",
+     "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CPEUM.pdf"
+    }
+   ],
+   "do_not": [
+    {
+     "es": "No te niegues a mostrar tu documentación de identidad o situación migratoria cuando te la pida la autoridad migratoria: es una obligación legal.",
+     "en": "Do not refuse to show your identity or immigration documents when the immigration authority asks: it is a legal obligation.",
+     "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LMigra.pdf"
+    },
+    {
+     "es": "Debes dar la información y datos personales que te pidan las autoridades competentes dentro de sus funciones.",
+     "en": "You must provide the information and personal data requested by competent authorities within their powers.",
+     "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LMigra.pdf"
+    }
+   ],
+   "emergency": "911"
+  }
+ }
+}

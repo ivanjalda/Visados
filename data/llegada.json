@@ -1,0 +1,439 @@
+{
+ "verified": "2026-12-06",
+ "countries": {
+  "US": {
+   "steps": [
+    {
+     "es": "Solicita tu número de Seguro Social (SSN)",
+     "en": "Request your Social Security number (SSN)",
+     "es_d": "Lo necesitas para trabajar, pagar impuestos y pedir préstamos o ayudas. Algunos extranjeros (como trabajadores o estudiantes internacionales) pueden pedirlo; el número y la tarjeta son gratis.",
+     "en_d": "You need it to work, file taxes and apply for loans or benefits. Some noncitizens (such as foreign workers and international students) can get one; the number and card are free.",
+     "url": "https://www.ssa.gov/number-card/request-number-first-time"
+    },
+    {
+     "es": "Pide un ITIN si no puedes tener SSN",
+     "en": "Get an ITIN if you can't get an SSN",
+     "es_d": "El ITIN es un número del IRS solo para impuestos federales, para quien no puede tener SSN. No da permiso de trabajo ni cambia tu situación migratoria.",
+     "en_d": "An ITIN is an IRS number only for federal tax purposes, for people not eligible for an SSN. It does not authorize work or change immigration status.",
+     "url": "https://www.irs.gov/individuals/individual-taxpayer-identification-number"
+    },
+    {
+     "es": "Consigue licencia de conducir o ID estatal",
+     "en": "Get a state driver's license or ID",
+     "es_d": "Si vives en EE. UU., puedes pedir la licencia en la oficina de vehículos (DMV) de tu estado. Los requisitos de residencia cambian según el estado.",
+     "en_d": "If you live in the U.S., you may apply for a license at your state's motor vehicle agency (DMV). Residency rules vary by state.",
+     "url": "https://www.usa.gov/non-citizen-driving"
+    },
+    {
+     "es": "Revisa tu seguro médico",
+     "en": "Check your health coverage",
+     "es_d": "Los inmigrantes con presencia legal pueden conseguir seguro médico en el Marketplace si cumplen los requisitos.",
+     "en_d": "Lawfully present immigrants can get health coverage through the Marketplace if eligible.",
+     "url": "https://www.healthcare.gov/immigrants/"
+    },
+    {
+     "es": "Lee la guía oficial para nuevos inmigrantes",
+     "en": "Read the official guide for new immigrants",
+     "es_d": "USCIS ofrece información sobre educación, empleo, salud y emergencias, y la guía «Bienvenidos a los Estados Unidos» en varios idiomas.",
+     "en_d": "USCIS offers information on education, jobs, health care and emergencies, plus the 'Welcome to the United States' guide in several languages.",
+     "url": "https://www.uscis.gov/citizenship/civic-assimilation/settling-in-the-us"
+    }
+   ],
+   "housing": [
+    {
+     "es": "Llama al 211",
+     "en": "Call 211",
+     "es_d": "Servicio confidencial que te pone en contacto con ayuda local para vivienda, facturas, comida y más.",
+     "en_d": "A confidential service that connects you with local help for housing, bills, food and more.",
+     "url": "https://www.211.org/"
+    },
+    {
+     "es": "Ayuda oficial de vivienda",
+     "en": "Official housing help",
+     "es_d": "Página del Gobierno con recursos de vivienda de emergencia, ayuda para el alquiler y derechos del inquilino.",
+     "en_d": "Government page with emergency housing, rental assistance and tenant rights resources.",
+     "url": "https://www.usa.gov/housing-help"
+    }
+   ],
+   "emergency": "911"
+  },
+  "ES": {
+   "steps": [
+    {
+     "es": "Consigue tu NIE",
+     "en": "Get your NIE (foreigner ID number)",
+     "es_d": "El NIE es el número que identifica a los extranjeros en sus trámites en España. Se pide en España o en el consulado; por sí solo no da permiso de residencia.",
+     "en_d": "The NIE is the number that identifies foreigners in their dealings with Spain. You can request it in Spain or at a consulate; on its own it does not grant residence.",
+     "url": "https://www.exteriores.gob.es/Consulados/washington/es/ServiciosConsulares/Paginas/index.aspx?scca=Pasaportes+y+otros+documentos&scco=Estados+Unidos&scd=288&scs=N%C3%BAmero+de+Identidad+de+Extranjero+(NIE)"
+    },
+    {
+     "es": "Pide cita para la TIE y otros trámites de extranjería",
+     "en": "Book an appointment for your TIE and other immigration steps",
+     "es_d": "Las citas de extranjería y las de Policía (como la tarjeta de identidad de extranjero) se reservan en la sede electrónica oficial.",
+     "en_d": "Appointments at immigration offices and with the National Police (such as for the foreigner ID card) are booked on the official e-office.",
+     "url": "https://sede.administracionespublicas.gob.es/icpplus/index.html"
+    },
+    {
+     "es": "Empadrónate en tu ayuntamiento",
+     "en": "Register at your town hall (padrón)",
+     "es_d": "El padrón es el registro de las personas que viven en cada municipio. Necesitas un documento de identidad válido; estar empadronado no demuestra residencia legal.",
+     "en_d": "The padrón is the register of people living in each municipality. You need a valid identity document; being registered does not prove legal residence.",
+     "url": "https://idapadron.ine.es/repositorio/legislacion/NOTAEXTR.pdf"
+    },
+    {
+     "es": "Pide tu número de la Seguridad Social",
+     "en": "Get your Social Security number",
+     "es_d": "Lo puede pedir cualquier persona o trabajador que no lo tenga, con el modelo TA1 y un documento de identidad. Si te contratan, la empresa debe pedirlo si no lo tienes.",
+     "en_d": "Anyone who doesn't have one can apply with form TA1 and an ID document. If you are hired, the employer must request it if you don't have one.",
+     "url": "https://www.seg-social.es/wps/portal/wss/internet/InformacionUtil/44539/43384/44147"
+    },
+    {
+     "es": "Saca tu tarjeta sanitaria",
+     "en": "Get your health card",
+     "es_d": "La Tarjeta Sanitaria Individual te identifica en la sanidad pública y la expide tu comunidad autónoma. Sirve en toda España.",
+     "en_d": "The individual health card identifies you in the public health system and is issued by your region. It is valid throughout Spain.",
+     "url": "https://www.sanidad.gob.es/areas/saludDigital/tarjetaSanitariaSNS/home.htm"
+    }
+   ],
+   "housing": [
+    {
+     "es": "Sistema de acogida de protección internacional",
+     "en": "International protection reception system",
+     "es_d": "Cubre las necesidades básicas de solicitantes y beneficiarios de protección internacional o temporal sin recursos, con un plan de integración.",
+     "en_d": "Covers the basic needs of international or temporary protection applicants and beneficiaries without means, with an integration plan.",
+     "url": "https://www.inclusion.gob.es/web/migraciones/sistema-de-acogida"
+    },
+    {
+     "es": "Cruz Roja: ayuda a personas migrantes",
+     "en": "Spanish Red Cross: help for migrants",
+     "es_d": "Ofrece acogida con alojamiento, comida, atención médica y orientación legal, además de clases de idioma y formación.",
+     "en_d": "Offers reception with housing, food, medical checks and legal guidance, plus language classes and training.",
+     "url": "https://www2.cruzroja.es/que-hacemos/inclusion-social/personas-migrantes"
+    }
+   ],
+   "emergency": "112"
+  },
+  "AU": {
+   "steps": [
+    {
+     "es": "Pide tu Tax File Number (TFN)",
+     "en": "Apply for your Tax File Number (TFN)",
+     "es_d": "Si estás en Australia con un visado que permite trabajar, puedes pedirlo en línea a la oficina de impuestos (ATO). Guárdalo bien para evitar robos de identidad.",
+     "en_d": "If you are in Australia on a visa with work rights, you can apply online with the tax office (ATO). Keep it safe to avoid identity theft.",
+     "url": "https://www.ato.gov.au/individuals-and-families/tax-file-number/apply-for-a-tfn/foreign-passport-holders-permanent-migrants-and-temporary-visitors-tfn-application"
+    },
+    {
+     "es": "Inscríbete en Medicare si te corresponde",
+     "en": "Enrol in Medicare if eligible",
+     "es_d": "Pueden inscribirse ciudadanos, residentes permanentes y algunos residentes temporales. Se hace en línea con myGov o con formulario en papel.",
+     "en_d": "Citizens, permanent residents and some temporary residents can enrol. You can do it online through myGov or with a paper form.",
+     "url": "https://www.servicesaustralia.gov.au/enrolling-medicare?context=60092"
+    },
+    {
+     "es": "Abre una cuenta bancaria",
+     "en": "Open a bank account",
+     "es_d": "El Gobierno aconseja abrirla en las primeras seis semanas tras llegar; necesitarás documentos de identidad. Lee bien las comisiones.",
+     "en_d": "The government advises opening one within six weeks of arrival; you will need ID. Read the fees carefully.",
+     "url": "https://immi.homeaffairs.gov.au/settling-in-australia/settle-in-australia/key-settlement-topics/managing-your-finances"
+    },
+    {
+     "es": "Usa el intérprete gratuito si lo necesitas",
+     "en": "Use free interpreting if you need it",
+     "es_d": "TIS National ofrece intérpretes en más de 150 idiomas, a cualquier hora. También hay traducción gratuita de documentos para nuevos residentes.",
+     "en_d": "TIS National offers interpreters in over 150 languages, 24/7. There is also free document translation for new residents.",
+     "url": "https://immi.homeaffairs.gov.au/settling-in-australia/settle-in-australia/language-services"
+    },
+    {
+     "es": "Lee la guía oficial de primeros pasos",
+     "en": "Read the official settlement guide",
+     "es_d": "Información del Gobierno para recién llegados sobre empleo, estudios, salud, dinero, vivienda y transporte.",
+     "en_d": "Government information for new arrivals on jobs, education, health, money, housing and transport.",
+     "url": "https://immi.homeaffairs.gov.au/settling-in-australia/settle-in-australia/key-settlement-topics"
+    }
+   ],
+   "housing": [
+    {
+     "es": "Ask Izzy",
+     "en": "Ask Izzy",
+     "es_d": "Web gratuita que te conecta con ayuda cercana: vivienda, comida, dinero, salud y apoyo legal.",
+     "en_d": "A free website that connects you with nearby help: housing, meals, money help, health and legal support.",
+     "url": "https://askizzy.org.au/"
+    },
+    {
+     "es": "Guía oficial de vivienda",
+     "en": "Official housing guide",
+     "es_d": "Explica cómo alquilar, tus derechos como inquilino, la vivienda pública y la vivienda de emergencia.",
+     "en_d": "Explains renting, your rights as a tenant, public housing and emergency housing.",
+     "url": "https://immi.homeaffairs.gov.au/settling-in-australia/settle-in-australia/key-settlement-topics/housing"
+    }
+   ],
+   "emergency": "000"
+  },
+  "CA": {
+   "steps": [
+    {
+     "es": "Solicita tu número de seguro social (SIN)",
+     "en": "Apply for your Social Insurance Number (SIN)",
+     "es_d": "Es un número de 9 cifras necesario para trabajar y recibir ayudas del Gobierno. Se pide en línea, por correo o en persona, y es gratis.",
+     "en_d": "A 9-digit number you need to work in Canada and get government benefits. Apply online, by mail or in person; there is no fee.",
+     "url": "https://www.canada.ca/en/employment-social-development/services/sin/apply.html"
+    },
+    {
+     "es": "Pide la tarjeta sanitaria de tu provincia",
+     "en": "Apply for your provincial health card",
+     "es_d": "Cada provincia o territorio tiene su propio plan de salud y te da la tarjeta al inscribirte. Puede haber una espera de hasta tres meses; mientras tanto se recomienda un seguro privado.",
+     "en_d": "Each province or territory has its own health plan and gives you a card once you register. There may be a wait of up to three months; private insurance is advised meanwhile.",
+     "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/settle-canada/health-care/universal-system.html"
+    },
+    {
+     "es": "Infórmate sobre impuestos y ayudas",
+     "en": "Learn about taxes and benefits",
+     "es_d": "La agencia tributaria (CRA) explica tus obligaciones el primer año y cómo pedir ayudas, algunas incluso antes de hacer tu primera declaración.",
+     "en_d": "The tax agency (CRA) explains your first-year obligations and how to apply for benefits, some even before filing your first return.",
+     "url": "https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/individuals-leaving-entering-canada-non-residents/newcomers-canada-immigrants.html"
+    },
+    {
+     "es": "Usa los servicios gratuitos para recién llegados",
+     "en": "Use free newcomer services",
+     "es_d": "El Gobierno ofrece ayuda gratis para buscar trabajo y vivienda, mejorar el inglés o francés y conocer la sanidad.",
+     "en_d": "The government offers free help finding work and housing, improving your English or French, and understanding health care.",
+     "url": "https://www.canada.ca/en/immigration-refugees-citizenship/campaigns/newcomers.html"
+    },
+    {
+     "es": "Encuentra servicios cerca de ti",
+     "en": "Find services near you",
+     "es_d": "Buscador oficial de organizaciones de integración gratuitas (fuera de Quebec). Pueden usarlo residentes permanentes, personas protegidas y algunos residentes temporales; desde abril de 2026 el acceso para residentes de clase económica es limitado.",
+     "en_d": "Official search tool for free settlement organizations (outside Quebec). Open to permanent residents, protected persons and some temporary residents; since April 2026 access for economic-class residents is limited.",
+     "url": "https://ircc.canada.ca/english/newcomers/services/index.asp"
+    }
+   ],
+   "housing": [
+    {
+     "es": "Llama o escribe al 211",
+     "en": "Call or text 211",
+     "es_d": "Te conecta con servicios sociales y comunitarios, incluida vivienda, las 24 horas y en más de 150 idiomas.",
+     "en_d": "Connects you with community and social services, including housing, 24/7 in over 150 languages.",
+     "url": "https://211.ca/"
+    },
+    {
+     "es": "Vivienda social y de emergencia",
+     "en": "Community and emergency housing",
+     "es_d": "Puedes apuntarte a la lista de vivienda subvencionada y hay albergues para personas sin hogar o que huyen de la violencia.",
+     "en_d": "You can join the waiting list for subsidized housing, and there are shelters for people facing homelessness or escaping violence.",
+     "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/settle-canada/housing/other-housing.html"
+    }
+   ],
+   "emergency": "911"
+  },
+  "GB": {
+   "steps": [
+    {
+     "es": "Activa tu eVisa con una cuenta UKVI",
+     "en": "Access your eVisa with a UKVI account",
+     "es_d": "La eVisa es el registro digital de tu estatus migratorio y sustituye a los documentos físicos. Crear la cuenta UKVI es gratis.",
+     "en_d": "An eVisa is the digital record of your immigration status and replaces physical documents. Creating a UKVI account is free.",
+     "url": "https://www.gov.uk/evisa"
+    },
+    {
+     "es": "Consigue un código para demostrar tu estatus",
+     "en": "Get a share code to prove your status",
+     "es_d": "Con un código para compartir demuestras tu estatus al trabajar, alquilar o viajar. Vale 90 días y puedes generar otro cuando lo necesites.",
+     "en_d": "A share code lets you prove your status when you work, rent or travel. It lasts 90 days and you can get a new one whenever needed.",
+     "url": "https://www.gov.uk/view-prove-immigration-status"
+    },
+    {
+     "es": "Pide tu número de National Insurance",
+     "en": "Apply for your National Insurance number",
+     "es_d": "Necesitas vivir en el Reino Unido y tener derecho a trabajar. Es tu número para trabajar y cotizar.",
+     "en_d": "You must live in the UK and have the right to work. It is your number for working and paying contributions.",
+     "url": "https://www.gov.uk/apply-national-insurance-number"
+    },
+    {
+     "es": "Regístrate con un médico de cabecera (GP)",
+     "en": "Register with a GP surgery",
+     "es_d": "En Inglaterra es gratis para todos y no piden documento de identidad. Se hace en la web del NHS, en la NHS App o en papel.",
+     "en_d": "In England it is free for everyone and no ID is needed. Do it on the NHS website, the NHS App or with a paper form.",
+     "url": "https://www.nhs.uk/nhs-services/gps/how-to-register-with-a-gp-surgery/"
+    },
+    {
+     "es": "Infórmate del Council Tax",
+     "en": "Learn about Council Tax",
+     "es_d": "Es el impuesto municipal de tu vivienda. Depende de la banda de valor de la casa y puede haber descuentos o exenciones.",
+     "en_d": "The local tax on your home. It depends on the property's valuation band, and discounts or exemptions may apply.",
+     "url": "https://www.gov.uk/council-tax"
+    }
+   ],
+   "housing": [
+    {
+     "es": "Ayuda de tu ayuntamiento si te quedas sin casa",
+     "en": "Council help if you're homeless",
+     "es_d": "Tu ayuntamiento debe ayudarte si estás legalmente sin hogar o lo estarás en 8 semanas: consejo, alojamiento de emergencia o vivienda a largo plazo.",
+     "en_d": "Your council must help if you're legally homeless or will be within 8 weeks: advice, emergency housing or longer-term housing.",
+     "url": "https://www.gov.uk/if-youre-homeless-at-risk-of-homelessness"
+    },
+    {
+     "es": "Shelter: línea de emergencia gratuita",
+     "en": "Shelter: free emergency helpline",
+     "es_d": "Consejo urgente gratis si no tienes dónde dormir esta noche o corres peligro en tu casa. También por chat y consejos en línea.",
+     "en_d": "Free urgent advice if you have nowhere to stay tonight or are at risk in your home. Also webchat and online advice.",
+     "url": "https://england.shelter.org.uk/get_help"
+    }
+   ],
+   "emergency": "999"
+  },
+  "MX": {
+   "steps": [
+    {
+     "es": "Canjea tu visa por la tarjeta de residente",
+     "en": "Exchange your visa for a resident card",
+     "es_d": "Si entraste con visa para residencia temporal, de estudiante o permanente, haces el canje en el Instituto Nacional de Migración (INM).",
+     "en_d": "If you entered with a visa for temporary, student or permanent residence, you complete the exchange at the National Migration Institute (INM).",
+     "url": "https://www.gob.mx/inm/documentos/preguntas-frecuentes-para-expedicion-de-documento-migratorio-por-canje"
+    },
+    {
+     "es": "Obtén tu CURP de extranjero",
+     "en": "Get your foreigner CURP",
+     "es_d": "Con la tarjeta de residente temporal o permanente tienes derecho a la CURP, que te identifica ante las instituciones. Es gratis y no piden documentos adicionales.",
+     "en_d": "With a temporary or permanent resident card you are entitled to a CURP, which identifies you with institutions. It is free and needs no extra documents.",
+     "url": "https://www.gob.mx/public/tramites/detalleTramite.xhtml?homoclave=SEGOB-2021-069-009-A"
+    },
+    {
+     "es": "Inscríbete en el RFC si lo necesitas",
+     "en": "Register for an RFC tax ID if needed",
+     "es_d": "Si tienes 18 años o más y CURP, puedes inscribirte en el registro de contribuyentes desde el portal del SAT.",
+     "en_d": "If you are 18 or older and have a CURP, you can register as a taxpayer on the SAT portal.",
+     "url": "https://www.sat.gob.mx/gobmx/Paginas/ficha_3_cff.html"
+    },
+    {
+     "es": "Avisa al INM si cambias de domicilio o trabajo",
+     "en": "Tell the INM if you change address or job",
+     "es_d": "Los residentes temporales y permanentes deben notificar al INM los cambios de domicilio, trabajo, estado civil, nombre o nacionalidad en un plazo de noventa días.",
+     "en_d": "Temporary and permanent residents must notify the INM of changes of address, workplace, marital status, name or nationality within ninety days.",
+     "url": "https://www.gob.mx/inm/documentos/preguntas-frecuentes-para-notificar-cambios-al-inm-de-los-extranjeros-residentes"
+    },
+    {
+     "es": "Si necesitas protección, pide refugio",
+     "en": "If you need protection, apply for refugee status",
+     "es_d": "Se solicita en la COMAR dentro de los 30 días hábiles tras llegar. Es gratis y confidencial, y puedes trabajar mientras esperas.",
+     "en_d": "Apply at COMAR within 30 business days of arriving. It is free and confidential, and you may work while you wait.",
+     "url": "https://help.unhcr.org/mexico/como-solicitar-la-condicion-de-refugiado-en-mexico/"
+    }
+   ],
+   "housing": [
+    {
+     "es": "ACNUR México: ayuda gratuita",
+     "en": "UNHCR Mexico: free help",
+     "es_d": "La Agencia de la ONU para los Refugiados y sus organizaciones aliadas ofrecen servicios gratuitos a refugiados y solicitantes, con teléfono y WhatsApp de contacto.",
+     "en_d": "The UN Refugee Agency and partner NGOs offer free services to refugees and asylum seekers, with phone and WhatsApp contact.",
+     "url": "https://help.unhcr.org/mexico/"
+    }
+   ],
+   "emergency": "911"
+  },
+  "DE": {
+   "steps": [
+    {
+     "es": "Empadrónate (Anmeldung)",
+     "en": "Register your address (Anmeldung)",
+     "es_d": "Es obligatorio y hay que hacerlo en las dos semanas siguientes a mudarte a una vivienda. Necesitas la confirmación del casero y te dan un certificado de empadronamiento.",
+     "en_d": "It is mandatory and must be done within two weeks of moving into a home. You need your landlord's confirmation and you receive a registration certificate.",
+     "url": "https://www.bamf.de/DE/Themen/MigrationAufenthalt/ZuwandererDrittstaaten/Migrathek/ErsteSchritte/ersteschritte-node.html"
+    },
+    {
+     "es": "Pide tu permiso de residencia",
+     "en": "Apply for your residence permit",
+     "es_d": "Si no eres de la UE, debes ir en persona a la oficina de extranjería (Ausländerbehörde). El permiso se entrega como tarjeta electrónica.",
+     "en_d": "If you are a non-EU national, you must go in person to the foreigners' authority (Ausländerbehörde). The permit is issued as an electronic card.",
+     "url": "https://www.bamf.de/DE/Themen/MigrationAufenthalt/ZuwandererDrittstaaten/Migrathek/ErsteSchritte/ersteschritte-node.html"
+    },
+    {
+     "es": "Contrata un seguro médico",
+     "en": "Get health insurance",
+     "es_d": "En Alemania es obligatorio tener seguro médico, público o privado. Hasta que empiece, se recomienda un seguro de viaje para no quedarte sin cobertura.",
+     "en_d": "Health insurance, public or private, is mandatory in Germany. Until it starts, travel health insurance is advised so you stay covered.",
+     "url": "https://www.make-it-in-germany.com/en/arriving-living/getting-started/health-insurance"
+    },
+    {
+     "es": "Recibe tu número fiscal y abre una cuenta",
+     "en": "Get your tax ID and open a bank account",
+     "es_d": "Tras empadronarte puedes recibir el número de identificación fiscal. Una cuenta alemana facilita pagar el alquiler y cobrar el sueldo.",
+     "en_d": "After registering your address you can get a tax ID number. A German bank account makes paying rent and receiving salary easier.",
+     "url": "https://www.bamf.de/DE/Themen/MigrationAufenthalt/ZuwandererDrittstaaten/Migrathek/ErsteSchritte/ersteschritte-node.html"
+    },
+    {
+     "es": "Pide orientación gratuita para migrantes",
+     "en": "Get free migration advice",
+     "es_d": "Los servicios de orientación para adultos te ayudan gratis con trabajo, alemán, vivienda, salud y familia.",
+     "en_d": "Advice services for adults help you free of charge with work, German, housing, health and family matters.",
+     "url": "https://www.bamf.de/EN/Themen/Integration/ZugewanderteTeilnehmende/BeratungErwachsene/beratung-erwachsene-node.html"
+    }
+   ],
+   "housing": [
+    {
+     "es": "Guía oficial: encontrar vivienda",
+     "en": "Official guide: finding a home",
+     "es_d": "Opciones para los primeros días (apartamentos amueblados, hostales, hoteles), cómo buscar piso y dónde pedir ayuda sobre tus derechos de inquilino.",
+     "en_d": "Options for your first days (furnished flats, hostels, hotels), how to search for a flat and where to get help with tenant rights.",
+     "url": "https://www.make-it-in-germany.com/de/ankommen-bleiben/erste-schritte/wohnung-finden-anmelden"
+    },
+    {
+     "es": "Orientación para migrantes (también vivienda)",
+     "en": "Migration advice (including housing)",
+     "es_d": "Servicio gratuito que también te orienta sobre vivienda en tus primeras semanas.",
+     "en_d": "A free service that also advises on housing during your first weeks.",
+     "url": "https://www.bamf.de/EN/Themen/Integration/ZugewanderteTeilnehmende/BeratungErwachsene/beratung-erwachsene-node.html"
+    }
+   ],
+   "emergency": "112"
+  },
+  "IE": {
+   "steps": [
+    {
+     "es": "Registra tu permiso de inmigración (IRP)",
+     "en": "Register your immigration permission (IRP)",
+     "es_d": "Si no eres del EEE y te quedas más de tres meses, recibirás la tarjeta IRP al registrarte. Pedir cita es gratis: no uses intermediarios de pago.",
+     "en_d": "If you are a non-EEA national staying more than three months, you receive an IRP card when you register. Booking an appointment is free: avoid paid third parties.",
+     "url": "https://www.irishimmigration.ie/notice-for-first-time-registrations-at-the-immigration-services-burgh-quay-registration-office/"
+    },
+    {
+     "es": "Pide tu número PPS",
+     "en": "Apply for your PPS number",
+     "es_d": "Lo necesitas para los servicios públicos y las ayudas. Se pide en línea con una cuenta MyGovID básica, subiendo tu documento de identidad, prueba de domicilio y el motivo.",
+     "en_d": "You need it for public services and benefits. Apply online with a basic MyGovID account, uploading your ID, proof of address and the reason you need it.",
+     "url": "https://www.gov.ie/en/department-of-social-protection/services/get-a-personal-public-service-pps-number/"
+    },
+    {
+     "es": "Conoce tu acceso a la sanidad pública",
+     "en": "Check your access to public health care",
+     "es_d": "Las personas con residencia habitual en Irlanda pueden usar la sanidad pública a bajo coste o gratis. Normalmente se considera residente habitual a quien va a vivir aquí al menos un año.",
+     "en_d": "People ordinarily resident in Ireland can use public health services at low or no cost. You are usually ordinarily resident if you plan to live here for at least a year.",
+     "url": "https://www.citizensinformation.ie/en/health/health-system/entitlement-to-public-health-services/"
+    },
+    {
+     "es": "Solicita la tarjeta médica o de visitas al GP",
+     "en": "Apply for a medical card or GP visit card",
+     "es_d": "Se pide en línea con tu número PPS y datos de ingresos. La tarjeta da acceso gratuito al médico de cabecera según tu situación.",
+     "en_d": "Apply online with your PPS number and income details. The card gives free GP access depending on your situation.",
+     "url": "https://www2.hse.ie/services/schemes-allowances/medical-cards/applying/apply/"
+    }
+   ],
+   "housing": [
+    {
+     "es": "Alojamiento de emergencia del ayuntamiento",
+     "en": "Council emergency accommodation",
+     "es_d": "Si te quedas sin casa, contacta con tu autoridad local: ofrece alojamiento temporal (albergues, hoteles, B&B) y apoyo hasta encontrar vivienda estable.",
+     "en_d": "If you become homeless, contact your local authority: it provides temporary accommodation (hostels, hotels, B&Bs) and support until you find stable housing.",
+     "url": "https://www.citizensinformation.ie/en/housing/losing-your-home-and-homelessness/emergency-accommodation/"
+    },
+    {
+     "es": "Focus Ireland: directorio de ayuda",
+     "en": "Focus Ireland: help directory",
+     "es_d": "Organización benéfica con un listado por condado de autoridades locales y albergues de emergencia.",
+     "en_d": "A charity listing local authorities and emergency shelters by county.",
+     "url": "https://www.focusireland.ie/get-help/local-authorities/"
+    }
+   ],
+   "emergency": "112 / 999"
+  }
+ }
+}

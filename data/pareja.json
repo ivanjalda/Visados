@@ -1,0 +1,425 @@
+{
+ "verified": "2026-12-06",
+ "countries": {
+  "US": {
+   "routes": [
+    {
+     "es": "Visado de prometido/a K-1",
+     "en": "K-1 Fiancé(e) Visa",
+     "for_es": "Personas extranjeras prometidas con un ciudadano estadounidense que van a casarse en EE. UU. en un plazo de 90 días tras la entrada; el ciudadano presenta primero el formulario I-129F ante USCIS.",
+     "for_en": "Foreign-citizen fiancé(e)s of U.S. citizens who will marry in the U.S. within 90 days of entry; the U.S. citizen first files Form I-129F with USCIS.",
+     "evidence_es": [
+      "Prueba de la relación con su prometido/a ciudadano/a estadounidense",
+      "El cónsul puede pedir información adicional, como fotografías y otras pruebas de que la relación es auténtica",
+      "En general, haberse conocido en persona en los últimos dos años (USCIS puede conceder excepciones por dificultad extrema o por motivos culturales)",
+      "Ambos deben estar legalmente libres para casarse"
+     ],
+     "evidence_en": [
+      "Evidence of relationship with your U.S. citizen fiancé(e)",
+      "The consular officer may ask for additional information, such as photographs and other proof that the relationship is genuine",
+      "In general, must have met in person within the past two years (USCIS may grant an exception for extreme hardship or cultural reasons)",
+      "Both must be legally free to marry"
+     ],
+     "url": "https://travel.state.gov/content/travel/en/us-visas/immigrate/family-immigration/nonimmigrant-visa-for-a-fiance-k-1.html"
+    },
+    {
+     "es": "Petición de cónyuge (Formulario I-130) para residencia permanente",
+     "en": "Spouse petition (Form I-130) for permanent residence",
+     "for_es": "Ciudadanos estadounidenses o residentes permanentes (Green Card) que quieren traer a su cónyuge a vivir en EE. UU.; si llevan menos de 2 años casados, la residencia es condicional y se retiran las condiciones con el formulario I-751.",
+     "for_en": "U.S. citizens or Green Card holders bringing their spouse to live in the U.S.; if married less than 2 years, residence is conditional and conditions are removed with Form I-751.",
+     "evidence_es": [
+      "Copia del certificado de matrimonio civil",
+      "Copias de sentencias de divorcio, certificados de defunción o anulaciones de matrimonios anteriores",
+      "Fotos tipo pasaporte de ambos",
+      "Prueba de cambios legales de nombre",
+      "Prueba de ciudadanía o de residencia permanente del solicitante"
+     ],
+     "evidence_en": [
+      "A copy of your civil marriage certificate",
+      "Copies of divorce decrees, death certificates, or annulment decrees ending all previous marriages",
+      "Passport-style photos of you and your spouse",
+      "Evidence of all legal name changes",
+      "Proof of the petitioner's U.S. citizenship or permanent resident status"
+     ],
+     "url": "https://www.uscis.gov/family/bring-spouse-to-live-in-US"
+    }
+   ],
+   "warning": {
+    "es": "La ley federal de EE. UU. (8 U.S.C. 1325(c)) castiga con hasta 5 años de prisión y multas de hasta 250.000 dólares a quien contraiga matrimonio para eludir las leyes de inmigración.",
+    "en": "U.S. federal law (8 U.S.C. 1325(c)) punishes anyone who marries to evade immigration laws with up to 5 years in prison and fines up to $250,000.",
+    "url": "https://www.law.cornell.edu/uscode/text/8/1325"
+   }
+  },
+  "ES": {
+   "routes": [
+    {
+     "es": "Autorización de residencia temporal de familiares de personas con nacionalidad española (Hoja 18, modelo EX-24)",
+     "en": "Temporary residence for family members of Spanish nationals (Sheet 18, form EX-24)",
+     "for_es": "Cónyuge mayor de 18 años, pareja inscrita en un registro público de la UE/EEE/Suiza, o pareja estable debidamente probada (al menos 12 meses de convivencia, salvo hijos en común) de una persona española, siempre que convivan.",
+     "for_en": "Spouse over 18, partner registered in an EU/EEA/Swiss public register, or duly proven stable partner (at least 12 months living together, unless they have children in common) of a Spanish national, provided they live together.",
+     "evidence_es": [
+      "Documentación acreditativa de la existencia del vínculo familiar con el familiar español",
+      "En pareja estable: documentación que justifique la relación estable, el tiempo de convivencia y, en su caso, certificado de nacimiento de los hijos comunes",
+      "Declaración responsable del familiar español de que no reside con él en España otro cónyuge o pareja",
+      "El matrimonio o la inscripción no debe haberse celebrado en fraude de ley"
+     ],
+     "evidence_en": [
+      "Documents proving the family relationship with the Spanish family member",
+      "For a stable partner: documents proving the stable relationship, the time living together and, where applicable, birth certificates of children in common",
+      "Signed statement by the Spanish national that no other spouse or partner lives with them in Spain",
+      "The marriage or registration must not have been entered into in fraud of law"
+     ],
+     "url": "https://www.inclusion.gob.es/web/migraciones/w/18.-autorizacion-de-residencia-temporal-de-familiares-de-personas-con-nacionalidad-espanola"
+    },
+    {
+     "es": "Tarjeta de residencia de familiar de ciudadano de la Unión Europea (Hoja 62, modelo EX-19)",
+     "en": "Residence card for family members of EU citizens (Sheet 62, form EX-19)",
+     "for_es": "Cónyuge, pareja inscrita en un registro público de un Estado de la UE/EEE, o pareja de hecho no inscrita con vínculo duradero (al menos un año de convivencia continuada, salvo hijos en común) de un ciudadano de la UE/EEE que reside en España.",
+     "for_en": "Spouse, partner registered in a public register of an EU/EEA state, or unregistered partner in a durable relationship (at least one year living together continuously, unless they have children in common) of an EU/EEA citizen residing in Spain.",
+     "evidence_es": [
+      "Documentación acreditativa de la existencia del vínculo familiar con el ciudadano de la UE/EEE",
+      "En pareja no registrada: documentación de que constituyen una pareja estable con vínculo duradero, justificación del tiempo de convivencia marital o certificado de nacimiento de los hijos comunes",
+      "Matrimonio e inscripción como pareja registrada son incompatibles entre sí"
+     ],
+     "evidence_en": [
+      "Documents proving the family relationship with the EU/EEA citizen",
+      "For an unregistered partner: documents showing a stable couple with a durable relationship, proof of time living together or birth certificates of children in common",
+      "Marriage and registered partnership are mutually incompatible"
+     ],
+     "url": "https://www.inclusion.gob.es/web/migraciones/w/62.-tarjeta-de-residencia-de-familiar-de-ciudadano-de-la-union-europea"
+    },
+    {
+     "es": "Autorización de residencia temporal por reagrupación familiar (Hoja 8, modelo EX-02)",
+     "en": "Temporary residence through family reunification (Sheet 8, form EX-02)",
+     "for_es": "Cónyuge, o persona mayor de 18 años con relación de afectividad análoga a la conyugal, de un extranjero no comunitario que reside legalmente en España; solo se puede reagrupar a un cónyuge o pareja.",
+     "for_en": "Spouse, or person over 18 in a relationship similar to marriage, of a non-EU foreign national legally residing in Spain; only one spouse or partner may be reunited.",
+     "evidence_es": [
+      "Pareja estable: acreditar suficientemente una convivencia análoga a la conyugal, dentro o fuera de España, de al menos doce meses continuados (no exigible si hay hijos comunes y se mantiene el vínculo)",
+      "Declaración jurada del reagrupante de no residir con él en España otro cónyuge o pareja",
+      "Si está casado en segundas o posteriores nupcias, resolución judicial sobre la situación del cónyuge anterior y sus hijos"
+     ],
+     "evidence_en": [
+      "Stable partner: sufficiently prove a relationship of living together similar to marriage, in or outside Spain, for at least twelve continuous months (not required if they have children in common and the relationship continues)",
+      "Sworn statement by the sponsor that no other spouse or partner lives with them in Spain",
+      "If married for a second or subsequent time, court ruling on the situation of the former spouse and children"
+     ],
+     "url": "https://www.inclusion.gob.es/web/migraciones/w/autorizacion-de-residencia-temporal-por-reagrupacion-familiar"
+    }
+   ],
+   "warning": {
+    "es": "La Ley Orgánica 4/2000 (art. 53.2.b) considera infracción grave contraer matrimonio o simular una relación afectiva con ánimo de lucro o para obtener indebidamente un derecho de residencia.",
+    "en": "Organic Law 4/2000 (art. 53.2.b) classes as a serious offence marrying or simulating a relationship for profit or to improperly obtain a right of residence.",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2000-544"
+   }
+  },
+  "AU": {
+   "routes": [
+    {
+     "es": "Visado de pareja solicitado en Australia (subclases 820 y 801)",
+     "en": "Partner visa – apply in Australia (subclasses 820 and 801)",
+     "for_es": "Cónyuge (casado) o pareja de hecho (de facto) de un ciudadano australiano, residente permanente australiano o ciudadano neozelandés elegible; se solicitan juntos el temporal (820) y el permanente (801) y hay que estar en Australia al solicitar. La pareja de hecho normalmente debe llevar al menos 12 meses de relación antes de solicitar (con excepciones, p. ej. relación registrada en un estado o territorio).",
+     "for_en": "Spouse (married) or de facto partner of an Australian citizen, Australian permanent resident or eligible New Zealand citizen; the temporary (820) and permanent (801) visas are applied for together and you must be in Australia when you apply. De facto partners usually must have been in the relationship for at least 12 months before applying (with exceptions, e.g. relationship registered with a State/Territory).",
+     "evidence_es": [
+      "Historia escrita de la relación: cómo, cuándo y dónde se conocieron, cómo se desarrolló, cuándo empezaron a convivir, se comprometieron o casaron, qué hacen juntos, tiempo separados, hechos importantes y planes de futuro",
+      "Certificado de matrimonio u otra prueba de que el matrimonio es válido en Australia; si es pareja de hecho, pruebas de la relación de hecho",
+      "Finanzas compartidas: hipoteca o alquiler conjunto, préstamos conjuntos, cuentas bancarias conjuntas, facturas del hogar a nombre de ambos",
+      "Hogar compartido: declaración sobre el reparto de tareas, correo dirigido a ambos, responsabilidad conjunta de hijos, pruebas de la forma de convivencia",
+      "Aspectos sociales: declaraciones de 2 testigos mayores de 18 años que conozcan a la pareja (Formulario 888), invitaciones conjuntas, amigos en común, viajes y actividades juntos",
+      "Compromiso: conocimiento mutuo de antecedentes y familia, asuntos personales combinados, mantener el contacto cuando están separados, no ser familiares; también los términos de los testamentos"
+     ],
+     "evidence_en": [
+      "Written relationship history: how, when and where you first met, how the relationship developed, when you moved in together, got engaged or married, what you do together, time spent apart, significant events and future plans",
+      "Marriage certificate or other evidence the marriage is valid in Australia; for de facto partners, evidence of the de facto relationship",
+      "Shared finances: joint mortgage or lease, joint loans for major assets, joint bank account statements, household bills in both names",
+      "Shared household: statement on how housework is shared, mail addressed to you both, joint responsibility for children, proof of living arrangements",
+      "Social matters: statements from 2 witnesses aged 18+ who know you and your relationship (Form 888), joint invitations, friends in common, joint travel and activities",
+      "Commitment: knowledge of each other's background and family, combined personal matters, staying in touch when apart, not related by family; terms of your wills may also be provided"
+     ],
+     "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/partner-onshore/temporary-820"
+    },
+    {
+     "es": "Visado de matrimonio futuro (subclase 300)",
+     "en": "Prospective Marriage visa (subclass 300)",
+     "for_es": "Personas mayores de 18 años, fuera de Australia al solicitar, que tienen intención de casarse con su futuro cónyuge (ciudadano australiano, residente permanente o neozelandés elegible) antes de que termine el visado; deben haberse conocido en persona siendo adultos.",
+     "for_en": "People aged 18+, outside Australia when applying, who intend to marry their prospective spouse (an Australian citizen, permanent resident or eligible New Zealand citizen) before the visa period ends; must have met face to face as adults.",
+     "evidence_es": [
+      "Declaraciones de 2 testigos mayores de 18 años que conozcan a ambos y la relación (Formulario 888)",
+      "Prueba de que se han conocido en persona siendo adultos y se conocen personalmente",
+      "Prueba (como una carta de quien oficiará la boda) de que se casarán en los 9 meses siguientes a la concesión del visado",
+      "Prueba de que tienen la intención genuina de vivir como cónyuges",
+      "Declaraciones escritas sobre la historia de la relación: cómo, cuándo y dónde se conocieron y cómo se desarrolló"
+     ],
+     "evidence_en": [
+      "Statements from 2 witnesses aged 18+ who know you both and your relationship (Form 888)",
+      "Evidence you have met face-to-face as adults and know each other personally",
+      "Evidence (such as a letter from the wedding officiant) that you will marry within 9 months of the visa grant",
+      "Evidence that you genuinely intend to live as spouses",
+      "Written statements on the history of the relationship: how, when and where you first met and how it developed"
+     ],
+     "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/prospective-marriage-300"
+    }
+   ],
+   "warning": {
+    "es": "La Ley de Migración australiana de 1958 (art. 240) castiga con hasta 10 años de prisión organizar un matrimonio con la intención de ayudar a alguien a obtener un visado gracias a ese matrimonio.",
+    "en": "Australia's Migration Act 1958 (s 240) makes it an offence, punishable by up to 10 years' imprisonment, to arrange a marriage intending to help someone get a visa because of that marriage.",
+    "url": "https://www5.austlii.edu.au/au/legis/cth/consol_act/ma1958118/s240.html"
+   }
+  },
+  "CA": {
+   "routes": [
+    {
+     "es": "Patrocinio de cónyuge (Spousal sponsorship)",
+     "en": "Spousal sponsorship",
+     "for_es": "Ciudadanos canadienses, residentes permanentes o personas registradas bajo la Indian Act, mayores de 18 años, que patrocinan a su cónyuge legalmente casado/a (18+ años, de cualquier género) en una relación genuina, no solo para obtener la residencia permanente. El matrimonio celebrado fuera de Canadá debe ser legal allí y en Canadá.",
+     "for_en": "Canadian citizens, permanent residents or persons registered under the Indian Act, aged 18+, sponsoring a legally married spouse (18+, any gender) in a genuine relationship, not only for the purpose of getting permanent resident status. A marriage performed outside Canada must be legally recognized there and in Canada.",
+     "evidence_es": [
+      "Relación genuina, no solo con el fin de obtener la residencia permanente",
+      "Matrimonio legalmente celebrado en Canadá o, si fue fuera, reconocido legalmente en ese país y en Canadá",
+      "Documentos según la lista de comprobación (document checklist) oficial de IRCC"
+     ],
+     "evidence_en": [
+      "A genuine relationship, not only for the purpose of getting permanent resident status",
+      "Marriage legally performed in Canada or, if outside Canada, legally recognized both where it took place and in Canada",
+      "Documents as set out in the official IRCC document checklist"
+     ],
+     "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/family-sponsorship/spouse-partner-children/who-you-can-sponsor.html"
+    },
+    {
+     "es": "Patrocinio de pareja de hecho (common-law partner)",
+     "en": "Common-law partner sponsorship",
+     "for_es": "Pareja no casada, mayor de 18 años, de cualquier género, que ha vivido con el patrocinador al menos 12 meses seguidos en una relación conyugal, sin separaciones largas (las ausencias deben ser cortas y temporales).",
+     "for_en": "Unmarried partner aged 18+, any gender, who has lived with the sponsor for at least 12 consecutive months in a conjugal relationship without long periods apart (absences must be short and temporary).",
+     "evidence_es": [
+      "Compartir el mismo hogar",
+      "Apoyarse mutuamente en lo económico y lo emocional",
+      "Tener hijos en común, si es el caso",
+      "Presentarse en público como pareja"
+     ],
+     "evidence_en": [
+      "Share the same home",
+      "Support each other financially and emotionally",
+      "Have children together, if applicable",
+      "Present yourselves in public as a couple"
+     ],
+     "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/application/application-forms-guides/guide-5289-sponsor-your-spouse-common-law-partner-conjugal-partner-dependent-child-complete-guide.html"
+    },
+    {
+     "es": "Patrocinio de pareja conyugal (conjugal partner)",
+     "en": "Conjugal partner sponsorship",
+     "for_es": "Pareja que vive fuera de Canadá, mayor de 18 años, en una relación exclusiva e interdependiente con el patrocinador durante al menos 1 año, que no puede vivir con él ni casarse por motivos legales, migratorios, sociales, culturales o religiosos (p. ej. estado civil, orientación sexual, persecución).",
+     "for_en": "Partner living outside Canada, aged 18+, in an exclusive and mutually interdependent relationship with the sponsor for at least 1 year, who cannot live with the sponsor or marry because of legal, immigration, social, cultural or religious reasons (e.g. marital status, sexual orientation, persecution).",
+     "evidence_es": [
+      "Un grado significativo de vínculo e interdependencia mutua entre ambos (vidas compartidas en lo físico, emocional, económico y social)",
+      "Pruebas de los obstáculos o restricciones que les impiden vivir juntos o casarse",
+      "Relación genuina de al menos 12 meses, no solo para obtener la residencia permanente"
+     ],
+     "evidence_en": [
+      "A significant degree of attachment and mutual interdependence (lives shared physically, emotionally, financially and socially)",
+      "Proof of the obstacles or restrictions preventing them from living together or marrying",
+      "A genuine relationship of at least 12 months, not only for the purpose of getting permanent resident status"
+     ],
+     "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/family-sponsorship/spouse-partner-children/who-you-can-sponsor.html"
+    }
+   ],
+   "warning": {
+    "es": "El Gobierno de Canadá advierte que es un delito casarse con un ciudadano canadiense o residente permanente solo para entrar en Canadá; se denegará el visado y puede prohibirse la entrada durante 5 años.",
+    "en": "The Government of Canada warns that it is a crime to marry a Canadian citizen or permanent resident simply to gain entry to Canada; the visa will be refused and you may be banned from travel to Canada for 5 years.",
+    "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/protect-fraud/marriage-fraud.html"
+   }
+  },
+  "GB": {
+   "routes": [
+    {
+     "es": "Visado familiar como pareja o cónyuge (Family visa – partner or spouse)",
+     "en": "Family visa – partner or spouse",
+     "for_es": "Personas de 18 años o más cuya pareja (también 18+) es ciudadana británica o irlandesa, está asentada en el Reino Unido, tiene estatus de protección u otros estatus indicados, y que tienen intención de vivir juntos de forma permanente en el Reino Unido. Hay que probar matrimonio o unión civil reconocidos, o al menos 2 años de convivencia, o 2 años de relación sin poder convivir (por trabajo, estudios o cultura).",
+     "for_en": "People aged 18+ whose partner (also 18+) is a British or Irish citizen, settled in the UK, has protection status or another listed status, and who intend to live together permanently in the UK. You must prove a UK-recognised marriage or civil partnership, or at least 2 years living together, or a 2-year relationship where you cannot live together (work, study or cultural reasons).",
+     "evidence_es": [
+      "Pruebas emitidas por el gobierno, un banco, un casero, una compañía de suministros o un profesional médico, de menos de 4 años, que confirmen la relación (que viven juntos, comparten gastos o están casados o en unión civil)",
+      "Certificado de matrimonio o de unión civil",
+      "Contrato de alquiler, facturas de suministros o del Council Tax en la misma dirección o pagadas juntos",
+      "Extracto de una cuenta bancaria conjunta o que confirme el mismo domicilio",
+      "Carta del médico o dentista que confirme el mismo domicilio",
+      "Alternativas: facturas puntuales (veterinario, reparaciones), inscripción en el censo electoral en la misma dirección, documentos de financiación de estudios con el mismo domicilio",
+      "Si no conviven: pruebas de comunicación regular, apoyo económico mutuo, cuidado de hijos en común y tiempo juntos como pareja (vacaciones o eventos)"
+     ],
+     "evidence_en": [
+      "Evidence from the government, a bank, landlord, utility provider or medical professional, less than 4 years old, confirming the relationship (that you live together, share expenses or are married or in a civil partnership)",
+      "A marriage or civil partnership certificate",
+      "A tenancy agreement, utility bills or Council Tax bills confirming the same address or paying bills together",
+      "A joint bank account statement or one confirming the same address",
+      "A letter from your doctor or dentist confirming the same address",
+      "Alternatives: one-off bills (vet's fees, home repairs), voting register letters for the same address, student finance paperwork with the same address",
+      "If you do not live together: evidence that you communicate regularly, support each other financially, care for children together and spend time together as a couple (holidays or events)"
+     ],
+     "url": "https://www.gov.uk/uk-family-visa/partner-spouse"
+    },
+    {
+     "es": "Visado familiar como prometido/a o futura pareja civil (fiancé, fiancée or proposed civil partner)",
+     "en": "Family visa – fiancé, fiancée or proposed civil partner",
+     "for_es": "Personas que van a casarse o formar una unión civil en el Reino Unido en los 6 meses siguientes a su llegada con una pareja que cumple los requisitos; no pueden trabajar ni estudiar durante el compromiso y, tras casarse, deben solicitar la extensión.",
+     "for_en": "People who will marry or enter a civil partnership in the UK within 6 months of arriving with an eligible partner; they cannot work or study during the engagement and must apply to extend after marrying.",
+     "evidence_es": [
+      "Prueba de que planean casarse o formar una unión civil en los 6 meses siguientes a la llegada",
+      "Prueba de que cualquier matrimonio o unión civil anterior ha terminado"
+     ],
+     "evidence_en": [
+      "Proof that you plan to marry or become civil partners within 6 months of arriving in the UK",
+      "Proof that any previous marriages or civil partnerships have ended"
+     ],
+     "url": "https://www.gov.uk/uk-family-visa/partner-spouse"
+    }
+   ],
+   "warning": {
+    "es": "El Ministerio del Interior británico considera los matrimonios simulados un abuso grave de las normas de inmigración: puede denegar o cancelar el permiso de quien participe en ellos e investiga a quienes ayudan a organizarlos.",
+    "en": "The UK Home Office views sham marriages as a significant abuse of the Immigration Rules: it may refuse or cancel permission for anyone involved and takes action against those who assist others to engage in them.",
+    "url": "https://www.gov.uk/government/publications/powers-and-operational-procedure-caseworker-guidance/marriage-investigations-accessible"
+   }
+  },
+  "DE": {
+   "routes": [
+    {
+     "es": "Visado de reagrupación familiar con cónyuge o prometido/a alemán/a",
+     "en": "Family reunion visa – joining a German spouse or fiancé(e)",
+     "for_es": "Personas casadas o que van a casarse con un ciudadano alemán y quieren residir en Alemania más de 3 meses; se expide un visado nacional y después el permiso de residencia en Alemania (información de las misiones alemanas en EE. UU.).",
+     "for_en": "People married to, or going to marry, a German citizen who wish to live in Germany for more than 3 months; a national visa is issued, followed by a residence permit in Germany (information from the German missions in the U.S.).",
+     "evidence_es": [
+      "Certificado de matrimonio original (visado de reagrupación de cónyuge)",
+      "Para el visado de prometido/a: prueba de haber presentado la solicitud de matrimonio ante el Registro Civil alemán (Anmeldung zur Eheschließung)",
+      "Copia del pasaporte del cónyuge o prometido/a alemán/a y su certificado de empadronamiento (Meldebescheinigung)",
+      "Carta de invitación del cónyuge o prometido/a",
+      "Conocimientos básicos de alemán (nivel A1) al reunirse con cónyuge o prometido/a, salvo excepciones",
+      "Las misiones pueden pedir documentos adicionales en cualquier momento"
+     ],
+     "evidence_en": [
+      "Original marriage certificate (spouse reunion visa)",
+      "For a fiancé(e) visa: proof of filing a notice of intended marriage with the German Registrar's Office (Anmeldung zur Eheschließung)",
+      "Passport copy of the German spouse or fiancé(e) and their registration certificate (Meldebescheinigung)",
+      "Letter of invitation from the spouse or fiancé(e)",
+      "Basic German skills (level A1) when joining a spouse or fiancé(e), with exceptions",
+      "The missions may ask for additional documents at any time"
+     ],
+     "url": "https://www.germany.info/resource/blob/977612/1a7e6612a1988f364a5aafcf0d019357/familiy-reunion-german-familymember-data.pdf"
+    },
+    {
+     "es": "Visado de reagrupación familiar de cónyuge o pareja registrada de un ciudadano no comunitario",
+     "en": "Family reunification visa for spouses or registered partners of non-EU nationals",
+     "for_es": "Cónyuge mayor de 18 años de un trabajador cualificado de un tercer país con permiso de residencia, de establecimiento o Tarjeta Azul UE en Alemania; las parejas no casadas pueden acogerse si su unión civil está registrada oficialmente en su país y genera efectos y obligaciones legales.",
+     "for_en": "Spouse aged 18+ of a third-country skilled worker holding a residence permit, settlement permit or EU Blue Card in Germany; unmarried partners can benefit if their civil partnership is officially registered in their country and has legal effects and obligations.",
+     "evidence_es": [
+      "Pasaporte y certificado de matrimonio, de unión civil o de pareja registrada",
+      "La unión civil debe estar registrada en el país correspondiente (inscrita en archivos o registros oficiales) y generar efectos y obligaciones legales",
+      "Consultar con la embajada alemana qué otros documentos se exigen"
+     ],
+     "evidence_en": [
+      "Passport and marriage certificate, civil partnership certificate or registered partnership certificate",
+      "The civil partnership must be registered in the respective country (recorded in official files or registers) and give rise to legal effects and obligations",
+      "Check with your local German embassy which other documents are required"
+     ],
+     "url": "https://www.make-it-in-germany.com/en/visa-recognition/family-reunification/spouses-joining-non-eu-citizens"
+    }
+   ],
+   "warning": {
+    "es": "La Ley de Residencia alemana (art. 27.1a AufenthG) prohíbe la reagrupación familiar cuando consta que el matrimonio se contrajo exclusivamente para permitir la entrada y la residencia en Alemania.",
+    "en": "Germany's Residence Act (Section 27(1a) AufenthG) bars family reunification where it is established that the marriage was entered into solely to enable entry into and residence in Germany.",
+    "url": "https://www.gesetze-im-internet.de/aufenthg_2004/__27.html"
+   }
+  },
+  "IE": {
+   "routes": [
+    {
+     "es": "Visado de reagrupación familiar (Join Family visa) para cónyuge o pareja civil de un ciudadano irlandés",
+     "en": "Join Family visa – spouse or civil partner of an Irish national",
+     "for_es": "Cónyuges o parejas civiles de ciudadanos irlandeses que quieren reunirse con ellos en Irlanda; el matrimonio o unión civil debe poder reconocerse en la legislación irlandesa más allá del sistema de inmigración.",
+     "for_en": "Spouses or civil partners of Irish nationals who wish to join them in Ireland; the marriage or civil partnership must be capable of recognition under Irish law for purposes outside the immigration system.",
+     "evidence_es": [
+      "La responsabilidad de probar que la relación es genuina recae en el solicitante y su patrocinador",
+      "Certificado de matrimonio o de unión civil",
+      "Si no han convivido desde la boda: relato completo de la historia de la relación (dónde y cuándo se conocieron), con pruebas como visados, sellos de entrada y salida, fotografías y correspondencia por correo electrónico o teléfono",
+      "La relación debe incluir varios encuentros en persona (sin contar webcam); no basta una relación desarrollada solo por internet, teléfono o SMS"
+     ],
+     "evidence_en": [
+      "The responsibility to prove the relationship is genuine rests on the applicant and the sponsor",
+      "Marriage certificate or civil partnership certificate",
+      "If you have not lived together since the marriage: a full account of the relationship history (where and when you met), evidenced for example by visas, entry/exit stamps, photographs and email or telephone correspondence",
+      "The relationship must include a number of face-to-face meetings (excluding webcam); a relationship developed solely over the internet, telephone or SMS is not sufficient"
+     ],
+     "url": "https://www.irishimmigration.ie/coming-to-join-family-in-ireland/joining-an-irish-national/join-family-visa/"
+    },
+    {
+     "es": "Pareja de hecho (de facto) de un ciudadano irlandés",
+     "en": "De facto partner of an Irish national",
+     "for_es": "Personas en una relación comprometida y de larga duración con un ciudadano irlandés, con al menos 2 años de convivencia; mantener la relación solo con visitas no basta.",
+     "for_en": "People in a committed, long-term relationship with an Irish national, with at least 2 years of cohabitation; maintaining the relationship only through visits is not sufficient.",
+     "evidence_es": [
+      "Prueba de convivencia de 2 años o más: carta del casero o agencia, contrato de alquiler, hipoteca o escrituras, facturas de suministros de ambos, pagos de alquiler o hipoteca (extractos bancarios fechados)",
+      "Historia detallada de la relación con pruebas verificables, incluida la fecha de inicio de la relación y de la convivencia (cartas, mensajes, correos, llamadas, reservas, prueba de estar en el mismo país al empezar)",
+      "Prueba de interdependencia económica: transferencias, cuentas conjuntas, compras, bienes o préstamos conjuntos",
+      "Plan de alojamiento en Irlanda",
+      "Documentos de matrimonios anteriores, divorcio o defunción, si procede"
+     ],
+     "evidence_en": [
+      "Evidence of cohabitation of 2 years or more: landlord or agency letter, tenancy agreement, mortgage or property deeds, utility bills for both, proof of rent or mortgage payments (dated bank statements)",
+      "Detailed relationship history with verifiable documents, including when the relationship and cohabitation began (letters, messages, emails, phone calls, bookings, proof of being in the same country when it began)",
+      "Evidence of financial inter-dependence: transfer receipts, joint accounts, joint purchases, joint assets or loans",
+      "Accommodation plan in Ireland",
+      "Previous marriage, divorce or death certificates, where applicable"
+     ],
+     "url": "https://www.irishimmigration.ie/coming-to-join-family-in-ireland/joining-an-irish-national/de-facto-partner-of-an-irish-national/"
+    }
+   ],
+   "warning": {
+    "es": "El Gobierno de Irlanda incluye el matrimonio de conveniencia (cuando una parte se casa solo para obtener una ventaja migratoria) entre los impedimentos para casarse en Irlanda.",
+    "en": "The Government of Ireland lists a marriage of convenience (where a party marries solely for an immigration advantage) among the impediments to marriage in Ireland.",
+    "url": "https://www.gov.ie/en/department-of-social-protection/publications/impediments-to-marriage-in-ireland/"
+   }
+  },
+  "PT": {
+   "routes": [
+    {
+     "es": "Reagrupación familiar (art. 98 de la Ley 23/2007) con cónyuge o pareja de hecho de un extranjero residente",
+     "en": "Family reunification (art. 98, Law 23/2007) with the spouse or de facto partner of a foreign resident",
+     "for_es": "Cónyuge, o pareja que mantiene con el ciudadano extranjero residente en Portugal una unión de hecho debidamente probada conforme a la ley, dentro o fuera del territorio portugués; se solicita a la AIMA y, si el familiar está fuera, después se pide el visado de residencia.",
+     "for_en": "Spouse, or partner in a duly proven de facto union under the law with the foreign national residing in Portugal, inside or outside Portuguese territory; the application is made to AIMA and, if the family member is abroad, a residence visa is then requested.",
+     "evidence_es": [
+      "Prueba de los vínculos familiares",
+      "En unión de hecho: documentos que acrediten la existencia de la unión de hecho desde hace más de 2 años",
+      "Permiso de residencia del ciudadano residente en Portugal",
+      "Los documentos en lengua extranjera deben ir acompañados de traducción (notario portugués o consulado)"
+     ],
+     "evidence_en": [
+      "Proof of family ties",
+      "For a de facto union: documents proving the de facto union has existed for more than 2 years",
+      "Residence permit of the person residing in Portugal",
+      "Documents in a foreign language must be accompanied by a translation (Portuguese notary or consulate)"
+     ],
+     "url": "https://aima.gov.pt/pt/viver/reagrupamento-familiar-com-familiar-fora-de-territorio-nacional-art-98-o-n-o-1"
+    },
+    {
+     "es": "Tarjeta de residencia para familiares de ciudadanos de la UE (CRUE)",
+     "en": "Residence card for family members of EU nationals (CRUE)",
+     "for_es": "Cónyuge o pareja de hecho, nacional de un tercer país, de un ciudadano de la UE, EEE, Andorra o Suiza que reside en Portugal más de 3 meses.",
+     "for_en": "Third-country national spouse or de facto partner of an EU, EEA, Andorran or Swiss national residing in Portugal for more than 3 months.",
+     "evidence_es": [
+      "Si están casados: certificado completo de nacimiento o acta de matrimonio, apostillado según el Convenio de La Haya",
+      "Si son pareja de hecho: certificados de nacimiento de ambos y documento que pruebe la vida en común desde hace al menos 2 años",
+      "Documento de identidad del ciudadano de la UE y declaración de responsabilidad firmada por él",
+      "Fotocopia de las páginas del pasaporte con movimientos"
+     ],
+     "evidence_en": [
+      "If married: full birth certificate or marriage record, apostilled under the Hague Convention",
+      "If in a de facto union: birth certificates of both and a document proving life together for at least 2 years",
+      "Identity document of the EU national and a statement of responsibility signed by them",
+      "Photocopy of the passport pages showing travel movements"
+     ],
+     "url": "https://aima.gov.pt/pt/nacionais-ue-e-familiares/familiares-de-nacionais-ue/cartao-de-residencia-para-familiares-de-nacionais-ue"
+    }
+   ],
+   "warning": {
+    "es": "La Ley de Extranjería portuguesa (art. 186 de la Ley 23/2007) castiga con prisión de uno a cinco años casarse o vivir en unión de hecho con el único objetivo de obtener un visado, un permiso de residencia o la nacionalidad.",
+    "en": "Portugal's Foreigners Law (art. 186, Law 23/2007) punishes with one to five years in prison marrying or living in a de facto union solely to obtain a visa, residence permit or nationality.",
+    "url": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?artigo_id=920A0186&ficha=1&nid=920&pagina=1&tabela=leis"
+   }
+  }
+ }
+}

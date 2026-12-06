@@ -3,7 +3,7 @@
  "company": "Community16 LLC",
  "company_place": "Albuquerque, Nuevo México, EE. UU.",
  "company_place_en": "Albuquerque, New Mexico, USA",
- "contact_email": "community16jalda@gmail.com",
+ "contact_email": "info@visaglobo.com",
  "owner_email": "community16jalda@gmail.com",
  "premium_price_eur": 5,
  "premium_checkout_url": "",
@@ -24,6 +24,7 @@
  "company_state_es": "Sociedad de responsabilidad limitada registrada en Nuevo México (EE. UU.)",
  "company_state_en": "Limited liability company registered in New Mexico (USA)",
  "company_phone": "+1 505 437 5675",
- "secondary_email": "community16jalda+visados@gmail.com",
- "secondary_email_note": "Correo secundario para las redes de la web: llega solo a la bandeja principal community16jalda@gmail.com"
+ "social_email": "social@visaglobo.com",
+ "api_url": "",
+ "telegram_bot": ""
 }

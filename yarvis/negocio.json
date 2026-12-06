@@ -20,7 +20,7 @@
     ]
   },
   "tipo": "suscripcion",
-  "descripcion": "Plataforma de guías de visados, residencia y derechos para inmigrantes con enlaces oficiales y alertas diarias en Telegram.",
+  "descripcion": "Ayuda directa para emigrar legalmente a cualquier país: cómo funciona cada país, documentos al llegar, visados con enlaces oficiales, fichas de derechos, parejas reales y comunidad por países.",
   "productos": [
     {
       "nombre": "Gratis",
@@ -56,11 +56,19 @@
     "mejora_diaria": true,
     "arreglos_automaticos": true,
     "cambios_grandes": "pedir_permiso",
-    "publicar_redes": "pedir_permiso"
+    "publicar_redes": "auto_con_veto"
   },
   "motores_propios": [
     "visa_update.yml"
   ],
   "creada": "2026-12-04",
-  "revisada_por_dueno": false
+  "revisada_por_dueno": false,
+  "contacto": {
+    "info": "info@visaglobo.com",
+    "social": "social@visaglobo.com"
+  },
+  "telegram_personal": {
+    "servidor": "cloudflare/worker.js",
+    "estado": "listo para encender (ver autorizaciones)"
+  }
 }

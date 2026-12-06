@@ -14,7 +14,7 @@ import urllib.parse
 import urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SITE = os.environ.get("SITE_URL", "https://ivanjalda.github.io/Visados/")
+SITE = os.environ.get("SITE_URL", "https://visaglobo.com/")
 
 
 def load(name):

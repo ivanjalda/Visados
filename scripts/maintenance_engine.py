@@ -117,7 +117,7 @@ def main():
             warnings.append(f"No se pudieron regenerar las páginas: {type(e).__name__}")
 
     # 5. ¿Responde la web publicada?
-    site = ((load("site_config.json", {}) or {}).get("site_url") or "https://ivanjalda.github.io/Visados/")
+    site = ((load("site_config.json", {}) or {}).get("site_url") or "https://visaglobo.com/")
     live = False
     try:
         with urllib.request.urlopen(urllib.request.Request(site, headers={"User-Agent": "VisaHubMaint/1.0"}), timeout=20) as r:

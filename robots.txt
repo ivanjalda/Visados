@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ivanjalda.github.io/Visados/sitemap.xml
+Sitemap: https://visaglobo.com/sitemap.xml

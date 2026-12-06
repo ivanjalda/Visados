@@ -57,7 +57,7 @@ def h(t):
 
 
 CFG = load("site_config.json", {}) or {}
-SITE = (CFG.get("site_url") or "https://ivanjalda.github.io/Visados/").rstrip("/") + "/"
+SITE = (CFG.get("site_url") or "https://visaglobo.com/").rstrip("/") + "/"
 BRAND = CFG.get("brand", "Global Visa Hub")
 
 TX = {

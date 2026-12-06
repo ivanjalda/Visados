@@ -1,0 +1,160 @@
+{
+ "actualizado": "2026-12-06T22:16:27.607807+00:00",
+ "regla": "auto_con_veto_2h",
+ "posts": [
+  {
+   "id": "2026-12-06-hub",
+   "date": "2026-12-06",
+   "kind": "hub",
+   "image_es": "social/q-2026-12-06-es.png",
+   "image_en": "social/q-2026-12-06-en.png",
+   "caption_es": "Emigrar a Australia: la guía completa\n\nVías legales, documentos al llegar, dónde dormir los primeros días y tus derechos. Con enlaces oficiales.\n\n👉 https://visaglobo.com/guias/es/emigrar-a-australia.html\n\n#emigrar #inmigracion #visados #latinosenusa #residencia",
+   "caption_en": "Moving to Australia: the complete guide\n\nLegal routes, documents on arrival, where to sleep the first days and your rights. With official links.\n\n👉 https://visaglobo.com/guias/en/move-to-australia.html\n\n#immigration #moveabroad #visa #immigrants #newcomers",
+   "revisado": true,
+   "estado": {}
+  },
+  {
+   "id": "2026-12-07-country",
+   "date": "2026-12-07",
+   "kind": "country",
+   "image_es": "social/q-2026-12-07-es.png",
+   "image_en": "social/q-2026-12-07-en.png",
+   "caption_es": "¿Quieres vivir en Suiza?\n\n5 vías legales: Estancia corta (Schengen), Trabajo, Estudio, Familia.\n\n👉 https://visaglobo.com/guias/es/suiza.html\n\n#emigrar #inmigracion #visados #latinosenusa #residencia",
+   "caption_en": "Want to live in Switzerland?\n\n5 legal routes: Short stay (Schengen), Work, Study, Family.\n\n👉 https://visaglobo.com/guias/en/switzerland.html\n\n#immigration #moveabroad #visa #immigrants #newcomers",
+   "revisado": true,
+   "estado": {}
+  },
+  {
+   "id": "2026-12-08-right",
+   "date": "2026-12-08",
+   "kind": "right",
+   "image_es": "social/q-2026-12-08-es.png",
+   "image_en": "social/q-2026-12-08-en.png",
+   "caption_es": "Convención Internacional sobre los Trabajadores Migratorios (1990)\n\nProtege los derechos laborales y humanos de las personas trabajadoras migrantes y sus familias.\n\n👉 https://visaglobo.com/?lang=es#derechos\n\n#emigrar #inmigracion #visados #latinosenusa #residencia",
+   "caption_en": "International Convention on Migrant Workers (1990)\n\nProtects the labour and human rights of migrant workers and their families.\n\n👉 https://visaglobo.com/?lang=en#derechos\n\n#immigration #moveabroad #visa #immigrants #newcomers",
+   "revisado": true,
+   "estado": {}
+  },
+  {
+   "id": "2026-12-09-hub",
+   "date": "2026-12-09",
+   "kind": "hub",
+   "image_es": "social/q-2026-12-09-es.png",
+   "image_en": "social/q-2026-12-09-en.png",
+   "caption_es": "Emigrar a Estados Unidos: la guía completa\n\nVías legales, documentos al llegar, dónde dormir los primeros días y tus derechos. Con enlaces oficiales.\n\n👉 https://visaglobo.com/guias/es/emigrar-a-estados-unidos.html\n\n#emigrar #inmigracion #visados #latinosenusa #residencia",
+   "caption_en": "Moving to the United States: the complete guide\n\nLegal routes, documents on arrival, where to sleep the first days and your rights. With official links.\n\n👉 https://visaglobo.com/guias/en/move-to-united-states.html\n\n#immigration #moveabroad #visa #immigrants #newcomers",
+   "revisado": true,
+   "estado": {}
+  },
+  {
+   "id": "2026-12-10-help",
+   "date": "2026-12-10",
+   "kind": "help",
+   "image_es": "social/q-2026-12-10-es.png",
+   "image_en": "social/q-2026-12-10-en.png",
+   "caption_es": "Lista oficial de abogados gratuitos (EOIR, Dpto. de Justicia)\n\nServicio gratuito. Enlace oficial en nuestra web.\n\n👉 https://visaglobo.com/?lang=es#ayuda\n\n#emigrar #inmigracion #visados #latinosenusa #residencia",
+   "caption_en": "Official pro bono providers list (EOIR, DOJ)\n\nFree service. Official link on our site.\n\n👉 https://visaglobo.com/?lang=en#ayuda\n\n#immigration #moveabroad #visa #immigrants #newcomers",
+   "revisado": true,
+   "estado": {}
+  },
+  {
+   "id": "2026-12-11-news",
+   "date": "2026-12-11",
+   "kind": "news",
+   "image_es": "social/q-2026-12-11-es.png",
+   "image_en": "social/q-2026-12-11-en.png",
+   "caption_es": "Home Secretary unveils new rules for migrants settling in the UK\n\nFuente: GOV.UK. Resumen y guías oficiales en nuestra web.\n\n👉 https://visaglobo.com/?lang=es\n\n#emigrar #inmigracion #visados #latinosenusa #residencia",
+   "caption_en": "Home Secretary unveils new rules for migrants settling in the UK\n\nSource: GOV.UK. Summary and official guides on our site.\n\n👉 https://visaglobo.com/?lang=en\n\n#immigration #moveabroad #visa #immigrants #newcomers",
+   "revisado": true,
+   "estado": {}
+  },
+  {
+   "id": "2026-12-12-hub",
+   "date": "2026-12-12",
+   "kind": "hub",
+   "image_es": "social/q-2026-12-12-es.png",
+   "image_en": "social/q-2026-12-12-en.png",
+   "caption_es": "Emigrar a España: la guía completa\n\nVías legales, documentos al llegar, dónde dormir los primeros días y tus derechos. Con enlaces oficiales.\n\n👉 https://visaglobo.com/guias/es/emigrar-a-espana.html\n\n#emigrar #inmigracion #visados #latinosenusa #residencia",
+   "caption_en": "Moving to Spain: the complete guide\n\nLegal routes, documents on arrival, where to sleep the first days and your rights. With official links.\n\n👉 https://visaglobo.com/guias/en/move-to-spain.html\n\n#immigration #moveabroad #visa #immigrants #newcomers",
+   "revisado": true,
+   "estado": {}
+  },
+  {
+   "id": "2026-12-13-right",
+   "date": "2026-12-13",
+   "kind": "right",
+   "image_es": "social/q-2026-12-13-es.png",
+   "image_en": "social/q-2026-12-13-en.png",
+   "caption_es": "Convención de Viena sobre Relaciones Consulares (art. 36)\n\nSi te detienen en el extranjero, tienes derecho a pedir que se avise a tu consulado.\n\n👉 https://visaglobo.com/?lang=es#derechos\n\n#emigrar #inmigracion #visados #latinosenusa #residencia",
+   "caption_en": "Vienna Convention on Consular Relations (art. 36)\n\nIf detained abroad, you have the right to ask that your consulate be notified.\n\n👉 https://visaglobo.com/?lang=en#derechos\n\n#immigration #moveabroad #visa #immigrants #newcomers",
+   "revisado": true,
+   "estado": {}
+  },
+  {
+   "id": "2026-12-14-tip",
+   "date": "2026-12-14",
+   "kind": "tip",
+   "image_es": "social/q-2026-12-14-es.png",
+   "image_en": "social/q-2026-12-14-en.png",
+   "caption_es": "Agiliza tus trámites\n\nComprueba la validez del pasaporte: muchos países piden 3 a 6 meses más allá de la estancia.\n\n👉 https://visaglobo.com/?lang=es#recursos\n\n#emigrar #inmigracion #visados #latinosenusa #residencia",
+   "caption_en": "Speed up your paperwork\n\nCheck passport validity: many countries require 3 to 6 months beyond your stay.\n\n👉 https://visaglobo.com/?lang=en#recursos\n\n#immigration #moveabroad #visa #immigrants #newcomers",
+   "revisado": true,
+   "estado": {}
+  },
+  {
+   "id": "2026-12-15-hub",
+   "date": "2026-12-15",
+   "kind": "hub",
+   "image_es": "social/q-2026-12-15-es.png",
+   "image_en": "social/q-2026-12-15-en.png",
+   "caption_es": "Emigrar a Australia: la guía completa\n\nVías legales, documentos al llegar, dónde dormir los primeros días y tus derechos. Con enlaces oficiales.\n\n👉 https://visaglobo.com/guias/es/emigrar-a-australia.html\n\n#emigrar #inmigracion #visados #latinosenusa #residencia",
+   "caption_en": "Moving to Australia: the complete guide\n\nLegal routes, documents on arrival, where to sleep the first days and your rights. With official links.\n\n👉 https://visaglobo.com/guias/en/move-to-australia.html\n\n#immigration #moveabroad #visa #immigrants #newcomers",
+   "revisado": true,
+   "estado": {}
+  },
+  {
+   "id": "2026-12-16-news",
+   "date": "2026-12-16",
+   "kind": "news",
+   "image_es": "social/q-2026-12-16-es.png",
+   "image_en": "social/q-2026-12-16-en.png",
+   "caption_es": "Budget 2026 speech\n\nFuente: GOV.UK. Resumen y guías oficiales en nuestra web.\n\n👉 https://visaglobo.com/?lang=es\n\n#emigrar #inmigracion #visados #latinosenusa #residencia",
+   "caption_en": "Budget 2026 speech\n\nSource: GOV.UK. Summary and official guides on our site.\n\n👉 https://visaglobo.com/?lang=en\n\n#immigration #moveabroad #visa #immigrants #newcomers",
+   "revisado": true,
+   "estado": {}
+  },
+  {
+   "id": "2026-12-17-country",
+   "date": "2026-12-17",
+   "kind": "country",
+   "image_es": "social/q-2026-12-17-es.png",
+   "image_en": "social/q-2026-12-17-en.png",
+   "caption_es": "¿Quieres vivir en Argentina?\n\n5 vías legales: Turista, Residencia MERCOSUR, Trabajo, Estudio.\n\n👉 https://visaglobo.com/guias/es/argentina.html\n\n#emigrar #inmigracion #visados #latinosenusa #residencia",
+   "caption_en": "Want to live in Argentina?\n\n5 legal routes: Tourist, MERCOSUR residence, Work, Study.\n\n👉 https://visaglobo.com/guias/en/argentina.html\n\n#immigration #moveabroad #visa #immigrants #newcomers",
+   "revisado": true,
+   "estado": {}
+  },
+  {
+   "id": "2026-12-18-hub",
+   "date": "2026-12-18",
+   "kind": "hub",
+   "image_es": "social/q-2026-12-18-es.png",
+   "image_en": "social/q-2026-12-18-en.png",
+   "caption_es": "Emigrar a Estados Unidos: la guía completa\n\nVías legales, documentos al llegar, dónde dormir los primeros días y tus derechos. Con enlaces oficiales.\n\n👉 https://visaglobo.com/guias/es/emigrar-a-estados-unidos.html\n\n#emigrar #inmigracion #visados #latinosenusa #residencia",
+   "caption_en": "Moving to the United States: the complete guide\n\nLegal routes, documents on arrival, where to sleep the first days and your rights. With official links.\n\n👉 https://visaglobo.com/guias/en/move-to-united-states.html\n\n#immigration #moveabroad #visa #immigrants #newcomers",
+   "revisado": true,
+   "estado": {}
+  },
+  {
+   "id": "2026-12-19-tip",
+   "date": "2026-12-19",
+   "kind": "tip",
+   "image_es": "social/q-2026-12-19-es.png",
+   "image_en": "social/q-2026-12-19-en.png",
+   "caption_es": "Agiliza tus trámites\n\nDesconfía de quien garantice un visado o pida pagos fuera de los canales oficiales.\n\n👉 https://visaglobo.com/?lang=es#recursos\n\n#emigrar #inmigracion #visados #latinosenusa #residencia",
+   "caption_en": "Speed up your paperwork\n\nBe wary of anyone guaranteeing a visa or asking for payments outside official channels.\n\n👉 https://visaglobo.com/?lang=en#recursos\n\n#immigration #moveabroad #visa #immigrants #newcomers",
+   "revisado": true,
+   "estado": {}
+  }
+ ]
+}

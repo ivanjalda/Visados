@@ -227,6 +227,94 @@ def build_section_pages(countries):
     return urls
 
 
+# ---------- Guías completas por país (lo que busca la gente: "emigrar a Estados Unidos", "move to the US") ----------
+HUB = {"es": "emigrar-a", "en": "move-to"}
+
+
+def build_hubs(countries):
+    arr = (load("llegada.json", {}) or {}).get("countries", {})
+    pk = (load("derechos_bolsillo.json", {}) or {}).get("countries", {})
+    cp = (load("pareja.json", {}) or {}).get("countries", {})
+    names = {d["code"]: d for d in countries["destinations"]}
+    names.setdefault("MX", {"code": "MX", "es": "México", "en": "Mexico", "flag": "🇲🇽", "links": [], "routes_es": [], "routes_en": []})
+    urls = []
+    for code, a in arr.items():
+        d = names.get(code)
+        if not d:
+            continue
+        for lang in ("es", "en"):
+            other = "en" if lang == "es" else "es"
+            c = ("the " + d[lang]) if lang == "en" and code in ("US", "GB") else d[lang]
+            rel = f"guias/{lang}/{HUB[lang]}-{slug(d[lang])}.html"
+            orel = f"guias/{other}/{HUB[other]}-{slug(d[other])}.html"
+            es = lang == "es"
+            title = (f"Emigrar a {c}: guía completa {NOW.year} (visados, documentos al llegar, derechos)" if es
+                     else f"Moving to {c}: complete {NOW.year} guide (visas, documents on arrival, rights)")
+            desc = (f"Todo para emigrar legalmente a {c}: vías legales, qué documentos sacar al llegar, dónde dormir los primeros días, tus derechos y vías para parejas. Con enlaces oficiales."
+                    if es else f"Everything to move legally to {c}: legal routes, documents to get on arrival, where to sleep the first days, your rights and partner routes. With official links.")
+            routes = d.get("routes_" + lang, [])
+            steps = a.get("steps", [])
+            housing = a.get("housing", [])
+            rights = (pk.get(code) or {}).get("points", [])
+            couple = (cp.get(code) or {}).get("routes", [])
+            faq = []
+            if routes:
+                faq.append(((f"¿Qué vías legales hay para emigrar a {c}?" if es else f"What legal routes are there to move to {c}?"),
+                            ", ".join(routes) + "."))
+            if steps:
+                faq.append(((f"¿Qué documentos tengo que sacar al llegar a {c}?" if es else f"Which documents do I need to get when I arrive in {c}?"),
+                            "; ".join(x[lang] for x in steps) + "."))
+            if housing:
+                faq.append(((f"¿Dónde pido ayuda para dormir los primeros días en {c}?" if es else f"Where can I get help with a place to sleep the first days in {c}?"),
+                            "; ".join(x[lang] for x in housing) + "."))
+            if rights:
+                faq.append(((f"¿Qué derechos tengo si me para la policía o inmigración en {c}?" if es else f"What are my rights if police or immigration stop me in {c}?"),
+                            " ".join(x[lang] for x in rights[:3])))
+            if couple:
+                faq.append(((f"¿Cómo puedo vivir en {c} con mi pareja?" if es else f"How can I live in {c} with my partner?"),
+                            "; ".join(r[lang] for r in couple) + (". Solo vías legales para parejas reales." if es else ". Legal routes for genuine couples only.")))
+            ld = {"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": lang,
+                  "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": t}} for q, t in faq]}
+
+            def lis(items, desc_key=True):
+                return "".join(f'<li><a href="{h(i["url"])}" target="_blank" rel="noopener"><b>{h(i[lang])}</b></a>'
+                               f'{" — " + h(i.get(lang + "_d", "")) if desc_key and i.get(lang + "_d") else ""}</li>' for i in items)
+
+            sec = []
+            if routes:
+                sec.append(f'<div class="c"><h2>{"1. Vías legales" if es else "1. Legal routes"}</h2>' + "".join(f'<span class="t">{h(r)}</span>' for r in routes)
+                           + ("<ul>" + "".join(f'<li><a href="{h(l["url"])}" target="_blank" rel="noopener">{h(l[lang])}</a></li>' for l in d.get("links", [])[:4]) + "</ul>" if d.get("links") else "") + "</div>")
+            if steps:
+                sec.append(f'<div class="c"><h2>{"2. Al llegar: documentos" if es else "2. On arrival: documents"}</h2><ol>{lis(steps)}</ol></div>')
+            if housing:
+                sec.append(f'<div class="c"><h2>{"3. Dónde dormir los primeros días" if es else "3. Where to sleep the first days"}</h2><ul>{lis(housing)}</ul>'
+                           f'<p class="n">🚨 {"Emergencias" if es else "Emergencies"}: <b>{h(a.get("emergency", ""))}</b></p></div>')
+            if rights:
+                sec.append(f'<div class="c"><h2>{"4. Tus derechos si te paran" if es else "4. Your rights if stopped"}</h2><ul>'
+                           + "".join(f'<li>{h(x[lang])} <a href="{h(x["url"])}" target="_blank" rel="noopener">↗</a></li>' for x in rights) + "</ul></div>")
+            if couple:
+                sec.append(f'<div class="c"><h2>{"5. Si vas con tu pareja" if es else "5. If you go with your partner"}</h2><ul>'
+                           + "".join(f'<li><a href="{h(r["url"])}" target="_blank" rel="noopener">{h(r[lang])}</a> — {h(r.get("for_" + lang, ""))}</li>' for r in couple) + "</ul></div>")
+            faq_html = "".join(f"<details style='margin:8px 0'><summary><b>{h(q)}</b></summary><p>{h(t)}</p></details>" for q, t in faq)
+            cta = ("Crea tu espacio gratis: tu plan paso a paso, tu lista de documentos y tus avisos." if es
+                   else "Create your free space: your step-by-step plan, document checklist and alerts.")
+            write(rel, f"""<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{h(title)} | {h(BRAND)}</title><meta name="description" content="{h(desc)}"><link rel="canonical" href="{SITE}{rel}">
+<link rel="alternate" hreflang="{lang}" href="{SITE}{rel}"><link rel="alternate" hreflang="{other}" href="{SITE}{orel}"><link rel="icon" href="../../logo.svg">
+<meta property="og:title" content="{h(title)}"><meta property="og:description" content="{h(desc)}"><meta property="og:image" content="{SITE}logo.png">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script><style>{CSS}</style></head><body>
+<header><div class="w"><a class="b" href="../../?lang={lang}"><img src="../../logo.svg" alt="{h(BRAND)}">{h(BRAND)}</a></div></header>
+<main class="w"><h1>{d.get('flag', '')} {h(title)}</h1><p style="color:var(--mut);font-size:18px">{h(desc)}</p>
+<div class="c" style="border-color:var(--acc)"><b>{h(cta)}</b><br><a class="btn p" style="margin-top:10px" href="../../?lang={lang}#cuenta">{'Empieza gratis' if es else 'Start for free'}</a> <a class="btn" href="{SITE}{orel}">{'English' if es else 'Español'}</a></div>
+<div class="g" style="margin-top:18px">{''.join(sec)}</div>
+<h2 style="margin-top:28px">{'Preguntas frecuentes' if es else 'Frequently asked questions'}</h2>{faq_html}
+<p class="n" style="margin-top:18px">{'Fuentes oficiales comprobadas el' if es else 'Official sources checked on'} {h((load("llegada.json", {}) or {}).get("verified", ""))}. {h(TX[lang]['note'])}</p></main>
+<footer><div class="w">© {NOW.year} {h(CFG.get('company', 'Community16 LLC'))} · <a href="mailto:{h(CFG.get('contact_email', ''))}">{h(CFG.get('contact_email', ''))}</a></div></footer></body></html>""")
+            urls.append(SITE + rel)
+    return urls
+
+
 def build_sitemap(urls):
     items = [f"<url><loc>{SITE}</loc><lastmod>{TODAY}</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>"]
     items += [f"<url><loc>{xesc(u)}</loc><lastmod>{TODAY}</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>" for u in urls]
@@ -248,9 +336,10 @@ def wrap(text, width):
     return lines
 
 
-def pick_topic(countries, guides, news):
+def pick_topic(countries, guides, news, n=None):
     """Rota cada día entre: país, derecho, consejo, ayuda legal y noticia."""
-    n = (date.today() - date(2026, 1, 1)).days
+    if n is None:
+        n = (date.today() - date(2026, 1, 1)).days
     kind = ["country", "right", "tip", "help", "news"][n % 5]
     dests, rights, tips, helps = countries["destinations"], guides["rights"], guides["tips"], guides["legal_help"]
     items = (news or {}).get("items") or []
@@ -358,11 +447,75 @@ def build_social(countries, guides, news):
         for k in ("image_es", "image_en"):
             keep.add(os.path.basename(p[k]).rsplit(".", 1)[0])
     for f in os.listdir(os.path.join(ROOT, "social")):  # se guardan solo 30 días
+        if f.startswith("q-") or f == "cola.json":
+            continue
         if f.rsplit(".", 1)[0] not in keep:
             os.remove(os.path.join(ROOT, "social", f))
     with open(os.path.join(DATA, "social_posts.json"), "w", encoding="utf-8") as f:
         json.dump({"updated": NOW.isoformat(), "posts": posts}, f, ensure_ascii=False, indent=1)
     return posts, png_ok
+
+
+# ---------- Cola de 14 días con veto (la publica scripts/social_publisher.py) ----------
+HUB_POSTS = [("US", "Emigrar a Estados Unidos: la guía completa", "Moving to the United States: the complete guide"),
+             ("ES", "Emigrar a España: la guía completa", "Moving to Spain: the complete guide"),
+             ("AU", "Emigrar a Australia: la guía completa", "Moving to Australia: the complete guide")]
+
+
+def build_queue(countries, guides, news):
+    from datetime import timedelta
+    folder = os.path.join(ROOT, "social")
+    os.makedirs(folder, exist_ok=True)
+    old = (load_json_file(os.path.join(folder, "cola.json")) or {}).get("posts", [])
+    estados = {p["id"]: p.get("estado", {}) for p in old}
+    posts, keep = [], set()
+    base = date.today()
+    names = {d["code"]: d for d in countries["destinations"]}
+    for i in range(14):
+        day = base + timedelta(days=i)
+        n = (day - date(2026, 1, 1)).days
+        if n % 3 == 0:  # cada 3 días, una guía completa de los mercados principales
+            code, tes, ten = HUB_POSTS[(n // 3) % len(HUB_POSTS)]
+            d = names[code]
+            t = {"kind": "hub", "label_es": "GUÍA COMPLETA", "label_en": "COMPLETE GUIDE", "title_es": tes, "title_en": ten,
+                 "body_es": "Vías legales, documentos al llegar, dónde dormir los primeros días y tus derechos. Con enlaces oficiales.",
+                 "body_en": "Legal routes, documents on arrival, where to sleep the first days and your rights. With official links.",
+                 "url_es": f"{SITE}guias/es/emigrar-a-{slug(d['es'])}.html", "url_en": f"{SITE}guias/en/move-to-{slug(d['en'])}.html",
+                 "tags": [slug(d["en"]).replace("-", "")]}
+        else:
+            t = pick_topic(countries, guides, news, n)
+        pid = f"{day.isoformat()}-{t['kind']}"
+        imgs = {}
+        for lang in ("es", "en"):
+            stem = f"q-{day.isoformat()}-{lang}"
+            keep.add(stem)
+            svg = os.path.join(folder, stem + ".svg")
+            write(f"social/{stem}.svg", post_svg(t, lang))
+            imgs[lang] = f"social/{stem}.svg"
+            if shutil.which("rsvg-convert"):
+                if subprocess.run(["rsvg-convert", "-w", "1080", "-h", "1350", svg, "-o", svg[:-4] + ".png"],
+                                  capture_output=True).returncode == 0:
+                    imgs[lang] = f"social/{stem}.png"
+        tes = ["#emigrar", "#inmigracion", "#visados", "#latinosenusa", "#residencia"]
+        ten = ["#immigration", "#moveabroad", "#visa", "#immigrants", "#newcomers"]
+        posts.append({"id": pid, "date": day.isoformat(), "kind": t["kind"], "image_es": imgs["es"], "image_en": imgs["en"],
+                      "caption_es": f"{t['title_es']}\n\n{t['body_es']}\n\n👉 {t['url_es']}\n\n" + " ".join(tes),
+                      "caption_en": f"{t['title_en']}\n\n{t['body_en']}\n\n👉 {t['url_en']}\n\n" + " ".join(ten),
+                      "revisado": True, "estado": estados.get(pid, {})})
+    for f in os.listdir(folder):
+        if f.startswith("q-") and f.rsplit(".", 1)[0] not in keep:
+            os.remove(os.path.join(folder, f))
+    with open(os.path.join(folder, "cola.json"), "w", encoding="utf-8") as fh:
+        json.dump({"actualizado": NOW.isoformat(), "regla": "auto_con_veto_2h", "posts": posts}, fh, ensure_ascii=False, indent=1)
+    return posts
+
+
+def load_json_file(path):
+    try:
+        with open(path, encoding="utf-8") as f:
+            return json.load(f)
+    except Exception:
+        return None
 
 
 def build_feed(posts):
@@ -400,11 +553,14 @@ def ping_indexnow(urls):
 def main():
     countries, guides, news = load("countries.json"), load("global_guides.json"), load("news_feed.json")
     urls = build_guide_pages(countries, guides)
+    hubs = build_hubs(countries)
+    urls = hubs + urls
     urls += build_section_pages(countries)
     urls += (load("improvements.json", {}) or {}).get("urls", [])  # páginas de rutas del motor de mejora
     build_sitemap(urls)
     write(INDEXNOW_KEY + ".txt", INDEXNOW_KEY)
     posts, png_ok = build_social(countries, guides, news)
+    queue = build_queue(countries, guides, news)
     build_feed(posts)
     pinged = False if os.environ.get("VISA_OFFLINE") == "1" else ping_indexnow(urls)
 

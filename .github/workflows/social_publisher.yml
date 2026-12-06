@@ -1,0 +1,40 @@
+name: Publicación diaria con veto
+
+on:
+  schedule:
+    - cron: "23 * * * *"   # cada hora: avisa con «🚫 No publicar» y publica pasadas 2 h sin veto
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: social-publisher
+  cancel-in-progress: false
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Publicar (no hace nada hasta que existan las claves)
+        env:
+          VISAGLOBO_BOT_TOKEN: ${{ secrets.VISAGLOBO_BOT_TOKEN }}
+          OWNER_CHAT_ID: ${{ secrets.OWNER_CHAT_ID }}
+          VETO_API: ${{ secrets.VETO_API }}
+          META_PAGE_ID: ${{ secrets.META_PAGE_ID }}
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+        run: python scripts/social_publisher.py
+      - name: Guardar el estado de la cola
+        run: |
+          git config user.name "visaglobo-publicador"
+          git config user.email "actions@users.noreply.github.com"
+          git add social/cola.json
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Publicador: estado de la cola"
+          for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done

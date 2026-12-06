@@ -135,6 +135,15 @@ async function soporte(req, env) {
 async function webhook(req, env) {
   if (req.headers.get("X-Telegram-Bot-Api-Secret-Token") !== env.WEBHOOK_SECRET) return new Response("no", { status: 403 });
   const u = await req.json();
+  if (u.callback_query) {
+    const cq = u.callback_query;
+    if (String(cq.from && cq.from.id) === String(env.OWNER_CHAT_ID) && String(cq.data || "").startsWith("nv:")) {
+      await env.USERS.put("veto:" + cq.data.slice(3), "1", { expirationTtl: 60 * 60 * 24 * 30 });
+      await tg(env, "answerCallbackQuery", { callback_query_id: cq.id, text: "🚫 Cancelada: no se publicará." });
+      if (cq.message) await tg(env, "editMessageCaption", { chat_id: cq.message.chat.id, message_id: cq.message.message_id, caption: "🚫 Cancelada. Esta publicación no saldrá." });
+    }
+    return new Response("ok");
+  }
   const m = u.message;
   if (!m || !m.chat) return new Response("ok");
   const chat = String(m.chat.id);
@@ -230,6 +239,10 @@ export default {
       if (req.method === "POST" && url.pathname === "/api/alta") return await alta(req, env);
       if (req.method === "POST" && url.pathname === "/api/soporte") return await soporte(req, env);
       if (req.method === "POST" && url.pathname === "/tg") return await webhook(req, env);
+      if (req.method === "GET" && url.pathname === "/api/veto") {
+        const id = (url.searchParams.get("id") || "").slice(0, 80);
+        return new Response(JSON.stringify({ veto: !!(id && (await env.USERS.get("veto:" + id))) }), { headers: { "Content-Type": "application/json" } });
+      }
     } catch (e) {
       await notifyOwner(env, "⚠️ VisaGlobo bot: error " + (e && e.message));
       return new Response("error", { status: 500 });

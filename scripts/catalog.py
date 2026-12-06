@@ -194,7 +194,7 @@ EU_COMMON = [
 ]
 
 # Webs oficiales verificadas a mano que bloquean a los robots de la nube
-BOT_BLOCKED = ["www.gov.br"]
+BOT_BLOCKED = ["www.gov.br", "211.ca", "www.gesetze-im-internet.de", "www.servicesaustralia.gov.au"]  # comprobadas a mano el 06/12/2026
 
 # Derechos y leyes que amparan a la persona migrante
 RIGHTS = [

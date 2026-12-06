@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06T20:53:01.571117+00:00",
- "seconds": 9.0,
+ "updated": "2026-12-06T20:57:47.255223+00:00",
+ "seconds": 7.9,
  "engines": [
   {
    "id": "data",
@@ -39,8 +39,8 @@
    "es": "Escaparate: páginas para Google y Bing",
    "en": "Showcase: pages for Google & Bing",
    "ok": true,
-   "detail_es": "292 páginas de guías + mapa del sitio",
-   "detail_en": "292 guide pages + sitemap"
+   "detail_es": "316 páginas de guías + mapa del sitio",
+   "detail_en": "316 guide pages + sitemap"
   },
   {
    "id": "social",
@@ -54,25 +54,25 @@
    "id": "search",
    "es": "Aviso diario a Bing (IndexNow)",
    "en": "Daily Bing ping (IndexNow)",
-   "ok": false,
-   "detail_es": "Se reintenta mañana",
-   "detail_en": "Retrying tomorrow"
+   "ok": true,
+   "detail_es": "Bing avisado hoy",
+   "detail_en": "Bing notified today"
   },
   {
    "id": "improve",
    "es": "Mejora diaria automática",
    "en": "Daily auto-improvement",
    "ok": true,
-   "detail_es": "Hoy +24 páginas · 240 páginas de rutas · quedan 644 rutas",
-   "detail_en": "Today +24 pages · 240 route pages · 644 routes left"
+   "detail_es": "Hoy +24 páginas · 264 páginas de rutas · quedan 632 rutas",
+   "detail_en": "Today +24 pages · 264 route pages · 632 routes left"
   },
   {
    "id": "maint",
    "es": "Mantenimiento automático",
    "en": "Automatic maintenance",
-   "ok": false,
-   "detail_es": "0 arreglos automáticos · 1 avisos",
-   "detail_en": "0 auto-fixes · 1 warnings"
+   "ok": true,
+   "detail_es": "0 arreglos automáticos · 0 avisos · web en línea",
+   "detail_en": "0 auto-fixes · 0 warnings · site online"
   }
  ],
  "news_errors": [],
@@ -166,6 +166,12 @@
    "ok": false,
    "news": 40,
    "broken": 0
+  },
+  {
+   "date": "2026-12-06",
+   "ok": true,
+   "news": 40,
+   "broken": 0
   }
  ],
  "totals": {
@@ -175,8 +181,8 @@
   "rights": 6,
   "legal": 11,
   "news": 40,
-  "pages": 292,
+  "pages": 316,
   "posts": 7,
-  "route_pages": 240
+  "route_pages": 264
  }
 }

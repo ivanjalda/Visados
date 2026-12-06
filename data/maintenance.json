@@ -1,11 +1,9 @@
 {
- "updated": "2026-12-06T20:53:11.628619+00:00",
+ "updated": "2026-12-06T20:57:58.433362+00:00",
  "broken_streak": {},
  "fixes": [],
- "warnings": [
-  "La web publicada no respondió en la revisión (se vuelve a comprobar mañana)"
- ],
- "live": false,
+ "warnings": [],
+ "live": true,
  "history": [
   {
    "date": "2026-11-29",
@@ -56,6 +54,11 @@
    "date": "2026-12-06",
    "fixes": 0,
    "warnings": 1
+  },
+  {
+   "date": "2026-12-06",
+   "fixes": 0,
+   "warnings": 0
   }
  ]
 }

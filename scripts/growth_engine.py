@@ -147,11 +147,95 @@ def build_guide_pages(countries, guides):
 <div class="c"><h2>{h(tx['links'])}</h2><ul>{links}</ul></div>
 <div class="c"><h2>{h(tx['help'])}</h2><ul>{help_html}</ul></div></div>
 <p class="n" style="margin-top:20px">{h(tx['verified'])} {h(countries['verified_on'])}. {h(tx['note'])}</p>
+{cta_html(lang)}{related_html(lang, d, skip=slug(name) + ".html")}
 <h3>{h(tx['share'])}</h3>{shares}<h3>{h(tx['other'])}</h3><p>{others}</p></main>
 <footer><div class="w">© {NOW.year} {h(CFG.get('company', 'Community16 LLC'))} · <a href="../../#legal-privacidad">Privacidad / Privacy</a> · <a href="../../#legal-aviso">Aviso legal / Legal notice</a></div></footer>
 </body></html>"""
             write(f"guias/{lang}/{slug(d['es' if lang == 'es' else 'en'])}.html", html)
             urls.append(url)
+    return urls
+
+
+# ---------- Alta gratis y enlaces a la guía completa del destino (para que cada visita pueda convertir) ----------
+def cta_html(lang):
+    """Caja de alta gratis: la misma promesa que las guías completas, sin precios."""
+    es = lang == "es"
+    txt = ("Crea tu espacio gratis: tu plan paso a paso, tu lista de documentos y tus avisos." if es
+           else "Create your free space: your step-by-step plan, document checklist and alerts.")
+    return (f'<div class="c" style="border-color:var(--acc);margin-top:18px"><b>{h(txt)}</b><br>'
+            f'<a class="btn p" style="margin-top:10px" href="../../?lang={lang}#cuenta">{"Empieza gratis" if es else "Start for free"}</a></div>')
+
+
+def related_html(lang, d, skip=""):
+    """Enlaces a las demás páginas del mismo destino que ya existen (guía completa, al llegar, derechos, parejas)."""
+    es = lang == "es"
+    name = d.get(lang, "")
+    cands = [(f"{HUB[lang]}-{slug(name)}.html", ("Guía completa para emigrar a " if es else "Complete guide to moving to ") + name),
+             (f"{SEC['llegada.json']['slug'][lang]}-{slug(name)}.html", ("Qué hacer al llegar" if es else "What to do on arrival")),
+             (f"{SEC['derechos_bolsillo.json']['slug'][lang]}-{slug(name)}.html", ("Tus derechos si te para la policía o inmigración" if es else "Your rights if police or immigration stop you")),
+             (f"{SEC['pareja.json']['slug'][lang]}-{slug(name)}.html", ("Vivir allí con tu pareja" if es else "Living there with your partner")),
+             (f"{slug(name)}.html", ("Visados y residencia" if es else "Visas & residence")),
+             ("index.html", ("Todas las guías" if es else "All guides"))]
+    items = [(f, t) for f, t in cands if f != skip and os.path.exists(os.path.join(ROOT, "guias", lang, f))]
+    if not items:
+        return ""
+    head = f"Siguiente paso: {name}" if es else f"Next step: {name}"
+    return (f'<div class="c" style="margin-top:18px"><h2>{d.get("flag", "")} {h(head)}</h2><ul>'
+            + "".join(f'<li><a href="{h(f)}">{h(t)}</a></li>' for f, t in items) + "</ul></div>")
+
+
+def build_index(countries):
+    """Índice de todas las guías por destino (EE. UU. primero): una página que Google y Bing recorren entera."""
+    pairs = (load("improvements.json", {}) or {}).get("pairs", [])
+    O = {o["code"]: o for o in countries.get("origins", [])}
+    dests = list(countries["destinations"])
+    if not any(x["code"] == "MX" for x in dests):
+        dests.append({"code": "MX", "es": "México", "en": "Mexico", "flag": "🇲🇽"})
+    order = ["US", "ES", "CA", "GB", "MX", "AU", "DE", "IE"]
+    dests.sort(key=lambda x: (order.index(x["code"]) if x["code"] in order else 99, x["en"]))
+    urls = []
+    for lang in ("es", "en"):
+        es, other = lang == "es", ("en" if lang == "es" else "es")
+        folder = os.path.join(ROOT, "guias", lang)
+        title = "Guías para emigrar legalmente, país por país" if es else "Guides to move abroad legally, country by country"
+        desc = ("Todas las guías de VisaGlobo: vías legales, documentos al llegar, derechos y parejas, con enlaces oficiales. En español e inglés."
+                if es else "All VisaGlobo guides: legal routes, documents on arrival, rights and partner routes, with official links. In English and Spanish.")
+        blocks = []
+        for d in dests:
+            name = d[lang]
+            main = []
+            for f, t in ((f"{HUB[lang]}-{slug(name)}.html", "Guía completa" if es else "Complete guide"),
+                         (f"{SEC['llegada.json']['slug'][lang]}-{slug(name)}.html", "Al llegar" if es else "On arrival"),
+                         (f"{SEC['derechos_bolsillo.json']['slug'][lang]}-{slug(name)}.html", "Derechos" if es else "Rights"),
+                         (f"{SEC['pareja.json']['slug'][lang]}-{slug(name)}.html", "Parejas" if es else "Partners"),
+                         (f"{slug(name)}.html", "Visados y residencia" if es else "Visas & residence")):
+                if os.path.exists(os.path.join(folder, f)):
+                    main.append(f'<a class="t" href="{h(f)}">{h(t)}</a>')
+            routes = []
+            for key in pairs:
+                oc, dc = key.split("-")
+                if dc != d["code"] or oc not in O:
+                    continue
+                o = O[oc]
+                f = (f"de-{slug(o['es'])}-a-{slug(name)}.html" if es else f"from-{slug(o['en'])}-to-{slug(name)}.html")
+                if os.path.exists(os.path.join(folder, f)):
+                    routes.append(f'<a href="{h(f)}">{h(("Desde " if es else "From ") + o[lang])}</a>')
+            if not main and not routes:
+                continue
+            blocks.append(f'<div class="c" id="{h(d["code"].lower())}"><h2>{d.get("flag", "")} {h(name)}</h2>{"".join(main)}'
+                          + (f'<p style="margin:10px 0 0">{" · ".join(routes)}</p>' if routes else "") + "</div>")
+        rel = f"guias/{lang}/index.html"
+        write(rel, f"""<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{h(title)} | {h(BRAND)}</title><meta name="description" content="{h(desc)}"><link rel="canonical" href="{SITE}{rel}">
+<link rel="alternate" hreflang="{lang}" href="{SITE}{rel}"><link rel="alternate" hreflang="{other}" href="{SITE}guias/{other}/index.html"><link rel="icon" href="../../logo.svg">
+<meta property="og:title" content="{h(title)}"><meta property="og:description" content="{h(desc)}"><meta property="og:image" content="{SITE}logo.png">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet"><style>{CSS}</style></head><body>
+<header><div class="w"><a class="b" href="../../?lang={lang}"><img src="../../logo.svg" alt="{h(BRAND)}">{h(BRAND)}</a></div></header>
+<main class="w"><h1>{h(title)}</h1><p style="color:var(--mut)">{h(desc)}</p>
+<a class="btn" href="../{other}/index.html">{'English' if es else 'Español'}</a>{cta_html(lang)}
+<div class="g" style="margin-top:18px">{''.join(blocks)}</div><p class="n" style="margin-top:18px">{h(TX[lang]['note'])}</p></main>
+<footer><div class="w">© {NOW.year} {h(CFG.get('company', 'Community16 LLC'))} · <a href="mailto:{h(CFG.get('contact_email', ''))}">{h(CFG.get('contact_email', ''))}</a></div></footer></body></html>""")
+        urls.append(SITE + rel)
     return urls
 
 
@@ -557,6 +641,7 @@ def main():
     urls = hubs + urls
     urls += build_section_pages(countries)
     urls += (load("improvements.json", {}) or {}).get("urls", [])  # páginas de rutas del motor de mejora
+    urls += build_index(countries)  # índice de todas las guías (EE. UU. primero)
     build_sitemap(urls)
     write(INDEXNOW_KEY + ".txt", INDEXNOW_KEY)
     posts, png_ok = build_social(countries, guides, news)

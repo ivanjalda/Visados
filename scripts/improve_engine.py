@@ -75,7 +75,7 @@ def pair_page(lang, o, d, rule, guides, verified):
     country_page = G.page_url(lang, d)
     return f"""<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{G.h(title)}</title><meta name="description" content="{G.h(desc)}"><link rel="canonical" href="{G.h(url)}">
-<link rel="alternate" hreflang="{other}" href="{G.h(G.SITE + pair_rel(other, o, d))}"><link rel="icon" href="../../logo.svg">
+<link rel="alternate" hreflang="{lang}" href="{G.h(url)}"><link rel="alternate" hreflang="{other}" href="{G.h(G.SITE + pair_rel(other, o, d))}"><link rel="icon" href="../../logo.svg">
 <meta property="og:title" content="{G.h(title)}"><meta property="og:description" content="{G.h(desc)}"><meta property="og:image" content="{G.SITE}logo.png">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet"><style>{G.CSS}</style></head><body>
 <header><div class="w"><a class="b" href="../../?lang={lang}"><img src="../../logo.svg" alt="{G.h(G.BRAND)}">{G.h(G.BRAND)}</a></div></header>
@@ -87,6 +87,7 @@ def pair_page(lang, o, d, rule, guides, verified):
 <div class="c"><h2>{G.h(tx['links'])}</h2><ul>{links}</ul></div>
 <div class="c"><h2>{G.h(tx['help'])}</h2><ul>{help_html}</ul></div></div>
 <p class="n" style="margin-top:20px">{G.h(tx['verified'])} {G.h(verified)}. {G.h(tx['note'])}</p>
+{G.cta_html(lang)}{G.related_html(lang, d)}
 <h3>{G.h(tx['share'])}</h3>{shares}</main>
 <footer><div class="w">© {NOW.year} {G.h(G.CFG.get('company', 'Community16 LLC'))}</div></footer></body></html>"""
 

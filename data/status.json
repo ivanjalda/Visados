@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07T12:18:46.048423+00:00",
- "seconds": 27.0,
+ "updated": "2026-12-07T17:51:35.681463+00:00",
+ "seconds": 22.4,
  "engines": [
   {
    "id": "data",
@@ -39,8 +39,8 @@
    "es": "Escaparate: páginas para Google y Bing",
    "en": "Showcase: pages for Google & Bing",
    "ok": true,
-   "detail_es": "452 páginas de guías + mapa del sitio",
-   "detail_en": "452 guide pages + sitemap"
+   "detail_es": "476 páginas de guías + mapa del sitio",
+   "detail_en": "476 guide pages + sitemap"
   },
   {
    "id": "social",
@@ -63,8 +63,8 @@
    "es": "Mejora diaria automática",
    "en": "Daily auto-improvement",
    "ok": true,
-   "detail_es": "Hoy +24 páginas · 336 páginas de rutas · quedan 596 rutas",
-   "detail_en": "Today +24 pages · 336 route pages · 596 routes left"
+   "detail_es": "Hoy +24 páginas · 360 páginas de rutas · quedan 584 rutas",
+   "detail_en": "Today +24 pages · 360 route pages · 584 routes left"
   },
   {
    "id": "maint",
@@ -190,6 +190,12 @@
    "ok": true,
    "news": 40,
    "broken": 0
+  },
+  {
+   "date": "2026-12-07",
+   "ok": true,
+   "news": 40,
+   "broken": 0
   }
  ],
  "totals": {
@@ -199,8 +205,8 @@
   "rights": 6,
   "legal": 11,
   "news": 40,
-  "pages": 452,
+  "pages": 476,
   "posts": 8,
-  "route_pages": 336
+  "route_pages": 360
  }
 }

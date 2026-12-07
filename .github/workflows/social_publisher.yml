@@ -29,7 +29,7 @@ jobs:
           META_PAGE_ID: ${{ secrets.META_PAGE_ID }}
           META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
-        run: python scripts/social_publisher.py
+        run: python kit/social_publisher.py
       - name: Guardar el estado de la cola
         run: |
           git config user.name "visaglobo-publicador"

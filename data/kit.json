@@ -1,0 +1,17 @@
+{
+ "marca": "VisaGlobo",
+ "web": "https://visaglobo.com/",
+ "idiomas": [
+  "es",
+  "en"
+ ],
+ "tg_token_env": [
+  "VISAGLOBO_BOT_TOKEN"
+ ],
+ "tg_owner_env": [
+  "OWNER_CHAT_ID"
+ ],
+ "tg_canales_env": {},
+ "analitica_url_env": "ANALITICA_URL",
+ "analitica_clave_env": "ANALITICA_CLAVE"
+}

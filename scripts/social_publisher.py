@@ -47,7 +47,12 @@ def main(dry=False):
         return 0
     cola = json.load(open(COLA, encoding="utf-8"))
     hoy = datetime.now(timezone.utc).strftime("%Y-%m-%d")
-    item = next((p for p in cola.get("posts", []) if p["date"] == hoy), None)
+    try:
+        from viralidad_engine import elegir_post
+        item = elegir_post(cola, hoy)
+    except Exception as ex:
+        print("Viralidad no disponible, se sigue el calendario:", ex)
+        item = next((p for p in cola.get("posts", []) if p["date"] == hoy), None)
     if not item:
         print("No hay publicación para hoy.")
         return 0
@@ -88,16 +93,18 @@ def main(dry=False):
     hechos = []
     if have_meta:
         pg, tk = E("META_PAGE_ID"), E("META_PAGE_TOKEN")
-        post(f"https://graph.facebook.com/v21.0/{pg}/photos",
+        r_fb = post(f"https://graph.facebook.com/v21.0/{pg}/photos",
              {"url": SITE + item["image_es"], "caption": item["caption_es"], "access_token": tk})
         hechos.append("Facebook")
+        estado["fb_id"] = r_fb.get("post_id") or r_fb.get("id")
         if E("IG_USER_ID"):
             c = post(f"https://graph.facebook.com/v21.0/{E('IG_USER_ID')}/media",
                      {"image_url": SITE + item["image_es"], "caption": item["caption_es"][:2100], "access_token": tk})
             if c.get("id"):
-                post(f"https://graph.facebook.com/v21.0/{E('IG_USER_ID')}/media_publish",
+                r_ig = post(f"https://graph.facebook.com/v21.0/{E('IG_USER_ID')}/media_publish",
                      {"creation_id": c["id"], "access_token": tk})
                 hechos.append("Instagram")
+                estado["ig_id"] = r_ig.get("id")
     estado["publicado"] = time.time()
     estado["redes"] = hechos
     json.dump(cola, open(COLA, "w", encoding="utf-8"), ensure_ascii=False, indent=1)

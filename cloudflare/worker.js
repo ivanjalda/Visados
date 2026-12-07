@@ -15,6 +15,8 @@
  * Rutas:
  *   POST /api/alta      {email, lang, favs[]} → crea el código personal y devuelve el enlace t.me/<bot>?start=<código>
  *   POST /api/soporte   {msg, contact, lang}  → pasa la duda del chat de la web al Telegram del dueño
+ *   POST /stripe        aviso de pago de Stripe (firma comprobada) → activa o quita Premium y avisa al dueño
+ *   POST /api/chat      asistente con IA (Workers AI) que responde solo con el contexto de la web
  *   POST /tg            webhook de Telegram (cabecera X-Telegram-Bot-Api-Secret-Token = WEBHOOK_SECRET)
  *
  * Planes: "free" (resumen semanal los lunes) y "premium" (resumen diario de sus países favoritos).
@@ -231,6 +233,103 @@ async function daily(env) {
   await notifyOwner(env, `📤 VisaGlobo: resumen enviado a ${sent} suscriptores.`);
 }
 
+/* ---------- Motor 8 · Ventas y cobros: aviso de pago de Stripe → Premium ----------
+ * Secret extra: STRIPE_WEBHOOK_SECRET (Stripe → Desarrolladores → Webhooks → endpoint https://<worker>/stripe,
+ * eventos: checkout.session.completed, customer.subscription.deleted, invoice.payment_failed).
+ * No crea productos ni enlaces: solo escucha los pagos que ya ocurran. */
+async function hmacHex(secret, msg) {
+  const key = await crypto.subtle.importKey("raw", new TextEncoder().encode(secret), { name: "HMAC", hash: "SHA-256" }, false, ["sign"]);
+  const sig = await crypto.subtle.sign("HMAC", key, new TextEncoder().encode(msg));
+  return Array.from(new Uint8Array(sig), (b) => b.toString(16).padStart(2, "0")).join("");
+}
+function safeEqual(a, b) {
+  if (a.length !== b.length) return false;
+  let r = 0;
+  for (let i = 0; i < a.length; i++) r |= a.charCodeAt(i) ^ b.charCodeAt(i);
+  return r === 0;
+}
+async function stripeVerify(req, env, raw) {
+  const h = req.headers.get("Stripe-Signature") || "";
+  const parts = Object.fromEntries(h.split(",").map((x) => x.split("=")).filter((x) => x.length === 2).map(([k, v]) => [k.trim(), v.trim()]));
+  const t = parseInt(parts.t || "0", 10);
+  if (!env.STRIPE_WEBHOOK_SECRET || !t || !parts.v1) return false;
+  if (Math.abs(Date.now() / 1000 - t) > 300) return false;
+  const expected = await hmacHex(env.STRIPE_WEBHOOK_SECRET, `${t}.${raw}`);
+  return h.split(",").some((x) => x.trim().startsWith("v1=") && safeEqual(x.trim().slice(3), expected));
+}
+async function userByEmail(env, email) {
+  const code = email ? await env.USERS.get("email:" + email) : null;
+  return code ? [code, JSON.parse((await env.USERS.get("user:" + code)) || "null")] : [null, null];
+}
+async function stripeWebhook(req, env) {
+  const raw = await req.text();
+  if (!(await stripeVerify(req, env, raw))) return new Response("firma no válida", { status: 400 });
+  const ev = JSON.parse(raw);
+  const o = (ev.data && ev.data.object) || {};
+  if (await env.USERS.get("evt:" + ev.id)) return new Response("ok");  // no repetir el mismo aviso
+  await env.USERS.put("evt:" + ev.id, "1", { expirationTtl: 60 * 60 * 24 * 7 });
+  if (ev.type === "checkout.session.completed") {
+    const email = String((o.customer_details && o.customer_details.email) || o.customer_email || "").toLowerCase();
+    let code = o.client_reference_id && /^[a-z0-9]{6,20}$/.test(o.client_reference_id) ? o.client_reference_id : null;
+    let user = code ? JSON.parse((await env.USERS.get("user:" + code)) || "null") : null;
+    if (!user) [code, user] = await userByEmail(env, email);
+    if (!user && validEmail(email)) {
+      code = newCode();
+      user = { email, lang: "es", plan: "free", favs: [], created: new Date().toISOString(), chat: null };
+      await env.USERS.put("email:" + email, code);
+      await addToList(env, code);
+    }
+    if (!user) { await notifyOwner(env, "💰 VisaGlobo: pago recibido sin correo reconocible (revisa Stripe)."); return new Response("ok"); }
+    user.plan = "premium";
+    user.stripe_customer = o.customer || user.stripe_customer || null;
+    user.premium_since = new Date().toISOString();
+    await env.USERS.put("user:" + code, JSON.stringify(user));
+    if (user.stripe_customer) await env.USERS.put("cus:" + user.stripe_customer, code);
+    if (user.chat) await send(env, user.chat, T[user.lang].plan_premium);
+    const amount = typeof o.amount_total === "number" ? ` · ${(o.amount_total / 100).toFixed(2)} ${(o.currency || "").toUpperCase()}` : "";
+    await notifyOwner(env, `💰 VisaGlobo: nueva suscripción Premium${amount}. ${user.chat ? "Ya tiene su Telegram activo." : "Aún no ha activado su Telegram personal."}`);
+  } else if (ev.type === "customer.subscription.deleted") {
+    const code = o.customer ? await env.USERS.get("cus:" + o.customer) : null;
+    const user = code ? JSON.parse((await env.USERS.get("user:" + code)) || "null") : null;
+    if (user) {
+      user.plan = "free";
+      await env.USERS.put("user:" + code, JSON.stringify(user));
+      if (user.chat) await send(env, user.chat, T[user.lang].plan_free);
+    }
+    await notifyOwner(env, "↩️ VisaGlobo: una suscripción Premium se ha dado de baja.");
+  } else if (ev.type === "invoice.payment_failed") {
+    await notifyOwner(env, "⚠️ VisaGlobo: un cobro de Premium ha fallado (Stripe reintenta solo).");
+  }
+  return new Response("ok");
+}
+
+/* ---------- Asistente con IA (Cloudflare Workers AI, gratis dentro de su límite) ----------
+ * Binding: AI (Workers AI). Si no está o falla, la web usa sus respuestas propias revisadas. */
+const SYS = {
+  es: "Eres el asistente de VisaGlobo (visaglobo.com), de Community16 LLC. Tono: cercano, tranquilo y claro, para personas que emigran y están estresadas. Reglas: 1) Solo vías legales; nunca ayudes con matrimonios por papeles, documentos falsos ni a saltarse la ley. 2) No das asesoramiento legal: para casos personales, abogado colegiado o representante acreditado. 3) Usa SOLO la información del CONTEXTO; si no está, dilo y ofrece pasar la duda a una persona del equipo. 4) Nunca inventes requisitos, plazos, precios ni enlaces; cita solo enlaces del contexto. 5) Máximo 120 palabras. 6) Si hay riesgo para la vida o una emergencia, da el número de emergencias del país del contexto.",
+  en: "You are the VisaGlobo assistant (visaglobo.com), by Community16 LLC. Tone: warm, calm and clear, for stressed people who are emigrating. Rules: 1) Legal routes only; never help with sham marriages, fake documents or breaking the law. 2) No legal advice: for personal cases, a licensed lawyer or accredited representative. 3) Use ONLY the CONTEXT; if it's not there, say so and offer to pass the question to a team member. 4) Never invent requirements, deadlines, prices or links; only cite links from the context. 5) Max 120 words. 6) If there is a risk to life or an emergency, give the emergency number of the country in the context.",
+};
+async function chat(req, env) {
+  const ip = req.headers.get("CF-Connecting-IP") || "x";
+  if (await rateLimited(env, "chat:" + ip, 30)) return json({ ok: false, error: "rate" }, req, 429);
+  if (!env.AI) return json({ ok: false, error: "no_ai" }, req, 200);
+  let b;
+  try { b = await req.json(); } catch { return json({ ok: false }, req, 400); }
+  const l = lang(b.lang);
+  const q = clean(b.q, 600), ctx = clean(b.context, 3000);
+  if (!q) return json({ ok: false }, req, 400);
+  try {
+    const r = await env.AI.run("@cf/meta/llama-3.1-8b-instruct", {
+      messages: [{ role: "system", content: SYS[l] + "\n\nCONTEXTO:\n" + ctx }, { role: "user", content: q }],
+      max_tokens: 300,
+    });
+    const text = String((r && r.response) || "").trim();
+    return json({ ok: !!text, answer: text }, req);
+  } catch (e) {
+    return json({ ok: false, error: "ai" }, req, 200);
+  }
+}
+
 export default {
   async fetch(req, env) {
     const url = new URL(req.url);
@@ -239,6 +338,8 @@ export default {
       if (req.method === "POST" && url.pathname === "/api/alta") return await alta(req, env);
       if (req.method === "POST" && url.pathname === "/api/soporte") return await soporte(req, env);
       if (req.method === "POST" && url.pathname === "/tg") return await webhook(req, env);
+      if (req.method === "POST" && url.pathname === "/stripe") return await stripeWebhook(req, env);
+      if (req.method === "POST" && url.pathname === "/api/chat") return await chat(req, env);
       if (req.method === "GET" && url.pathname === "/api/veto") {
         const id = (url.searchParams.get("id") || "").slice(0, 80);
         return new Response(JSON.stringify({ veto: !!(id && (await env.USERS.get("veto:" + id))) }), { headers: { "Content-Type": "application/json" } });

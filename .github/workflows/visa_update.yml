@@ -44,6 +44,10 @@ jobs:
         continue-on-error: true
         run: python scripts/growth_engine.py || (sleep 20 && python scripts/growth_engine.py)
 
+      - name: Motor de ventas y cobros (comprueba el camino del dinero)
+        continue-on-error: true
+        run: python scripts/ventas_engine.py
+
       - name: Motor de mantenimiento (detecta y corrige errores)
         env:
           OUT_DATA: ${{ steps.data.outcome }}

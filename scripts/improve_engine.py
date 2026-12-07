@@ -166,6 +166,28 @@ def main():
              if o in O and d in D and o != d and f"{o}-{d}" not in done]
     # intercalar destinos para variedad diaria
     queue.sort(key=lambda x: (PRIORITY_ORIGINS.index(x[0]), PRIORITY_DESTS.index(x[1])))
+    # Mejora aprendida de la competencia: si sus temas nuevos (de los últimos 7 días) nombran países,
+    # adelantamos nuestras rutas con esos países. Solo se usa el tema; el contenido es siempre nuestro y oficial.
+    comp = load("competencia.json", {}) or {}
+    names = {}
+    for o in countries["origins"]:
+        for k in ("es", "en"):
+            names[G.slug(o[k]).replace("-", " ")] = o["code"]
+    for d_ in countries["destinations"]:
+        for k in ("es", "en"):
+            names[G.slug(d_[k]).replace("-", " ")] = d_["code"]
+    recientes = [i for i in comp.get("ideas", []) if i.get("fecha", "") >= (NOW.date().fromordinal(NOW.date().toordinal() - 7)).isoformat()]
+    hot = {}
+    for i in recientes:
+        t = " " + G.slug(i.get("tema", "")).replace("-", " ") + " "
+        for nm, code in names.items():
+            if len(nm) > 3 and f" {nm} " in t:
+                hot[code] = hot.get(code, 0) + 1
+    comp_note = ""
+    if hot:
+        queue.sort(key=lambda x: -(hot.get(x[0], 0) + hot.get(x[1], 0)))
+        top = sorted(hot.items(), key=lambda kv: -kv[1])[:3]
+        comp_note = "Mejora aprendida de la competencia: se adelantan rutas de " + ", ".join(f"{c} ({n} tema{'s' if n != 1 else ''})" for c, n in top)
     new = []
     for oc, dc in queue[:PER_DAY]:
         rule = matrix.get(f"{oc}-{dc}", "official_check")
@@ -187,6 +209,8 @@ def main():
     if new:
         actions.append(f"+{len(new) * 2} páginas nuevas de rutas ({', '.join(new[:6])}{'…' if len(new) > 6 else ''})")
     actions.append(f"Calidad revisada en {total} páginas, {fixed} corregidas automáticamente")
+    if comp_note:
+        actions.append(comp_note)
     if issues:
         actions.append(f"{len(issues)} avisos de calidad para revisar")
     log = [l for l in reg.get("log", []) if l.get("date") != G.TODAY][-59:]

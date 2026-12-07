@@ -1,18 +1,7 @@
 {
- "actualizado": "2026-12-06T22:17:03.924892+00:00",
+ "actualizado": "2026-12-07T12:18:22.757039+00:00",
  "regla": "auto_con_veto_2h",
  "posts": [
-  {
-   "id": "2026-12-06-hub",
-   "date": "2026-12-06",
-   "kind": "hub",
-   "image_es": "social/q-2026-12-06-es.png",
-   "image_en": "social/q-2026-12-06-en.png",
-   "caption_es": "Emigrar a Australia: la guía completa\n\nVías legales, documentos al llegar, dónde dormir los primeros días y tus derechos. Con enlaces oficiales.\n\n👉 https://visaglobo.com/guias/es/emigrar-a-australia.html\n\n#emigrar #inmigracion #visados #latinosenusa #residencia",
-   "caption_en": "Moving to Australia: the complete guide\n\nLegal routes, documents on arrival, where to sleep the first days and your rights. With official links.\n\n👉 https://visaglobo.com/guias/en/move-to-australia.html\n\n#immigration #moveabroad #visa #immigrants #newcomers",
-   "revisado": true,
-   "estado": {}
-  },
   {
    "id": "2026-12-07-country",
    "date": "2026-12-07",
@@ -63,8 +52,8 @@
    "kind": "news",
    "image_es": "social/q-2026-12-11-es.png",
    "image_en": "social/q-2026-12-11-en.png",
-   "caption_es": "Home Secretary unveils new rules for migrants settling in the UK\n\nFuente: GOV.UK. Resumen y guías oficiales en nuestra web.\n\n👉 https://visaglobo.com/?lang=es\n\n#emigrar #inmigracion #visados #latinosenusa #residencia",
-   "caption_en": "Home Secretary unveils new rules for migrants settling in the UK\n\nSource: GOV.UK. Summary and official guides on our site.\n\n👉 https://visaglobo.com/?lang=en\n\n#immigration #moveabroad #visa #immigrants #newcomers",
+   "caption_es": "Earned settlement\n\nFuente: GOV.UK. Resumen y guías oficiales en nuestra web.\n\n👉 https://visaglobo.com/?lang=es\n\n#emigrar #inmigracion #visados #latinosenusa #residencia",
+   "caption_en": "Earned settlement\n\nSource: GOV.UK. Summary and official guides on our site.\n\n👉 https://visaglobo.com/?lang=en\n\n#immigration #moveabroad #visa #immigrants #newcomers",
    "revisado": true,
    "estado": {}
   },
@@ -118,8 +107,8 @@
    "kind": "news",
    "image_es": "social/q-2026-12-16-es.png",
    "image_en": "social/q-2026-12-16-en.png",
-   "caption_es": "Budget 2026 speech\n\nFuente: GOV.UK. Resumen y guías oficiales en nuestra web.\n\n👉 https://visaglobo.com/?lang=es\n\n#emigrar #inmigracion #visados #latinosenusa #residencia",
-   "caption_en": "Budget 2026 speech\n\nSource: GOV.UK. Summary and official guides on our site.\n\n👉 https://visaglobo.com/?lang=en\n\n#immigration #moveabroad #visa #immigrants #newcomers",
+   "caption_es": "Home Secretary unveils new rules for migrants settling in the UK\n\nFuente: GOV.UK. Resumen y guías oficiales en nuestra web.\n\n👉 https://visaglobo.com/?lang=es\n\n#emigrar #inmigracion #visados #latinosenusa #residencia",
+   "caption_en": "Home Secretary unveils new rules for migrants settling in the UK\n\nSource: GOV.UK. Summary and official guides on our site.\n\n👉 https://visaglobo.com/?lang=en\n\n#immigration #moveabroad #visa #immigrants #newcomers",
    "revisado": true,
    "estado": {}
   },
@@ -153,6 +142,17 @@
    "image_en": "social/q-2026-12-19-en.png",
    "caption_es": "Agiliza tus trámites\n\nDesconfía de quien garantice un visado o pida pagos fuera de los canales oficiales.\n\n👉 https://visaglobo.com/?lang=es#recursos\n\n#emigrar #inmigracion #visados #latinosenusa #residencia",
    "caption_en": "Speed up your paperwork\n\nBe wary of anyone guaranteeing a visa or asking for payments outside official channels.\n\n👉 https://visaglobo.com/?lang=en#recursos\n\n#immigration #moveabroad #visa #immigrants #newcomers",
+   "revisado": true,
+   "estado": {}
+  },
+  {
+   "id": "2026-12-20-help",
+   "date": "2026-12-20",
+   "kind": "help",
+   "image_es": "social/q-2026-12-20-es.png",
+   "image_en": "social/q-2026-12-20-en.png",
+   "caption_es": "CEAR – Comisión Española de Ayuda al Refugiado\n\nServicio gratuito. Enlace oficial en nuestra web.\n\n👉 https://visaglobo.com/?lang=es#ayuda\n\n#emigrar #inmigracion #visados #latinosenusa #residencia",
+   "caption_en": "CEAR – Spanish Commission for Refugees\n\nFree service. Official link on our site.\n\n👉 https://visaglobo.com/?lang=en#ayuda\n\n#immigration #moveabroad #visa #immigrants #newcomers",
    "revisado": true,
    "estado": {}
   }

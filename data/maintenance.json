@@ -1,11 +1,7 @@
 {
- "updated": "2026-12-06T22:17:06.270721+00:00",
+ "updated": "2026-12-07T12:18:26.067576+00:00",
  "broken_streak": {},
- "fixes": [
-  "Enlace recuperado y visible de nuevo: https://www.gesetze-im-internet.de/aufenthg_2004/__27.html",
-  "Enlace recuperado y visible de nuevo: https://www.servicesaustralia.gov.au/enrolling-medicare?context=60092",
-  "Enlace recuperado y visible de nuevo: https://211.ca/"
- ],
+ "fixes": [],
  "warnings": [],
  "live": true,
  "history": [
@@ -72,6 +68,11 @@
   {
    "date": "2026-12-06",
    "fixes": 3,
+   "warnings": 0
+  },
+  {
+   "date": "2026-12-07",
+   "fixes": 0,
    "warnings": 0
   }
  ]

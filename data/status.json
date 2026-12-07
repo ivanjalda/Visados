@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06T22:16:44.401943+00:00",
- "seconds": 19.3,
+ "updated": "2026-12-07T12:18:46.048423+00:00",
+ "seconds": 27.0,
  "engines": [
   {
    "id": "data",
@@ -39,16 +39,16 @@
    "es": "Escaparate: páginas para Google y Bing",
    "en": "Showcase: pages for Google & Bing",
    "ok": true,
-   "detail_es": "424 páginas de guías + mapa del sitio",
-   "detail_en": "424 guide pages + sitemap"
+   "detail_es": "452 páginas de guías + mapa del sitio",
+   "detail_en": "452 guide pages + sitemap"
   },
   {
    "id": "social",
    "es": "Distribución: publicación diaria para redes",
    "en": "Distribution: daily social post",
    "ok": true,
-   "detail_es": "Hoy: Earned settlement · 7 en archivo",
-   "detail_en": "Today: Earned settlement · 7 archived"
+   "detail_es": "Hoy: ¿Quieres vivir en Suiza? · 8 en archivo",
+   "detail_en": "Today: Want to live in Switzerland? · 8 archived"
   },
   {
    "id": "search",
@@ -63,16 +63,16 @@
    "es": "Mejora diaria automática",
    "en": "Daily auto-improvement",
    "ok": true,
-   "detail_es": "Hoy +24 páginas · 312 páginas de rutas · quedan 608 rutas",
-   "detail_en": "Today +24 pages · 312 route pages · 608 routes left"
+   "detail_es": "Hoy +24 páginas · 336 páginas de rutas · quedan 596 rutas",
+   "detail_en": "Today +24 pages · 336 route pages · 596 routes left"
   },
   {
    "id": "maint",
    "es": "Mantenimiento automático",
    "en": "Automatic maintenance",
    "ok": true,
-   "detail_es": "3 arreglos automáticos · 0 avisos · web en línea",
-   "detail_en": "3 auto-fixes · 0 warnings · site online"
+   "detail_es": "0 arreglos automáticos · 0 avisos · web en línea",
+   "detail_en": "0 auto-fixes · 0 warnings · site online"
   }
  ],
  "news_errors": [],
@@ -184,6 +184,12 @@
    "ok": true,
    "news": 40,
    "broken": 0
+  },
+  {
+   "date": "2026-12-07",
+   "ok": true,
+   "news": 40,
+   "broken": 0
   }
  ],
  "totals": {
@@ -193,8 +199,8 @@
   "rights": 6,
   "legal": 11,
   "news": 40,
-  "pages": 424,
-  "posts": 7,
-  "route_pages": 312
+  "pages": 452,
+  "posts": 8,
+  "route_pages": 336
  }
 }

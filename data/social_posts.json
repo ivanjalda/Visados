@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-06T22:17:03.924892+00:00",
+ "updated": "2026-12-07T12:19:13.307912+00:00",
  "posts": [
+  {
+   "date": "2026-12-07",
+   "kind": "country",
+   "image_es": "social/2026-12-07-es.png",
+   "image_en": "social/2026-12-07-en.png",
+   "caption_es": "¿Quieres vivir en Suiza?\n\n5 vías legales: Estancia corta (Schengen), Trabajo, Estudio, Familia.\n\n👉 https://visaglobo.com/guias/es/suiza.html\n\n#visados #inmigracion #emigrar #extranjeria #residencia #switzerland",
+   "caption_en": "Want to live in Switzerland?\n\n5 legal routes: Short stay (Schengen), Work, Study, Family.\n\n👉 https://visaglobo.com/guias/en/switzerland.html\n\n#visa #immigration #moveabroad #expat #residency #switzerland",
+   "url_es": "https://visaglobo.com/guias/es/suiza.html",
+   "url_en": "https://visaglobo.com/guias/en/switzerland.html",
+   "title_es": "¿Quieres vivir en Suiza?",
+   "title_en": "Want to live in Switzerland?"
+  },
   {
    "date": "2026-12-06",
    "kind": "news",

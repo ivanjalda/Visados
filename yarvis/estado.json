@@ -3,8 +3,8 @@
  "repo": "Visados",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-06T20:16:35+00:00",
- "dominio": null,
+ "actualizado": "2026-12-07T02:29:02+00:00",
+ "dominio": "visaglobo.com",
  "web": {
   "responde": true,
   "codigo": 200,
@@ -21,7 +21,7 @@
  },
  "canales": {
   "stripe": false,
-  "meta": false,
+  "meta": true,
   "threads": false,
   "tiktok": false,
   "youtube": false,
@@ -36,6 +36,9 @@
   "director-yarvis.yml": [
    "11 */3 * * *"
   ],
+  "social_publisher.yml": [
+   "23 * * * *"
+  ],
   "visa_update.yml": [
    "17 6 * * *"
   ]
@@ -43,23 +46,20 @@
  "ejecuciones": {
   "visa_update.yml": {
    "resultado": "success",
-   "fecha": "2026-12-06T15:42:59Z",
+   "fecha": "2026-12-06T22:17:12Z",
+   "fallos_recientes": 0
+  },
+  "director-yarvis.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-06T20:16:43Z",
    "fallos_recientes": 0
   }
  },
  "problemas": [],
  "pendientes": [
   {
-   "codigo": "dominio",
-   "texto": "Falta dominio propio"
-  },
-  {
    "codigo": "cobro",
    "texto": "Falta un sistema de cobro"
-  },
-  {
-   "codigo": "meta",
-   "texto": "Falta publicación automática en Instagram y Facebook"
   },
   {
    "codigo": "tiktok",

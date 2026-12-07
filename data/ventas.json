@@ -1,0 +1,14 @@
+{
+ "updated": "2026-12-07T18:55:20.433974+00:00",
+ "estado_es": "Reservas de Premium por correo a info@; falta tu sí al enlace de Stripe",
+ "estado_en": "Premium reservations by email to info@; Stripe link pending owner approval",
+ "ok": true,
+ "checks": {
+  "boton_alta_gratis": true,
+  "boton_premium": true,
+  "enlace_pago": false,
+  "enlace_pago_responde": null,
+  "servidor_bot": false,
+  "servidor_bot_responde": null
+ }
+}

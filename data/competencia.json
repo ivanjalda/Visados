@@ -1,0 +1,17 @@
+{
+ "fuentes": [
+  {
+   "nombre": "Immigration Pathways",
+   "url": "https://www.immigration-pathways.com/"
+  },
+  {
+   "nombre": "Imiatlas",
+   "url": "https://imiatlas.com/"
+  },
+  {
+   "nombre": "iAmerica",
+   "url": "https://iamerica.org/"
+  }
+ ],
+ "nota": "Solo mapas del sitio públicos (sitemap.xml) y respetando robots.txt. Solo se anota el tema de las direcciones nuevas; no se copia contenido."
+}

@@ -1,6 +1,8 @@
 {
- "updated": "2026-12-07T18:56:19.421852+00:00",
- "broken_streak": {},
+ "updated": "2026-12-07T19:41:42.680244+00:00",
+ "broken_streak": {
+  "https://www.exteriores.gob.es/Consulados/washington/es/ServiciosConsulares/Paginas/index.aspx?scca=Pasaportes+y+otros+documentos&scco=Estados+Unidos&scd=288&scs=N%C3%BAmero+de+Identidad+de+Extranjero+(NIE)": 1
+ },
  "fixes": [],
  "warnings": [],
  "live": true,
@@ -68,6 +70,11 @@
   {
    "date": "2026-12-06",
    "fixes": 3,
+   "warnings": 0
+  },
+  {
+   "date": "2026-12-07",
+   "fixes": 0,
    "warnings": 0
   },
   {

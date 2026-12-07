@@ -1,6 +1,11 @@
 {
  "checked": 133,
- "ok": 133,
- "broken": [],
- "date": "2026-12-07T18:55:57.335790+00:00"
+ "ok": 132,
+ "broken": [
+  {
+   "url": "https://www.exteriores.gob.es/Consulados/washington/es/ServiciosConsulares/Paginas/index.aspx?scca=Pasaportes+y+otros+documentos&scco=Estados+Unidos&scd=288&scs=N%C3%BAmero+de+Identidad+de+Extranjero+(NIE)",
+   "code": "504"
+  }
+ ],
+ "date": "2026-12-07T19:40:39.371966+00:00"
 }

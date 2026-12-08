@@ -1,9 +1,7 @@
 {
- "updated": "2026-12-08T22:49:24.226180+00:00",
+ "updated": "2026-12-08T22:52:02.864118+00:00",
  "broken_streak": {},
- "fixes": [
-  "Enlace recuperado y visible de nuevo: https://vistos.mne.gov.pt/"
- ],
+ "fixes": [],
  "warnings": [],
  "live": true,
  "history": [
@@ -125,6 +123,11 @@
   {
    "date": "2026-12-08",
    "fixes": 1,
+   "warnings": 0
+  },
+  {
+   "date": "2026-12-08",
+   "fixes": 0,
    "warnings": 0
   }
  ]

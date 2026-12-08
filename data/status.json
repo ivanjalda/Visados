@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07T19:40:39.371966+00:00",
- "seconds": 57.9,
+ "updated": "2026-12-08T15:52:53.665417+00:00",
+ "seconds": 60.6,
  "engines": [
   {
    "id": "data",
@@ -23,8 +23,8 @@
    "es": "Revisor de enlaces oficiales",
    "en": "Official link checker",
    "ok": false,
-   "detail_es": "132/133 enlaces correctos",
-   "detail_en": "132/133 links working"
+   "detail_es": "131/133 enlaces correctos",
+   "detail_en": "131/133 links working"
   },
   {
    "id": "assistant",
@@ -35,20 +35,28 @@
    "detail_en": "Answers from the site's official base"
   },
   {
+   "id": "boletin",
+   "es": "Boletín de visas de EE. UU.",
+   "en": "US Visa Bulletin",
+   "ok": false,
+   "detail_es": "No se pudo leer el boletín oficial hoy; se mantienen los últimos datos",
+   "detail_en": "Could not read the official bulletin today; last good data kept"
+  },
+  {
    "id": "seo",
    "es": "Escaparate: páginas para Google y Bing",
    "en": "Showcase: pages for Google & Bing",
    "ok": true,
-   "detail_es": "500 páginas de guías + mapa del sitio",
-   "detail_en": "500 guide pages + sitemap"
+   "detail_es": "526 páginas de guías + mapa del sitio",
+   "detail_en": "526 guide pages + sitemap"
   },
   {
    "id": "social",
    "es": "Distribución: publicación diaria para redes",
    "en": "Distribution: daily social post",
    "ok": true,
-   "detail_es": "Hoy: ¿Quieres vivir en Suiza? · 8 en archivo",
-   "detail_en": "Today: Want to live in Switzerland? · 8 archived"
+   "detail_es": "Hoy: Convención Internacional sobre los Trabajadores Migratorios  · 9 en archivo",
+   "detail_en": "Today: International Convention on Migrant Workers (1990) · 9 archived"
   },
   {
    "id": "search",
@@ -57,6 +65,22 @@
    "ok": true,
    "detail_es": "Bing avisado hoy",
    "detail_en": "Bing notified today"
+  },
+  {
+   "id": "frescura",
+   "es": "Frescura de datos oficiales",
+   "en": "Official data freshness",
+   "ok": true,
+   "detail_es": "5 archivos con fecha de revisión; 0 con más de 90 días",
+   "detail_en": "5 files with a review date; 0 older than 90 days"
+  },
+  {
+   "id": "seo_check",
+   "es": "Revisión SEO de cada página",
+   "en": "On-page SEO check",
+   "ok": true,
+   "detail_es": "526 páginas revisadas; 16 arregladas solas hoy; 0 con algo pendiente",
+   "detail_en": "526 pages checked; 16 fixed automatically today; 0 pending"
   },
   {
    "id": "ventas",
@@ -71,16 +95,16 @@
    "es": "Mejora diaria automática",
    "en": "Daily auto-improvement",
    "ok": true,
-   "detail_es": "Hoy +24 páginas · 384 páginas de rutas · quedan 572 rutas",
-   "detail_en": "Today +24 pages · 384 route pages · 572 routes left"
+   "detail_es": "Hoy +24 páginas · 408 páginas de rutas · quedan 560 rutas",
+   "detail_en": "Today +24 pages · 408 route pages · 560 routes left"
   },
   {
    "id": "maint",
    "es": "Mantenimiento automático",
    "en": "Automatic maintenance",
    "ok": true,
-   "detail_es": "0 arreglos automáticos · 0 avisos · web en línea",
-   "detail_en": "0 auto-fixes · 0 warnings · site online"
+   "detail_es": "1 arreglos automáticos · 0 avisos · web en línea",
+   "detail_en": "1 auto-fixes · 0 warnings · site online"
   }
  ],
  "news_errors": [],
@@ -210,6 +234,12 @@
    "ok": false,
    "news": 40,
    "broken": 1
+  },
+  {
+   "date": "2026-12-08",
+   "ok": false,
+   "news": 40,
+   "broken": 2
   }
  ],
  "totals": {
@@ -219,8 +249,8 @@
   "rights": 6,
   "legal": 11,
   "news": 40,
-  "pages": 500,
-  "posts": 8,
-  "route_pages": 384
+  "pages": 526,
+  "posts": 9,
+  "route_pages": 408
  }
 }

@@ -1,11 +1,15 @@
 {
  "checked": 133,
- "ok": 132,
+ "ok": 131,
  "broken": [
+  {
+   "url": "https://vistos.mne.gov.pt/",
+   "code": "503"
+  },
   {
    "url": "https://www.exteriores.gob.es/Consulados/washington/es/ServiciosConsulares/Paginas/index.aspx?scca=Pasaportes+y+otros+documentos&scco=Estados+Unidos&scd=288&scs=N%C3%BAmero+de+Identidad+de+Extranjero+(NIE)",
    "code": "504"
   }
  ],
- "date": "2026-12-07T19:40:39.371966+00:00"
+ "date": "2026-12-08T15:52:53.665417+00:00"
 }

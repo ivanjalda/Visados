@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T20:53:41.788137+00:00",
+ "updated": "2026-12-08T20:55:26.891329+00:00",
  "sources": {
   "US": "https://www.federalregister.gov/",
   "ES": "https://www.boe.es/"
@@ -15,26 +15,6 @@
     "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24768/update-to-notification-of-travel-authorization-validity-period-changes-under-the-visa-waiver-program",
     "effective": "2026-12-07",
     "comments_until": null
-   },
-   {
-    "id": "2026-21853",
-    "date": "2026-10-27",
-    "title": "Customs Broker Permit User Fee Payment for 2027",
-    "type": "Notice",
-    "tag": "tasas",
-    "url": "https://www.federalregister.gov/documents/2026/10/27/2026-21853/customs-broker-permit-user-fee-payment-for-2027",
-    "effective": null,
-    "comments_until": null
-   },
-   {
-    "id": "2026-21723",
-    "date": "2026-10-26",
-    "title": "Cooperative Research and Development Agreement: Super Intelligence (SI) Situational Awareness Tools for Analyzing Coast Guard (CG) Sensor Feeds for Search and Rescue (SAR)",
-    "type": "Notice",
-    "tag": "tasas",
-    "url": "https://www.federalregister.gov/documents/2026/10/26/2026-21723/cooperative-research-and-development-agreement-super-intelligence-si-situational-awareness-tools-for",
-    "effective": null,
-    "comments_until": "2026-11-25"
    },
    {
     "id": "2026-20956",
@@ -127,16 +107,6 @@
     "comments_until": null
    },
    {
-    "id": "2026-19756",
-    "date": "2026-09-28",
-    "title": "Extension, Without Change, of a Currently Approved Collection: Biographic Information (Registration)",
-    "type": "Notice",
-    "tag": "aviso",
-    "url": "https://www.federalregister.gov/documents/2026/09/28/2026-19756/extension-without-change-of-a-currently-approved-collection-biographic-information-registration",
-    "effective": null,
-    "comments_until": "2026-11-27"
-   },
-   {
     "id": "2026-18958",
     "date": "2026-09-16",
     "title": "Delegation of Authority for Visa Bond Waivers",
@@ -179,24 +149,7 @@
   ],
   "ok": true,
   "checked": "2026-12-08",
-  "new_today": [
-   "2026-21853",
-   "2026-21723",
-   "2026-20956",
-   "2026-20955",
-   "2026-20660",
-   "2026-20550",
-   "2026-20187",
-   "2026-20186",
-   "2026-20185",
-   "2026-20016",
-   "2026-19841",
-   "2026-19756",
-   "2026-18958",
-   "2026-18949",
-   "C1-2026-17324",
-   "2026-18345"
-  ]
+  "new_today": []
  },
  "ES": {
   "items": [

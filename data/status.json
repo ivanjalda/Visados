@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-08T15:58:22.157630+00:00",
- "seconds": 19.8,
+ "updated": "2026-12-08T16:00:33.898616+00:00",
+ "seconds": 19.0,
  "engines": [
   {
    "id": "data",
@@ -39,16 +39,16 @@
    "es": "Boletín de visas de EE. UU.",
    "en": "US Visa Bulletin",
    "ok": true,
-   "detail_es": "Boletín 2026-12 leído de la web oficial; 10 fechas cambian respecto al anterior",
-   "detail_en": "Bulletin 2026-12 read from the official site; 10 dates changed vs previous"
+   "detail_es": "Publicado el boletín 2026-12 (10 cambios); el del mes siguiente se busca cada día",
+   "detail_en": "Bulletin 2026-12 published (10 changes); next month checked daily"
   },
   {
    "id": "seo",
    "es": "Escaparate: páginas para Google y Bing",
    "en": "Showcase: pages for Google & Bing",
    "ok": true,
-   "detail_es": "552 páginas de guías + mapa del sitio",
-   "detail_en": "552 guide pages + sitemap"
+   "detail_es": "576 páginas de guías + mapa del sitio",
+   "detail_en": "576 guide pages + sitemap"
   },
   {
    "id": "social",
@@ -79,8 +79,8 @@
    "es": "Revisión SEO de cada página",
    "en": "On-page SEO check",
    "ok": true,
-   "detail_es": "552 páginas revisadas; 0 arregladas solas hoy; 0 con algo pendiente",
-   "detail_en": "552 pages checked; 0 fixed automatically today; 0 pending"
+   "detail_es": "576 páginas revisadas; 0 arregladas solas hoy; 0 con algo pendiente",
+   "detail_en": "576 pages checked; 0 fixed automatically today; 0 pending"
   },
   {
    "id": "ventas",
@@ -95,16 +95,16 @@
    "es": "Mejora diaria automática",
    "en": "Daily auto-improvement",
    "ok": true,
-   "detail_es": "Hoy +24 páginas · 432 páginas de rutas · quedan 548 rutas",
-   "detail_en": "Today +24 pages · 432 route pages · 548 routes left"
+   "detail_es": "Hoy +24 páginas · 456 páginas de rutas · quedan 536 rutas",
+   "detail_en": "Today +24 pages · 456 route pages · 536 routes left"
   },
   {
    "id": "maint",
    "es": "Mantenimiento automático",
    "en": "Automatic maintenance",
    "ok": true,
-   "detail_es": "1 arreglos automáticos · 0 avisos · web en línea",
-   "detail_en": "1 auto-fixes · 0 warnings · site online"
+   "detail_es": "0 arreglos automáticos · 0 avisos · web en línea",
+   "detail_en": "0 auto-fixes · 0 warnings · site online"
   }
  ],
  "news_errors": [],
@@ -246,6 +246,12 @@
    "ok": false,
    "news": 40,
    "broken": 1
+  },
+  {
+   "date": "2026-12-08",
+   "ok": false,
+   "news": 40,
+   "broken": 1
   }
  ],
  "totals": {
@@ -255,8 +261,8 @@
   "rights": 6,
   "legal": 11,
   "news": 40,
-  "pages": 552,
+  "pages": 576,
   "posts": 9,
-  "route_pages": 432
+  "route_pages": 456
  }
 }

@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-08T22:48:53.072381+00:00",
- "seconds": 22.3,
+ "updated": "2026-12-08T22:52:16.016480+00:00",
+ "seconds": 14.4,
  "engines": [
   {
    "id": "data",
@@ -63,8 +63,8 @@
    "es": "Escaparate: páginas para Google y Bing",
    "en": "Showcase: pages for Google & Bing",
    "ok": true,
-   "detail_es": "698 páginas de guías + mapa del sitio",
-   "detail_en": "698 guide pages + sitemap"
+   "detail_es": "722 páginas de guías + mapa del sitio",
+   "detail_en": "722 guide pages + sitemap"
   },
   {
    "id": "social",
@@ -95,8 +95,8 @@
    "es": "Revisión SEO de cada página",
    "en": "On-page SEO check",
    "ok": true,
-   "detail_es": "698 páginas revisadas; 0 arregladas solas hoy; 0 con algo pendiente",
-   "detail_en": "698 pages checked; 0 fixed automatically today; 0 pending"
+   "detail_es": "722 páginas revisadas; 0 arregladas solas hoy; 0 con algo pendiente",
+   "detail_en": "722 pages checked; 0 fixed automatically today; 0 pending"
   },
   {
    "id": "ventas",
@@ -111,16 +111,16 @@
    "es": "Mejora diaria automática",
    "en": "Daily auto-improvement",
    "ok": true,
-   "detail_es": "Hoy +24 páginas · 576 páginas de rutas · quedan 476 rutas",
-   "detail_en": "Today +24 pages · 576 route pages · 476 routes left"
+   "detail_es": "Hoy +24 páginas · 600 páginas de rutas · quedan 464 rutas",
+   "detail_en": "Today +24 pages · 600 route pages · 464 routes left"
   },
   {
    "id": "maint",
    "es": "Mantenimiento automático",
    "en": "Automatic maintenance",
    "ok": true,
-   "detail_es": "1 arreglos automáticos · 0 avisos · web en línea",
-   "detail_en": "1 auto-fixes · 0 warnings · site online"
+   "detail_es": "0 arreglos automáticos · 0 avisos · web en línea",
+   "detail_en": "0 auto-fixes · 0 warnings · site online"
   }
  ],
  "news_errors": [],
@@ -298,6 +298,12 @@
    "ok": true,
    "news": 40,
    "broken": 0
+  },
+  {
+   "date": "2026-12-08",
+   "ok": true,
+   "news": 40,
+   "broken": 0
   }
  ],
  "totals": {
@@ -307,8 +313,8 @@
   "rights": 6,
   "legal": 11,
   "news": 40,
-  "pages": 698,
+  "pages": 722,
   "posts": 9,
-  "route_pages": 576
+  "route_pages": 600
  }
 }

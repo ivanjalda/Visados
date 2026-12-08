@@ -32,7 +32,7 @@ US_IMPORTANT = re.compile(r"temporary protected status|\bTPS\b|\bfee|parole|\bvi
                           r"employment authorization|public charge|biometric", re.I)
 US_ROUTINE = re.compile(r"Agency Information Collection Activities|Proposed Information Collection|Privacy Act of 1974|Sunshine Act|"
                         r"Meeting|Safety Zone|Security Zone|Special Local Regulation|Drawbridge|Fireworks|Import Restrictions|"
-                        r"User Fee Airports|Regatta|Anchorage", re.I)
+                        r"User Fee Airports|Regatta|Anchorage|Customs Broker|Cooperative Research|Currently Approved Collection", re.I)
 ES_KEYS = re.compile(r"extranjer|inmigra|visado|permiso de residencia|autorizaci[oó]n de residencia|nacionalidad espa|"
                      r"protecci[oó]n internacional|asilo|arraigo|reagrupaci|apatrid|tarjeta de identidad de extranjero", re.I)
 

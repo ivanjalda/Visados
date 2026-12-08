@@ -184,6 +184,12 @@ def related_html(lang, d, skip=""):
             + "".join(f'<li><a href="{h(f)}">{h(t)}</a></li>' for f, t in items) + "</ul></div>")
 
 
+def bul_link(lang):
+    if not os.path.exists(os.path.join(ROOT, "guias", lang, BUL_SLUG[lang] + ".html")) and not (load("boletin_visas.json", {}) or {}).get("latest"):
+        return ""
+    return f' <a class="btn p" href="{BUL_SLUG[lang]}.html">{"🇺🇸 Boletín de visas de EE. UU. de este mes" if lang == "es" else "🇺🇸 This month’s US Visa Bulletin"}</a>'
+
+
 def build_index(countries):
     """Índice de todas las guías por destino (EE. UU. primero): una página que Google y Bing recorren entera."""
     pairs = (load("improvements.json", {}) or {}).get("pairs", [])
@@ -232,7 +238,7 @@ def build_index(countries):
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet"><style>{CSS}</style></head><body>
 <header><div class="w"><a class="b" href="../../?lang={lang}"><img src="../../logo.svg" alt="{h(BRAND)}">{h(BRAND)}</a></div></header>
 <main class="w"><h1>{h(title)}</h1><p style="color:var(--mut)">{h(desc)}</p>
-<a class="btn" href="../{other}/index.html">{'English' if es else 'Español'}</a>{cta_html(lang)}
+<a class="btn" href="../{other}/index.html">{'English' if es else 'Español'}</a>{bul_link(lang)}{cta_html(lang)}
 <div class="g" style="margin-top:18px">{''.join(blocks)}</div><p class="n" style="margin-top:18px">{h(TX[lang]['note'])}</p></main>
 <footer><div class="w">© {NOW.year} {h(CFG.get('company', 'Community16 LLC'))} · <a href="mailto:{h(CFG.get('contact_email', ''))}">{h(CFG.get('contact_email', ''))}</a></div></footer></body></html>""")
         urls.append(SITE + rel)
@@ -396,6 +402,97 @@ def build_hubs(countries):
 <p class="n" style="margin-top:18px">{'Fuentes oficiales comprobadas el' if es else 'Official sources checked on'} {h((load("llegada.json", {}) or {}).get("verified", ""))}. {h(TX[lang]['note'])}</p></main>
 <footer><div class="w">© {NOW.year} {h(CFG.get('company', 'Community16 LLC'))} · <a href="mailto:{h(CFG.get('contact_email', ''))}">{h(CFG.get('contact_email', ''))}</a></div></footer></body></html>""")
             urls.append(SITE + rel)
+    return urls
+
+
+# ---------- Boletín de visas de EE. UU. (motor 11, datos oficiales del Departamento de Estado) ----------
+BUL_SLUG = {"es": "boletin-de-visas-estados-unidos", "en": "us-visa-bulletin"}
+MESES = {"es": ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"],
+         "en": ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]}
+CAT_ES = {"F1": "F1 · hijos solteros mayores de 21 de ciudadanos", "F2A": "F2A · cónyuges e hijos menores de residentes",
+          "F2B": "F2B · hijos solteros mayores de 21 de residentes", "F3": "F3 · hijos casados de ciudadanos",
+          "F4": "F4 · hermanos de ciudadanos adultos"}
+CAT_EN = {"F1": "F1 · unmarried adult children of citizens", "F2A": "F2A · spouses and minor children of permanent residents",
+          "F2B": "F2B · unmarried adult children of permanent residents", "F3": "F3 · married children of citizens",
+          "F4": "F4 · brothers and sisters of adult citizens"}
+
+
+EB = {"1st": "EB-1", "2nd": "EB-2", "3rd": "EB-3", "4th": "EB-4", "Other Workers": "EB-3 Other Workers"}
+_MON = ["JAN", "FEB", "MAR", "APR", "MAY", "JUN", "JUL", "AUG", "SEP", "OCT", "NOV", "DEC"]
+
+
+def _bul_date(d, lang):
+    """«22JAN21» → «22 ene 2021» / «Jan 22, 2021»; «C» y «U» en palabras."""
+    m = re.match(r"^(\d{2})([A-Z]{3})(\d{2})$", d or "")
+    if d == "C":
+        return "Al día" if lang == "es" else "Current"
+    if d == "U":
+        return "Sin cupo" if lang == "es" else "Unavailable"
+    if not m or m.group(2) not in _MON:
+        return d
+    i, y = _MON.index(m.group(2)), int(m.group(3))
+    y += 2000 if y < 50 else 1900
+    return f"{int(m.group(1))} {MESES['es'][i][:3]} {y}" if lang == "es" else f"{MESES['en'][i][:3]} {int(m.group(1))}, {y}"
+
+
+def _bul_table(t, lang):
+    es = lang == "es"
+    cols = t.get("columns", [])
+    names = {"All Chargeability Areas Except Those Listed": "Resto del mundo" if es else "Rest of world",
+             "CHINA-mainland born": "China" if es else "China", "INDIA": "India", "MEXICO": "México" if es else "Mexico",
+             "PHILIPPINES": "Filipinas" if es else "Philippines"}
+    head = "".join(f"<th>{h(names.get(c, c))}</th>" for c in cols)
+    body = ""
+    for r in t.get("rows", []):
+        lab = (CAT_ES if es else CAT_EN).get(r["cat"]) or EB.get(r["cat"], r["cat"])
+        cells = "".join(f"<td>{h(_bul_date(d, lang))}</td>" for d in r["dates"])
+        body += f"<tr><th style='text-align:left'>{h(lab)}</th>{cells}</tr>"
+    return (f'<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;font-size:14px">'
+            f'<tr><th></th>{head}</tr>{body}</table></div>')
+
+
+def build_bulletin():
+    b = load("boletin_visas.json", {}) or {}
+    key = b.get("latest")
+    data = (b.get("bulletins") or {}).get(key or "")
+    if not data:
+        return []
+    yy, mm = int(key[:4]), int(key[5:7])
+    mov = [x for x in b.get("movement", []) if x.get("days")]
+    urls = []
+    for lang in ("es", "en"):
+        es, other = lang == "es", ("en" if lang == "es" else "es")
+        mes = f"{MESES[lang][mm - 1]} {yy}" if es else f"{MESES[lang][mm - 1]} {yy}"
+        title = (f"Boletín de visas de EE. UU. de {mes}: fechas de familia y empleo" if es
+                 else f"US Visa Bulletin for {mes}: family and employment dates")
+        desc = ("Las fechas oficiales del Visa Bulletin explicadas en español: si tu fecha de prioridad es anterior a la de la tabla, tu caso puede avanzar. Con México y el resto del mundo."
+                if es else "The official Visa Bulletin dates explained simply: if your priority date is earlier than the one in the chart, your case can move forward.")
+        how = ("<b>Cómo leerlo:</b> busca tu categoría (fila) y tu país de nacimiento (columna). Si tu <b>fecha de prioridad</b> (la del recibo de tu petición, por ejemplo el I-130) es <b>anterior</b> a la fecha de la tabla, ya puede emitirse tu visado o aprobarse tu residencia. «Al día» significa que no hay espera."
+               if es else "<b>How to read it:</b> find your category (row) and country of birth (column). If your <b>priority date</b> (on your petition receipt, e.g. I-130) is <b>earlier</b> than the chart date, your visa can be issued or your green card approved. «Current» means no wait.")
+        ch = ""
+        if mov:
+            items = "".join(f"<li>{h((CAT_ES if es else CAT_EN).get(x['cat'], x['cat']).split(' · ')[0])} · {h(x['col'].split(' ')[0].title())}: "
+                            f"{h(_bul_date(x['from'], lang))} → {h(_bul_date(x['to'], lang))} ({'+' if x['days'] > 0 else ''}{x['days']} {'días' if es else 'days'})</li>" for x in mov[:20])
+            ch = f"<h2>{'Qué ha cambiado este mes' if es else 'What changed this month'}</h2><ul>{items}</ul>"
+        rel = f"guias/{lang}/{BUL_SLUG[lang]}.html"
+        sections = [("family_final", "Familia · fechas finales (Final Action Dates)" if es else "Family · Final Action Dates"),
+                    ("employment_final", "Empleo · fechas finales (Final Action Dates)" if es else "Employment · Final Action Dates"),
+                    ("family_filing", "Familia · fechas para presentar (Dates for Filing)" if es else "Family · Dates for Filing"),
+                    ("employment_filing", "Empleo · fechas para presentar (Dates for Filing)" if es else "Employment · Dates for Filing")]
+        tables = "".join(f"<h2>{h(t)}</h2>{_bul_table(data[k], lang)}" for k, t in sections if data.get(k))
+        write(rel, f"""<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{h(title)} | {h(BRAND)}</title><meta name="description" content="{h(desc)}"><link rel="canonical" href="{SITE}{rel}">
+<link rel="alternate" hreflang="{lang}" href="{SITE}{rel}"><link rel="alternate" hreflang="{other}" href="{SITE}guias/{other}/{BUL_SLUG[other]}.html"><link rel="icon" href="../../logo.svg">
+<meta property="og:title" content="{h(title)}"><meta property="og:description" content="{h(desc)}"><meta property="og:image" content="{SITE}logo.png">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet"><style>{CSS} td,th{{border-bottom:1px solid var(--line);padding:8px 6px;text-align:center}}</style></head><body>
+<header><div class="w"><a class="b" href="../../?lang={lang}"><img src="../../logo.svg" alt="{h(BRAND)}">{h(BRAND)}</a></div></header>
+<main class="w"><h1>{h(title)}</h1><p style="color:var(--mut)">{h(desc)}</p>
+<a class="btn" href="../{other}/{BUL_SLUG[other]}.html">{'English' if es else 'Español'}</a> <a class="btn" href="index.html">{'Todas las guías' if es else 'All guides'}</a>
+<div class="c" style="margin-top:18px">{how}</div>{ch}{tables}
+<p style="margin-top:16px">{'Fuente oficial' if es else 'Official source'}: <a href="{h(data['url'])}" rel="noopener">travel.state.gov · Visa Bulletin</a> ({'leído el' if es else 'read on'} {h(data.get('fetched', ''))}).</p>
+{cta_html(lang)}<p class="n" style="margin-top:18px">{h(TX[lang]['note'])}</p></main>
+<footer><div class="w">© {NOW.year} {h(CFG.get('company', 'Community16 LLC'))} · <a href="mailto:{h(CFG.get('contact_email', ''))}">{h(CFG.get('contact_email', ''))}</a></div></footer></body></html>""")
+        urls.append(SITE + rel)
     return urls
 
 
@@ -641,6 +738,7 @@ def main():
     urls = hubs + urls
     urls += build_section_pages(countries)
     urls += (load("improvements.json", {}) or {}).get("urls", [])  # páginas de rutas del motor de mejora
+    urls += build_bulletin()  # boletín de visas de EE. UU. (motor 11)
     urls += build_index(countries)  # índice de todas las guías (EE. UU. primero)
     build_sitemap(urls)
     write(INDEXNOW_KEY + ".txt", INDEXNOW_KEY)

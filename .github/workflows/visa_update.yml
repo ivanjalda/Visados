@@ -39,10 +39,18 @@ jobs:
         continue-on-error: true
         run: python scripts/improve_engine.py
 
+      - name: Boletín de visas de EE. UU. (fechas oficiales del Departamento de Estado)
+        continue-on-error: true
+        run: python scripts/boletin_engine.py
+
       - name: Escaparate, publicación diaria para redes y aviso a Bing
         id: growth
         continue-on-error: true
         run: python scripts/growth_engine.py || (sleep 20 && python scripts/growth_engine.py)
+
+      - name: Frescura de datos oficiales y revisión SEO de cada página (se arregla sola)
+        continue-on-error: true
+        run: python scripts/calidad_engine.py
 
       - name: Motor de ventas y cobros (comprueba el camino del dinero)
         continue-on-error: true

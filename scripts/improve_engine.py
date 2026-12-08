@@ -134,7 +134,7 @@ def build_digest(news):
         note = ("Titulares recogidos automáticamente de medios y fuentes oficiales. Abre cada enlace para leer la noticia completa en su fuente."
                 if lang == "es" else "Headlines collected automatically from media and official sources. Open each link to read the full story at its source.")
         G.write(rel, f"""<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{G.h(title)} | {G.h(G.BRAND)}</title><meta name="description" content="{G.h(title)}"><link rel="canonical" href="{G.SITE}{rel}">
+<title>{G.h(title)} | {G.h(G.BRAND)}</title><meta name="description" content="{G.h((title + ': ' + ' · '.join(i['title'] for i in mine[:2]))[:155])}"><link rel="canonical" href="{G.SITE}{rel}">
 <link rel="icon" href="../../logo.svg"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet"><style>{G.CSS}</style></head><body>
 <header><div class="w"><a class="b" href="../../?lang={lang}"><img src="../../logo.svg" alt="{G.h(G.BRAND)}">{G.h(G.BRAND)}</a></div></header>
 <main class="w"><h1>{G.h(title)}</h1><p class="n">{G.h(note)}</p><div class="c"><ol>{lis}</ol></div>

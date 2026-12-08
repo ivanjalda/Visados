@@ -1,9 +1,11 @@
 {
- "updated": "2026-12-07T19:41:42.680244+00:00",
+ "updated": "2026-12-08T15:54:52.028084+00:00",
  "broken_streak": {
-  "https://www.exteriores.gob.es/Consulados/washington/es/ServiciosConsulares/Paginas/index.aspx?scca=Pasaportes+y+otros+documentos&scco=Estados+Unidos&scd=288&scs=N%C3%BAmero+de+Identidad+de+Extranjero+(NIE)": 1
+  "https://vistos.mne.gov.pt/": 1
  },
- "fixes": [],
+ "fixes": [
+  "Enlace recuperado y visible de nuevo: https://www.exteriores.gob.es/Consulados/washington/es/ServiciosConsulares/Paginas/index.aspx?scca=Pasaportes+y+otros+documentos&scco=Estados+Unidos&scd=288&scs=N%C3%BAmero+de+Identidad+de+Extranjero+(NIE)"
+ ],
  "warnings": [],
  "live": true,
  "history": [
@@ -85,6 +87,11 @@
   {
    "date": "2026-12-07",
    "fixes": 0,
+   "warnings": 0
+  },
+  {
+   "date": "2026-12-08",
+   "fixes": 1,
    "warnings": 0
   }
  ]

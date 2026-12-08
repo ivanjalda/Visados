@@ -1,18 +1,7 @@
 {
- "actualizado": "2026-12-07T19:41:37.920394+00:00",
+ "actualizado": "2026-12-08T15:54:48.682746+00:00",
  "regla": "auto_con_veto_2h",
  "posts": [
-  {
-   "id": "2026-12-07-country",
-   "date": "2026-12-07",
-   "kind": "country",
-   "image_es": "social/q-2026-12-07-es.png",
-   "image_en": "social/q-2026-12-07-en.png",
-   "caption_es": "¿Quieres vivir en Suiza?\n\n5 vías legales: Estancia corta (Schengen), Trabajo, Estudio, Familia.\n\n👉 https://visaglobo.com/guias/es/suiza.html\n\n#emigrar #inmigracion #visados #latinosenusa #residencia",
-   "caption_en": "Want to live in Switzerland?\n\n5 legal routes: Short stay (Schengen), Work, Study, Family.\n\n👉 https://visaglobo.com/guias/en/switzerland.html\n\n#immigration #moveabroad #visa #immigrants #newcomers",
-   "revisado": true,
-   "estado": {}
-  },
   {
    "id": "2026-12-08-right",
    "date": "2026-12-08",
@@ -153,6 +142,17 @@
    "image_en": "social/q-2026-12-20-en.png",
    "caption_es": "CEAR – Comisión Española de Ayuda al Refugiado\n\nServicio gratuito. Enlace oficial en nuestra web.\n\n👉 https://visaglobo.com/?lang=es#ayuda\n\n#emigrar #inmigracion #visados #latinosenusa #residencia",
    "caption_en": "CEAR – Spanish Commission for Refugees\n\nFree service. Official link on our site.\n\n👉 https://visaglobo.com/?lang=en#ayuda\n\n#immigration #moveabroad #visa #immigrants #newcomers",
+   "revisado": true,
+   "estado": {}
+  },
+  {
+   "id": "2026-12-21-hub",
+   "date": "2026-12-21",
+   "kind": "hub",
+   "image_es": "social/q-2026-12-21-es.png",
+   "image_en": "social/q-2026-12-21-en.png",
+   "caption_es": "Emigrar a España: la guía completa\n\nVías legales, documentos al llegar, dónde dormir los primeros días y tus derechos. Con enlaces oficiales.\n\n👉 https://visaglobo.com/guias/es/emigrar-a-espana.html\n\n#emigrar #inmigracion #visados #latinosenusa #residencia",
+   "caption_en": "Moving to Spain: the complete guide\n\nLegal routes, documents on arrival, where to sleep the first days and your rights. With official links.\n\n👉 https://visaglobo.com/guias/en/move-to-spain.html\n\n#immigration #moveabroad #visa #immigrants #newcomers",
    "revisado": true,
    "estado": {}
   }

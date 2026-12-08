@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-08T20:50:50.794318+00:00",
- "seconds": 14.4,
+ "updated": "2026-12-08T20:53:04.212304+00:00",
+ "seconds": 37.2,
  "engines": [
   {
    "id": "data",
@@ -39,16 +39,16 @@
    "es": "Normas nuevas de inmigración · EE. UU.",
    "en": "New immigration rules · US",
    "ok": true,
-   "detail_es": "Federal Register leído hoy: 33 novedades, 33 en los últimos 90 días",
-   "detail_en": "Federal Register read today: 33 new, 33 in the last 90 days"
+   "detail_es": "Federal Register leído hoy: 16 novedades, 17 en los últimos 90 días",
+   "detail_en": "Federal Register read today: 16 new, 17 in the last 90 days"
   },
   {
    "id": "normas_es",
    "es": "Normas nuevas de inmigración · España",
    "en": "New immigration rules · Spain",
    "ok": true,
-   "detail_es": "BOE leído hoy: 8 novedades, 8 en los últimos 90 días",
-   "detail_en": "BOE read today: 8 new, 8 in the last 90 days"
+   "detail_es": "BOE leído hoy: 0 novedades, 3 en los últimos 90 días",
+   "detail_en": "BOE read today: 0 new, 3 in the last 90 days"
   },
   {
    "id": "boletin",
@@ -63,8 +63,8 @@
    "es": "Escaparate: páginas para Google y Bing",
    "en": "Showcase: pages for Google & Bing",
    "ok": true,
-   "detail_es": "626 páginas de guías + mapa del sitio",
-   "detail_en": "626 guide pages + sitemap"
+   "detail_es": "650 páginas de guías + mapa del sitio",
+   "detail_en": "650 guide pages + sitemap"
   },
   {
    "id": "social",
@@ -95,8 +95,8 @@
    "es": "Revisión SEO de cada página",
    "en": "On-page SEO check",
    "ok": true,
-   "detail_es": "626 páginas revisadas; 0 arregladas solas hoy; 0 con algo pendiente",
-   "detail_en": "626 pages checked; 0 fixed automatically today; 0 pending"
+   "detail_es": "650 páginas revisadas; 0 arregladas solas hoy; 0 con algo pendiente",
+   "detail_en": "650 pages checked; 0 fixed automatically today; 0 pending"
   },
   {
    "id": "ventas",
@@ -111,8 +111,8 @@
    "es": "Mejora diaria automática",
    "en": "Daily auto-improvement",
    "ok": true,
-   "detail_es": "Hoy +24 páginas · 504 páginas de rutas · quedan 512 rutas",
-   "detail_en": "Today +24 pages · 504 route pages · 512 routes left"
+   "detail_es": "Hoy +24 páginas · 528 páginas de rutas · quedan 500 rutas",
+   "detail_en": "Today +24 pages · 528 route pages · 500 routes left"
   },
   {
    "id": "maint",
@@ -280,6 +280,12 @@
    "ok": false,
    "news": 40,
    "broken": 1
+  },
+  {
+   "date": "2026-12-08",
+   "ok": false,
+   "news": 40,
+   "broken": 1
   }
  ],
  "totals": {
@@ -289,8 +295,8 @@
   "rights": 6,
   "legal": 11,
   "news": 40,
-  "pages": 626,
+  "pages": 650,
   "posts": 9,
-  "route_pages": 504
+  "route_pages": 528
  }
 }

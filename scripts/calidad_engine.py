@@ -63,7 +63,15 @@ NO_OFICIAL = re.compile(r"visaglobo|fonts\.|google\.com|telegram|t\.me|facebook|
 OFICIAL = re.compile(r"\.gov(\.[a-z]{2})?$|\.gob\.[a-z]{2}$|\.gc\.ca$|\.canada\.ca$|^canada\.ca$|\.gov\.uk$|boe\.es$|europa\.eu$|"
                      r"\.bund\.de$|bamf\.de$|auswaertiges-amt\.de$|make-it-in-germany\.com$|\.gov\.ie$|irishimmigration\.ie$|"
                      r"\.gov\.au$|\.govt\.nz$|\.admin\.ch$|\.gov\.pt$|aima\.gov\.pt$|portaldiplomatico\.mne\.gov\.pt$|"
-                     r"exteriores\.gob\.es$|inclusion\.gob\.es$|uscis\.gov$|state\.gov$|federalregister\.gov$")
+                     r"exteriores\.gob\.es$|inclusion\.gob\.es$|uscis\.gov$|state\.gov$|federalregister\.gov$|serviciomigraciones\.cl$|\.go\.jp$")
+# Fuente oficial general del pais de destino (solo si la guia no cita ninguna): se usa la web que la propia guia ya enlaza en otras paginas
+FUENTE_PAIS = [
+    ("chile.html", ("https://serviciomigraciones.cl", "serviciomigraciones.cl")),
+    ("japon.html", ("https://www.mofa.go.jp", "mofa.go.jp")),
+    ("japan.html", ("https://www.mofa.go.jp", "mofa.go.jp")),
+    ("estados-unidos.html", ("https://www.uscis.gov", "uscis.gov")),
+    ("united-states.html", ("https://www.uscis.gov", "uscis.gov")),
+]
 MES_ES = ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic"]
 MES_EN = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
 
@@ -89,6 +97,12 @@ def aviso_confianza(path, s, fecha_enlaces):
         if OFICIAL.search(host):
             fuente = (href, host.replace("www.", ""))
             break
+    if not fuente:
+        base = os.path.basename(path)
+        for fin, destino in FUENTE_PAIS:
+            if base.endswith(fin):
+                fuente = destino
+                break
     fe = re.search(r"(?:comprobadas el|checked on|verified on|leído el|read on|revisado el) (\d{4}-\d{2}-\d{2})", s0)
     fecha = fe.group(1) if fe else fecha_enlaces
     if lang == "es":

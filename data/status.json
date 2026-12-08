@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-08T15:54:19.796579+00:00",
- "seconds": 28.2,
+ "updated": "2026-12-08T15:58:22.157630+00:00",
+ "seconds": 19.8,
  "engines": [
   {
    "id": "data",
@@ -38,17 +38,17 @@
    "id": "boletin",
    "es": "Boletín de visas de EE. UU.",
    "en": "US Visa Bulletin",
-   "ok": false,
-   "detail_es": "No se pudo leer el boletín oficial hoy; se mantienen los últimos datos",
-   "detail_en": "Could not read the official bulletin today; last good data kept"
+   "ok": true,
+   "detail_es": "Boletín 2026-12 leído de la web oficial; 10 fechas cambian respecto al anterior",
+   "detail_en": "Bulletin 2026-12 read from the official site; 10 dates changed vs previous"
   },
   {
    "id": "seo",
    "es": "Escaparate: páginas para Google y Bing",
    "en": "Showcase: pages for Google & Bing",
    "ok": true,
-   "detail_es": "526 páginas de guías + mapa del sitio",
-   "detail_en": "526 guide pages + sitemap"
+   "detail_es": "552 páginas de guías + mapa del sitio",
+   "detail_en": "552 guide pages + sitemap"
   },
   {
    "id": "social",
@@ -79,8 +79,8 @@
    "es": "Revisión SEO de cada página",
    "en": "On-page SEO check",
    "ok": true,
-   "detail_es": "526 páginas revisadas; 16 arregladas solas hoy; 0 con algo pendiente",
-   "detail_en": "526 pages checked; 16 fixed automatically today; 0 pending"
+   "detail_es": "552 páginas revisadas; 0 arregladas solas hoy; 0 con algo pendiente",
+   "detail_en": "552 pages checked; 0 fixed automatically today; 0 pending"
   },
   {
    "id": "ventas",
@@ -95,8 +95,8 @@
    "es": "Mejora diaria automática",
    "en": "Daily auto-improvement",
    "ok": true,
-   "detail_es": "Hoy +24 páginas · 408 páginas de rutas · quedan 560 rutas",
-   "detail_en": "Today +24 pages · 408 route pages · 560 routes left"
+   "detail_es": "Hoy +24 páginas · 432 páginas de rutas · quedan 548 rutas",
+   "detail_en": "Today +24 pages · 432 route pages · 548 routes left"
   },
   {
    "id": "maint",
@@ -240,6 +240,12 @@
    "ok": false,
    "news": 40,
    "broken": 1
+  },
+  {
+   "date": "2026-12-08",
+   "ok": false,
+   "news": 40,
+   "broken": 1
   }
  ],
  "totals": {
@@ -249,8 +255,8 @@
   "rights": 6,
   "legal": 11,
   "news": 40,
-  "pages": 526,
+  "pages": 552,
   "posts": 9,
-  "route_pages": 408
+  "route_pages": 432
  }
 }

@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-08T16:00:57.517446+00:00",
+ "updated": "2026-12-08T18:32:57.140112+00:00",
  "broken_streak": {
-  "https://vistos.mne.gov.pt/": 3
+  "https://vistos.mne.gov.pt/": 4
  },
  "fixes": [],
  "warnings": [],
@@ -95,6 +95,11 @@
   {
    "date": "2026-12-08",
    "fixes": 1,
+   "warnings": 0
+  },
+  {
+   "date": "2026-12-08",
+   "fixes": 0,
    "warnings": 0
   },
   {

@@ -58,6 +58,63 @@ def arreglar_descripcion(path, s):
     return new, True
 
 
+# ---------- Aviso de confianza arriba de cada guía (mejora nº 1 de la competencia, 08/12) ----------
+NO_OFICIAL = re.compile(r"visaglobo|fonts\.|google\.com|telegram|t\.me|facebook|twitter|x\.com|pinterest|wa\.me|instagram|linkedin|stripe")
+OFICIAL = re.compile(r"\.gov(\.[a-z]{2})?$|\.gob\.[a-z]{2}$|\.gc\.ca$|\.canada\.ca$|^canada\.ca$|\.gov\.uk$|boe\.es$|europa\.eu$|"
+                     r"\.bund\.de$|bamf\.de$|auswaertiges-amt\.de$|make-it-in-germany\.com$|\.gov\.ie$|irishimmigration\.ie$|"
+                     r"\.gov\.au$|\.govt\.nz$|\.admin\.ch$|\.gov\.pt$|aima\.gov\.pt$|portaldiplomatico\.mne\.gov\.pt$|"
+                     r"exteriores\.gob\.es$|inclusion\.gob\.es$|uscis\.gov$|state\.gov$|federalregister\.gov$")
+MES_ES = ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic"]
+MES_EN = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
+
+
+def _fecha(iso, lang):
+    y, m, d = int(iso[:4]), int(iso[5:7]), int(iso[8:10])
+    return f"{d} {MES_ES[m - 1]} {y}" if lang == "es" else f"{MES_EN[m - 1]} {d}, {y}"
+
+
+def aviso_confianza(path, s, fecha_enlaces):
+    """Pone bajo el título: «Información general, no asesoría legal» + fuente oficial + fecha de comprobación.
+    Se recalcula cada día (la fecha avanza con la comprobación diaria de enlaces)."""
+    m = re.search(r"<html lang=\"(es|en)\"", s)
+    if not m or "</h1>" not in s:
+        return s, False
+    lang = m.group(1)
+    s0 = re.sub(r'<div class="c" data-aviso="1".*?</div>\n?', "", s, count=1, flags=re.S)
+    fuente = None
+    for href in re.findall(r"href=['\"](https?://[^'\"]+)['\"]", s0):
+        host = re.sub(r"^https?://", "", href).split("/")[0].lower()
+        if NO_OFICIAL.search(host):
+            continue
+        if OFICIAL.search(host):
+            fuente = (href, host.replace("www.", ""))
+            break
+    fe = re.search(r"(?:comprobadas el|checked on|verified on|leído el|read on|revisado el) (\d{4}-\d{2}-\d{2})", s0)
+    fecha = fe.group(1) if fe else fecha_enlaces
+    if lang == "es":
+        txt = "ℹ️ <b>Información general, no asesoría legal.</b>"
+        if fuente:
+            txt += f" Fuente oficial: <a href=\"{fuente[0]}\" rel=\"noopener\">{fuente[1]}</a>"
+        if fecha:
+            txt += (" · comprobado" if fuente else " Comprobado") + f" el {_fecha(fecha, 'es')}"
+        txt += ". Para tu caso concreto, consulta con un abogado o representante acreditado."
+    else:
+        txt = "ℹ️ <b>General information, not legal advice.</b>"
+        if fuente:
+            txt += f" Official source: <a href=\"{fuente[0]}\" rel=\"noopener\">{fuente[1]}</a>"
+        if fecha:
+            txt += (" · checked" if fuente else " Checked") + f" on {_fecha(fecha, 'en')}"
+        txt += ". For your specific case, talk to a licensed attorney or accredited representative."
+    caja = f'<div class="c" data-aviso="1" style="margin:12px 0;border-left:3px solid var(--gold);font-size:14px">{txt}</div>\n'
+    i = s0.index("</h1>") + len("</h1>")
+    new = s0[:i] + caja + s0[i:]
+    if new == s:
+        return s, False
+    with open(path, "w", encoding="utf-8") as fh:
+        fh.write(new)
+    return new, True
+
+
 def seo():
     site_map = ""
     try:
@@ -65,10 +122,14 @@ def seo():
     except Exception:
         pass
     pages = sorted(glob.glob(os.path.join(ROOT, "guias", "*", "*.html")))
-    fallos, arreglados = [], 0
+    fallos, arreglados, avisos = [], 0, 0
+    lc = load("link_check.json", {}) or {}
+    fecha_enlaces = (lc.get("date") or "")[:10] or None
     for p in pages:
         rel = os.path.relpath(p, ROOT).replace(os.sep, "/")
         s = open(p, encoding="utf-8").read()
+        s, puesto = aviso_confianza(p, s, fecha_enlaces)
+        avisos += puesto
         prob = []
         t = re.search(r"<title>(.*?)</title>", s, re.S)
         if not t or len(t.group(1).strip()) < 15:
@@ -92,7 +153,7 @@ def seo():
             prob.append("fuera del mapa")
         if prob:
             fallos.append({"pagina": rel, "fallos": prob})
-    return {"paginas": len(pages), "con_fallos": len(fallos), "arreglados_hoy": arreglados, "fallos": fallos[:200]}
+    return {"paginas": len(pages), "con_fallos": len(fallos), "arreglados_hoy": arreglados, "avisos_puestos": avisos, "fallos": fallos[:200]}
 
 
 def main():

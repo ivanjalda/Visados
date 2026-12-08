@@ -30,7 +30,9 @@ US_AGENCIES = ["u-s-citizenship-and-immigration-services", "state-department", "
 US_IMPORTANT = re.compile(r"temporary protected status|\bTPS\b|\bfee|parole|\bvisa|registration|H-1B|H-2A|H-2B|asylum|"
                           r"refugee|naturalization|green card|adjustment of status|DACA|deferred action|work authorization|"
                           r"employment authorization|public charge|biometric", re.I)
-US_ROUTINE = re.compile(r"Agency Information Collection Activities|Privacy Act of 1974|Sunshine Act|Meeting", re.I)
+US_ROUTINE = re.compile(r"Agency Information Collection Activities|Proposed Information Collection|Privacy Act of 1974|Sunshine Act|"
+                        r"Meeting|Safety Zone|Security Zone|Special Local Regulation|Drawbridge|Fireworks|Import Restrictions|"
+                        r"User Fee Airports|Regatta|Anchorage", re.I)
 ES_KEYS = re.compile(r"extranjer|inmigra|visado|permiso de residencia|autorizaci[oó]n de residencia|nacionalidad espa|"
                      r"protecci[oó]n internacional|asilo|arraigo|reagrupaci|apatrid|tarjeta de identidad de extranjero", re.I)
 
@@ -59,6 +61,14 @@ def get_json(url):
         return None
 
 
+def relevant(code, x):
+    """Filtro final (también limpia lo guardado antes): solo lo que importa a quien emigra."""
+    t = x.get("title") or ""
+    if code == "US":
+        return bool(US_IMPORTANT.search(t)) and not US_ROUTINE.search(t)
+    return bool(ES_KEYS.search(t)) and not re.match(r"^\s*Anuncio", t)
+
+
 def tag_us(title, typ):
     t = title.lower()
     if "temporary protected status" in t or re.search(r"\btps\b", t):
@@ -73,13 +83,21 @@ def tag_us(title, typ):
 
 
 def fetch_us():
-    since = (NOW - timedelta(days=30)).strftime("%Y-%m-%d")
-    q = [("per_page", "100"), ("order", "newest"), ("conditions[publication_date][gte]", since)]
-    q += [("conditions[agencies][]", a) for a in US_AGENCIES]
-    q += [("fields[]", f) for f in ("title", "type", "publication_date", "html_url", "effective_on", "comments_close_on", "document_number")]
-    d = get_json("https://www.federalregister.gov/api/v1/documents.json?" + urllib.parse.urlencode(q))
-    if not d or "results" not in d:
-        return None
+    since = (NOW - timedelta(days=90)).strftime("%Y-%m-%d")
+    base = [("per_page", "100"), ("order", "newest"), ("conditions[publication_date][gte]", since)]
+    base += [("conditions[agencies][]", a) for a in US_AGENCIES]
+    base += [("fields[]", f) for f in ("title", "type", "publication_date", "html_url", "effective_on", "comments_close_on", "document_number")]
+    results = []
+    for page in range(1, 6):
+        d = get_json("https://www.federalregister.gov/api/v1/documents.json?" + urllib.parse.urlencode(base + [("page", str(page))]))
+        if not d or "results" not in d:
+            if page == 1:
+                return None
+            break
+        results += d.get("results", [])
+        if page >= (d.get("total_pages") or 1):
+            break
+    d = {"results": results}
     out = []
     for r in d.get("results", []):
         title, typ = r.get("title") or "", r.get("type") or ""
@@ -153,6 +171,8 @@ def main():
             st_lines.append((code, False, f"{name} sin respuesta hoy; se mantienen {len(old)} normas"))
             continue
         items, added = merge(old, new)
+        items = [x for x in items if relevant(code, x)]
+        added = [x for x in added if relevant(code, x)]
         res[code] = {"items": items, "ok": True, "checked": NOW.strftime("%Y-%m-%d"), "new_today": [x["id"] for x in added]}
         st_lines.append((code, True, f"{name} leído hoy: {len(added)} novedades, {len(items)} en los últimos 90 días"))
     save("normas.json", res)

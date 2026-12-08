@@ -187,7 +187,8 @@ def related_html(lang, d, skip=""):
 def bul_link(lang):
     if not os.path.exists(os.path.join(ROOT, "guias", lang, BUL_SLUG[lang] + ".html")) and not (load("boletin_visas.json", {}) or {}).get("latest"):
         return ""
-    return f' <a class="btn p" href="{BUL_SLUG[lang]}.html">{"🇺🇸 Boletín de visas de EE. UU. de este mes" if lang == "es" else "🇺🇸 This month’s US Visa Bulletin"}</a>'
+    nor = f' <a class="btn" href="{NOR_SLUG[lang]}.html">{"📜 Cambios oficiales de inmigración" if lang == "es" else "📜 Official immigration changes"}</a>' if (load("normas.json", {}) or {}) else ""
+    return nor + f' <a class="btn p" href="{BUL_SLUG[lang]}.html">{"🇺🇸 Boletín de visas de EE. UU. de este mes" if lang == "es" else "🇺🇸 This month’s US Visa Bulletin"}</a>'
 
 
 def build_index(countries):
@@ -501,6 +502,61 @@ def build_bulletin():
     return urls
 
 
+# ---------- Cambios oficiales de inmigración (motores 14 y 15: Federal Register y BOE) ----------
+NOR_SLUG = {"es": "cambios-oficiales-de-inmigracion", "en": "official-immigration-changes"}
+NOR_TAG = {"es": {"TPS": "TPS (protección temporal)", "tasas": "Tasas", "norma": "Norma definitiva", "propuesta": "Propuesta (se puede comentar)",
+                  "aviso": "Aviso oficial", "BOE": "BOE"},
+           "en": {"TPS": "TPS", "tasas": "Fees", "norma": "Final rule", "propuesta": "Proposed rule (open to comments)",
+                  "aviso": "Official notice", "BOE": "BOE"}}
+
+
+def build_normas():
+    d = load("normas.json", {}) or {}
+    us, es_ = (d.get("US") or {}).get("items", []), (d.get("ES") or {}).get("items", [])
+    if not us and not es_:
+        return []
+    urls = []
+    for lang in ("es", "en"):
+        es, other = lang == "es", ("en" if lang == "es" else "es")
+        title = ("Cambios oficiales de inmigración en EE. UU. y España (últimos 90 días)" if es
+                 else "Official immigration changes in the US and Spain (last 90 days)")
+        desc = ("Normas, propuestas, TPS y tasas publicadas en el Federal Register de EE. UU. y en el BOE de España, con su enlace oficial. Se actualiza cada día."
+                if es else "Rules, proposed rules, TPS and fee changes published in the US Federal Register and Spain's BOE, with the official link. Updated daily.")
+
+        def lst(items):
+            if not items:
+                return f"<p style='color:var(--mut)'>{'Sin novedades en este periodo.' if es else 'Nothing new in this period.'}</p>"
+            li = ""
+            for x in items[:60]:
+                extra = ""
+                if x.get("effective"):
+                    extra += f" · {'en vigor el' if es else 'effective'} {h(x['effective'])}"
+                if x.get("comments_until"):
+                    extra += f" · {'comentarios hasta el' if es else 'comments until'} {h(x['comments_until'])}"
+                li += (f"<li style='margin:8px 0'><span class='mono' style='color:var(--gold)'>{h(x.get('date', ''))} · "
+                       f"{h(NOR_TAG[lang].get(x.get('tag'), x.get('tag', '')))}</span><br><a href='{h(x.get('url', ''))}' rel='noopener'>{h(x.get('title', ''))}</a>"
+                       f"<span style='color:var(--mut)'>{extra}</span></li>")
+            return f"<ul style='padding-left:18px'>{li}</ul>"
+        note_us = ("Los títulos de EE. UU. salen en inglés, tal como los publica el Gobierno. Las de tipo «Propuesta» aún no son ley: se pueden comentar hasta la fecha indicada."
+                   if es else "Titles appear exactly as the government publishes them. Proposed rules are not law yet and accept public comments until the date shown.")
+        rel = f"guias/{lang}/{NOR_SLUG[lang]}.html"
+        write(rel, f"""<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{h(title)} | {h(BRAND)}</title><meta name="description" content="{h(desc)}"><link rel="canonical" href="{SITE}{rel}">
+<link rel="alternate" hreflang="{lang}" href="{SITE}{rel}"><link rel="alternate" hreflang="{other}" href="{SITE}guias/{other}/{NOR_SLUG[other]}.html"><link rel="icon" href="../../logo.svg">
+<meta property="og:title" content="{h(title)}"><meta property="og:description" content="{h(desc)}"><meta property="og:image" content="{SITE}logo.png">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet"><style>{CSS}</style></head><body>
+<header><div class="w"><a class="b" href="../../?lang={lang}"><img src="../../logo.svg" alt="{h(BRAND)}">{h(BRAND)}</a></div></header>
+<main class="w"><h1>{h(title)}</h1><p style="color:var(--mut)">{h(desc)}</p>
+<a class="btn" href="../{other}/{NOR_SLUG[other]}.html">{'English' if es else 'Español'}</a> <a class="btn" href="index.html">{'Todas las guías' if es else 'All guides'}</a>
+<h2>🇺🇸 {'Estados Unidos · Federal Register' if es else 'United States · Federal Register'}</h2><p class="n">{h(note_us)}</p>{lst(us)}
+<h2>🇪🇸 {'España · Boletín Oficial del Estado (BOE)' if es else 'Spain · Official State Gazette (BOE)'}</h2>{lst(es_)}
+<p style="margin-top:16px">{'Fuentes oficiales' if es else 'Official sources'}: <a href="https://www.federalregister.gov/" rel="noopener">federalregister.gov</a> · <a href="https://www.boe.es/" rel="noopener">boe.es</a> ({'revisado el' if es else 'checked on'} {h(str(d.get('updated', ''))[:10])}).</p>
+{cta_html(lang)}<p class="n" style="margin-top:18px">{h(TX[lang]['note'])}</p></main>
+<footer><div class="w">© {NOW.year} {h(CFG.get('company', 'Community16 LLC'))} · <a href="mailto:{h(CFG.get('contact_email', ''))}">{h(CFG.get('contact_email', ''))}</a></div></footer></body></html>""")
+        urls.append(SITE + rel)
+    return urls
+
+
 def build_sitemap(urls):
     items = [f"<url><loc>{SITE}</loc><lastmod>{TODAY}</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>"]
     items += [f"<url><loc>{xesc(u)}</loc><lastmod>{TODAY}</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>" for u in urls]
@@ -744,6 +800,7 @@ def main():
     urls += build_section_pages(countries)
     urls += (load("improvements.json", {}) or {}).get("urls", [])  # páginas de rutas del motor de mejora
     urls += build_bulletin()  # boletín de visas de EE. UU. (motor 11)
+    urls += build_normas()  # cambios oficiales de inmigración (motores 14 y 15)
     urls += build_index(countries)  # índice de todas las guías (EE. UU. primero)
     build_sitemap(urls)
     write(INDEXNOW_KEY + ".txt", INDEXNOW_KEY)

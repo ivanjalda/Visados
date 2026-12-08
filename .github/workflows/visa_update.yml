@@ -39,6 +39,10 @@ jobs:
         continue-on-error: true
         run: python scripts/improve_engine.py
 
+      - name: Normas nuevas de inmigración (Federal Register de EE. UU. y BOE de España)
+        continue-on-error: true
+        run: python scripts/normas_engine.py
+
       - name: Boletín de visas de EE. UU. (fechas oficiales del Departamento de Estado)
         continue-on-error: true
         run: python scripts/boletin_engine.py

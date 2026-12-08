@@ -165,11 +165,17 @@ def main():
            "movement": mov, "bulletins": bulletins}
     if latest:
         save("boletin_visas.json", out)
-    ok = bool(latest)
-    det_es = (f"Boletín {latest} leído de la web oficial; {len(mov)} fechas cambian respecto al anterior" if ok
-              else "No se pudo leer el boletín oficial hoy; se mantienen los últimos datos")
-    det_en = (f"Bulletin {latest} read from the official site; {len(mov)} dates changed vs previous" if ok
-              else "Could not read the official bulletin today; last good data kept")
+    al_dia = bool(latest) and latest >= f"{y}-{m:02d}"
+    ok = al_dia
+    if got:
+        det_es = f"Boletín {latest} leído hoy de la web oficial; {len(mov)} fechas cambian respecto al anterior"
+        det_en = f"Bulletin {latest} read today from the official site; {len(mov)} dates changed vs previous"
+    elif al_dia:
+        det_es = f"Publicado el boletín {latest} ({len(mov)} cambios); el del mes siguiente se busca cada día"
+        det_en = f"Bulletin {latest} published ({len(mov)} changes); next month checked daily"
+    else:
+        det_es = "Falta el boletín de este mes: la web oficial no deja leerlo desde GitHub; se carga en el siguiente turno de Claude"
+        det_en = "This month's bulletin missing: the official site blocks GitHub; loaded on Claude's next run"
     st = load("status.json", {}) or {}
     eng = [e for e in st.get("engines", []) if e.get("id") != "boletin"]
     eng.append({"id": "boletin", "es": "Boletín de visas de EE. UU.", "en": "US Visa Bulletin", "ok": ok,

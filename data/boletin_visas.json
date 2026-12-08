@@ -1,0 +1,790 @@
+{
+ "updated": "2026-12-08T15:56:20.968824+00:00",
+ "latest": "2026-12",
+ "previous": "2026-11",
+ "new_today": [
+  "2026-11",
+  "2026-12"
+ ],
+ "source": "https://travel.state.gov/content/travel/en/legal/visa-law0/visa-bulletin.html",
+ "movement": [
+  {
+   "table": "family_final",
+   "cat": "F2A",
+   "col": "All Chargeability Areas Except Those Listed",
+   "from": "22OCT26",
+   "to": "22NOV26",
+   "days": 31
+  },
+  {
+   "table": "family_final",
+   "cat": "F2A",
+   "col": "CHINA-mainland born",
+   "from": "22OCT26",
+   "to": "22NOV26",
+   "days": 31
+  },
+  {
+   "table": "family_final",
+   "cat": "F2A",
+   "col": "INDIA",
+   "from": "22OCT26",
+   "to": "22NOV26",
+   "days": 31
+  },
+  {
+   "table": "family_final",
+   "cat": "F2A",
+   "col": "MEXICO",
+   "from": "22APR26",
+   "to": "22MAY26",
+   "days": 30
+  },
+  {
+   "table": "family_final",
+   "cat": "F2A",
+   "col": "PHILIPPINES",
+   "from": "22OCT26",
+   "to": "22NOV26",
+   "days": 31
+  },
+  {
+   "table": "family_final",
+   "cat": "F3",
+   "col": "MEXICO",
+   "from": "15JUL01",
+   "to": "15JUL02",
+   "days": 365
+  },
+  {
+   "table": "family_final",
+   "cat": "F3",
+   "col": "PHILIPPINES",
+   "from": "22JUL06",
+   "to": "01AUG06",
+   "days": 10
+  },
+  {
+   "table": "family_final",
+   "cat": "F4",
+   "col": "INDIA",
+   "from": "15DEC06",
+   "to": "15FEB07",
+   "days": 62
+  },
+  {
+   "table": "family_final",
+   "cat": "F4",
+   "col": "PHILIPPINES",
+   "from": "15MAY08",
+   "to": "15MAY09",
+   "days": 365
+  },
+  {
+   "table": "employment_final",
+   "cat": "5th Unreserved (including C5, T5, I5, R5, NU, RU)",
+   "col": "CHINA-mainland born",
+   "from": "01DEC16",
+   "to": "01JAN17",
+   "days": 31
+  }
+ ],
+ "bulletins": {
+  "2026-11": {
+   "family_final": {
+    "columns": [
+     "All Chargeability Areas Except Those Listed",
+     "CHINA-mainland born",
+     "INDIA",
+     "MEXICO",
+     "PHILIPPINES"
+    ],
+    "rows": [
+     {
+      "cat": "F1",
+      "dates": [
+       "22JAN21",
+       "22JAN21",
+       "22JAN21",
+       "22SEP08",
+       "01NOV13"
+      ]
+     },
+     {
+      "cat": "F2A",
+      "dates": [
+       "22OCT26",
+       "22OCT26",
+       "22OCT26",
+       "22APR26",
+       "22OCT26"
+      ]
+     },
+     {
+      "cat": "F2B",
+      "dates": [
+       "22AUG20",
+       "22AUG20",
+       "22AUG20",
+       "15MAY10",
+       "01OCT13"
+      ]
+     },
+     {
+      "cat": "F3",
+      "dates": [
+       "22OCT15",
+       "22OCT15",
+       "22OCT15",
+       "15JUL01",
+       "22JUL06"
+      ]
+     },
+     {
+      "cat": "F4",
+      "dates": [
+       "22OCT12",
+       "22OCT12",
+       "15DEC06",
+       "22APR01",
+       "15MAY08"
+      ]
+     }
+    ]
+   },
+   "employment_final": {
+    "columns": [
+     "All Chargeability Areas Except Those Listed",
+     "CHINA-mainland born",
+     "INDIA",
+     "MEXICO",
+     "PHILIPPINES"
+    ],
+    "rows": [
+     {
+      "cat": "1st",
+      "dates": [
+       "C",
+       "01AUG23",
+       "01FEB23",
+       "C",
+       "C"
+      ]
+     },
+     {
+      "cat": "2nd",
+      "dates": [
+       "01APR25",
+       "01OCT21",
+       "01NOV13",
+       "01APR25",
+       "01APR25"
+      ]
+     },
+     {
+      "cat": "3rd",
+      "dates": [
+       "15JUN24",
+       "22JAN22",
+       "22JAN14",
+       "15JUN24",
+       "15AUG23"
+      ]
+     },
+     {
+      "cat": "Other Workers",
+      "dates": [
+       "01JUN22",
+       "01OCT19",
+       "22JAN14",
+       "01JUN22",
+       "01JAN22"
+      ]
+     },
+     {
+      "cat": "4th",
+      "dates": [
+       "15DEC22",
+       "15DEC22",
+       "15DEC22",
+       "15DEC22",
+       "15DEC22"
+      ]
+     },
+     {
+      "cat": "Certain Religious Workers",
+      "dates": [
+       "15DEC22",
+       "15DEC22",
+       "15DEC22",
+       "15DEC22",
+       "15DEC22"
+      ]
+     },
+     {
+      "cat": "5th Unreserved (including C5, T5, I5, R5, NU, RU)",
+      "dates": [
+       "C",
+       "01DEC16",
+       "01DEC23",
+       "C",
+       "C"
+      ]
+     },
+     {
+      "cat": "5th Set Aside: Rural (20%, including NR, RR)",
+      "dates": [
+       "C",
+       "C",
+       "C",
+       "C",
+       "C"
+      ]
+     },
+     {
+      "cat": "5th Set Aside: High Unemployment (10%, including NH, RH)",
+      "dates": [
+       "C",
+       "C",
+       "C",
+       "C",
+       "C"
+      ]
+     },
+     {
+      "cat": "5th Set Aside: Infrastructure (2%, including RI)",
+      "dates": [
+       "C",
+       "C",
+       "C",
+       "C",
+       "C"
+      ]
+     }
+    ]
+   },
+   "family_filing": {
+    "columns": [
+     "All Chargeability Areas Except Those Listed",
+     "CHINA-mainland born",
+     "INDIA",
+     "MEXICO",
+     "PHILIPPINES"
+    ],
+    "rows": [
+     {
+      "cat": "F1",
+      "dates": [
+       "01FEB21",
+       "01FEB21",
+       "01FEB21",
+       "01DEC08",
+       "22APR15"
+      ]
+     },
+     {
+      "cat": "F2A",
+      "dates": [
+       "C",
+       "C",
+       "C",
+       "C",
+       "C"
+      ]
+     },
+     {
+      "cat": "F2B",
+      "dates": [
+       "01SEP20",
+       "01SEP20",
+       "01SEP20",
+       "22MAR11",
+       "01OCT14"
+      ]
+     },
+     {
+      "cat": "F3",
+      "dates": [
+       "01NOV15",
+       "01NOV15",
+       "01NOV15",
+       "01DEC02",
+       "22OCT06"
+      ]
+     },
+     {
+      "cat": "F4",
+      "dates": [
+       "01NOV12",
+       "01NOV12",
+       "01FEB07",
+       "30APR01",
+       "22MAR09"
+      ]
+     }
+    ]
+   },
+   "employment_filing": {
+    "columns": [
+     "All Chargeability Areas Except Those Listed",
+     "CHINA-mainland born",
+     "INDIA",
+     "MEXICO",
+     "PHILIPPINES"
+    ],
+    "rows": [
+     {
+      "cat": "1st",
+      "dates": [
+       "C",
+       "01JUL24",
+       "01JUL24",
+       "C",
+       "C"
+      ]
+     },
+     {
+      "cat": "2nd",
+      "dates": [
+       "15MAR26",
+       "01JAN23",
+       "15JAN15",
+       "15MAR26",
+       "15MAR26"
+      ]
+     },
+     {
+      "cat": "3rd",
+      "dates": [
+       "01AUG24",
+       "01APR24",
+       "15JAN15",
+       "01AUG24",
+       "01JAN24"
+      ]
+     },
+     {
+      "cat": "Other Workers",
+      "dates": [
+       "01JUL22",
+       "01OCT20",
+       "15JAN15",
+       "01JUL22",
+       "01JUN22"
+      ]
+     },
+     {
+      "cat": "4th",
+      "dates": [
+       "01JAN25",
+       "01JAN25",
+       "01JAN25",
+       "01JAN25",
+       "01JAN25"
+      ]
+     },
+     {
+      "cat": "Certain Religious Workers",
+      "dates": [
+       "01JAN25",
+       "01JAN25",
+       "01JAN25",
+       "01JAN25",
+       "01JAN25"
+      ]
+     },
+     {
+      "cat": "5th Unreserved (including C5, T5, I5, R5)",
+      "dates": [
+       "C",
+       "01MAR21",
+       "01MAY24",
+       "C",
+       "C"
+      ]
+     },
+     {
+      "cat": "5th Set Aside: (Rural: NR, RR - 20%)",
+      "dates": [
+       "C",
+       "C",
+       "C",
+       "C",
+       "C"
+      ]
+     },
+     {
+      "cat": "5th Set Aside: (High Unemployment: NH, RH - 10%)",
+      "dates": [
+       "C",
+       "C",
+       "C",
+       "C",
+       "C"
+      ]
+     },
+     {
+      "cat": "5th Set Aside: (Infrastructure: RI - 2%)",
+      "dates": [
+       "C",
+       "C",
+       "C",
+       "C",
+       "C"
+      ]
+     }
+    ]
+   },
+   "url": "https://travel.state.gov/content/travel/en/legal/visa-law0/visa-bulletin/2027/visa-bulletin-for-november-2026.html",
+   "fetched": "2026-12-08"
+  },
+  "2026-12": {
+   "family_final": {
+    "columns": [
+     "All Chargeability Areas Except Those Listed",
+     "CHINA-mainland born",
+     "INDIA",
+     "MEXICO",
+     "PHILIPPINES"
+    ],
+    "rows": [
+     {
+      "cat": "F1",
+      "dates": [
+       "22JAN21",
+       "22JAN21",
+       "22JAN21",
+       "22SEP08",
+       "01NOV13"
+      ]
+     },
+     {
+      "cat": "F2A",
+      "dates": [
+       "22NOV26",
+       "22NOV26",
+       "22NOV26",
+       "22MAY26",
+       "22NOV26"
+      ]
+     },
+     {
+      "cat": "F2B",
+      "dates": [
+       "22AUG20",
+       "22AUG20",
+       "22AUG20",
+       "15MAY10",
+       "01OCT13"
+      ]
+     },
+     {
+      "cat": "F3",
+      "dates": [
+       "22OCT15",
+       "22OCT15",
+       "22OCT15",
+       "15JUL02",
+       "01AUG06"
+      ]
+     },
+     {
+      "cat": "F4",
+      "dates": [
+       "22OCT12",
+       "22OCT12",
+       "15FEB07",
+       "22APR01",
+       "15MAY09"
+      ]
+     }
+    ]
+   },
+   "employment_final": {
+    "columns": [
+     "All Chargeability Areas Except Those Listed",
+     "CHINA-mainland born",
+     "INDIA",
+     "MEXICO",
+     "PHILIPPINES"
+    ],
+    "rows": [
+     {
+      "cat": "1st",
+      "dates": [
+       "C",
+       "01AUG23",
+       "01FEB23",
+       "C",
+       "C"
+      ]
+     },
+     {
+      "cat": "2nd",
+      "dates": [
+       "01APR25",
+       "01OCT21",
+       "01NOV13",
+       "01APR25",
+       "01APR25"
+      ]
+     },
+     {
+      "cat": "3rd",
+      "dates": [
+       "15JUN24",
+       "22JAN22",
+       "22JAN14",
+       "15JUN24",
+       "15AUG23"
+      ]
+     },
+     {
+      "cat": "Other Workers",
+      "dates": [
+       "01JUN22",
+       "01OCT19",
+       "22JAN14",
+       "01JUN22",
+       "01JAN22"
+      ]
+     },
+     {
+      "cat": "4th",
+      "dates": [
+       "15DEC22",
+       "15DEC22",
+       "15DEC22",
+       "15DEC22",
+       "15DEC22"
+      ]
+     },
+     {
+      "cat": "Certain Religious Workers",
+      "dates": [
+       "15DEC22",
+       "15DEC22",
+       "15DEC22",
+       "15DEC22",
+       "15DEC22"
+      ]
+     },
+     {
+      "cat": "5th Unreserved (including C5, T5, I5, R5, NU, RU)",
+      "dates": [
+       "C",
+       "01JAN17",
+       "01DEC23",
+       "C",
+       "C"
+      ]
+     },
+     {
+      "cat": "5th Set Aside: Rural (20%, including NR, RR)",
+      "dates": [
+       "C",
+       "C",
+       "C",
+       "C",
+       "C"
+      ]
+     },
+     {
+      "cat": "5th Set Aside: High Unemployment (10%, including NH, RH)",
+      "dates": [
+       "C",
+       "C",
+       "C",
+       "C",
+       "C"
+      ]
+     },
+     {
+      "cat": "5th Set Aside: Infrastructure (2%, including RI)",
+      "dates": [
+       "C",
+       "C",
+       "C",
+       "C",
+       "C"
+      ]
+     }
+    ]
+   },
+   "family_filing": {
+    "columns": [
+     "All Chargeability Areas Except Those Listed",
+     "CHINA-mainland born",
+     "INDIA",
+     "MEXICO",
+     "PHILIPPINES"
+    ],
+    "rows": [
+     {
+      "cat": "F1",
+      "dates": [
+       "01FEB21",
+       "01FEB21",
+       "01FEB21",
+       "01DEC08",
+       "22APR15"
+      ]
+     },
+     {
+      "cat": "F2A",
+      "dates": [
+       "C",
+       "C",
+       "C",
+       "C",
+       "C"
+      ]
+     },
+     {
+      "cat": "F2B",
+      "dates": [
+       "01SEP20",
+       "01SEP20",
+       "01SEP20",
+       "22MAR11",
+       "01OCT14"
+      ]
+     },
+     {
+      "cat": "F3",
+      "dates": [
+       "01NOV15",
+       "01NOV15",
+       "01NOV15",
+       "01DEC02",
+       "22OCT06"
+      ]
+     },
+     {
+      "cat": "F4",
+      "dates": [
+       "01NOV12",
+       "01NOV12",
+       "15AUG07",
+       "30APR01",
+       "15NOV09"
+      ]
+     }
+    ]
+   },
+   "employment_filing": {
+    "columns": [
+     "All Chargeability Areas Except Those Listed",
+     "CHINA-mainland born",
+     "INDIA",
+     "MEXICO",
+     "PHILIPPINES"
+    ],
+    "rows": [
+     {
+      "cat": "1st",
+      "dates": [
+       "C",
+       "01JUL24",
+       "01JUL24",
+       "C",
+       "C"
+      ]
+     },
+     {
+      "cat": "2nd",
+      "dates": [
+       "15MAR26",
+       "01JAN23",
+       "15JAN15",
+       "15MAR26",
+       "15MAR26"
+      ]
+     },
+     {
+      "cat": "3rd",
+      "dates": [
+       "01AUG24",
+       "01APR24",
+       "15JAN15",
+       "01AUG24",
+       "01JAN24"
+      ]
+     },
+     {
+      "cat": "Other Workers",
+      "dates": [
+       "01JUL22",
+       "01OCT20",
+       "15JAN15",
+       "01JUL22",
+       "01JUN22"
+      ]
+     },
+     {
+      "cat": "4th",
+      "dates": [
+       "01JAN25",
+       "01JAN25",
+       "01JAN25",
+       "01JAN25",
+       "01JAN25"
+      ]
+     },
+     {
+      "cat": "Certain Religious Workers",
+      "dates": [
+       "01JAN25",
+       "01JAN25",
+       "01JAN25",
+       "01JAN25",
+       "01JAN25"
+      ]
+     },
+     {
+      "cat": "5th Unreserved (including C5, T5, I5, R5)",
+      "dates": [
+       "C",
+       "01MAR21",
+       "01MAY24",
+       "C",
+       "C"
+      ]
+     },
+     {
+      "cat": "5th Set Aside: (Rural: NR, RR - 20%)",
+      "dates": [
+       "C",
+       "C",
+       "C",
+       "C",
+       "C"
+      ]
+     },
+     {
+      "cat": "5th Set Aside: (High Unemployment: NH, RH - 10%)",
+      "dates": [
+       "C",
+       "C",
+       "C",
+       "C",
+       "C"
+      ]
+     },
+     {
+      "cat": "5th Set Aside: (Infrastructure: RI - 2%)",
+      "dates": [
+       "C",
+       "C",
+       "C",
+       "C",
+       "C"
+      ]
+     }
+    ]
+   },
+   "url": "https://travel.state.gov/content/travel/en/legal/visa-law0/visa-bulletin/2027/visa-bulletin-for-december-2026.html",
+   "fetched": "2026-12-08"
+  }
+ }
+}

@@ -435,13 +435,18 @@ def _bul_date(d, lang):
     return f"{int(m.group(1))} {MESES['es'][i][:3]} {y}" if lang == "es" else f"{MESES['en'][i][:3]} {int(m.group(1))}, {y}"
 
 
+def _col(c, lang):
+    es = lang == "es"
+    names = {"All Chargeability Areas Except Those Listed": "Resto del mundo" if es else "Rest of world",
+             "CHINA-mainland born": "China", "INDIA": "India", "MEXICO": "México" if es else "Mexico",
+             "PHILIPPINES": "Filipinas" if es else "Philippines"}
+    return names.get(c, c)
+
+
 def _bul_table(t, lang):
     es = lang == "es"
     cols = t.get("columns", [])
-    names = {"All Chargeability Areas Except Those Listed": "Resto del mundo" if es else "Rest of world",
-             "CHINA-mainland born": "China" if es else "China", "INDIA": "India", "MEXICO": "México" if es else "Mexico",
-             "PHILIPPINES": "Filipinas" if es else "Philippines"}
-    head = "".join(f"<th>{h(names.get(c, c))}</th>" for c in cols)
+    head = "".join(f"<th>{h(_col(c, lang))}</th>" for c in cols)
     body = ""
     for r in t.get("rows", []):
         lab = (CAT_ES if es else CAT_EN).get(r["cat"]) or EB.get(r["cat"], r["cat"])
@@ -462,7 +467,7 @@ def build_bulletin():
     urls = []
     for lang in ("es", "en"):
         es, other = lang == "es", ("en" if lang == "es" else "es")
-        mes = f"{MESES[lang][mm - 1]} {yy}" if es else f"{MESES[lang][mm - 1]} {yy}"
+        mes = f"{MESES[lang][mm - 1]} de {yy}" if es else f"{MESES[lang][mm - 1]} {yy}"
         title = (f"Boletín de visas de EE. UU. de {mes}: fechas de familia y empleo" if es
                  else f"US Visa Bulletin for {mes}: family and employment dates")
         desc = ("Las fechas oficiales del Visa Bulletin explicadas en español: si tu fecha de prioridad es anterior a la de la tabla, tu caso puede avanzar. Con México y el resto del mundo."
@@ -471,7 +476,7 @@ def build_bulletin():
                if es else "<b>How to read it:</b> find your category (row) and country of birth (column). If your <b>priority date</b> (on your petition receipt, e.g. I-130) is <b>earlier</b> than the chart date, your visa can be issued or your green card approved. «Current» means no wait.")
         ch = ""
         if mov:
-            items = "".join(f"<li>{h((CAT_ES if es else CAT_EN).get(x['cat'], x['cat']).split(' · ')[0])} · {h(x['col'].split(' ')[0].title())}: "
+            items = "".join(f"<li>{h(EB.get(x['cat'], x['cat'].split(' (')[0]))} · {h(_col(x['col'], lang))}: "
                             f"{h(_bul_date(x['from'], lang))} → {h(_bul_date(x['to'], lang))} ({'+' if x['days'] > 0 else ''}{x['days']} {'días' if es else 'days'})</li>" for x in mov[:20])
             ch = f"<h2>{'Qué ha cambiado este mes' if es else 'What changed this month'}</h2><ul>{items}</ul>"
         rel = f"guias/{lang}/{BUL_SLUG[lang]}.html"

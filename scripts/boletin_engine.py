@@ -12,6 +12,7 @@ import html
 import json
 import os
 import re
+import urllib.error
 import urllib.request
 from datetime import date, datetime, timezone
 
@@ -42,16 +43,31 @@ def url_for(y, m):
     return BASE.format(fy=fy, m=MONTHS[m - 1], y=y)
 
 
-def fetch(url):
+def fetch(url, key=""):
+    """Lee la página oficial. VB_DIR permite cargar copias guardadas de la página oficial (AAAA-MM.html)."""
+    seed = os.environ.get("VB_DIR")
+    if seed:
+        p = os.path.join(seed, key + ".html")
+        return open(p, encoding="utf-8").read() if os.path.exists(p) else None
     if os.environ.get("VISA_OFFLINE") == "1":
         p = os.environ.get("VB_FILE")
         return open(p, encoding="utf-8").read() if p else None
-    try:
-        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (VisaGloboBoletin/1.0; +https://visaglobo.com)"})
-        with urllib.request.urlopen(req, timeout=30) as r:
-            return r.read().decode("utf-8", "replace") if r.status == 200 else None
-    except Exception:
-        return None
+    headers = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36",
+               "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+               "Accept-Language": "en-US,en;q=0.9", "Connection": "close"}
+    for intento in range(2):
+        try:
+            req = urllib.request.Request(url, headers=headers)
+            with urllib.request.urlopen(req, timeout=40) as r:
+                if r.status == 200:
+                    return r.read().decode("utf-8", "replace")
+        except urllib.error.HTTPError as e:
+            print("Boletín:", key, "respuesta", e.code)
+            if e.code == 404:
+                return None  # ese mes aún no está publicado
+        except Exception as e:
+            print("Boletín:", key, "sin respuesta:", type(e).__name__)
+    return None
 
 
 def rows(table):
@@ -132,7 +148,7 @@ def main():
         if key in bulletins and key != f"{nm_y}-{nm_m:02d}" and bulletins[key].get("family_final"):
             continue  # los meses ya leídos no cambian; el siguiente se mira cada día hasta que sale
         url = url_for(yy, mm)
-        page = fetch(url)
+        page = fetch(url, key)
         data = parse(page) if page else None
         if data:
             data["url"] = url

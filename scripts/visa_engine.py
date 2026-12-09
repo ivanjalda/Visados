@@ -118,6 +118,31 @@ def parse_feed(raw, source, lang):
     return items
 
 
+# Solo noticias de visados e inmigración: el feed de GOV.UK con «visa» trae también
+# presupuestos, acuerdos comerciales o diplomacia que no ayudan al visitante.
+RELEVANT = re.compile(
+    r"visa|visad|immigra|inmigra|migra|residen|green card|citizenship|ciudadan|nacionalidad|"
+    r"asylum|asilo|refugi|settle|deport|extranjer|uscis|\bice\b|h-1b|passport|pasaporte|"
+    r"permiso de trabajo|work permit|sponsor licence|boletín de visas|visa bulletin|daca|tps\b|parole",
+    re.I)
+
+
+def news_date(it):
+    d = it.get("date") or ""
+    try:
+        from email.utils import parsedate_to_datetime
+        dt = parsedate_to_datetime(d) if "," in d[:5] else datetime.fromisoformat(d.replace("Z", "+00:00"))
+        return dt if dt.tzinfo else dt.replace(tzinfo=timezone.utc)
+    except Exception:
+        return datetime(1970, 1, 1, tzinfo=timezone.utc)
+
+
+def relevant_sorted(items):
+    """Quita lo que no habla de visados o inmigración y deja lo más reciente primero."""
+    keep = [it for it in items if RELEVANT.search(it.get("title", ""))]
+    return sorted(keep, key=news_date, reverse=True)
+
+
 def build_news():
     prev = load("news_feed.json", {"items": []})
     all_items, errors = [], []
@@ -128,14 +153,14 @@ def build_news():
         except Exception as ex:
             errors.append(f"{source} ({lang}): {type(ex).__name__}")
     seen, out = set(), []
-    for it in all_items:
+    for it in relevant_sorted(all_items):
         key = it["title"].lower()[:90]
         if it["title"] and it["url"].startswith("http") and key not in seen:
             seen.add(key)
             out.append(it)
     if not out:  # sin noticias nuevas: se conserva lo anterior y se avisa
         return {"updated": prev.get("updated"), "stale": True, "errors": errors,
-                "items": prev.get("items", [])}, errors
+                "items": relevant_sorted(prev.get("items", []))}, errors
     return {"updated": NOW.isoformat(), "stale": False, "errors": errors, "items": out[:40]}, errors
 
 

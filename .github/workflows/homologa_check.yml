@@ -36,5 +36,5 @@ jobs:
         run: |
           git config user.name "homologa-check"
           git config user.email "homologa-check@users.noreply.github.com"
-          git add data/homologa_report.json data/status.json
+          git add -A
           git diff --cached --quiet || (git commit -m "Homologa: informe semanal de fuentes oficiales" && git pull --rebase -q && git push)

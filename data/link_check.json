@@ -4,8 +4,8 @@
  "broken": [
   {
    "url": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?artigo_id=920A0186&ficha=1&nid=920&pagina=1&tabela=leis",
-   "code": "URLError"
+   "code": "RemoteDisconnected"
   }
  ],
- "date": "2026-12-09T14:48:08.176732+00:00"
+ "date": "2026-12-09T15:57:07.744030+00:00"
 }

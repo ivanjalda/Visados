@@ -1,17 +1,14 @@
 {
- "updated": "2026-12-09T14:49:29.129484+00:00",
+ "updated": "2026-12-09T15:57:38.145173+00:00",
  "broken_streak": {
-  "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?artigo_id=920A0186&ficha=1&nid=920&pagina=1&tabela=leis": 1
+  "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?artigo_id=920A0186&ficha=1&nid=920&pagina=1&tabela=leis": 2
  },
- "fixes": [],
+ "fixes": [
+  "Enlace caído 2 días, ocultado en la web: https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?artigo_id=920A0186&ficha=1&nid=920&pagina=1&tabela=leis"
+ ],
  "warnings": [],
  "live": true,
  "history": [
-  {
-   "date": "2026-11-29",
-   "fixes": 0,
-   "warnings": 0
-  },
   {
    "date": "2026-11-30",
    "fixes": 0,
@@ -155,6 +152,11 @@
   {
    "date": "2026-12-09",
    "fixes": 0,
+   "warnings": 0
+  },
+  {
+   "date": "2026-12-09",
+   "fixes": 1,
    "warnings": 0
   }
  ]

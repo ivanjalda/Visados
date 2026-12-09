@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09T14:48:08.176732+00:00",
- "seconds": 71.2,
+ "updated": "2026-12-09T15:57:07.744030+00:00",
+ "seconds": 20.6,
  "engines": [
   {
    "id": "data",
@@ -75,12 +75,20 @@
    "detail_en": "Bulletin 2026-12 published (10 changes); next month checked daily"
   },
   {
+   "id": "homologa",
+   "es": "Homologa tu título y tu carnet",
+   "en": "Validate your degree and licence",
+   "ok": true,
+   "detail_es": "22 páginas · 68 rutas · enlaces rotos: 4",
+   "detail_en": "22 pages · 68 routes · broken links: 4"
+  },
+  {
    "id": "seo",
    "es": "Escaparate: páginas para Google y Bing",
    "en": "Showcase: pages for Google & Bing",
    "ok": true,
-   "detail_es": "916 páginas de guías + mapa del sitio",
-   "detail_en": "916 guide pages + sitemap"
+   "detail_es": "940 páginas de guías + mapa del sitio",
+   "detail_en": "940 guide pages + sitemap"
   },
   {
    "id": "social",
@@ -103,8 +111,8 @@
    "es": "Enlazado interno automático",
    "en": "Automatic internal linking",
    "ok": true,
-   "detail_es": "372 guías «De X a Y» con su bloque «Sigue con tu plan» (372 actualizadas hoy)",
-   "detail_en": "372 route guides with a «Keep going with your plan» block (372 updated today)"
+   "detail_es": "378 guías «De X a Y» con su bloque «Sigue con tu plan» (378 actualizadas hoy)",
+   "detail_en": "378 route guides with a «Keep going with your plan» block (378 updated today)"
   },
   {
    "id": "frescura",
@@ -119,24 +127,24 @@
    "es": "Revisión SEO de cada página",
    "en": "On-page SEO check",
    "ok": true,
-   "detail_es": "916 páginas revisadas; 0 arregladas solas hoy; 0 con algo pendiente",
-   "detail_en": "916 pages checked; 0 fixed automatically today; 0 pending"
+   "detail_es": "940 páginas revisadas; 0 arregladas solas hoy; 0 con algo pendiente",
+   "detail_en": "940 pages checked; 0 fixed automatically today; 0 pending"
   },
   {
    "id": "enlaces_internos",
    "es": "Enlaces internos rotos",
    "en": "Broken internal links",
    "ok": true,
-   "detail_es": "922 páginas; 0 enlaces internos rotos",
-   "detail_en": "922 pages; 0 broken internal links"
+   "detail_es": "946 páginas; 0 enlaces internos rotos",
+   "detail_en": "946 pages; 0 broken internal links"
   },
   {
    "id": "accesibilidad",
    "es": "Accesibilidad de cada página",
    "en": "Accessibility of every page",
    "ok": true,
-   "detail_es": "922 páginas; 0 con algo que mejorar (idioma, texto alternativo, enlaces o botones sin texto)",
-   "detail_en": "922 pages; 0 to improve (language, alt text, empty links or buttons)"
+   "detail_es": "946 páginas; 0 con algo que mejorar (idioma, texto alternativo, enlaces o botones sin texto)",
+   "detail_en": "946 pages; 0 to improve (language, alt text, empty links or buttons)"
   },
   {
    "id": "duplicados",
@@ -159,8 +167,8 @@
    "es": "Salud del mapa del sitio",
    "en": "Sitemap health",
    "ok": true,
-   "detail_es": "923 direcciones en el mapa; 0 páginas fuera y 0 direcciones sin página",
-   "detail_en": "923 URLs in the sitemap; 0 pages missing and 0 URLs without a page"
+   "detail_es": "947 direcciones en el mapa; 0 páginas fuera y 0 direcciones sin página",
+   "detail_en": "947 URLs in the sitemap; 0 pages missing and 0 URLs without a page"
   },
   {
    "id": "ventas",
@@ -175,34 +183,20 @@
    "es": "Mejora diaria automática",
    "en": "Daily auto-improvement",
    "ok": true,
-   "detail_es": "Hoy +24 páginas · 768 páginas de rutas · quedan 380 rutas",
-   "detail_en": "Today +24 pages · 768 route pages · 380 routes left"
+   "detail_es": "Hoy +24 páginas · 792 páginas de rutas · quedan 368 rutas",
+   "detail_en": "Today +24 pages · 792 route pages · 368 routes left"
   },
   {
    "id": "maint",
    "es": "Mantenimiento automático",
    "en": "Automatic maintenance",
    "ok": true,
-   "detail_es": "0 arreglos automáticos · 0 avisos · web en línea",
-   "detail_en": "0 auto-fixes · 0 warnings · site online"
-  },
-  {
-   "id": "homologa",
-   "es": "Homologa tu título y tu carnet",
-   "en": "Validate your degree and licence",
-   "ok": true,
-   "detail_es": "22 páginas · 68 rutas · enlaces rotos: 4",
-   "detail_en": "22 pages · 68 routes · broken links: 4"
+   "detail_es": "1 arreglos automáticos · 0 avisos · web en línea",
+   "detail_en": "1 auto-fixes · 0 warnings · site online"
   }
  ],
  "news_errors": [],
  "history": [
-  {
-   "date": "2026-11-29",
-   "ok": false,
-   "news": 40,
-   "broken": 0
-  },
   {
    "date": "2026-11-30",
    "ok": false,
@@ -376,6 +370,12 @@
    "ok": false,
    "news": 40,
    "broken": 1
+  },
+  {
+   "date": "2026-12-09",
+   "ok": false,
+   "news": 40,
+   "broken": 1
   }
  ],
  "totals": {
@@ -385,8 +385,8 @@
   "rights": 6,
   "legal": 11,
   "news": 40,
-  "pages": 916,
+  "pages": 940,
   "posts": 10,
-  "route_pages": 768
+  "route_pages": 792
  }
 }

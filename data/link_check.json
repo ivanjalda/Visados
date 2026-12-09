@@ -1,6 +1,6 @@
 {
  "checked": 133,
- "ok": 129,
+ "ok": 130,
  "broken": [
   {
    "url": "https://www.auswaertiges-amt.de/en/visa-service",
@@ -13,11 +13,7 @@
   {
    "url": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?artigo_id=920A0186&ficha=1&nid=920&pagina=1&tabela=leis",
    "code": "RemoteDisconnected"
-  },
-  {
-   "url": "https://www.service-public.fr/particuliers/vosdroits/N19804",
-   "code": "503"
   }
  ],
- "date": "2026-12-09T17:19:01.031162+00:00"
+ "date": "2026-12-09T17:37:55.902990+00:00"
 }

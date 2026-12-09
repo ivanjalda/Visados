@@ -3,7 +3,7 @@
  "firma": "— Mapa, Datos y fiabilidad de VisaGlobo",
  "fecha": "2026-12-09",
  "resultado": {
-  "minutos_dia_estimados": 59.8,
+  "minutos_dia_estimados": 60.0,
   "tope": 20,
   "mas_caros": [
    [
@@ -36,7 +36,7 @@
    ],
    [
     "motores80.yml",
-    0.1
+    0.3
    ]
   ]
  }

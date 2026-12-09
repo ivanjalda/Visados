@@ -124,7 +124,7 @@ def _ejecuciones(ctx):
             if w.get("state") != "active" or w["path"].startswith("dynamic/"):
                 continue
             r = _gh(ctx, "actions/workflows/%s/runs?per_page=30" % w["id"]) or {}
-            runs = r.get("workflow_runs", [])
+            runs = [x for x in r.get("workflow_runs", []) if x.get("conclusion")]
             if not runs:
                 continue
             ok = sum(1 for x in runs if x.get("conclusion") == "success")

@@ -36,7 +36,7 @@ def aplicar_a_paginas(ctx, filtro, transformar, paginas=None):
             break
         if filtro and not filtro(p):
             continue
-        if p.ruta in ctx.volatiles():
+        if p.ruta in ctx.volatiles() or es_noindex(p) or re.search(ctx.cfg.get("no_tocar", r"^(admin|auth)\.html$"), p.ruta):
             continue
         html = ctx.contenido(p.ruta)
         try:

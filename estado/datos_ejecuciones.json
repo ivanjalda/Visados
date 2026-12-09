@@ -57,11 +57,11 @@
    "motores80.yml": {
     "nombre": "Motores del equipo (una vuelta diaria, en paralelo)",
     "ejecuciones": 1,
-    "exitos": 0,
-    "fiabilidad": 0.0,
-    "seg_medio": 4.0,
+    "exitos": 1,
+    "fiabilidad": 1.0,
+    "seg_medio": 20.0,
     "racha_fallos": 0,
-    "ultima": null,
+    "ultima": "success",
     "ejec_por_dia": 1.0
    },
    "social_publisher.yml": {
@@ -86,8 +86,7 @@
    }
   },
   "con_problemas": [
-   "homologa_check.yml",
-   "motores80.yml"
+   "homologa_check.yml"
   ]
  }
 }

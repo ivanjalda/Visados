@@ -510,6 +510,64 @@ NOR_TAG = {"es": {"TPS": "TPS (protección temporal)", "tasas": "Tasas", "norma"
                   "aviso": "Official notice", "BOE": "BOE"}}
 
 
+TPS_SLUG = {"es": "tps-estados-unidos-por-pais", "en": "tps-united-states-by-country"}
+PAIS_ES = {"El Salvador": "El Salvador", "Honduras": "Honduras", "Nicaragua": "Nicaragua", "Venezuela": "Venezuela", "Haiti": "Haití",
+           "Nepal": "Nepal", "Somalia": "Somalia", "Sudan": "Sudán", "South Sudan": "Sudán del Sur", "Syria": "Siria", "Yemen": "Yemen",
+           "Ukraine": "Ucrania", "Afghanistan": "Afganistán", "Cameroon": "Camerún", "Ethiopia": "Etiopía", "Burma": "Birmania (Myanmar)",
+           "Lebanon": "Líbano"}
+
+
+def plazos_html(d, lang):
+    es = lang == "es"
+    pl = d.get("plazos") or []
+    if not pl:
+        return ""
+    li = "".join(f"<li style='margin:6px 0'><b>{'hasta el' if es else 'until'} {h(x['comments_until'])}</b> · <a href='{h(x.get('url', ''))}' rel='noopener'>{h(x.get('title', ''))}</a></li>" for x in pl[:20])
+    intro = ("Estas propuestas aún no son ley: cualquiera puede enviar su opinión al Gobierno en la página oficial antes de la fecha indicada."
+             if es else "These proposals are not law yet: anyone can send comments to the government on the official page before the date shown.")
+    return f"<div class='c' style='margin:16px 0'><h2 style='margin-top:0'>🗓️ {'Plazos abiertos para opinar' if es else 'Open comment periods'}</h2><p class='n'>{h(intro)}</p><ul style='padding-left:18px'>{li}</ul></div>"
+
+
+def build_tps():
+    d = load("normas.json", {}) or {}
+    items = (d.get("tps") or {}).get("items", [])
+    if not items:
+        return []
+    urls = []
+    for lang in ("es", "en"):
+        es, other = lang == "es", ("en" if lang == "es" else "es")
+        title = "TPS en EE. UU. por país: última decisión oficial (prórroga o fin)" if es else "US TPS by country: latest official decision (extension or end)"
+        desc = ("Estatus de Protección Temporal (TPS) de Honduras, El Salvador, Venezuela, Nicaragua, Haití y más: la última decisión publicada en el Federal Register, con fecha y enlace oficial."
+                if es else "Temporary Protected Status for Honduras, El Salvador, Venezuela, Nicaragua, Haiti and more: the latest decision published in the Federal Register, with date and official link.")
+        rows = ""
+        for x in items:
+            pais = PAIS_ES.get(x["pais"], x["pais"]) if es else x["pais"]
+            acc = x["accion_es"] if es else x["accion_en"]
+            vig = x.get("vigor") or ""
+            rows += (f"<tr><th style='text-align:left'>{h(pais)}</th><td>{h(acc.capitalize())}</td><td>{h(x.get('fecha', ''))}</td>"
+                     f"<td>{h(vig)}</td><td><a href='{h(x.get('url', ''))}' rel='noopener'>{'Aviso oficial' if es else 'Official notice'}</a></td></tr>")
+        head = (f"<tr><th></th><th>{'Última decisión' if es else 'Latest decision'}</th><th>{'Publicada' if es else 'Published'}</th>"
+                f"<th>{'En vigor' if es else 'Effective'}</th><th></th></tr>")
+        how = ("<b>Qué es el TPS:</b> un permiso temporal para vivir y trabajar en EE. UU. para personas de países en crisis. Cada designación tiene fecha de fin: si tu país tiene «prórroga», revisa en el aviso oficial cómo y cuándo volver a inscribirte; si tiene «fin», consulta ya con un abogado o representante acreditado tus otras opciones."
+               if es else "<b>What TPS is:</b> temporary permission to live and work in the US for people from countries in crisis. Every designation has an end date: if your country has an «extension», check the official notice for how and when to re-register; if it has an «end», talk now to a licensed attorney or accredited representative about other options.")
+        rel = f"guias/{lang}/{TPS_SLUG[lang]}.html"
+        write(rel, f"""<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{h(title)} | {h(BRAND)}</title><meta name="description" content="{h(desc)}"><link rel="canonical" href="{SITE}{rel}">
+<link rel="alternate" hreflang="{lang}" href="{SITE}{rel}"><link rel="alternate" hreflang="{other}" href="{SITE}guias/{other}/{TPS_SLUG[other]}.html"><link rel="icon" href="../../logo.svg">
+<meta property="og:title" content="{h(title)}"><meta property="og:description" content="{h(desc)}"><meta property="og:image" content="{SITE}logo.png">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet"><style>{CSS} td,th{{border-bottom:1px solid var(--line);padding:8px 6px;text-align:center}}</style></head><body>
+<header><div class="w"><a class="b" href="../../?lang={lang}"><img src="../../logo.svg" alt="{h(BRAND)}">{h(BRAND)}</a></div></header>
+<main class="w"><h1>{h(title)}</h1><p style="color:var(--mut)">{h(desc)}</p>
+<a class="btn" href="../{other}/{TPS_SLUG[other]}.html">{'English' if es else 'Español'}</a> <a class="btn" href="{NOR_SLUG[lang]}.html">{'Todos los cambios oficiales' if es else 'All official changes'}</a>
+<div class="c" style="margin-top:18px">{how}</div>
+<div style="overflow-x:auto;margin-top:16px"><table style="width:100%;border-collapse:collapse;font-size:14px">{head}{rows}</table></div>
+<p style="margin-top:16px">{'Fuente oficial' if es else 'Official source'}: <a href="https://www.uscis.gov/humanitarian/temporary-protected-status" rel="noopener">uscis.gov · Temporary Protected Status</a> · <a href="https://www.federalregister.gov/" rel="noopener">federalregister.gov</a> ({'revisado el' if es else 'checked on'} {h((d.get('tps') or {}).get('checked', ''))}).</p>
+{cta_html(lang)}<p class="n" style="margin-top:18px">{h(TX[lang]['note'])}</p></main>
+<footer><div class="w">© {NOW.year} {h(CFG.get('company', 'Community16 LLC'))} · <a href="mailto:{h(CFG.get('contact_email', ''))}">{h(CFG.get('contact_email', ''))}</a></div></footer></body></html>""")
+        urls.append(SITE + rel)
+    return urls
+
+
 def build_normas():
     d = load("normas.json", {}) or {}
     us, es_ = (d.get("US") or {}).get("items", []), (d.get("ES") or {}).get("items", [])
@@ -539,6 +597,7 @@ def build_normas():
             return f"<ul style='padding-left:18px'>{li}</ul>"
         note_us = ("Los títulos de EE. UU. salen en inglés, tal como los publica el Gobierno. Las de tipo «Propuesta» aún no son ley: se pueden comentar hasta la fecha indicada."
                    if es else "Titles appear exactly as the government publishes them. Proposed rules are not law yet and accept public comments until the date shown.")
+        tps_btn = (f'<p><a class="btn p" href="{TPS_SLUG[lang]}.html">' + ('🛡️ TPS por país: última decisión oficial' if es else '🛡️ TPS by country: latest official decision') + '</a></p>') if (d.get("tps") or {}).get("items") else ""
         rel = f"guias/{lang}/{NOR_SLUG[lang]}.html"
         write(rel, f"""<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{h(title)} | {h(BRAND)}</title><meta name="description" content="{h(desc)}"><link rel="canonical" href="{SITE}{rel}">
@@ -548,6 +607,7 @@ def build_normas():
 <header><div class="w"><a class="b" href="../../?lang={lang}"><img src="../../logo.svg" alt="{h(BRAND)}">{h(BRAND)}</a></div></header>
 <main class="w"><h1>{h(title)}</h1><p style="color:var(--mut)">{h(desc)}</p>
 <a class="btn" href="../{other}/{NOR_SLUG[other]}.html">{'English' if es else 'Español'}</a> <a class="btn" href="index.html">{'Todas las guías' if es else 'All guides'}</a>
+{plazos_html(d, lang)}{tps_btn}
 <h2>🇺🇸 {'Estados Unidos · Federal Register' if es else 'United States · Federal Register'}</h2><p class="n">{h(note_us)}</p>{lst(us)}
 <h2>🇪🇸 {'España · Boletín Oficial del Estado (BOE)' if es else 'Spain · Official State Gazette (BOE)'}</h2>{lst(es_)}
 <p style="margin-top:16px">{'Fuentes oficiales' if es else 'Official sources'}: <a href="https://www.federalregister.gov/" rel="noopener">federalregister.gov</a> · <a href="https://www.boe.es/" rel="noopener">boe.es</a> ({'revisado el' if es else 'checked on'} {h(str(d.get('updated', ''))[:10])}).</p>
@@ -804,6 +864,7 @@ def main():
     urls += (load("improvements.json", {}) or {}).get("urls", [])  # páginas de rutas del motor de mejora
     urls += build_bulletin()  # boletín de visas de EE. UU. (motor 11)
     urls += build_normas()  # cambios oficiales de inmigración (motores 14 y 15)
+    urls += build_tps()  # TPS por país (motor 22)
     urls += build_index(countries)  # índice de todas las guías (EE. UU. primero)
     build_sitemap(urls)
     write(INDEXNOW_KEY + ".txt", INDEXNOW_KEY)

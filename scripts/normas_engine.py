@@ -147,6 +147,37 @@ def fetch_es():
     return out if ok else None
 
 
+TPS_ACTION = [("terminat", "fin", "end"), ("rescission", "anulación", "rescission"), ("vacatur", "anulación", "vacatur"),
+              ("redesignation", "nueva designación", "redesignation"), ("extension", "prórroga", "extension"),
+              ("designation", "designación", "designation")]
+
+
+def fetch_tps():
+    """Motor 22 · TPS por país: último aviso oficial de cada país en el Federal Register (2 años)."""
+    since = (NOW - timedelta(days=730)).strftime("%Y-%m-%d")
+    q = [("per_page", "100"), ("order", "newest"), ("conditions[term]", '"Temporary Protected Status"'),
+         ("conditions[publication_date][gte]", since), ("conditions[agencies][]", "u-s-citizenship-and-immigration-services"),
+         ("conditions[type][]", "NOTICE"), ("conditions[type][]", "RULE")]
+    q += [("fields[]", f) for f in ("title", "publication_date", "html_url", "effective_on", "document_number")]
+    d = get_json("https://www.federalregister.gov/api/v1/documents.json?" + urllib.parse.urlencode(q))
+    if not d or "results" not in d:
+        return None
+    por_pais = {}
+    for r in d["results"]:
+        t = r.get("title") or ""
+        m = re.search(r"(?:Designation|Redesignation) of (?:the )?(.+?) for Temporary Protected Status", t, re.I)
+        if not m:
+            continue
+        pais = m.group(1).strip()
+        if pais in por_pais:
+            continue  # ya tenemos el más reciente (orden newest)
+        low = t.lower()
+        acc = next(((es, en) for k, es, en in TPS_ACTION if k in low), ("aviso", "notice"))
+        por_pais[pais] = {"pais": pais, "accion_es": acc[0], "accion_en": acc[1], "fecha": r.get("publication_date"),
+                          "vigor": r.get("effective_on"), "titulo": t, "url": r.get("html_url")}
+    return sorted(por_pais.values(), key=lambda x: x["pais"])
+
+
 def merge(old, new):
     keep = {x["id"]: x for x in (old or []) if x.get("id")}
     added = [x for x in new if x.get("id") and x["id"] not in keep]
@@ -175,13 +206,29 @@ def main():
         added = [x for x in added if relevant(code, x)]
         res[code] = {"items": items, "ok": True, "checked": NOW.strftime("%Y-%m-%d"), "new_today": [x["id"] for x in added]}
         st_lines.append((code, True, f"{name} leído hoy: {len(added)} novedades, {len(items)} en los últimos 90 días"))
+    # 21 · plazos abiertos para opinar (de lo ya leído)
+    hoy = NOW.strftime("%Y-%m-%d")
+    res["plazos"] = sorted([x for x in (res.get("US") or {}).get("items", []) if (x.get("comments_until") or "") >= hoy],
+                           key=lambda x: x["comments_until"])
+    # 22 · TPS por país
+    tps = fetch_tps()
+    if tps is not None:
+        res["tps"] = {"items": tps, "checked": hoy, "ok": True}
+    else:
+        res["tps"] = dict(prev.get("tps") or {"items": []}, ok=False)
+    st_lines.append(("PL", True, f"{len(res['plazos'])} normas de EE. UU. con plazo abierto para opinar"))
+    st_lines.append(("TPS", tps is not None, f"TPS: {len(res['tps'].get('items', []))} países con su último aviso oficial"
+                     if tps is not None else "Federal Register sin respuesta hoy para TPS; se mantienen los datos"))
     save("normas.json", res)
     st = load("status.json", {}) or {}
-    eng = [e for e in st.get("engines", []) if e.get("id") not in ("normas_us", "normas_es")]
+    NOMBRES = {"US": ("normas_us", "Normas nuevas de inmigración · EE. UU.", "New immigration rules · US"),
+               "ES": ("normas_es", "Normas nuevas de inmigración · España", "New immigration rules · Spain"),
+               "PL": ("plazos", "Plazos abiertos para opinar (EE. UU.)", "Open comment periods (US)"),
+               "TPS": ("tps", "TPS por país (EE. UU.)", "TPS by country (US)")}
+    eng = [e for e in st.get("engines", []) if e.get("id") not in {v[0] for v in NOMBRES.values()}]
     for code, ok, det in st_lines:
-        eid = "normas_us" if code == "US" else "normas_es"
-        eng.append({"id": eid, "es": "Normas nuevas de inmigración · " + ("EE. UU." if code == "US" else "España"),
-                    "en": "New immigration rules · " + ("US" if code == "US" else "Spain"), "ok": ok,
+        eid, nes, nen = NOMBRES[code]
+        eng.append({"id": eid, "es": nes, "en": nen, "ok": ok,
                     "detail_es": det, "detail_en": det.replace("leído hoy", "read today").replace("novedades", "new").replace(
                         "en los últimos 90 días", "in the last 90 days").replace("sin respuesta hoy; se mantienen", "no answer today; kept").replace("normas", "rules")})
     st["engines"] = eng

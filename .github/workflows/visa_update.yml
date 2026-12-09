@@ -4,9 +4,8 @@ on:
   schedule:
     - cron: "17 6 * * *"   # cada día a las 06:17 UTC
   workflow_dispatch: {}     # botón "Run workflow" para lanzarlo a mano
-  push:
-    paths:
-      - "scripts/**"
+  # Sin disparo por "push": antes cada cambio en scripts/** relanzaba el motor entero (~15 pasadas al día, ~60 min).
+  # Los datos oficiales (Federal Register, BOE, boletín de visas) cambian como mucho una vez al día: una pasada diaria basta.
 
 permissions:
   contents: write

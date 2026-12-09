@@ -60,6 +60,10 @@ jobs:
         continue-on-error: true
         run: python scripts/calidad_engine.py
 
+      - name: Salud completa de la web (enlaces internos, accesibilidad, duplicados, peso y mapa del sitio)
+        continue-on-error: true
+        run: python scripts/salud_web_engine.py
+
       - name: Motor de ventas y cobros (comprueba el camino del dinero)
         continue-on-error: true
         run: python scripts/ventas_engine.py

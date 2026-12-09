@@ -7,11 +7,11 @@ Confianza de los datos: **baja** (aun hay pocas ejecuciones: no tomar decisiones
 
 ## Candidatos a sustituir (10%% con menos utilidad)
 
-- **datos_kpi** (30.0 pts, 3 ejec.): casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0) → sustituir o bajar a semanal. Reemplazo sugerido: `datos_embudo_real` — Calcula el embudo visita-alta-premium cuando la analitica propia tenga datos.
-- **leg_avisos_pie** (30.0 pts, 3 ejec.): casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0) → sustituir o bajar a semanal. Reemplazo sugerido: `cumplimiento_cambios_normativa` — Vigila cambios en las normas oficiales que afectan al negocio.
-- **leg_enlaces_legales** (30.0 pts, 3 ejec.): casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0) → sustituir o bajar a semanal. Reemplazo sugerido: `seo_titulos_arreglo` — Reescribe y aplica titulos demasiado largos o cortos pasando la puerta de calidad.
-- **leg_frases_prohibidas** (30.0 pts, 3 ejec.): casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0) → sustituir o bajar a semanal. Reemplazo sugerido: `seo_migas_schema` — Anade datos estructurados de migas de pan (BreadcrumbList) a las secciones con carpetas.
-- **soc_calidad_filtro** (30.0 pts, 3 ejec.): casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0) → sustituir o bajar a semanal. Reemplazo sugerido: `calidad_velocidad_real` — Mide la velocidad real con PageSpeed (API gratuita) de las 10 paginas clave.
+- **datos_kpi** (30.0 pts, 4 ejec.): casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0) → sustituir o bajar a semanal. Reemplazo sugerido: `datos_embudo_real` — Calcula el embudo visita-alta-premium cuando la analitica propia tenga datos.
+- **leg_avisos_pie** (30.0 pts, 4 ejec.): casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0) → sustituir o bajar a semanal. Reemplazo sugerido: `cumplimiento_cambios_normativa` — Vigila cambios en las normas oficiales que afectan al negocio.
+- **leg_enlaces_legales** (30.0 pts, 4 ejec.): casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0) → sustituir o bajar a semanal. Reemplazo sugerido: `seo_titulos_arreglo` — Reescribe y aplica titulos demasiado largos o cortos pasando la puerta de calidad.
+- **leg_frases_prohibidas** (30.0 pts, 4 ejec.): casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0) → sustituir o bajar a semanal. Reemplazo sugerido: `seo_migas_schema` — Anade datos estructurados de migas de pan (BreadcrumbList) a las secciones con carpetas.
+- **soc_calidad_filtro** (30.0 pts, 4 ejec.): casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0) → sustituir o bajar a semanal. Reemplazo sugerido: `calidad_velocidad_real` — Mide la velocidad real con PageSpeed (API gratuita) de las 10 paginas clave.
 
 ## Motores nuevos para huecos
 

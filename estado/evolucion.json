@@ -9,7 +9,7 @@
    {
     "motor": "datos_kpi",
     "puntos": 30.0,
-    "ejecuciones": 3,
+    "ejecuciones": 4,
     "accion": "sustituir o bajar a semanal",
     "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
     "propuesta_reemplazo": {
@@ -22,7 +22,7 @@
    {
     "motor": "leg_avisos_pie",
     "puntos": 30.0,
-    "ejecuciones": 3,
+    "ejecuciones": 4,
     "accion": "sustituir o bajar a semanal",
     "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
     "propuesta_reemplazo": {
@@ -35,7 +35,7 @@
    {
     "motor": "leg_enlaces_legales",
     "puntos": 30.0,
-    "ejecuciones": 3,
+    "ejecuciones": 4,
     "accion": "sustituir o bajar a semanal",
     "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
     "propuesta_reemplazo": {
@@ -48,7 +48,7 @@
    {
     "motor": "leg_frases_prohibidas",
     "puntos": 30.0,
-    "ejecuciones": 3,
+    "ejecuciones": 4,
     "accion": "sustituir o bajar a semanal",
     "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
     "propuesta_reemplazo": {
@@ -61,7 +61,7 @@
    {
     "motor": "soc_calidad_filtro",
     "puntos": 30.0,
-    "ejecuciones": 3,
+    "ejecuciones": 4,
     "accion": "sustituir o bajar a semanal",
     "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
     "propuesta_reemplazo": {

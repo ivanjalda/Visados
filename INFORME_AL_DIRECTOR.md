@@ -31,7 +31,7 @@ Todo lo que redacte una IA de respaldo lo revisa Claude antes de publicarse.
 
 ## 6. Salud de los motores
 - Ejecutados hoy: **50**, con fallo: **0**
-- Tiempo total: 7 s · IA usada: ninguna (plantillas propias)
+- Tiempo total: 9 s · IA usada: ninguna (plantillas propias)
 - Aprendizaje: 48 motores puntuados, confianza baja; menos utiles: datos_kpi, leg_avisos_pie, leg_enlaces_legales, leg_frases_prohibidas, soc_calidad_filtro
 
 — Meridiano, equipo de VisaGlobo · reporta a ALTAIR

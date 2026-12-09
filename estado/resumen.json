@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-09",
- "segundos": 7.1,
+ "segundos": 8.6,
  "motores_ejecutados": 51,
  "fallos": [],
  "aplicados_total": 0,
@@ -20,7 +20,7 @@
    "h": 0,
    "a": 1,
    "ap": 0,
-   "s": 0.03
+   "s": 0.04
   },
   "com_resenas": {
    "ok": true,
@@ -28,7 +28,7 @@
    "h": 0,
    "a": 2,
    "ap": 0,
-   "s": 0.02
+   "s": 0.07
   },
   "cro_cta_paginas": {
    "ok": true,
@@ -36,7 +36,7 @@
    "h": 48,
    "a": 1,
    "ap": 0,
-   "s": 1.67
+   "s": 1.35
   },
   "cro_embudo_pasos": {
    "ok": true,
@@ -52,7 +52,7 @@
    "h": 0,
    "a": 3,
    "ap": 0,
-   "s": 0.4
+   "s": 0.41
   },
   "cro_faq_objeciones": {
    "ok": true,
@@ -60,7 +60,7 @@
    "h": 0,
    "a": 5,
    "ap": 0,
-   "s": 1.58
+   "s": 1.43
   },
   "cro_imanes": {
    "ok": true,
@@ -68,7 +68,7 @@
    "h": 0,
    "a": 5,
    "ap": 0,
-   "s": 1.38
+   "s": 1.48
   },
   "cro_paquetes": {
    "ok": true,
@@ -76,7 +76,7 @@
    "h": 0,
    "a": 1,
    "ap": 0,
-   "s": 1.15
+   "s": 1.09
   },
   "cro_prueba_social": {
    "ok": true,
@@ -84,7 +84,7 @@
    "h": 0,
    "a": 1,
    "ap": 0,
-   "s": 0.14
+   "s": 0.15
   },
   "cro_titulares": {
    "ok": true,
@@ -92,7 +92,7 @@
    "h": 0,
    "a": 8,
    "ap": 0,
-   "s": 1.69
+   "s": 1.55
   },
   "datos_cambios_dia": {
    "ok": true,
@@ -100,7 +100,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.2
+   "s": 0.23
   },
   "datos_ejecuciones": {
    "ok": true,
@@ -108,7 +108,7 @@
    "h": 1,
    "a": 1,
    "ap": 0,
-   "s": 4.52
+   "s": 6.22
   },
   "datos_idiomas": {
    "ok": true,
@@ -116,7 +116,7 @@
    "h": 20,
    "a": 1,
    "ap": 0,
-   "s": 0.08
+   "s": 0.06
   },
   "datos_kpi": {
    "ok": true,
@@ -124,7 +124,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.18
+   "s": 0.2
   },
   "datos_presupuesto_minutos": {
    "ok": true,
@@ -132,7 +132,7 @@
    "h": 1,
    "a": 1,
    "ap": 0,
-   "s": 4.73
+   "s": 6.08
   },
   "evolucion": {
    "ok": true,
@@ -156,7 +156,7 @@
    "h": 0,
    "a": 5,
    "ap": 0,
-   "s": 1.58
+   "s": 1.72
   },
   "kw_huecos": {
    "ok": true,
@@ -164,7 +164,7 @@
    "h": 19,
    "a": 10,
    "ap": 0,
-   "s": 0.28
+   "s": 0.25
   },
   "kw_preguntas": {
    "ok": true,
@@ -172,7 +172,7 @@
    "h": 48,
    "a": 20,
    "ap": 0,
-   "s": 1.39
+   "s": 1.7
   },
   "leg_avisos_pie": {
    "ok": true,
@@ -196,7 +196,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.29
+   "s": 0.26
   },
   "leg_fuentes": {
    "ok": true,
@@ -204,7 +204,7 @@
    "h": 22,
    "a": 1,
    "ap": 0,
-   "s": 0.11
+   "s": 0.12
   },
   "leg_paginas_legales": {
    "ok": true,
@@ -212,7 +212,7 @@
    "h": 970,
    "a": 1,
    "ap": 0,
-   "s": 0.2
+   "s": 0.13
   },
   "mail_alta_abandonada": {
    "ok": true,
@@ -220,7 +220,7 @@
    "h": 0,
    "a": 2,
    "ap": 0,
-   "s": 0.04
+   "s": 0.02
   },
   "mail_asuntos": {
    "ok": true,
@@ -228,7 +228,7 @@
    "h": 0,
    "a": 1,
    "ap": 0,
-   "s": 0.01
+   "s": 0.02
   },
   "mail_bienvenida": {
    "ok": true,
@@ -236,7 +236,7 @@
    "h": 0,
    "a": 5,
    "ap": 0,
-   "s": 0.02
+   "s": 0.01
   },
   "mail_boletin_semanal": {
    "ok": true,
@@ -244,7 +244,7 @@
    "h": 0,
    "a": 1,
    "ap": 0,
-   "s": 0.15
+   "s": 0.01
   },
   "mail_reactivacion": {
    "ok": true,
@@ -252,7 +252,7 @@
    "h": 0,
    "a": 3,
    "ap": 0,
-   "s": 0.04
+   "s": 0.02
   },
   "seo_canibalizacion": {
    "ok": true,
@@ -260,7 +260,7 @@
    "h": 16,
    "a": 1,
    "ap": 0,
-   "s": 0.03
+   "s": 0.05
   },
   "seo_indexnow": {
    "ok": true,
@@ -268,7 +268,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.0
+   "s": 0.05
   },
   "seo_og": {
    "ok": true,
@@ -276,7 +276,7 @@
    "h": 8,
    "a": 0,
    "ap": 0,
-   "s": 0.5
+   "s": 0.6
   },
   "seo_robots": {
    "ok": true,
@@ -292,7 +292,7 @@
    "h": 0,
    "a": 1,
    "ap": 0,
-   "s": 0.04
+   "s": 0.02
   },
   "soc_calendario": {
    "ok": true,
@@ -300,7 +300,7 @@
    "h": 0,
    "a": 30,
    "ap": 0,
-   "s": 0.28
+   "s": 0.25
   },
   "soc_calidad_filtro": {
    "ok": true,
@@ -308,7 +308,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.18
+   "s": 0.09
   },
   "soc_foros": {
    "ok": true,
@@ -316,7 +316,7 @@
    "h": 0,
    "a": 6,
    "ap": 0,
-   "s": 0.04
+   "s": 0.03
   },
   "soc_ganchos": {
    "ok": true,
@@ -324,7 +324,7 @@
    "h": 0,
    "a": 1,
    "ap": 0,
-   "s": 0.11
+   "s": 0.04
   },
   "soc_hashtags": {
    "ok": true,
@@ -332,7 +332,7 @@
    "h": 0,
    "a": 1,
    "ap": 0,
-   "s": 0.02
+   "s": 0.03
   },
   "soc_instagram": {
    "ok": true,
@@ -340,7 +340,7 @@
    "h": 0,
    "a": 8,
    "ap": 0,
-   "s": 0.07
+   "s": 0.05
   },
   "soc_pinterest": {
    "ok": true,
@@ -348,7 +348,7 @@
    "h": 0,
    "a": 8,
    "ap": 0,
-   "s": 0.12
+   "s": 0.07
   },
   "soc_prensa": {
    "ok": true,
@@ -364,7 +364,7 @@
    "h": 0,
    "a": 6,
    "ap": 0,
-   "s": 0.04
+   "s": 0.03
   },
   "soc_tiktok": {
    "ok": true,
@@ -372,7 +372,7 @@
    "h": 0,
    "a": 8,
    "ap": 0,
-   "s": 0.06
+   "s": 0.07
   },
   "soc_utm": {
    "ok": true,
@@ -380,7 +380,7 @@
    "h": 0,
    "a": 1,
    "ap": 0,
-   "s": 0.05
+   "s": 0.04
   },
   "visa_destinos_nuevos": {
    "ok": true,
@@ -388,7 +388,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.07
+   "s": 0.08
   },
   "visa_pares_sin_guia": {
    "ok": true,
@@ -396,7 +396,7 @@
    "h": 332,
    "a": 1,
    "ap": 0,
-   "s": 0.08
+   "s": 0.14
   },
   "visa_verificado_vencido": {
    "ok": true,

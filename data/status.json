@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09T10:47:48.122053+00:00",
- "seconds": 15.0,
+ "updated": "2026-12-09T14:48:08.176732+00:00",
+ "seconds": 71.2,
  "engines": [
   {
    "id": "data",
@@ -22,9 +22,9 @@
    "id": "links",
    "es": "Revisor de enlaces oficiales",
    "en": "Official link checker",
-   "ok": true,
-   "detail_es": "133/133 enlaces correctos",
-   "detail_en": "133/133 links working"
+   "ok": false,
+   "detail_es": "132/133 enlaces correctos",
+   "detail_en": "132/133 links working"
   },
   {
    "id": "assistant",
@@ -75,12 +75,20 @@
    "detail_en": "Bulletin 2026-12 published (10 changes); next month checked daily"
   },
   {
+   "id": "homologa",
+   "es": "Homologa tu título y tu carnet",
+   "en": "Validate your degree and licence",
+   "ok": true,
+   "detail_es": "22 páginas · 68 rutas · enlaces rotos: —",
+   "detail_en": "22 pages · 68 routes · broken links: —"
+  },
+  {
    "id": "seo",
    "es": "Escaparate: páginas para Google y Bing",
    "en": "Showcase: pages for Google & Bing",
    "ok": true,
-   "detail_es": "870 páginas de guías + mapa del sitio",
-   "detail_en": "870 guide pages + sitemap"
+   "detail_es": "916 páginas de guías + mapa del sitio",
+   "detail_en": "916 guide pages + sitemap"
   },
   {
    "id": "social",
@@ -103,40 +111,40 @@
    "es": "Enlazado interno automático",
    "en": "Automatic internal linking",
    "ok": true,
-   "detail_es": "358 guías «De X a Y» con su bloque «Sigue con tu plan» (358 actualizadas hoy)",
-   "detail_en": "358 route guides with a «Keep going with your plan» block (358 updated today)"
+   "detail_es": "372 guías «De X a Y» con su bloque «Sigue con tu plan» (372 actualizadas hoy)",
+   "detail_en": "372 route guides with a «Keep going with your plan» block (372 updated today)"
   },
   {
    "id": "frescura",
    "es": "Frescura de datos oficiales",
    "en": "Official data freshness",
    "ok": true,
-   "detail_es": "5 archivos con fecha de revisión; 0 con más de 90 días",
-   "detail_en": "5 files with a review date; 0 older than 90 days"
+   "detail_es": "7 archivos con fecha de revisión; 0 con más de 90 días",
+   "detail_en": "7 files with a review date; 0 older than 90 days"
   },
   {
    "id": "seo_check",
    "es": "Revisión SEO de cada página",
    "en": "On-page SEO check",
    "ok": true,
-   "detail_es": "870 páginas revisadas; 0 arregladas solas hoy; 0 con algo pendiente",
-   "detail_en": "870 pages checked; 0 fixed automatically today; 0 pending"
+   "detail_es": "916 páginas revisadas; 0 arregladas solas hoy; 0 con algo pendiente",
+   "detail_en": "916 pages checked; 0 fixed automatically today; 0 pending"
   },
   {
    "id": "enlaces_internos",
    "es": "Enlaces internos rotos",
    "en": "Broken internal links",
    "ok": true,
-   "detail_es": "876 páginas; 0 enlaces internos rotos",
-   "detail_en": "876 pages; 0 broken internal links"
+   "detail_es": "922 páginas; 0 enlaces internos rotos",
+   "detail_en": "922 pages; 0 broken internal links"
   },
   {
    "id": "accesibilidad",
    "es": "Accesibilidad de cada página",
    "en": "Accessibility of every page",
    "ok": true,
-   "detail_es": "876 páginas; 0 con algo que mejorar (idioma, texto alternativo, enlaces o botones sin texto)",
-   "detail_en": "876 pages; 0 to improve (language, alt text, empty links or buttons)"
+   "detail_es": "922 páginas; 0 con algo que mejorar (idioma, texto alternativo, enlaces o botones sin texto)",
+   "detail_en": "922 pages; 0 to improve (language, alt text, empty links or buttons)"
   },
   {
    "id": "duplicados",
@@ -159,8 +167,8 @@
    "es": "Salud del mapa del sitio",
    "en": "Sitemap health",
    "ok": true,
-   "detail_es": "877 direcciones en el mapa; 0 páginas fuera y 0 direcciones sin página",
-   "detail_en": "877 URLs in the sitemap; 0 pages missing and 0 URLs without a page"
+   "detail_es": "923 direcciones en el mapa; 0 páginas fuera y 0 direcciones sin página",
+   "detail_en": "923 URLs in the sitemap; 0 pages missing and 0 URLs without a page"
   },
   {
    "id": "ventas",
@@ -175,8 +183,8 @@
    "es": "Mejora diaria automática",
    "en": "Daily auto-improvement",
    "ok": true,
-   "detail_es": "Hoy +24 páginas · 744 páginas de rutas · quedan 392 rutas",
-   "detail_en": "Today +24 pages · 744 route pages · 392 routes left"
+   "detail_es": "Hoy +24 páginas · 768 páginas de rutas · quedan 380 rutas",
+   "detail_en": "Today +24 pages · 768 route pages · 380 routes left"
   },
   {
    "id": "maint",
@@ -189,12 +197,6 @@
  ],
  "news_errors": [],
  "history": [
-  {
-   "date": "2026-11-29",
-   "ok": false,
-   "news": 40,
-   "broken": 0
-  },
   {
    "date": "2026-11-29",
    "ok": false,
@@ -368,6 +370,12 @@
    "ok": true,
    "news": 40,
    "broken": 0
+  },
+  {
+   "date": "2026-12-09",
+   "ok": false,
+   "news": 40,
+   "broken": 1
   }
  ],
  "totals": {
@@ -377,8 +385,8 @@
   "rights": 6,
   "legal": 11,
   "news": 40,
-  "pages": 870,
+  "pages": 916,
   "posts": 10,
-  "route_pages": 744
+  "route_pages": 768
  }
 }

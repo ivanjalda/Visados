@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09T10:48:08.704284+00:00",
+ "actualizado": "2026-12-09T14:49:24.919961+00:00",
  "regla": "auto_con_veto_2h",
  "posts": [
   {
@@ -47,13 +47,13 @@
    "estado": {}
   },
   {
-   "id": "2026-12-13-right",
+   "id": "2026-12-13-homologa",
    "date": "2026-12-13",
-   "kind": "right",
+   "kind": "homologa",
    "image_es": "social/q-2026-12-13-es.png",
    "image_en": "social/q-2026-12-13-en.png",
-   "caption_es": "Convención de Viena sobre Relaciones Consulares (art. 36)\n\nSi te detienen en el extranjero, tienes derecho a pedir que se avise a tu consulado.\n\n👉 https://visaglobo.com/?lang=es#derechos\n\n#emigrar #inmigracion #visados #latinosenusa #residencia",
-   "caption_en": "Vienna Convention on Consular Relations (art. 36)\n\nIf detained abroad, you have the right to ask that your consulate be notified.\n\n👉 https://visaglobo.com/?lang=en#derechos\n\n#immigration #moveabroad #visa #immigrants #newcomers",
+   "caption_es": "Canadá ya acepta la apostilla\n\nEl Convenio de la Apostilla entró en vigor para Canadá el 11 de enero de 2024, según la tabla de la HCCH. Verifica siempre la fuente oficial.\n\n👉 https://visaglobo.com/guias/es/homologar-titulo-y-carnet.html\n\n#emigrar #inmigracion #visados #latinosenusa #residencia",
+   "caption_en": "Canada now accepts the apostille\n\nThe Apostille Convention entered into force for Canada on 11 January 2024, according to the HCCH table. Always check the official source.\n\n👉 https://visaglobo.com/guias/en/validate-degree-and-license.html\n\n#immigration #moveabroad #visa #immigrants #newcomers",
    "revisado": true,
    "estado": {}
   },
@@ -124,13 +124,13 @@
    "estado": {}
   },
   {
-   "id": "2026-12-20-help",
+   "id": "2026-12-20-homologa",
    "date": "2026-12-20",
-   "kind": "help",
+   "kind": "homologa",
    "image_es": "social/q-2026-12-20-es.png",
    "image_en": "social/q-2026-12-20-en.png",
-   "caption_es": "CEAR – Comisión Española de Ayuda al Refugiado\n\nServicio gratuito. Enlace oficial en nuestra web.\n\n👉 https://visaglobo.com/?lang=es#ayuda\n\n#emigrar #inmigracion #visados #latinosenusa #residencia",
-   "caption_en": "CEAR – Spanish Commission for Refugees\n\nFree service. Official link on our site.\n\n👉 https://visaglobo.com/?lang=en#ayuda\n\n#immigration #moveabroad #visa #immigrants #newcomers",
+   "caption_es": "¿Sabías que el Departamento de Educación de EE. UU. no evalúa títulos extranjeros?\n\nPara trabajar o estudiar en EE. UU., la mayoría pide un informe de una evaluadora de credenciales, como las que forman NACES. Verifica siempre la fuente oficial.\n\n👉 https://visaglobo.com/guias/es/homologar-titulo-y-carnet.html\n\n#emigrar #inmigracion #visados #latinosenusa #residencia",
+   "caption_en": "Did you know the U.S. Department of Education does not evaluate foreign degrees?\n\nTo work or study in the U.S., most employers and schools ask for a report from a credential evaluator, such as NACES members. Always check the official source.\n\n👉 https://visaglobo.com/guias/en/validate-degree-and-license.html\n\n#immigration #moveabroad #visa #immigrants #newcomers",
    "revisado": true,
    "estado": {}
   },

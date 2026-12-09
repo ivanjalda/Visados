@@ -1,6 +1,11 @@
 {
  "checked": 133,
- "ok": 133,
- "broken": [],
- "date": "2026-12-09T10:47:48.122053+00:00"
+ "ok": 132,
+ "broken": [
+  {
+   "url": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?artigo_id=920A0186&ficha=1&nid=920&pagina=1&tabela=leis",
+   "code": "URLError"
+  }
+ ],
+ "date": "2026-12-09T14:48:08.176732+00:00"
 }

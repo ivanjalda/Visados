@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T22:52:30.822563+00:00",
+ "updated": "2026-12-09T01:48:07.735267+00:00",
  "sources": {
   "US": "https://www.federalregister.gov/",
   "ES": "https://www.boe.es/"
@@ -135,20 +135,10 @@
     "url": "https://www.federalregister.gov/documents/2026/09/10/C1-2026-17324/fee-for-certain-h-1b-petitions",
     "effective": null,
     "comments_until": null
-   },
-   {
-    "id": "2026-18345",
-    "date": "2026-09-09",
-    "title": "Registration of Lawful Permanent Residence for Children Born to Foreign Government Employees in the United States",
-    "type": "Rule",
-    "tag": "norma",
-    "url": "https://www.federalregister.gov/documents/2026/09/09/2026-18345/registration-of-lawful-permanent-residence-for-children-born-to-foreign-government-employees-in-the",
-    "effective": "2026-09-04",
-    "comments_until": "2026-10-05"
    }
   ],
   "ok": true,
-  "checked": "2026-12-08",
+  "checked": "2026-12-09",
   "new_today": []
  },
  "ES": {
@@ -179,7 +169,7 @@
    }
   ],
   "ok": true,
-  "checked": "2026-12-08",
+  "checked": "2026-12-09",
   "new_today": []
  }
 }

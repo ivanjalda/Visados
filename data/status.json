@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-08T22:52:16.016480+00:00",
- "seconds": 14.4,
+ "updated": "2026-12-09T01:47:29.279260+00:00",
+ "seconds": 38.0,
  "engines": [
   {
    "id": "data",
@@ -39,8 +39,8 @@
    "es": "Normas nuevas de inmigración · EE. UU.",
    "en": "New immigration rules · US",
    "ok": true,
-   "detail_es": "Federal Register leído hoy: 0 novedades, 14 en los últimos 90 días",
-   "detail_en": "Federal Register read today: 0 new, 14 in the last 90 days"
+   "detail_es": "Federal Register leído hoy: 0 novedades, 13 en los últimos 90 días",
+   "detail_en": "Federal Register read today: 0 new, 13 in the last 90 days"
   },
   {
    "id": "normas_es",
@@ -63,16 +63,16 @@
    "es": "Escaparate: páginas para Google y Bing",
    "en": "Showcase: pages for Google & Bing",
    "ok": true,
-   "detail_es": "722 páginas de guías + mapa del sitio",
-   "detail_en": "722 guide pages + sitemap"
+   "detail_es": "748 páginas de guías + mapa del sitio",
+   "detail_en": "748 guide pages + sitemap"
   },
   {
    "id": "social",
    "es": "Distribución: publicación diaria para redes",
    "en": "Distribution: daily social post",
    "ok": true,
-   "detail_es": "Hoy: Convención Internacional sobre los Trabajadores Migratorios  · 9 en archivo",
-   "detail_en": "Today: International Convention on Migrant Workers (1990) · 9 archived"
+   "detail_es": "Hoy: Agiliza tus trámites · 10 en archivo",
+   "detail_en": "Today: Speed up your paperwork · 10 archived"
   },
   {
    "id": "search",
@@ -95,8 +95,8 @@
    "es": "Revisión SEO de cada página",
    "en": "On-page SEO check",
    "ok": true,
-   "detail_es": "722 páginas revisadas; 0 arregladas solas hoy; 0 con algo pendiente",
-   "detail_en": "722 pages checked; 0 fixed automatically today; 0 pending"
+   "detail_es": "748 páginas revisadas; 0 arregladas solas hoy; 0 con algo pendiente",
+   "detail_en": "748 pages checked; 0 fixed automatically today; 0 pending"
   },
   {
    "id": "ventas",
@@ -111,8 +111,8 @@
    "es": "Mejora diaria automática",
    "en": "Daily auto-improvement",
    "ok": true,
-   "detail_es": "Hoy +24 páginas · 600 páginas de rutas · quedan 464 rutas",
-   "detail_en": "Today +24 pages · 600 route pages · 464 routes left"
+   "detail_es": "Hoy +24 páginas · 624 páginas de rutas · quedan 452 rutas",
+   "detail_en": "Today +24 pages · 624 route pages · 452 routes left"
   },
   {
    "id": "maint",
@@ -125,12 +125,6 @@
  ],
  "news_errors": [],
  "history": [
-  {
-   "date": "2026-11-29",
-   "ok": false,
-   "news": 0,
-   "broken": 0
-  },
   {
    "date": "2026-11-29",
    "ok": false,
@@ -304,6 +298,12 @@
    "ok": true,
    "news": 40,
    "broken": 0
+  },
+  {
+   "date": "2026-12-09",
+   "ok": true,
+   "news": 40,
+   "broken": 0
   }
  ],
  "totals": {
@@ -313,8 +313,8 @@
   "rights": 6,
   "legal": 11,
   "news": 40,
-  "pages": 722,
-  "posts": 9,
-  "route_pages": 600
+  "pages": 748,
+  "posts": 10,
+  "route_pages": 624
  }
 }

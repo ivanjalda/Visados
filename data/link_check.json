@@ -1,11 +1,23 @@
 {
  "checked": 133,
- "ok": 132,
+ "ok": 129,
  "broken": [
+  {
+   "url": "https://www.auswaertiges-amt.de/en/visa-service",
+   "code": "400"
+  },
+  {
+   "url": "https://www.germany.info/resource/blob/977612/1a7e6612a1988f364a5aafcf0d019357/familiy-reunion-german-familymember-data.pdf",
+   "code": "400"
+  },
   {
    "url": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?artigo_id=920A0186&ficha=1&nid=920&pagina=1&tabela=leis",
    "code": "RemoteDisconnected"
+  },
+  {
+   "url": "https://www.service-public.fr/particuliers/vosdroits/N19804",
+   "code": "503"
   }
  ],
- "date": "2026-12-09T15:57:07.744030+00:00"
+ "date": "2026-12-09T17:17:43.328096+00:00"
 }

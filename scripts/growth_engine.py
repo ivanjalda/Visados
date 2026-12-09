@@ -513,7 +513,7 @@ NOR_TAG = {"es": {"TPS": "TPS (protección temporal)", "tasas": "Tasas", "norma"
 TPS_SLUG = {"es": "tps-estados-unidos-por-pais", "en": "tps-united-states-by-country"}
 PAIS_ES = {"El Salvador": "El Salvador", "Honduras": "Honduras", "Nicaragua": "Nicaragua", "Venezuela": "Venezuela", "Haiti": "Haití",
            "Nepal": "Nepal", "Somalia": "Somalia", "Sudan": "Sudán", "South Sudan": "Sudán del Sur", "Syria": "Siria", "Yemen": "Yemen",
-           "Ukraine": "Ucrania", "Afghanistan": "Afganistán", "Cameroon": "Camerún", "Ethiopia": "Etiopía", "Burma": "Birmania (Myanmar)",
+           "Ukraine": "Ucrania", "Afghanistan": "Afganistán", "Cameroon": "Camerún", "Ethiopia": "Etiopía", "Burma": "Birmania (Myanmar)", "Burma (Myanmar)": "Birmania (Myanmar)",
            "Lebanon": "Líbano"}
 
 
@@ -548,8 +548,8 @@ def build_tps():
                      f"<td>{h(vig)}</td><td><a href='{h(x.get('url', ''))}' rel='noopener'>{'Aviso oficial' if es else 'Official notice'}</a></td></tr>")
         head = (f"<tr><th></th><th>{'Última decisión' if es else 'Latest decision'}</th><th>{'Publicada' if es else 'Published'}</th>"
                 f"<th>{'En vigor' if es else 'Effective'}</th><th></th></tr>")
-        how = ("<b>Qué es el TPS:</b> un permiso temporal para vivir y trabajar en EE. UU. para personas de países en crisis. Cada designación tiene fecha de fin: si tu país tiene «prórroga», revisa en el aviso oficial cómo y cuándo volver a inscribirte; si tiene «fin», consulta ya con un abogado o representante acreditado tus otras opciones."
-               if es else "<b>What TPS is:</b> temporary permission to live and work in the US for people from countries in crisis. Every designation has an end date: if your country has an «extension», check the official notice for how and when to re-register; if it has an «end», talk now to a licensed attorney or accredited representative about other options.")
+        how = ("<b>Qué es el TPS:</b> un permiso temporal para vivir y trabajar en EE. UU. para personas de países en crisis. Cada designación tiene fecha de fin: si tu país tiene «prórroga», revisa en el aviso oficial cómo y cuándo volver a inscribirte; si tiene «fin», consulta ya con un abogado o representante acreditado tus otras opciones. <b>Importante:</b> a veces un tribunal suspende una decisión después de publicada; confirma siempre la situación actual en uscis.gov/tps antes de actuar."
+               if es else "<b>What TPS is:</b> temporary permission to live and work in the US for people from countries in crisis. Every designation has an end date: if your country has an «extension», check the official notice for how and when to re-register; if it has an «end», talk now to a licensed attorney or accredited representative about other options. <b>Important:</b> courts sometimes pause a decision after it is published; always confirm the current status at uscis.gov/tps before acting.")
         rel = f"guias/{lang}/{TPS_SLUG[lang]}.html"
         write(rel, f"""<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{h(title)} | {h(BRAND)}</title><meta name="description" content="{h(desc)}"><link rel="canonical" href="{SITE}{rel}">

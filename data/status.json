@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09T07:50:32.254209+00:00",
- "seconds": 16.8,
+ "updated": "2026-12-09T10:47:48.122053+00:00",
+ "seconds": 15.0,
  "engines": [
   {
    "id": "data",
@@ -79,8 +79,8 @@
    "es": "Escaparate: páginas para Google y Bing",
    "en": "Showcase: pages for Google & Bing",
    "ok": true,
-   "detail_es": "846 páginas de guías + mapa del sitio",
-   "detail_en": "846 guide pages + sitemap"
+   "detail_es": "870 páginas de guías + mapa del sitio",
+   "detail_en": "870 guide pages + sitemap"
   },
   {
    "id": "social",
@@ -99,6 +99,14 @@
    "detail_en": "Bing notified today"
   },
   {
+   "id": "enlazado",
+   "es": "Enlazado interno automático",
+   "en": "Automatic internal linking",
+   "ok": true,
+   "detail_es": "358 guías «De X a Y» con su bloque «Sigue con tu plan» (358 actualizadas hoy)",
+   "detail_en": "358 route guides with a «Keep going with your plan» block (358 updated today)"
+  },
+  {
    "id": "frescura",
    "es": "Frescura de datos oficiales",
    "en": "Official data freshness",
@@ -111,24 +119,24 @@
    "es": "Revisión SEO de cada página",
    "en": "On-page SEO check",
    "ok": true,
-   "detail_es": "846 páginas revisadas; 0 arregladas solas hoy; 0 con algo pendiente",
-   "detail_en": "846 pages checked; 0 fixed automatically today; 0 pending"
+   "detail_es": "870 páginas revisadas; 0 arregladas solas hoy; 0 con algo pendiente",
+   "detail_en": "870 pages checked; 0 fixed automatically today; 0 pending"
   },
   {
    "id": "enlaces_internos",
    "es": "Enlaces internos rotos",
    "en": "Broken internal links",
    "ok": true,
-   "detail_es": "852 páginas; 0 enlaces internos rotos",
-   "detail_en": "852 pages; 0 broken internal links"
+   "detail_es": "876 páginas; 0 enlaces internos rotos",
+   "detail_en": "876 pages; 0 broken internal links"
   },
   {
    "id": "accesibilidad",
    "es": "Accesibilidad de cada página",
    "en": "Accessibility of every page",
    "ok": true,
-   "detail_es": "852 páginas; 0 con algo que mejorar (idioma, texto alternativo, enlaces o botones sin texto)",
-   "detail_en": "852 pages; 0 to improve (language, alt text, empty links or buttons)"
+   "detail_es": "876 páginas; 0 con algo que mejorar (idioma, texto alternativo, enlaces o botones sin texto)",
+   "detail_en": "876 pages; 0 to improve (language, alt text, empty links or buttons)"
   },
   {
    "id": "duplicados",
@@ -151,8 +159,8 @@
    "es": "Salud del mapa del sitio",
    "en": "Sitemap health",
    "ok": true,
-   "detail_es": "853 direcciones en el mapa; 0 páginas fuera y 0 direcciones sin página",
-   "detail_en": "853 URLs in the sitemap; 0 pages missing and 0 URLs without a page"
+   "detail_es": "877 direcciones en el mapa; 0 páginas fuera y 0 direcciones sin página",
+   "detail_en": "877 URLs in the sitemap; 0 pages missing and 0 URLs without a page"
   },
   {
    "id": "ventas",
@@ -167,8 +175,8 @@
    "es": "Mejora diaria automática",
    "en": "Daily auto-improvement",
    "ok": true,
-   "detail_es": "Hoy +24 páginas · 720 páginas de rutas · quedan 404 rutas",
-   "detail_en": "Today +24 pages · 720 route pages · 404 routes left"
+   "detail_es": "Hoy +24 páginas · 744 páginas de rutas · quedan 392 rutas",
+   "detail_en": "Today +24 pages · 744 route pages · 392 routes left"
   },
   {
    "id": "maint",
@@ -181,12 +189,6 @@
  ],
  "news_errors": [],
  "history": [
-  {
-   "date": "2026-11-29",
-   "ok": false,
-   "news": 40,
-   "broken": 1
-  },
   {
    "date": "2026-11-29",
    "ok": false,
@@ -360,6 +362,12 @@
    "ok": true,
    "news": 40,
    "broken": 0
+  },
+  {
+   "date": "2026-12-09",
+   "ok": true,
+   "news": 40,
+   "broken": 0
   }
  ],
  "totals": {
@@ -369,8 +377,8 @@
   "rights": 6,
   "legal": 11,
   "news": 40,
-  "pages": 846,
+  "pages": 870,
   "posts": 10,
-  "route_pages": 720
+  "route_pages": 744
  }
 }

@@ -6,6 +6,12 @@ on:
   workflow_dispatch:
   repository_dispatch:
     types: [asistente]
+  # Los motores que rehacen las páginas quitan la etiqueta del asistente:
+  # al terminar, se vuelve a poner (antes solo a las 05:37 y el asistente
+  # faltaba casi todo el día en las ~1.000 guías).
+  workflow_run:
+    workflows: ["Motor diario de visados", "Homologa · vigilante de fuentes oficiales (semanal)"]
+    types: [completed]
   schedule:
     - cron: "37 5 * * *"
 

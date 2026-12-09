@@ -1,20 +1,19 @@
 {
- "updated": "2026-12-09T17:18:20.683783+00:00",
+ "updated": "2026-12-09T17:19:38.785268+00:00",
  "broken_streak": {
-  "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?artigo_id=920A0186&ficha=1&nid=920&pagina=1&tabela=leis": 3,
-  "https://www.auswaertiges-amt.de/en/visa-service": 1,
-  "https://www.service-public.fr/particuliers/vosdroits/N19804": 1,
-  "https://www.germany.info/resource/blob/977612/1a7e6612a1988f364a5aafcf0d019357/familiy-reunion-german-familymember-data.pdf": 1
+  "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?artigo_id=920A0186&ficha=1&nid=920&pagina=1&tabela=leis": 4,
+  "https://www.auswaertiges-amt.de/en/visa-service": 2,
+  "https://www.service-public.fr/particuliers/vosdroits/N19804": 2,
+  "https://www.germany.info/resource/blob/977612/1a7e6612a1988f364a5aafcf0d019357/familiy-reunion-german-familymember-data.pdf": 2
  },
- "fixes": [],
+ "fixes": [
+  "Enlace caído 2 días, ocultado en la web: https://www.auswaertiges-amt.de/en/visa-service",
+  "Enlace caído 2 días, ocultado en la web: https://www.germany.info/resource/blob/977612/1a7e6612a1988f364a5aafcf0d019357/familiy-reunion-german-familymember-data.pdf",
+  "Enlace caído 2 días, ocultado en la web: https://www.service-public.fr/particuliers/vosdroits/N19804"
+ ],
  "warnings": [],
  "live": true,
  "history": [
-  {
-   "date": "2026-12-02",
-   "fixes": 0,
-   "warnings": 0
-  },
   {
    "date": "2026-12-03",
    "fixes": 0,
@@ -158,6 +157,11 @@
   {
    "date": "2026-12-09",
    "fixes": 0,
+   "warnings": 0
+  },
+  {
+   "date": "2026-12-09",
+   "fixes": 3,
    "warnings": 0
   }
  ]

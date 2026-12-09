@@ -59,7 +59,8 @@
     "publicar_redes": "auto_con_veto"
   },
   "motores_propios": [
-    "visa_update.yml"
+    "visa_update.yml",
+    "homologa_check.yml"
   ],
   "creada": "2026-12-04",
   "revisada_por_dueno": false,

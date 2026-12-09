@@ -1,0 +1,2440 @@
+{
+ "version": 1,
+ "updated": "2026-12-09",
+ "verified_on": "2026-12-09",
+ "disclaimer_es": "Información general, no asesoría legal. Las normas, tasas y plazos cambian: comprueba siempre la web oficial antes de presentar nada. Lo que pone «verificar con la fuente oficial» no hemos podido confirmarlo en una fuente oficial.",
+ "disclaimer_en": "General information, not legal advice. Rules, fees and deadlines change: always check the official website before filing anything. Anything marked «verify with the official source» could not be confirmed on an official source.",
+ "origins": [
+  {
+   "code": "AR",
+   "flag": "🇦🇷",
+   "es": "Argentina",
+   "en": "Argentina",
+   "apostille": {
+    "member": true,
+    "in_force": "1988-02-18",
+    "authority_url": "https://www.hcch.net/en/instruments/conventions/status-table/authority/?sid=20&cid=41",
+    "source_url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+    "status": "verified",
+    "checked": "2026-12-09",
+    "note_es": "Es parte del Convenio de la Apostilla de La Haya (en vigor desde 1988-02-18): sus documentos públicos (títulos, certificados académicos) se legalizan con una apostilla emitida por la autoridad competente de ese país. La lista de autoridades la publica la HCCH.",
+    "note_en": "Party to the Hague Apostille Convention (in force since 1988-02-18): its public documents (degrees, academic records) are legalised with an apostille issued by that country's competent authority. HCCH publishes the list of authorities."
+   }
+  },
+  {
+   "code": "CO",
+   "flag": "🇨🇴",
+   "es": "Colombia",
+   "en": "Colombia",
+   "apostille": {
+    "member": true,
+    "in_force": "2001-01-30",
+    "authority_url": "https://www.hcch.net/en/instruments/conventions/status-table/authority/?sid=90&cid=41",
+    "source_url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+    "status": "verified",
+    "checked": "2026-12-09",
+    "note_es": "Es parte del Convenio de la Apostilla de La Haya (en vigor desde 2001-01-30): sus documentos públicos (títulos, certificados académicos) se legalizan con una apostilla emitida por la autoridad competente de ese país. La lista de autoridades la publica la HCCH.",
+    "note_en": "Party to the Hague Apostille Convention (in force since 2001-01-30): its public documents (degrees, academic records) are legalised with an apostille issued by that country's competent authority. HCCH publishes the list of authorities."
+   }
+  },
+  {
+   "code": "MX",
+   "flag": "🇲🇽",
+   "es": "México",
+   "en": "Mexico",
+   "apostille": {
+    "member": true,
+    "in_force": "1995-08-14",
+    "authority_url": "https://www.hcch.net/en/instruments/conventions/status-table/authority/?sid=54&cid=41",
+    "source_url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+    "status": "verified",
+    "checked": "2026-12-09",
+    "note_es": "Es parte del Convenio de la Apostilla de La Haya (en vigor desde 1995-08-14): sus documentos públicos (títulos, certificados académicos) se legalizan con una apostilla emitida por la autoridad competente de ese país. La lista de autoridades la publica la HCCH.",
+    "note_en": "Party to the Hague Apostille Convention (in force since 1995-08-14): its public documents (degrees, academic records) are legalised with an apostille issued by that country's competent authority. HCCH publishes the list of authorities."
+   }
+  },
+  {
+   "code": "VE",
+   "flag": "🇻🇪",
+   "es": "Venezuela",
+   "en": "Venezuela",
+   "apostille": {
+    "member": true,
+    "in_force": "1999-03-16",
+    "authority_url": "https://www.hcch.net/en/instruments/conventions/status-table/authority/?sid=78&cid=41",
+    "source_url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+    "status": "verified",
+    "checked": "2026-12-09",
+    "note_es": "Es parte del Convenio de la Apostilla de La Haya (en vigor desde 1999-03-16): sus documentos públicos (títulos, certificados académicos) se legalizan con una apostilla emitida por la autoridad competente de ese país. La lista de autoridades la publica la HCCH.",
+    "note_en": "Party to the Hague Apostille Convention (in force since 1999-03-16): its public documents (degrees, academic records) are legalised with an apostille issued by that country's competent authority. HCCH publishes the list of authorities."
+   }
+  },
+  {
+   "code": "CU",
+   "flag": "🇨🇺",
+   "es": "Cuba",
+   "en": "Cuba",
+   "apostille": {
+    "member": false,
+    "in_force": null,
+    "authority_url": null,
+    "source_url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+    "status": "verified",
+    "checked": "2026-12-09",
+    "note_es": "No aparece como parte del Convenio de la Apostilla en la tabla de estado de la HCCH (última actualización de la tabla: 30-VI-2026). Sus documentos se legalizan normalmente por la vía consular/diplomática; pregunta al consulado del país de destino qué cadena de legalización exige (verificar con la fuente oficial).",
+    "note_en": "Not listed as a party to the Apostille Convention in the HCCH status table (table last updated 30-VI-2026). Its documents are normally legalised through the consular/diplomatic chain; ask the destination country's consulate which legalisation chain it requires (verify with the official source)."
+   }
+  },
+  {
+   "code": "PE",
+   "flag": "🇵🇪",
+   "es": "Perú",
+   "en": "Peru",
+   "apostille": {
+    "member": true,
+    "in_force": "2010-09-30",
+    "authority_url": "https://www.hcch.net/en/instruments/conventions/status-table/authority/?sid=60&cid=41",
+    "source_url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+    "status": "verified",
+    "checked": "2026-12-09",
+    "note_es": "Es parte del Convenio de la Apostilla de La Haya (en vigor desde 2010-09-30): sus documentos públicos (títulos, certificados académicos) se legalizan con una apostilla emitida por la autoridad competente de ese país. La lista de autoridades la publica la HCCH.",
+    "note_en": "Party to the Hague Apostille Convention (in force since 2010-09-30): its public documents (degrees, academic records) are legalised with an apostille issued by that country's competent authority. HCCH publishes the list of authorities."
+   }
+  },
+  {
+   "code": "EC",
+   "flag": "🇪🇨",
+   "es": "Ecuador",
+   "en": "Ecuador",
+   "apostille": {
+    "member": true,
+    "in_force": "2005-04-02",
+    "authority_url": "https://www.hcch.net/en/instruments/conventions/status-table/authority/?sid=92&cid=41",
+    "source_url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+    "status": "verified",
+    "checked": "2026-12-09",
+    "note_es": "Es parte del Convenio de la Apostilla de La Haya (en vigor desde 2005-04-02): sus documentos públicos (títulos, certificados académicos) se legalizan con una apostilla emitida por la autoridad competente de ese país. La lista de autoridades la publica la HCCH.",
+    "note_en": "Party to the Hague Apostille Convention (in force since 2005-04-02): its public documents (degrees, academic records) are legalised with an apostille issued by that country's competent authority. HCCH publishes the list of authorities."
+   }
+  },
+  {
+   "code": "DO",
+   "flag": "🇩🇴",
+   "es": "República Dominicana",
+   "en": "Dominican Republic",
+   "apostille": {
+    "member": true,
+    "in_force": "2009-08-30",
+    "authority_url": "https://www.hcch.net/en/instruments/conventions/status-table/authority/?sid=212&cid=41",
+    "source_url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+    "status": "verified",
+    "checked": "2026-12-09",
+    "note_es": "Es parte del Convenio de la Apostilla de La Haya (en vigor desde 2009-08-30): sus documentos públicos (títulos, certificados académicos) se legalizan con una apostilla emitida por la autoridad competente de ese país. La lista de autoridades la publica la HCCH.",
+    "note_en": "Party to the Hague Apostille Convention (in force since 2009-08-30): its public documents (degrees, academic records) are legalised with an apostille issued by that country's competent authority. HCCH publishes the list of authorities."
+   }
+  },
+  {
+   "code": "ES",
+   "flag": "🇪🇸",
+   "es": "España",
+   "en": "Spain",
+   "apostille": {
+    "member": true,
+    "in_force": "1978-09-25",
+    "authority_url": "https://www.hcch.net/en/instruments/conventions/status-table/authority/?sid=69&cid=41",
+    "source_url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+    "status": "verified",
+    "checked": "2026-12-09",
+    "note_es": "Es parte del Convenio de la Apostilla de La Haya (en vigor desde 1978-09-25): sus documentos públicos (títulos, certificados académicos) se legalizan con una apostilla emitida por la autoridad competente de ese país. La lista de autoridades la publica la HCCH.",
+    "note_en": "Party to the Hague Apostille Convention (in force since 1978-09-25): its public documents (degrees, academic records) are legalised with an apostille issued by that country's competent authority. HCCH publishes the list of authorities."
+   }
+  },
+  {
+   "code": "OTHER",
+   "flag": "🌍",
+   "es": "Otro país (ruta genérica)",
+   "en": "Another country (generic route)",
+   "apostille": {
+    "member": null,
+    "in_force": null,
+    "authority_url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+    "source_url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+    "status": "verified",
+    "checked": "2026-12-09",
+    "note_es": "Comprueba en la tabla de la HCCH si tu país es parte del Convenio de la Apostilla: si lo es, apostilla los documentos; si no, pide la legalización consular (verificar con la fuente oficial).",
+    "note_en": "Check the HCCH table to see if your country is a party to the Apostille Convention: if it is, get your documents apostilled; if not, ask for consular legalisation (verify with the official source)."
+   }
+  }
+ ],
+ "destinations": {
+  "ES": {
+   "code": "ES",
+   "flag": "🇪🇸",
+   "es": "España",
+   "en": "Spain",
+   "authority": {
+    "es": "Ministerio de Ciencia, Innovación y Universidades (títulos universitarios); Ministerio de Educación, FP y Deportes (títulos no universitarios); Ministerio de Sanidad (especialidades de Ciencias de la Salud)",
+    "en": "Ministry of Science, Innovation and Universities (university degrees); Ministry of Education, VET and Sports (non-university qualifications); Ministry of Health (health-science specialities)"
+   },
+   "summary": {
+    "es": "En España los títulos universitarios extranjeros no tienen efectos por sí solos. Hay tres caminos: homologación (para ejercer una profesión regulada), declaración de equivalencia (nivel académico de Grado o Máster, sin efectos profesionales) y convalidación (la hace una universidad para seguir estudios).",
+    "en": "In Spain, foreign university degrees have no effect on their own. There are three routes: homologación (to practise a regulated profession), declaración de equivalencia (academic level of Grado or Máster, no professional effects) and convalidación (done by a university to continue studies)."
+   },
+   "apostille_rule": {
+    "es": "Los documentos deben ser oficiales, legalizados (apostilla o legalización) y con traducción oficial al castellano; están exentos de legalización los títulos de países de la UE, el EEE y Suiza. La legalización debe figurar sobre el documento original.",
+    "en": "Documents must be official, legalised (apostille or legalisation) and accompanied by an official Spanish translation; degrees from EU, EEA and Swiss countries are exempt from legalisation. The legalisation must appear on the original document.",
+    "status": "verified",
+    "source": "es_equiv"
+   },
+   "alerts": [
+    {
+     "level": "warn",
+     "es": "Cambio de normativa: el Real Decreto 1074/2026, de 26 de noviembre, regula un nuevo procedimiento de reconocimiento académico y profesional de títulos universitarios extranjeros y entra en vigor el 17 de enero de 2027. Si ya tienes una solicitud en trámite no debes presentar otra; tras la entrada en vigor podrás optar por acogerte al nuevo procedimiento (30 días naturales). Antes de pagar la tasa, consulta qué norma se aplica a tu caso.",
+     "en": "Rule change: Royal Decree 1074/2026 of 26 November sets a new procedure for the academic and professional recognition of foreign university degrees and enters into force on 17 January 2027. If you already have an application in progress you must not file another; after it enters into force you may opt in to the new procedure (30 calendar days). Before paying the fee, check which rules apply to your case.",
+     "source": "es_nuevo"
+    }
+   ],
+   "tracks": [
+    {
+     "id": "homologacion",
+     "title": {
+      "es": "Homologación (profesión regulada)",
+      "en": "Homologación (regulated profession)"
+     },
+     "applies": {
+      "es": "Títulos universitarios oficiales extranjeros ya finalizados, para ejercer en España una profesión regulada del Anexo del RD 889/2022 (médico, enfermero, arquitecto, ingenieros, maestro, profesor de secundaria, etc.). Abogado y procurador figuran en el listado pero no son susceptibles de homologación.",
+      "en": "Completed official foreign university degrees, to practise in Spain a regulated profession listed in the Annex of RD 889/2022 (doctor, nurse, architect, engineers, teacher, secondary teacher, etc.). Lawyer and court representative appear on the list but cannot be homologated."
+     },
+     "effect": {
+      "es": "Efectos académicos y profesionales: habilita para ejercer la profesión regulada en las mismas condiciones que el título español. Autoridad: Ministerio de Universidades (hoy Ministerio de Ciencia, Innovación y Universidades).",
+      "en": "Academic and professional effects: it allows you to practise the regulated profession on the same terms as the Spanish degree. Authority: Ministry of Universities (today the Ministry of Science, Innovation and Universities)."
+     },
+     "steps": {
+      "es": [
+       "Comprueba que tu profesión figura entre las profesiones reguladas del Anexo del RD 889/2022. Si no figura, solo puedes pedir la declaración de equivalencia.",
+       "Reúne los documentos: identidad, título, certificación académica, y los demás que te pida la sede según tu titulación. Legaliza (apostilla) y traduce oficialmente lo que corresponda.",
+       "Entra en la sede electrónica del Ministerio (con Cl@ve/certificado si tienes NIF o NIE; con «Acceso con usuario» si usas pasaporte) y abre la solicitud de homologación.",
+       "Rellena las pestañas del formulario (ver «Cómo rellenar el formulario»), sube los documentos y paga la tasa (166,50 €) antes de presentar.",
+       "Presenta la solicitud, guarda el justificante y sigue el expediente en «Consulta del estado de un expediente». Atiende cualquier requerimiento de subsanación.",
+       "La resolución puede imponer requisitos formativos complementarios; si pasa el plazo sin respuesta, el silencio es negativo (art. 18.3 RD 889/2022)."
+      ],
+      "en": [
+       "Check that your profession is among the regulated professions in the Annex of RD 889/2022. If it is not, you can only ask for a declaración de equivalencia.",
+       "Gather your documents: ID, degree, academic transcript and any others the online office asks for according to your degree. Legalise (apostille) and officially translate what applies.",
+       "Log in to the Ministry's online office (Cl@ve/certificate if you have a NIF or NIE; «Acceso con usuario» if you use a passport) and open the homologation application.",
+       "Fill in the form tabs (see «How to fill in the form»), upload the documents and pay the fee (€166.50) before submitting.",
+       "Submit the application, keep the receipt and track the file under «Consulta del estado de un expediente». Answer any request to correct the file.",
+       "The resolution may impose complementary training requirements; if the deadline passes without an answer, silence means refusal (art. 18.3 RD 889/2022)."
+      ]
+     },
+     "docs": {
+      "es": [
+       "Documento que acredite identidad y nacionalidad.",
+       "Título o certificación de su expedición, con traducción oficial al castellano y legalización/apostilla (salvo UE, EEE y Suiza).",
+       "Certificación académica (o Suplemento Europeo al Título) con duración, asignaturas superadas y carga horaria, firmada y sellada por la universidad, traducida y legalizada.",
+       "Justificante del pago de la tasa (salvo pago telemático) o comunicación de exención.",
+       "Los documentos adicionales que la sede active según tu titulación (p. ej. acreditación de competencias lingüísticas en castellano si procede)."
+      ],
+      "en": [
+       "Document proving identity and nationality.",
+       "Degree or certificate of issue, with official Spanish translation and legalisation/apostille (except EU, EEA and Switzerland).",
+       "Academic transcript (or European Diploma Supplement) showing length, subjects passed and total hours, signed and stamped by the university, translated and legalised.",
+       "Proof of fee payment (unless paid online) or exemption notice.",
+       "Any additional documents the online office activates for your degree (e.g. proof of Spanish language competence where applicable)."
+      ]
+     },
+     "cost": {
+      "es": "Tasa oficial 166,50 € (modelo 790-107, pago telemático o transferencia desde el extranjero). La tasa abonada no se devuelve salvo error de la Administración.",
+      "en": "Official fee €166.50 (form 790-107, online payment or bank transfer from abroad). The fee is not refunded except for an error attributable to the Administration."
+     },
+     "cost_status": "verified",
+     "time": {
+      "es": "El silencio administrativo es negativo (art. 18.3 RD 889/2022). El plazo máximo de resolución está fijado en el propio real decreto: verificar con la fuente oficial.",
+      "en": "Administrative silence means refusal (art. 18.3 RD 889/2022). The maximum resolution period is set in the royal decree itself: verify with the official source."
+     },
+     "time_status": "verify",
+     "apply_url": "https://universidades.sede.gob.es/procedimientos/portada/ida/3513/idp/1029",
+     "form": {
+      "es": [
+       "Acceso: «Acceso por Cl@ve» (obligatorio si te identificas con NIF o NIE) o «Acceso con usuario» (pasaporte u otro documento de tu país). Si el pasaporte coincide con el formato de un NIF/NIE y da error, añade tres ceros a la izquierda del número.",
+       "Actúas: «En nombre propio» (por defecto) o «En representación del interesado» (verifica la representación o sube el documento que la acredite). Datos de contacto: correo electrónico (el que vayas a usar durante todo el proceso) y teléfono.",
+       "Pestaña «Datos del solicitante»: país del documento identificativo, fecha de nacimiento, país de nacimiento, género y país de nacionalidad (los datos deben coincidir con tu documento de identidad: una vez presentada, no se pueden modificar).",
+       "Pestaña «Datos de solicitud»: «Solicitud de homologación del título de…» (escríbelo tal y como figura en el diploma), «Otorgado por la Universidad/Centro de educación superior de…», país de la universidad y el título español de la profesión regulada (Anexo del RD 889/2022). Marca, si procede: título en castellano, solicitante nacional de un Estado hispanohablante, título expedido en un país de la UE. Lo que rellenes aquí activa los documentos de la pestaña siguiente.",
+       "Pestaña «Documentación a aportar»: sube cada documento (formato .pdf recomendado; máximo 10 MB por archivo, pero se recomienda no superar 5 MB). Acepta la declaración responsable. Puedes guardar la solicitud como borrador.",
+       "Pestaña «Datos de pago»: elige la modalidad (modelo 790, pago en cuenta restringida, exento o pago telemático con cuenta/tarjeta) e indica número de justificante, fecha e importe (166,50 €); adjunta el justificante.",
+       "Pestaña «Información sobre protección de datos»: lee y acepta; después presenta y guarda el justificante de registro."
+      ],
+      "en": [
+       "Access: «Acceso por Cl@ve» (mandatory if you identify with a NIF or NIE) or «Acceso con usuario» (passport or another document from your country). If your passport number matches a NIF/NIE format and errors out, add three zeros to the left of the number.",
+       "Acting: «En nombre propio» (default) or «En representación del interesado» (verify the representation or upload the document proving it). Contact details: email (the one you will keep using throughout the process) and phone.",
+       "Tab «Datos del solicitante»: country of the ID document, date of birth, country of birth, gender and country of nationality (must match your ID: once submitted they cannot be changed).",
+       "Tab «Datos de solicitud»: «Solicitud de homologación del título de…» (write it exactly as on the diploma), «Otorgado por la Universidad/Centro de educación superior de…», country of the university and the Spanish degree for the regulated profession (Annex of RD 889/2022). Tick where applicable: degree in Spanish, applicant is a national of a Spanish-speaking State, degree issued in an EU country. What you fill in here activates the documents in the next tab.",
+       "Tab «Documentación a aportar»: upload each document (.pdf recommended; 10 MB maximum per file, but keep each under 5 MB). Accept the declaración responsable. You can save the application as a draft.",
+       "Tab «Datos de pago»: choose the payment method (form 790, restricted account, exempt, or online payment by account/card) and enter receipt number, date and amount (€166.50); attach the receipt.",
+       "Tab «Información sobre protección de datos»: read and accept; then submit and keep the registration receipt."
+      ]
+     },
+     "form_status": "verified",
+     "sources": [
+      "es_homol",
+      "es_faq",
+      "es_guia",
+      "es_tasa",
+      "es_nuevo"
+     ]
+    },
+    {
+     "id": "equivalencia",
+     "title": {
+      "es": "Declaración de equivalencia (nivel Grado o Máster)",
+      "en": "Declaración de equivalencia (Grado or Máster level)"
+     },
+     "applies": {
+      "es": "Títulos universitarios oficiales extranjeros que no llevan a una profesión regulada, o cuando no quieres ejercerla. Grado: mínimo 3 años (180 ECTS) y acceso a máster. Máster: mínimo 1 año (60 ECTS) y acceso a doctorado.",
+      "en": "Official foreign university degrees that do not lead to a regulated profession, or when you do not wish to practise it. Grado: at least 3 years (180 ECTS) and access to master's studies. Máster: at least 1 year (60 ECTS) and access to doctoral studies."
+     },
+     "effect": {
+      "es": "Reconocimiento a nivel académico de Grado o Máster con efectos exclusivamente académicos y administrativos en toda España (oposiciones, empleo público, continuar estudios). No sirve para ejercer una profesión regulada. Doctorado: lo resuelven las universidades.",
+      "en": "Recognition at Grado or Máster academic level with exclusively academic and administrative effects across Spain (civil-service exams, public employment, continuing studies). It does not allow practising a regulated profession. Doctorate: handled by universities."
+     },
+     "steps": {
+      "es": [
+       "Confirma que tu título corresponde a Grado o Máster en el Marco Español de Cualificaciones y que no conduce a una profesión regulada (o que no quieres ejercerla).",
+       "Prepara identidad, título y certificación académica, con traducción oficial y legalización/apostilla (salvo UE, EEE y Suiza).",
+       "Presenta la solicitud en la sede electrónica y paga la tasa.",
+       "Sigue el expediente en la sede; el silencio es negativo."
+      ],
+      "en": [
+       "Confirm your degree corresponds to Grado or Máster in the Spanish Qualifications Framework and does not lead to a regulated profession (or you do not wish to practise it).",
+       "Prepare ID, degree and academic transcript, with official translation and legalisation/apostille (except EU, EEA, Switzerland).",
+       "Submit the application in the online office and pay the fee.",
+       "Track the file online; silence means refusal."
+      ]
+     },
+     "docs": {
+      "es": [
+       "Documento de identidad y nacionalidad.",
+       "Título o certificación de expedición (traducción oficial + apostilla/legalización, salvo UE/EEE/Suiza).",
+       "Certificación académica o Suplemento Europeo al Título con duración, asignaturas y carga horaria (firmada y sellada; traducida y legalizada). Si te convalidaron más del 15 % de los créditos, certificado de la institución de origen.",
+       "Justificante de pago."
+      ],
+      "en": [
+       "ID and nationality document.",
+       "Degree or certificate of issue (official translation + apostille/legalisation, except EU/EEA/Switzerland).",
+       "Academic transcript or European Diploma Supplement with length, subjects and hours (signed and stamped; translated and legalised). If more than 15% of credits were validated, a certificate from the source institution.",
+       "Proof of payment."
+      ]
+     },
+     "cost": {
+      "es": "Tasa oficial 166,50 € (la misma que la homologación).",
+      "en": "Official fee €166.50 (same as homologación)."
+     },
+     "cost_status": "verified",
+     "time": {
+      "es": "Silencio negativo (art. 18.3 RD 889/2022). Plazo máximo: verificar con la fuente oficial.",
+      "en": "Silence means refusal (art. 18.3 RD 889/2022). Maximum period: verify with the official source."
+     },
+     "time_status": "verify",
+     "apply_url": "https://universidades.sede.gob.es/procedimientos/portada/ida/3513/idp/1030",
+     "form": null,
+     "form_status": "verify",
+     "sources": [
+      "es_equiv",
+      "es_faq",
+      "es_tasa",
+      "es_nuevo"
+     ]
+    },
+    {
+     "id": "no_universitario",
+     "title": {
+      "es": "Títulos no universitarios (Bachillerato, ESO, estudios no universitarios)",
+      "en": "Non-university qualifications (Bachillerato, ESO, other non-university studies)"
+     },
+     "applies": {
+      "es": "Estudios de educación secundaria y otras enseñanzas no universitarias. Se homologan o convalidan al título de Graduado en ESO, Bachiller o enseñanzas artísticas superiores (máster).",
+      "en": "Secondary education and other non-university studies. They are homologated or validated to the Graduado en ESO, Bachiller or higher arts education (master) qualifications."
+     },
+     "effect": {
+      "es": "Reconocimiento oficial del nivel de estudios no universitarios en España. Lo tramita el Ministerio de Educación, Formación Profesional y Deportes.",
+      "en": "Official recognition of the non-university level of studies in Spain. Handled by the Ministry of Education, Vocational Training and Sports."
+     },
+     "steps": {
+      "es": [
+       "Comprueba en el portal del Ministerio de Educación el sistema educativo de tu país y el título al que puedes homologar.",
+       "Reúne copia verificada del título y de las certificaciones de cursos (ESO: últimos 4 cursos; Bachiller: al menos los 3 últimos), con legalización y traducción oficial al castellano.",
+       "Paga la tasa 079 (modelo 790; desde el extranjero, transferencia a la cuenta restringida del Ministerio; la homologación a Graduado en ESO está exenta).",
+       "Presenta la solicitud en la sede electrónica del Ministerio de Educación (plazo abierto permanentemente)."
+      ],
+      "en": [
+       "Check your country's education system and the qualification you can be homologated to on the Ministry of Education portal.",
+       "Gather a verified copy of the qualification and course certificates (ESO: last 4 years; Bachiller: at least the last 3), with legalisation and official Spanish translation.",
+       "Pay fee 079 (form 790; from abroad, bank transfer to the Ministry's restricted account; homologation to Graduado en ESO is exempt).",
+       "Submit the application in the Ministry of Education's online office (open permanently)."
+      ]
+     },
+     "docs": {
+      "es": [
+       "Copia verificada del título, diploma o certificado de estudios finales.",
+       "Copia verificada de la certificación de los cursos realizados (asignaturas, notas y años).",
+       "Documentos oficiales, legalizados y con traducción oficial al castellano.",
+       "Justificante de la tasa (excepto homologación a Graduado en ESO)."
+      ],
+      "en": [
+       "Verified copy of the qualification, diploma or final-studies certificate.",
+       "Verified copy of the certificate of courses taken (subjects, grades and years).",
+       "Official documents, legalised and with official Spanish translation.",
+       "Fee receipt (except homologation to Graduado en ESO)."
+      ]
+     },
+     "cost": {
+      "es": "Hay una tasa 079 (modelo 790) para estudios no universitarios; el importe actual: verificar con la fuente oficial.",
+      "en": "There is a fee 079 (form 790) for non-university studies; the current amount: verify with the official source."
+     },
+     "cost_status": "verify",
+     "time": {
+      "es": "Plazo de presentación abierto permanentemente. Plazo de resolución: verificar con la fuente oficial.",
+      "en": "Applications are open permanently. Resolution time: verify with the official source."
+     },
+     "time_status": "verify",
+     "apply_url": "https://www.educacionfpydeportes.gob.es/servicios-al-ciudadano/catalogo/general/05/051270/ficha/051270.html",
+     "form": null,
+     "form_status": "verify",
+     "sources": [
+      "es_nouni",
+      "es_nouni_eso",
+      "es_nouni_tasa"
+     ]
+    },
+    {
+     "id": "salud_especialidad",
+     "title": {
+      "es": "Especialidades de Ciencias de la Salud",
+      "en": "Health-science specialities"
+     },
+     "applies": {
+      "es": "Títulos extracomunitarios de especialista en Ciencias de la Salud (p. ej. especialidad médica).",
+      "en": "Non-EU health-science speciality titles (e.g. a medical speciality)."
+     },
+     "effect": {
+      "es": "El reconocimiento de efectos profesionales de estos títulos es competencia del Ministerio de Sanidad, no del de Universidades.",
+      "en": "Recognition of the professional effects of these titles is the Ministry of Health's competence, not the Ministry of Universities'."
+     },
+     "steps": {
+      "es": [
+       "Entra en la página oficial del Ministerio de Sanidad sobre especialistas extracomunitarios y sigue su procedimiento."
+      ],
+      "en": [
+       "Go to the Ministry of Health's official page on non-EU specialists and follow its procedure."
+      ]
+     },
+     "docs": {
+      "es": [
+       "Los que indique el Ministerio de Sanidad (verificar con la fuente oficial)."
+      ],
+      "en": [
+       "Those indicated by the Ministry of Health (verify with the official source)."
+      ]
+     },
+     "cost": {
+      "es": "Consulta la fuente oficial (verificar con la fuente oficial).",
+      "en": "See the official source (verify with the official source)."
+     },
+     "cost_status": "verify",
+     "time": {
+      "es": "Verificar con la fuente oficial.",
+      "en": "Verify with the official source."
+     },
+     "time_status": "verify",
+     "apply_url": "https://www.sanidad.gob.es/profesionales/formacion/EspecialistasExtracomunitarios/homeExtracom.htm",
+     "form": null,
+     "form_status": "verify",
+     "sources": [
+      "es_sanidad"
+     ]
+    }
+   ],
+   "regulated": [
+    {
+     "profession": {
+      "es": "Médico/a, enfermero/a, dentista, farmacéutico/a, fisioterapeuta, veterinario/a y otras sanitarias",
+      "en": "Doctor, nurse, dentist, pharmacist, physiotherapist, vet and other health professions"
+     },
+     "body": {
+      "es": "Ministerio de Ciencia, Innovación y Universidades (homologación)",
+      "en": "Ministry of Science, Innovation and Universities (homologación)"
+     },
+     "url": "https://www.ciencia.gob.es/Universidades/validate/homologacion.html",
+     "status": "verified"
+    },
+    {
+     "profession": {
+      "es": "Arquitecto/a e ingenieros (según especialidad)",
+      "en": "Architect and engineers (by speciality)"
+     },
+     "body": {
+      "es": "Ministerio de Ciencia, Innovación y Universidades (homologación)",
+      "en": "Ministry of Science, Innovation and Universities (homologación)"
+     },
+     "url": "https://www.ciencia.gob.es/Universidades/validate/homologacion.html",
+     "status": "verified"
+    },
+    {
+     "profession": {
+      "es": "Maestro/a y profesor/a de ESO, Bachillerato, FP e idiomas",
+      "en": "Primary/early-years teacher and secondary, VET and language teacher"
+     },
+     "body": {
+      "es": "Ministerio de Ciencia, Innovación y Universidades (homologación); para profesor de secundaria, además la ruta de equivalencia de Grado + homologación del posgrado, según la FAQ oficial",
+      "en": "Ministry of Science, Innovation and Universities (homologación); for secondary teachers, the official FAQ describes a Grado equivalence + postgraduate homologation route"
+     },
+     "url": "https://universidades.sede.gob.es/fichero-publico/descargar/id/3814",
+     "status": "verified"
+    },
+    {
+     "profession": {
+      "es": "Abogado/a y procurador/a",
+      "en": "Lawyer and court representative"
+     },
+     "body": {
+      "es": "No son susceptibles de homologación (según el Ministerio); el acceso a la profesión se rige por su normativa específica",
+      "en": "Not susceptible of homologation (according to the Ministry); access to the profession follows its own specific rules"
+     },
+     "url": "https://www.ciencia.gob.es/Universidades/validate/homologacion.html",
+     "status": "verified"
+    }
+   ],
+   "sources": [
+    "es_homol",
+    "es_equiv",
+    "es_faq",
+    "es_guia",
+    "es_tasa",
+    "es_nuevo",
+    "es_nouni",
+    "es_nouni_eso",
+    "es_nouni_tasa",
+    "es_sanidad"
+   ]
+  },
+  "US": {
+   "code": "US",
+   "flag": "🇺🇸",
+   "es": "Estados Unidos",
+   "en": "United States",
+   "authority": {
+    "es": "No hay una autoridad federal única: evaluadoras privadas (NACES/AICE), juntas estatales de licencias, ECFMG (médicos), CGFNS/TruMerit (enfermeros), colegios de abogados estatales y departamentos de educación estatales",
+    "en": "There is no single federal authority: private evaluators (NACES/AICE), state licensing boards, ECFMG (physicians), CGFNS/TruMerit (nurses), state bars and state education departments"
+   },
+   "summary": {
+    "es": "El Departamento de Educación de EE. UU. no evalúa títulos extranjeros. Para estudiar o trabajar, la mayoría de empleadores y universidades piden un informe de una empresa de evaluación (por ejemplo, miembros de NACES como WES o ECE). Para profesiones reguladas, cada estado tiene su junta de licencias y sus propias reglas.",
+    "en": "The U.S. Department of Education does not evaluate foreign degrees. For study or work, most employers and universities ask for a report from a credential evaluation company (for example NACES members such as WES or ECE). For regulated professions each state has its own licensing board and rules."
+   },
+   "apostille_rule": {
+    "es": "Depende de la evaluadora, la universidad o la junta que reciba los documentos. Muchas piden documentos oficiales enviados directamente por tu universidad; la apostilla no siempre es obligatoria (verificar con la fuente oficial).",
+    "en": "It depends on the evaluator, university or board that receives your documents. Many ask for official documents sent directly by your university; an apostille is not always mandatory (verify with the official source).",
+    "status": "verify",
+    "source": "us_naces_docs"
+   },
+   "alerts": [],
+   "tracks": [
+    {
+     "id": "evaluacion",
+     "title": {
+      "es": "Evaluación de credenciales (NACES / AICE)",
+      "en": "Credential evaluation (NACES / AICE)"
+     },
+     "applies": {
+      "es": "Cualquier título extranjero que vayas a presentar a un empleador, una universidad, una junta de licencias o inmigración en EE. UU.",
+      "en": "Any foreign degree you will present to a U.S. employer, university, licensing board or immigration authority."
+     },
+     "effect": {
+      "es": "Informe de equivalencia con el sistema estadounidense. No es una homologación oficial ni te habilita para ejercer una profesión regulada. Lo que acepta cada entidad lo decide esa entidad.",
+      "en": "Equivalency report against the U.S. system. It is not an official homologation and does not allow you to practise a regulated profession. Each recipient decides what it accepts."
+     },
+     "steps": {
+      "es": [
+       "Pregunta a quien recibirá el informe (empleador, universidad, junta, USCIS) qué evaluadoras acepta y qué tipo de informe pide (documento por documento o asignatura por asignatura).",
+       "Elige una evaluadora de la lista de miembros de NACES (o de AICE si te lo aceptan).",
+       "Crea la cuenta en la evaluadora, rellena la solicitud y sube la documentación; muchas piden que tu universidad envíe los documentos oficiales directamente.",
+       "Paga la tarifa de la evaluadora (cada una publica la suya) y elige velocidad de entrega.",
+       "Recibe el informe y haz que se envíe a la entidad que lo pidió."
+      ],
+      "en": [
+       "Ask whoever will receive the report (employer, university, board, USCIS) which evaluators it accepts and which report type it wants (document-by-document or course-by-course).",
+       "Choose an evaluator from the NACES members list (or AICE if accepted).",
+       "Create an account with the evaluator, fill in the application and upload your documents; many require your university to send official documents directly.",
+       "Pay the evaluator's fee (each publishes its own) and choose delivery speed.",
+       "Receive the report and have it sent to the entity that asked for it."
+      ]
+     },
+     "docs": {
+      "es": [
+       "Título/diploma y certificado de notas (expedientes) oficiales.",
+       "Traducción certificada al inglés si los documentos no están en inglés.",
+       "Documento de identidad y, a veces, verificación directa con tu universidad.",
+       "Los requisitos exactos los fija cada evaluadora (verificar con la fuente oficial)."
+      ],
+      "en": [
+       "Official degree/diploma and transcripts.",
+       "Certified English translation if documents are not in English.",
+       "ID and sometimes direct verification with your university.",
+       "Exact requirements are set by each evaluator (verify with the official source)."
+      ]
+     },
+     "cost": {
+      "es": "La fija cada evaluadora; no hay tarifa pública única (verificar con la fuente oficial).",
+      "en": "Set by each evaluator; there is no single public fee (verify with the official source)."
+     },
+     "cost_status": "verify",
+     "time": {
+      "es": "Lo publica cada evaluadora (verificar con la fuente oficial).",
+      "en": "Published by each evaluator (verify with the official source)."
+     },
+     "time_status": "verify",
+     "apply_url": "https://naces.org/members/",
+     "form": {
+      "es": [
+       "Formularios y campos: dependen de cada evaluadora (WES, ECE, etc.). Normalmente piden: datos personales y de contacto, nombre tal como figura en los documentos, universidad, título, años de estudio, tipo de informe, entidad destinataria y método de envío de los documentos. Revisa la guía de cada evaluadora antes de pagar (verificar con la fuente oficial)."
+      ],
+      "en": [
+       "Forms and fields depend on each evaluator (WES, ECE, etc.). They usually ask for: personal and contact details, name as shown on your documents, university, degree, years of study, report type, recipient and how documents will be sent. Read each evaluator's guide before paying (verify with the official source)."
+      ]
+     },
+     "form_status": "verify",
+     "sources": [
+      "us_ed",
+      "us_naces",
+      "us_naces_docs",
+      "us_wes",
+      "us_ece"
+     ]
+    },
+    {
+     "id": "medicina",
+     "title": {
+      "es": "Médicos: ECFMG y USMLE",
+      "en": "Physicians: ECFMG and USMLE"
+     },
+     "applies": {
+      "es": "Graduados en facultades de medicina fuera de EE. UU. y Canadá (también ciudadanos estadounidenses).",
+      "en": "Graduates of medical schools outside the U.S. and Canada (including U.S. citizens)."
+     },
+     "effect": {
+      "es": "La certificación ECFMG es requisito para el Step 3 del USMLE y para entrar en programas de residencia; después se necesita la licencia de la junta médica estatal.",
+      "en": "ECFMG Certification is required for USMLE Step 3 and for entering residency programmes; a state medical board licence is then required."
+     },
+     "steps": {
+      "es": [
+       "Comprueba que tu facultad figura en el World Directory con una nota ECFMG Sponsor Note que incluya tu año de graduación.",
+       "Solicita la certificación ECFMG; tu formación médica se verifica en la fuente primaria.",
+       "Aprueba USMLE Step 1 y Step 2 CK (requisito de examen de ciencias médicas).",
+       "Cumple los requisitos de habilidades clínicas y de comunicación que fija ECFMG.",
+       "Obtén la certificación, accede a residencia y solicita la licencia en la junta médica del estado."
+      ],
+      "en": [
+       "Check that your school appears in the World Directory with an ECFMG Sponsor Note that includes your graduation year.",
+       "Apply for ECFMG Certification; your medical education credentials are verified at the primary source.",
+       "Pass USMLE Step 1 and Step 2 CK (the medical science examination requirement).",
+       "Meet the clinical and communication skills requirements set by ECFMG.",
+       "Get certified, enter residency and apply for a licence with the state medical board."
+      ]
+     },
+     "docs": {
+      "es": [
+       "Los que indique el Information Booklet vigente de ECFMG (verificación en fuente primaria del título de medicina).",
+       "Documento de identidad verificado."
+      ],
+      "en": [
+       "Those listed in ECFMG's current Information Booklet (primary-source verification of your medical degree).",
+       "Verified identification."
+      ]
+     },
+     "cost": {
+      "es": "Consulta las tarifas en ECFMG (verificar con la fuente oficial).",
+      "en": "See ECFMG's fee schedule (verify with the official source)."
+     },
+     "cost_status": "verify",
+     "time": {
+      "es": "Consulta a ECFMG (verificar con la fuente oficial).",
+      "en": "Ask ECFMG (verify with the official source)."
+     },
+     "time_status": "verify",
+     "apply_url": "https://www.ecfmg.org/certification/",
+     "form": null,
+     "form_status": "verify",
+     "sources": [
+      "us_ecfmg",
+      "us_ecfmg_ib"
+     ]
+    },
+    {
+     "id": "enfermeria",
+     "title": {
+      "es": "Enfermería: CGFNS/TruMerit, junta estatal y NCLEX",
+      "en": "Nursing: CGFNS/TruMerit, state board and NCLEX"
+     },
+     "applies": {
+      "es": "Enfermeros formados fuera de EE. UU. que quieren trabajar en un estado.",
+      "en": "Nurses educated outside the U.S. who want to work in a state."
+     },
+     "effect": {
+      "es": "Cada estado concede la licencia; todas las juntas exigen el examen NCLEX y tienen requisitos propios para comprobar la equivalencia de la formación.",
+      "en": "Each state grants the licence; all boards require the NCLEX exam and have their own requirements to determine comparability of foreign education."
+     },
+     "steps": {
+      "es": [
+       "Elige el estado donde quieres ejercer y mira los requisitos de su junta de enfermería.",
+       "Pide el informe CES Professional Report (CGFNS/TruMerit) si la junta lo exige: incluye una declaración de equivalencia frente a los estándares de EE. UU.",
+       "Si necesitas visado de trabajo, el programa VisaScreen verifica licencias y educación.",
+       "Solicita autorización para el NCLEX en la junta, aprueba el examen y recibe la licencia."
+      ],
+      "en": [
+       "Choose the state where you want to practise and read its board of nursing requirements.",
+       "Order the CES Professional Report (CGFNS/TruMerit) if the board requires it: it includes a statement of comparability against U.S. standards.",
+       "If you need a work visa, the VisaScreen programme verifies licences and education.",
+       "Apply for NCLEX authorisation with the board, pass the exam and receive the licence."
+      ]
+     },
+     "docs": {
+      "es": [
+       "Titulación y licencias de tu país verificadas directamente con las instituciones.",
+       "Los que pida la junta estatal (verificar con la fuente oficial)."
+      ],
+      "en": [
+       "Your degree and licences verified directly with the institutions.",
+       "Those the state board requires (verify with the official source)."
+      ]
+     },
+     "cost": {
+      "es": "CES Professional Report: 295,00 USD según la tabla de tarifas oficial de CGFNS (comprueba la tabla vigente: la organización se presenta ahora como TruMerit).",
+      "en": "CES Professional Report: US$295.00 according to CGFNS's published fee schedule (check the current schedule: the organisation now also appears as TruMerit)."
+     },
+     "cost_status": "verified",
+     "time": {
+      "es": "Lo publica CGFNS/TruMerit y cada junta (verificar con la fuente oficial).",
+      "en": "Published by CGFNS/TruMerit and each board (verify with the official source)."
+     },
+     "time_status": "verify",
+     "apply_url": "https://www.cgfns.org/services/credentials-evaluation/credentials-evaluation-service-professional-report/",
+     "form": null,
+     "form_status": "verify",
+     "sources": [
+      "us_cgfns",
+      "us_cgfns_fee",
+      "us_cgfns_faq"
+     ]
+    },
+    {
+     "id": "abogados",
+     "title": {
+      "es": "Abogados: colegio de abogados estatal",
+      "en": "Lawyers: state bar"
+     },
+     "applies": {
+      "es": "Abogados formados fuera de EE. UU. que quieren ser admitidos en un estado.",
+      "en": "Lawyers educated outside the U.S. who want admission in a state."
+     },
+     "effect": {
+      "es": "La admisión es estatal. NCBE publica una tabla por jurisdicción: algunos estados admiten el examen a graduados extranjeros con requisitos adicionales (p. ej. un LLM en una facultad aprobada por la ABA); otros no.",
+      "en": "Admission is state-level. NCBE publishes a chart by jurisdiction: some states let foreign graduates sit the bar with additional requirements (e.g. an LLM from an ABA-approved law school); others do not."
+     },
+     "steps": {
+      "es": [
+       "Consulta la tabla «Foreign Legal Education» de NCBE para tu estado.",
+       "Pide la evaluación de tu educación jurídica a la junta examinadora del estado (algunos estados la hacen ellos).",
+       "Completa los estudios adicionales que exija (por ejemplo un LLM) y presenta el examen."
+      ],
+      "en": [
+       "Check NCBE's «Foreign Legal Education» chart for your state.",
+       "Ask the state's board of bar examiners to evaluate your legal education (some states do it themselves).",
+       "Complete any additional education required (for example an LLM) and sit the exam."
+      ]
+     },
+     "docs": {
+      "es": [
+       "Los que pida la junta de cada estado (verificar con la fuente oficial)."
+      ],
+      "en": [
+       "Those required by each state board (verify with the official source)."
+      ]
+     },
+     "cost": {
+      "es": "Verificar con la fuente oficial.",
+      "en": "Verify with the official source."
+     },
+     "cost_status": "verify",
+     "time": {
+      "es": "Verificar con la fuente oficial.",
+      "en": "Verify with the official source."
+     },
+     "time_status": "verify",
+     "apply_url": "https://reports.ncbex.org/charts/chart-4",
+     "form": null,
+     "form_status": "verify",
+     "sources": [
+      "us_ncbe"
+     ]
+    },
+    {
+     "id": "docentes",
+     "title": {
+      "es": "Docentes y otras profesiones reguladas (por estado)",
+      "en": "Teachers and other regulated professions (by state)"
+     },
+     "applies": {
+      "es": "Maestros, ingenieros, contables, psicólogos y demás profesiones que exigen licencia estatal.",
+      "en": "Teachers, engineers, accountants, psychologists and other professions that require a state licence."
+     },
+     "effect": {
+      "es": "Cada estado tiene su departamento de educación o junta de licencias, con su propia lista de evaluadoras aceptadas y requisitos.",
+      "en": "Each state has its own education department or licensing board with its own list of accepted evaluators and requirements."
+     },
+     "steps": {
+      "es": [
+       "Identifica la junta o departamento estatal de tu profesión.",
+       "Pregunta qué evaluadora de credenciales acepta y qué examen o experiencia exige.",
+       "Pide el informe y presenta la solicitud de licencia."
+      ],
+      "en": [
+       "Identify the state board or department for your profession.",
+       "Ask which credential evaluator it accepts and what exam or experience it requires.",
+       "Order the report and submit the licence application."
+      ]
+     },
+     "docs": {
+      "es": [
+       "Verificar con la fuente oficial."
+      ],
+      "en": [
+       "Verify with the official source."
+      ]
+     },
+     "cost": {
+      "es": "Verificar con la fuente oficial.",
+      "en": "Verify with the official source."
+     },
+     "cost_status": "verify",
+     "time": {
+      "es": "Verificar con la fuente oficial.",
+      "en": "Verify with the official source."
+     },
+     "time_status": "verify",
+     "apply_url": "https://naces.org/members/",
+     "form": null,
+     "form_status": "verify",
+     "sources": [
+      "us_ed",
+      "us_naces"
+     ]
+    }
+   ],
+   "regulated": [
+    {
+     "profession": {
+      "es": "Médico/a (graduado extranjero)",
+      "en": "Physician (international medical graduate)"
+     },
+     "body": {
+      "es": "ECFMG + junta médica estatal",
+      "en": "ECFMG + state medical board"
+     },
+     "url": "https://www.ecfmg.org/certification/",
+     "status": "verified"
+    },
+    {
+     "profession": {
+      "es": "Enfermero/a",
+      "en": "Nurse"
+     },
+     "body": {
+      "es": "CGFNS/TruMerit (informe) + junta estatal de enfermería + NCLEX",
+      "en": "CGFNS/TruMerit (report) + state board of nursing + NCLEX"
+     },
+     "url": "https://www.cgfns.org/faq/",
+     "status": "verified"
+    },
+    {
+     "profession": {
+      "es": "Abogado/a",
+      "en": "Lawyer"
+     },
+     "body": {
+      "es": "Junta examinadora estatal (ver tabla NCBE)",
+      "en": "State board of bar examiners (see NCBE chart)"
+     },
+     "url": "https://reports.ncbex.org/charts/chart-4",
+     "status": "verified"
+    },
+    {
+     "profession": {
+      "es": "Docente, ingeniero, otros",
+      "en": "Teacher, engineer, others"
+     },
+     "body": {
+      "es": "Departamento o junta estatal de cada profesión",
+      "en": "Each profession's state department or board"
+     },
+     "url": "https://www.ed.gov/about/initiatives/international-affairs/recognition-of-foreign-qualifications",
+     "status": "verified"
+    }
+   ],
+   "sources": [
+    "us_ed",
+    "us_naces",
+    "us_naces_docs",
+    "us_wes",
+    "us_ece",
+    "us_ecfmg",
+    "us_ecfmg_ib",
+    "us_cgfns",
+    "us_cgfns_fee",
+    "us_cgfns_faq",
+    "us_ncbe"
+   ]
+  },
+  "CA": {
+   "code": "CA",
+   "flag": "🇨🇦",
+   "es": "Canadá",
+   "en": "Canada",
+   "authority": {
+    "es": "IRCC (organizaciones designadas para la ECA), CICIC (información) y organismos reguladores provinciales",
+    "en": "IRCC (designated ECA organisations), CICIC (information) and provincial regulators"
+   },
+   "summary": {
+    "es": "Para inmigración económica, IRCC pide una Educational Credential Assessment (ECA) hecha por una organización designada. Para ejercer una profesión regulada (médico, enfermero, ingeniero, abogado…) hay que acudir al organismo regulador de la provincia.",
+    "en": "For economic immigration IRCC asks for an Educational Credential Assessment (ECA) done by a designated organisation. To practise a regulated profession (doctor, nurse, engineer, lawyer…) you must go to the provincial regulator."
+   },
+   "apostille_rule": {
+    "es": "Canadá es parte del Convenio de la Apostilla desde el 11-I-2024. Lo que piden las organizaciones de ECA y los reguladores lo fija cada una (verificar con la fuente oficial).",
+    "en": "Canada has been a party to the Apostille Convention since 11-I-2024. What ECA organisations and regulators require is set by each of them (verify with the official source).",
+    "status": "verify",
+    "source": "hcch"
+   },
+   "alerts": [],
+   "tracks": [
+    {
+     "id": "eca",
+     "title": {
+      "es": "Educational Credential Assessment (ECA)",
+      "en": "Educational Credential Assessment (ECA)"
+     },
+     "applies": {
+      "es": "Quien solicita inmigración económica (p. ej. Express Entry) y necesita probar que su título extranjero equivale a uno canadiense.",
+      "en": "People applying for economic immigration (e.g. Express Entry) who need to show their foreign degree is equal to a Canadian one."
+     },
+     "effect": {
+      "es": "Informe de equivalencia con el sistema canadiense, válido para la solicitud de inmigración. No habilita para ejercer una profesión regulada.",
+      "en": "Equivalency report against the Canadian system, valid for the immigration application. It does not allow practising a regulated profession."
+     },
+     "steps": {
+      "es": [
+       "Elige una organización designada por IRCC (Comparative Education Service – Univ. of Toronto, ICAS, WES, IQAS, BCIT ICES) o, para algunas profesiones, el organismo designado (p. ej. CACB arquitectos, Medical Council of Canada médicos, PEBC farmacéuticos).",
+       "Consulta en su web los requisitos de documentos y la tarifa.",
+       "Crea la cuenta, rellena la solicitud, paga y envía los documentos como pida la organización.",
+       "Recibe el informe e introduce su número de referencia en tu perfil/solicitud de inmigración."
+      ],
+      "en": [
+       "Choose an IRCC-designated organisation (Comparative Education Service – Univ. of Toronto, ICAS, WES, IQAS, BCIT ICES) or, for some professions, the designated body (e.g. CACB for architects, Medical Council of Canada for doctors, PEBC for pharmacists).",
+       "Check its document requirements and fee on its website.",
+       "Create the account, fill in the application, pay and send documents as the organisation asks.",
+       "Receive the report and enter its reference number in your immigration profile/application."
+      ]
+     },
+     "docs": {
+      "es": [
+       "Lo fija cada organización (verificar con la fuente oficial)."
+      ],
+      "en": [
+       "Set by each organisation (verify with the official source)."
+      ]
+     },
+     "cost": {
+      "es": "La fija cada organización designada (verificar con la fuente oficial).",
+      "en": "Set by each designated organisation (verify with the official source)."
+     },
+     "cost_status": "verify",
+     "time": {
+      "es": "La publica cada organización (verificar con la fuente oficial).",
+      "en": "Published by each organisation (verify with the official source)."
+     },
+     "time_status": "verify",
+     "apply_url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/documents/education-assessment.html",
+     "form": {
+      "es": [
+       "Los campos dependen de la organización elegida (datos personales, estudios, tipo de ECA, y número de referencia de IRCC si aplica) (verificar con la fuente oficial)."
+      ],
+      "en": [
+       "Fields depend on the chosen organisation (personal details, studies, ECA type, and IRCC reference number where applicable) (verify with the official source)."
+      ]
+     },
+     "form_status": "verify",
+     "sources": [
+      "ca_eca",
+      "ca_cicic"
+     ]
+    },
+    {
+     "id": "profesiones",
+     "title": {
+      "es": "Profesiones reguladas (provincias)",
+      "en": "Regulated professions (provinces)"
+     },
+     "applies": {
+      "es": "Médicos, enfermeros, ingenieros, abogados, maestros, etc.",
+      "en": "Doctors, nurses, engineers, lawyers, teachers, etc."
+     },
+     "effect": {
+      "es": "Cada provincia tiene su regulador; el CICIC ofrece un directorio por profesión y provincia.",
+      "en": "Each province has its regulator; CICIC offers a directory by profession and province."
+     },
+     "steps": {
+      "es": [
+       "Busca tu profesión en el CICIC y localiza el organismo regulador de la provincia donde vivirás.",
+       "Sigue su proceso de evaluación y licencia (a veces exámenes o prácticas)."
+      ],
+      "en": [
+       "Look up your profession on CICIC and find the regulator in the province where you will live.",
+       "Follow its assessment and licensing process (sometimes exams or supervised practice)."
+      ]
+     },
+     "docs": {
+      "es": [
+       "Verificar con la fuente oficial."
+      ],
+      "en": [
+       "Verify with the official source."
+      ]
+     },
+     "cost": {
+      "es": "Verificar con la fuente oficial.",
+      "en": "Verify with the official source."
+     },
+     "cost_status": "verify",
+     "time": {
+      "es": "Verificar con la fuente oficial.",
+      "en": "Verify with the official source."
+     },
+     "time_status": "verify",
+     "apply_url": "https://www.cicic.ca/",
+     "form": null,
+     "form_status": "verify",
+     "sources": [
+      "ca_cicic"
+     ]
+    }
+   ],
+   "regulated": [
+    {
+     "profession": {
+      "es": "Cualquier profesión regulada",
+      "en": "Any regulated profession"
+     },
+     "body": {
+      "es": "Regulador provincial (directorio en CICIC)",
+      "en": "Provincial regulator (directory on CICIC)"
+     },
+     "url": "https://www.cicic.ca/",
+     "status": "verified"
+    }
+   ],
+   "sources": [
+    "ca_eca",
+    "ca_cicic",
+    "hcch"
+   ]
+  },
+  "GB": {
+   "code": "GB",
+   "flag": "🇬🇧",
+   "es": "Reino Unido",
+   "en": "United Kingdom",
+   "authority": {
+    "es": "UK ENIC (comparabilidad) y reguladores de cada profesión",
+    "en": "UK ENIC (comparability) and each profession's regulator"
+   },
+   "summary": {
+    "es": "UK ENIC emite la Statement of Comparability, que sitúa tu título extranjero en el sistema británico y sirve para empleo, estudios o registro profesional. Las profesiones reguladas (médicos, enfermeros, abogados…) tienen su propio regulador y proceso.",
+    "en": "UK ENIC issues the Statement of Comparability, which places your foreign qualification within the UK system for jobs, studies or professional registration. Regulated professions (doctors, nurses, lawyers…) have their own regulator and process."
+   },
+   "apostille_rule": {
+    "es": "La lista oficial de documentos de UK ENIC pide certificados finales, transcripts firmados y fechados por la institución, traducciones certificadas, identidad y pruebas de cambio de nombre; no menciona la apostilla entre los documentos requeridos.",
+    "en": "UK ENIC's official document list asks for final certificates, transcripts signed and dated by the institution, certified translations, ID and evidence of name changes; an apostille is not listed among the required documents.",
+    "status": "verified",
+    "source": "uk_docs"
+   },
+   "alerts": [],
+   "tracks": [
+    {
+     "id": "soc",
+     "title": {
+      "es": "Statement of Comparability (UK ENIC)",
+      "en": "Statement of Comparability (UK ENIC)"
+     },
+     "applies": {
+      "es": "Cualquier título internacional que quieras presentar en el Reino Unido para empleo, estudio o registro profesional.",
+      "en": "Any international qualification you want to present in the UK for employment, study or professional registration."
+     },
+     "effect": {
+      "es": "Declaración de comparabilidad con los niveles británicos (no sustituye el registro del regulador de una profesión).",
+      "en": "Statement of comparability with UK levels (it does not replace registration with a profession's regulator)."
+     },
+     "steps": {
+      "es": [
+       "Comprueba que el servicio es el adecuado y reúne los documentos.",
+       "Crea tu cuenta en UK ENIC.",
+       "Sube los documentos y paga el importe completo para presentar la solicitud.",
+       "Sigue el estado de tu pedido; recibirás un e-Statement."
+      ],
+      "en": [
+       "Check the service is right for you and gather your documents.",
+       "Create your UK ENIC account.",
+       "Upload your documents and pay in full to submit the application.",
+       "Track your order status; you will receive an e-Statement."
+      ]
+     },
+     "docs": {
+      "es": [
+       "Certificados finales de tus titulaciones completadas (hasta 4).",
+       "Transcripts oficiales con todas las asignaturas y notas, firmados y fechados por la institución.",
+       "Traducciones certificadas si no están en inglés.",
+       "Documento de identidad.",
+       "Prueba de cambio de nombre si procede.",
+       "Fotos en JPEG, PDF o bitmap; máx. 5 MB cada una."
+      ],
+      "en": [
+       "Final certificates of completed qualifications (up to 4).",
+       "Official transcripts with all subjects and grades, signed and dated by the awarding institution.",
+       "Certified translations if not in English.",
+       "Proof of identity.",
+       "Evidence of name change if applicable.",
+       "Photos in JPEG, PDF or bitmap; max 5 MB each."
+      ]
+     },
+     "cost": {
+      "es": "69,60 £ con e-Statement, más gastos de envío si pides copia impresa (12,60 £ Reino Unido; 75,60 £ internacional), según la web de UK ENIC.",
+      "en": "£69.60 including an e-Statement, plus delivery if you want a printed copy (£12.60 UK; £75.60 international), according to UK ENIC's website."
+     },
+     "cost_status": "verified",
+     "time": {
+      "es": "El plazo de tramitación se publica en la página «After you apply» de UK ENIC (verificar con la fuente oficial).",
+      "en": "Processing time is published on UK ENIC's «After you apply» page (verify with the official source)."
+     },
+     "time_status": "verify",
+     "apply_url": "https://www.enic.org.uk/individuals/statement-of-comparability/apply",
+     "form": {
+      "es": [
+       "Crea la cuenta en login.enic.org.uk («Register / Individual»).",
+       "Sube hasta 4 certificados finales y los transcripts oficiales de cada uno.",
+       "Añade traducciones certificadas (o consulta el Translation Waiver Service), documento de identidad y, si procede, prueba de cambio de nombre.",
+       "Revisa las opciones de entrega (e-Statement incluido; copia impresa opcional) y paga el importe completo."
+      ],
+      "en": [
+       "Create your account at login.enic.org.uk («Register / Individual»).",
+       "Upload up to 4 final certificates and the official transcripts for each.",
+       "Add certified translations (or check the Translation Waiver Service), proof of identity and, if relevant, evidence of name change.",
+       "Review delivery options (e-Statement included; printed copy optional) and pay in full."
+      ]
+     },
+     "form_status": "verified",
+     "sources": [
+      "uk_enic",
+      "uk_cost",
+      "uk_docs",
+      "uk_apply"
+     ]
+    },
+    {
+     "id": "profesiones",
+     "title": {
+      "es": "Profesiones reguladas",
+      "en": "Regulated professions"
+     },
+     "applies": {
+      "es": "Médicos (GMC), enfermeros y matronas (NMC), abogados (SRA y otros), etc.",
+      "en": "Doctors (GMC), nurses and midwives (NMC), lawyers (SRA and others), etc."
+     },
+     "effect": {
+      "es": "Cada regulador define cómo reconoce las cualificaciones extranjeras.",
+      "en": "Each regulator defines how it recognises overseas qualifications."
+     },
+     "steps": {
+      "es": [
+       "Identifica el regulador de tu profesión.",
+       "Sigue su procedimiento para profesionales formados en el extranjero."
+      ],
+      "en": [
+       "Identify your profession's regulator.",
+       "Follow its procedure for internationally trained professionals."
+      ]
+     },
+     "docs": {
+      "es": [
+       "Verificar con la fuente oficial."
+      ],
+      "en": [
+       "Verify with the official source."
+      ]
+     },
+     "cost": {
+      "es": "Verificar con la fuente oficial.",
+      "en": "Verify with the official source."
+     },
+     "cost_status": "verify",
+     "time": {
+      "es": "Verificar con la fuente oficial.",
+      "en": "Verify with the official source."
+     },
+     "time_status": "verify",
+     "apply_url": "https://www.gmc-uk.org/registration-and-licensing",
+     "form": null,
+     "form_status": "verify",
+     "sources": [
+      "uk_gmc",
+      "uk_nmc"
+     ]
+    }
+   ],
+   "regulated": [
+    {
+     "profession": {
+      "es": "Médico/a",
+      "en": "Doctor"
+     },
+     "body": {
+      "es": "General Medical Council",
+      "en": "General Medical Council"
+     },
+     "url": "https://www.gmc-uk.org/registration-and-licensing",
+     "status": "verify"
+    },
+    {
+     "profession": {
+      "es": "Enfermero/a y matrona",
+      "en": "Nurse and midwife"
+     },
+     "body": {
+      "es": "Nursing and Midwifery Council",
+      "en": "Nursing and Midwifery Council"
+     },
+     "url": "https://www.nmc.org.uk/registration/joining-the-register/",
+     "status": "verify"
+    }
+   ],
+   "sources": [
+    "uk_enic",
+    "uk_cost",
+    "uk_docs",
+    "uk_apply",
+    "uk_gmc",
+    "uk_nmc"
+   ]
+  },
+  "MX": {
+   "code": "MX",
+   "flag": "🇲🇽",
+   "es": "México",
+   "en": "Mexico",
+   "authority": {
+    "es": "Secretaría de Educación Pública (SEP) · Dirección General de Acreditación, Incorporación y Revalidación (DGAIR)",
+    "en": "Secretariat of Public Education (SEP) · DGAIR"
+   },
+   "summary": {
+    "es": "En México se pide la revalidación de estudios del tipo superior (total, para obtener la cédula profesional, o parcial, para continuar estudios). La tramita la SEP; la cédula profesional es un paso aparte.",
+    "en": "In Mexico you apply for revalidation of higher-education studies (total, to obtain the professional licence «cédula profesional», or partial, to continue studies). SEP handles it; the cédula is a separate step."
+   },
+   "apostille_rule": {
+    "es": "La ficha de preguntas frecuentes de la SEP indica que ya no se requiere la legalización o apostilla de los documentos y que los documentos en otro idioma se presentan con traducción simple. La ficha lleva fecha antigua: verificar con la fuente oficial.",
+    "en": "SEP's FAQ states that legalisation or apostille of documents is no longer required and that documents in another language are presented with a simple translation. The FAQ carries an old date: verify with the official source.",
+    "status": "verify",
+    "source": "mx_faq"
+   },
+   "alerts": [],
+   "tracks": [
+    {
+     "id": "revalidacion",
+     "title": {
+      "es": "Revalidación de estudios del tipo superior (SEP-18-019)",
+      "en": "Revalidation of higher-education studies (SEP-18-019)"
+     },
+     "applies": {
+      "es": "Estudios superiores realizados en el extranjero que sean equiparables a estudios del Sistema Educativo Nacional.",
+      "en": "Higher-education studies done abroad that are comparable to studies in the Mexican National Education System."
+     },
+     "effect": {
+      "es": "Revalidación total: requisito para obtener cédula profesional. Revalidación parcial: para continuar estudios inconclusos en una institución particular del sistema.",
+      "en": "Total revalidation: requirement to obtain a cédula profesional. Partial revalidation: to continue unfinished studies at a private institution of the system."
+     },
+     "steps": {
+      "es": [
+       "Descarga la solicitud de revalidación de estudios y reúne los documentos (originales y una copia).",
+       "Haz el pago de derechos con la hoja de ayuda de la SEP.",
+       "Presenta el trámite en el Departamento de Equivalencias y Revalidaciones de la SEP (CDMX) o por los medios que indique la ficha vigente, tú o un representante con carta poder simple.",
+       "Parcial: respuesta en 15 días hábiles tras ingresar el trámite. Total: depende del tiempo de respuesta de las instituciones que opinan sobre tus estudios."
+      ],
+      "en": [
+       "Download the revalidation application and gather your documents (originals plus one copy).",
+       "Pay the fee using SEP's payment help sheet.",
+       "Submit the procedure at SEP's Departamento de Equivalencias y Revalidaciones (Mexico City) or through the channels in the current official page, yourself or through a representative with a simple power-of-attorney letter.",
+       "Partial: answer in 15 business days after filing. Total: depends on how long the institutions asked for an opinion on your studies take."
+      ]
+     },
+     "docs": {
+      "es": [
+       "Solicitud de revalidación de estudios.",
+       "Acta de nacimiento o documento equivalente.",
+       "Certificado de estudios objeto del trámite.",
+       "Título o diploma de los estudios.",
+       "Plan y programas de estudio, si es el caso.",
+       "Comprobante de pago de derechos.",
+       "Opcional: antecedente académico; documentos en otro idioma con traducción simple."
+      ],
+      "en": [
+       "Application for revalidation of studies.",
+       "Birth certificate or equivalent.",
+       "Certificate of the studies concerned.",
+       "Degree or diploma.",
+       "Study plan and syllabi, if applicable.",
+       "Proof of payment of fees.",
+       "Optional: academic background; documents in another language with simple translation."
+      ]
+     },
+     "cost": {
+      "es": "La ficha oficial en gob.mx indica un costo desde 1.557 MXN; las preguntas frecuentes antiguas citan 1.117 MXN. Confirma el importe vigente en la ficha (verificar con la fuente oficial).",
+      "en": "The official gob.mx page shows a cost from MXN 1,557; older FAQs quote MXN 1,117. Confirm the current amount on the official page (verify with the official source)."
+     },
+     "cost_status": "verify",
+     "time": {
+      "es": "Revalidación parcial: 15 días hábiles tras ingresar el trámite (ficha SEP). Total: sin plazo fijo publicado en la ficha (verificar con la fuente oficial).",
+      "en": "Partial revalidation: 15 business days after filing (SEP page). Total: no fixed period published on the page (verify with the official source)."
+     },
+     "time_status": "verify",
+     "apply_url": "https://dgair.sep.gob.mx/revalidacion_superior",
+     "form": {
+      "es": [
+       "Datos del solicitante: nombre completo como en los documentos, datos de contacto y, si hay representante, carta poder simple e identificaciones de ambas partes.",
+       "Estudios: institución, país, programa, años cursados y documentos que los acreditan.",
+       "Opcional: indicar con qué institución y programa mexicanos prefieres que se comparen tus estudios; adjuntar becas CONACYT/SNI si procede.",
+       "Los campos exactos están en el formato oficial de solicitud de la SEP (verificar con la fuente oficial)."
+      ],
+      "en": [
+       "Applicant details: full name as on documents, contact details and, if you use a representative, a simple power-of-attorney letter and IDs of both.",
+       "Studies: institution, country, programme, years taken and supporting documents.",
+       "Optional: say which Mexican institution and programme you prefer your studies to be compared with; attach CONACYT/SNI scholarships where relevant.",
+       "The exact fields are in SEP's official application form (verify with the official source)."
+      ]
+     },
+     "form_status": "verify",
+     "sources": [
+      "mx_dgair",
+      "mx_faq",
+      "mx_tramite"
+     ]
+    }
+   ],
+   "regulated": [
+    {
+     "profession": {
+      "es": "Cualquier profesión con cédula profesional",
+      "en": "Any profession requiring a cédula profesional"
+     },
+     "body": {
+      "es": "SEP (revalidación total) y Dirección General de Profesiones (cédula)",
+      "en": "SEP (total revalidation) and Dirección General de Profesiones (cédula)"
+     },
+     "url": "https://dgair.sep.gob.mx/revalidacion_superior",
+     "status": "verified"
+    }
+   ],
+   "sources": [
+    "mx_dgair",
+    "mx_faq",
+    "mx_tramite"
+   ]
+  },
+  "DE": {
+   "code": "DE",
+   "flag": "🇩🇪",
+   "es": "Alemania",
+   "en": "Germany",
+   "authority": {
+    "es": "ZAB/KMK (valoración de títulos), portal «Anerkennung in Deutschland» y organismos competentes por profesión y Land",
+    "en": "ZAB/KMK (degree assessment), the «Recognition in Germany» portal and the competent bodies by profession and Land"
+   },
+   "summary": {
+    "es": "Primero consulta anabin, la base de datos oficial de universidades y títulos extranjeros. Para profesiones no reguladas, la ZAB emite una Zeugnisbewertung (declaración de comparabilidad). Para profesiones reguladas hay que pedir el reconocimiento al organismo competente (portal «Anerkennung in Deutschland»).",
+    "en": "First check anabin, the official database of foreign institutions and degrees. For non-regulated professions, the ZAB issues a Zeugnisbewertung (statement of comparability). For regulated professions you apply for recognition to the competent body (the «Recognition in Germany» portal)."
+   },
+   "apostille_rule": {
+    "es": "Los requisitos documentales los fija cada organismo (verificar con la fuente oficial). Alemania es parte del Convenio de la Apostilla desde 1966.",
+    "en": "Document requirements are set by each body (verify with the official source). Germany has been a party to the Apostille Convention since 1966.",
+    "status": "verify",
+    "source": "hcch"
+   },
+   "alerts": [],
+   "tracks": [
+    {
+     "id": "zab",
+     "title": {
+      "es": "anabin + Zeugnisbewertung (ZAB)",
+      "en": "anabin + Zeugnisbewertung (ZAB)"
+     },
+     "applies": {
+      "es": "Títulos universitarios extranjeros para trabajar, estudiar o vivir en Alemania.",
+      "en": "Foreign university degrees for working, studying or living in Germany."
+     },
+     "effect": {
+      "es": "La ZAB emite valoraciones de títulos universitarios en nombre de los Länder (más de 118.000 solicitudes en 2024). No es reconocimiento profesional.",
+      "en": "The ZAB issues degree assessments on behalf of the Länder (more than 118,000 applications in 2024). It is not professional recognition."
+     },
+     "steps": {
+      "es": [
+       "Busca tu universidad y título en anabin (base de datos gratuita).",
+       "Si el resultado no basta (p. ej. aparece H+/-) o te lo pide un empleador o la Ausländerbehörde, solicita la Zeugnisbewertung a la ZAB.",
+       "Aporta los documentos que indique la ZAB y paga su tarifa."
+      ],
+      "en": [
+       "Search your university and degree in anabin (free database).",
+       "If the result is not enough (e.g. it shows H+/-) or an employer or the Ausländerbehörde asks for it, apply to the ZAB for a Zeugnisbewertung.",
+       "Submit the documents the ZAB requests and pay its fee."
+      ]
+     },
+     "docs": {
+      "es": [
+       "Los que indique la ZAB (verificar con la fuente oficial)."
+      ],
+      "en": [
+       "Those the ZAB lists (verify with the official source)."
+      ]
+     },
+     "cost": {
+      "es": "Tarifa publicada por la ZAB (verificar con la fuente oficial).",
+      "en": "Fee published by the ZAB (verify with the official source)."
+     },
+     "cost_status": "verify",
+     "time": {
+      "es": "Verificar con la fuente oficial.",
+      "en": "Verify with the official source."
+     },
+     "time_status": "verify",
+     "apply_url": "https://zab.kmk.org/de/zeugnisbewertung",
+     "form": null,
+     "form_status": "verify",
+     "sources": [
+      "de_anabin",
+      "de_zab"
+     ]
+    },
+    {
+     "id": "profesiones",
+     "title": {
+      "es": "Reconocimiento de cualificaciones profesionales («Anerkennung»)",
+      "en": "Recognition of professional qualifications («Anerkennung»)"
+     },
+     "applies": {
+      "es": "Profesiones reguladas (médicos, enfermeros, profesores, ingenieros según el Land…) y formación profesional.",
+      "en": "Regulated professions (doctors, nurses, teachers, engineers depending on the Land…) and vocational training."
+     },
+     "effect": {
+      "es": "Un organismo competente decide si tu cualificación equivale a la alemana; es necesario para ejercer una profesión regulada.",
+      "en": "A competent body decides whether your qualification is equivalent to the German one; it is required to practise a regulated profession."
+     },
+     "steps": {
+      "es": [
+       "Entra en «Anerkennung in Deutschland» y usa el buscador para encontrar el organismo competente de tu profesión y ciudad.",
+       "Solicita el reconocimiento con los documentos que pida ese organismo."
+      ],
+      "en": [
+       "Go to «Anerkennung in Deutschland» and use the finder to locate the competent body for your profession and city.",
+       "Apply for recognition with the documents that body requires."
+      ]
+     },
+     "docs": {
+      "es": [
+       "Verificar con la fuente oficial."
+      ],
+      "en": [
+       "Verify with the official source."
+      ]
+     },
+     "cost": {
+      "es": "Verificar con la fuente oficial.",
+      "en": "Verify with the official source."
+     },
+     "cost_status": "verify",
+     "time": {
+      "es": "Verificar con la fuente oficial.",
+      "en": "Verify with the official source."
+     },
+     "time_status": "verify",
+     "apply_url": "https://www.anerkennung-in-deutschland.de/",
+     "form": null,
+     "form_status": "verify",
+     "sources": [
+      "de_anerk",
+      "de_anabin"
+     ]
+    }
+   ],
+   "regulated": [
+    {
+     "profession": {
+      "es": "Cualquier profesión regulada",
+      "en": "Any regulated profession"
+     },
+     "body": {
+      "es": "Organismo competente según profesión y Land (buscador oficial)",
+      "en": "Competent body by profession and Land (official finder)"
+     },
+     "url": "https://www.anerkennung-in-deutschland.de/",
+     "status": "verified"
+    }
+   ],
+   "sources": [
+    "de_anabin",
+    "de_zab",
+    "de_anerk",
+    "hcch"
+   ]
+  },
+  "AU": {
+   "code": "AU",
+   "flag": "🇦🇺",
+   "es": "Australia",
+   "en": "Australia",
+   "authority": {
+    "es": "Autoridades de evaluación de habilidades (Home Affairs las lista) y reguladores profesionales",
+    "en": "Skills assessing authorities (listed by Home Affairs) and professional regulators"
+   },
+   "summary": {
+    "es": "Para migración cualificada, la evaluación (skills assessment) la hace la autoridad evaluadora de tu ocupación; cada una tiene sus procedimientos, plazos y tarifas. Para ejercer profesiones reguladas hay que registrarse además en el regulador.",
+    "en": "For skilled migration, the skills assessment is done by the assessing authority for your occupation; each has its own procedures, timeframes and charges. To practise regulated professions you must also register with the regulator."
+   },
+   "apostille_rule": {
+    "es": "Lo fija cada autoridad evaluadora (verificar con la fuente oficial). Australia es parte del Convenio de la Apostilla desde 1995.",
+    "en": "Set by each assessing authority (verify with the official source). Australia has been a party to the Apostille Convention since 1995.",
+    "status": "verify",
+    "source": "hcch"
+   },
+   "alerts": [],
+   "tracks": [
+    {
+     "id": "skills",
+     "title": {
+      "es": "Skills assessment (migración cualificada)",
+      "en": "Skills assessment (skilled migration)"
+     },
+     "applies": {
+      "es": "Visados que exigen una evaluación de habilidades (por ejemplo, ciertos visados de migración general cualificada y otros).",
+      "en": "Visas that require a skills assessment (for example some general skilled migration visas and others)."
+     },
+     "effect": {
+      "es": "Resultado emitido por la autoridad evaluadora de tu ocupación; Home Affairs solo acepta la de la autoridad correspondiente.",
+      "en": "Outcome issued by the assessing authority for your occupation; Home Affairs only accepts one from the relevant authority."
+     },
+     "steps": {
+      "es": [
+       "Comprueba con Home Affairs si tu visado exige skills assessment.",
+       "Localiza la autoridad evaluadora de tu ocupación en la lista oficial (p. ej. VETASSESS, Engineers Australia, Trades Recognition Australia).",
+       "Sigue su proceso, documentos, tarifas y plazos.",
+       "Si no estás de acuerdo con el resultado, la autoridad publica un procedimiento de revisión."
+      ],
+      "en": [
+       "Check with Home Affairs whether your visa requires a skills assessment.",
+       "Find the assessing authority for your occupation in the official list (e.g. VETASSESS, Engineers Australia, Trades Recognition Australia).",
+       "Follow its process, documents, fees and timeframes.",
+       "If you disagree with the outcome, the authority publishes a review procedure."
+      ]
+     },
+     "docs": {
+      "es": [
+       "Los fija cada autoridad (verificar con la fuente oficial)."
+      ],
+      "en": [
+       "Set by each authority (verify with the official source)."
+      ]
+     },
+     "cost": {
+      "es": "Cada autoridad tiene sus propias tarifas (p. ej. VETASSESS publica las suyas) (verificar con la fuente oficial).",
+      "en": "Each authority has its own charges (e.g. VETASSESS publishes its own) (verify with the official source)."
+     },
+     "cost_status": "verify",
+     "time": {
+      "es": "Cada autoridad tiene sus propios plazos (verificar con la fuente oficial).",
+      "en": "Each authority has its own timeframes (verify with the official source)."
+     },
+     "time_status": "verify",
+     "apply_url": "https://immi.homeaffairs.gov.au/visas/working-in-australia/skills-assessment/assessing-authorities",
+     "form": null,
+     "form_status": "verify",
+     "sources": [
+      "au_skills",
+      "au_vetassess",
+      "au_ea",
+      "au_tra",
+      "au_dewr"
+     ]
+    },
+    {
+     "id": "regulados",
+     "title": {
+      "es": "Registro profesional (regulador)",
+      "en": "Professional registration (regulator)"
+     },
+     "applies": {
+      "es": "Salud (AHPRA), ingeniería, derecho, enseñanza, etc.",
+      "en": "Health (AHPRA), engineering, law, teaching, etc."
+     },
+     "effect": {
+      "es": "Un título no basta para ejercer: cada regulador exige su propio registro.",
+      "en": "A degree is not enough to practise: each regulator requires its own registration."
+     },
+     "steps": {
+      "es": [
+       "Identifica el regulador de tu profesión y estado/territorio.",
+       "Sigue su proceso para profesionales formados en el extranjero."
+      ],
+      "en": [
+       "Identify your profession's regulator and state/territory.",
+       "Follow its process for overseas-qualified professionals."
+      ]
+     },
+     "docs": {
+      "es": [
+       "Verificar con la fuente oficial."
+      ],
+      "en": [
+       "Verify with the official source."
+      ]
+     },
+     "cost": {
+      "es": "Verificar con la fuente oficial.",
+      "en": "Verify with the official source."
+     },
+     "cost_status": "verify",
+     "time": {
+      "es": "Verificar con la fuente oficial.",
+      "en": "Verify with the official source."
+     },
+     "time_status": "verify",
+     "apply_url": "https://www.ahpra.gov.au/",
+     "form": null,
+     "form_status": "verify",
+     "sources": [
+      "au_ahpra"
+     ]
+    }
+   ],
+   "regulated": [
+    {
+     "profession": {
+      "es": "Profesiones de la salud",
+      "en": "Health professions"
+     },
+     "body": {
+      "es": "AHPRA y las juntas nacionales",
+      "en": "AHPRA and the national boards"
+     },
+     "url": "https://www.ahpra.gov.au/",
+     "status": "verify"
+    }
+   ],
+   "sources": [
+    "au_skills",
+    "au_vetassess",
+    "au_ea",
+    "au_tra",
+    "au_dewr",
+    "au_ahpra",
+    "hcch"
+   ]
+  },
+  "EU": {
+   "code": "EU",
+   "flag": "🇪🇺",
+   "es": "Unión Europea (reglas comunes)",
+   "en": "European Union (common rules)",
+   "authority": {
+    "es": "Comisión Europea; cada Estado miembro tiene su autoridad competente y Centro de Asistencia",
+    "en": "European Commission; each Member State has its competent authority and Assistance Centre"
+   },
+   "summary": {
+    "es": "La Directiva 2005/36/CE facilita el reconocimiento de cualificaciones profesionales para ciudadanos de la UE, Islandia, Noruega y Liechtenstein. Si no eres nacional de la UE/EEE, debes solicitar el reconocimiento en el país donde quieras trabajar y seguir sus normas nacionales.",
+    "en": "Directive 2005/36/EC makes it easier to have professional qualifications recognised for EU, Icelandic, Norwegian and Liechtenstein nationals. If you are not an EU/EEA national, you must apply in the country where you want to work and follow its national rules."
+   },
+   "apostille_rule": {
+    "es": "Las exenciones de legalización dependen de cada país (p. ej. España exime los títulos de la UE, el EEE y Suiza).",
+    "en": "Legalisation exemptions depend on each country (e.g. Spain exempts degrees from the EU, EEA and Switzerland).",
+    "status": "verified",
+    "source": "es_equiv"
+   },
+   "alerts": [],
+   "tracks": [
+    {
+     "id": "directiva",
+     "title": {
+      "es": "Directiva 2005/36/CE (cualificaciones profesionales)",
+      "en": "Directive 2005/36/EC (professional qualifications)"
+     },
+     "applies": {
+      "es": "Profesiones reguladas en otro Estado miembro. Reconocimiento automático para médicos, enfermeros de cuidados generales, matronas, dentistas, farmacéuticos, arquitectos y veterinarios con diplomas del Anexo V; sistema general para el resto (p. ej. profesores).",
+      "en": "Professions regulated in another Member State. Automatic recognition for doctors, general-care nurses, midwives, dentists, pharmacists, architects and vets with Annex V diplomas; general system for the rest (e.g. teachers)."
+     },
+     "effect": {
+      "es": "Reconocimiento de la cualificación profesional para acceder y ejercer la profesión regulada. Abogados, marinos y auditores se rigen por normas específicas.",
+      "en": "Recognition of the professional qualification to access and practise the regulated profession. Lawyers, seafarers and statutory auditors follow specific rules."
+     },
+     "steps": {
+      "es": [
+       "Consulta la base de datos de profesiones reguladas (RegProf) para tu profesión y el país de destino.",
+       "Si está regulada, solicita el reconocimiento a la autoridad competente (el Centro de Asistencia de ese país te indica cuál).",
+       "Algunas profesiones (enfermeros de cuidados generales, fisioterapeutas, farmacéuticos, agentes inmobiliarios, guías de montaña) pueden usar la Tarjeta Profesional Europea."
+      ],
+      "en": [
+       "Check the regulated professions database (RegProf) for your profession and destination country.",
+       "If it is regulated, apply for recognition to the competent authority (that country's Assistance Centre tells you which).",
+       "Some professions (general-care nurses, physiotherapists, pharmacists, real estate agents, mountain guides) can use the European Professional Card."
+      ]
+     },
+     "docs": {
+      "es": [
+       "Los fija la autoridad competente de cada país."
+      ],
+      "en": [
+       "Set by each country's competent authority."
+      ]
+     },
+     "cost": {
+      "es": "Depende de cada país (verificar con la fuente oficial).",
+      "en": "Depends on each country (verify with the official source)."
+     },
+     "cost_status": "verify",
+     "time": {
+      "es": "Depende de cada país (verificar con la fuente oficial).",
+      "en": "Depends on each country (verify with the official source)."
+     },
+     "time_status": "verify",
+     "apply_url": "https://employment-social-affairs.ec.europa.eu/policies-and-activities/skills-and-qualifications/recognition-professional-qualifications/getting-recognition-professional-qualifications_en",
+     "form": null,
+     "form_status": "verify",
+     "sources": [
+      "eu_getting",
+      "eu_auto",
+      "eu_regprof"
+     ]
+    }
+   ],
+   "regulated": [],
+   "sources": [
+    "eu_getting",
+    "eu_auto",
+    "eu_regprof"
+   ]
+  }
+ },
+ "apostille": {
+  "title": {
+   "es": "Apostilla de La Haya y legalización",
+   "en": "Hague Apostille and legalisation"
+  },
+  "es": [
+   "La apostilla es un certificado único que sustituye la cadena de legalizaciones entre países que son parte del Convenio de la Apostilla de 1961.",
+   "Se solicita en el país que emitió el documento, ante su autoridad competente (la HCCH publica la autoridad de cada país).",
+   "Si el país de origen no es parte del Convenio (por ejemplo Cuba, según la tabla de la HCCH), hay que usar la legalización consular/diplomática que pida el país de destino.",
+   "Traducción jurada/oficial: la exige el país de destino; en España, con traductor jurado autorizado o por una representación diplomática o consular."
+  ],
+  "en": [
+   "An apostille is a single certificate that replaces the chain of legalisations between countries that are parties to the 1961 Apostille Convention.",
+   "It is requested in the country that issued the document, from its competent authority (HCCH publishes each country's authority).",
+   "If the country of origin is not a party to the Convention (for example Cuba, according to the HCCH table), you must use the consular/diplomatic legalisation the destination country requires.",
+   "Sworn/official translation: required by the destination country; in Spain, by an authorised sworn translator or by a diplomatic or consular representation."
+  ],
+  "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+  "translators_url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Traductores-Interpretes-Jurados.aspx"
+ },
+ "sources": [
+  {
+   "id": "es_homol",
+   "url": "https://www.ciencia.gob.es/Universidades/validate/homologacion.html",
+   "label_es": "Ministerio de Ciencia, Innovación y Universidades · Homologación",
+   "label_en": "Spanish Ministry of Science, Innovation and Universities · Homologación",
+   "status": "verified",
+   "last_verified": "2026-12-09",
+   "expect": [
+    "Real Decreto 1074/2026"
+   ]
+  },
+  {
+   "id": "es_equiv",
+   "url": "https://www.ciencia.gob.es/Universidades/validate/equivalencia.html",
+   "label_es": "Ministerio · Declaración de equivalencia",
+   "label_en": "Ministry · Declaración de equivalencia",
+   "status": "verified",
+   "last_verified": "2026-12-09"
+  },
+  {
+   "id": "es_tasa",
+   "url": "https://www.ciencia.gob.es/Universidades/validate/tasa.html",
+   "label_es": "Ministerio · Tasa de homologación y equivalencia",
+   "label_en": "Ministry · Homologación and equivalencia fee",
+   "status": "verified",
+   "last_verified": "2026-12-09",
+   "expect": [
+    "166,50"
+   ]
+  },
+  {
+   "id": "es_faq",
+   "url": "https://universidades.sede.gob.es/fichero-publico/descargar/id/3814",
+   "label_es": "Sede electrónica · Preguntas frecuentes (RD 889/2022)",
+   "label_en": "Online office · FAQ (RD 889/2022)",
+   "status": "verified",
+   "last_verified": "2026-12-09"
+  },
+  {
+   "id": "es_guia",
+   "url": "https://www.ciencia.gob.es/dam/jcr:3ecc0925-450b-4348-a1b0-4cc2d626b4bd/GuiaUsuarioHomologacion.pdf",
+   "label_es": "Ministerio · Guía del usuario de homologación",
+   "label_en": "Ministry · Homologación user guide",
+   "status": "verified",
+   "last_verified": "2026-12-09"
+  },
+  {
+   "id": "es_nuevo",
+   "url": "https://www.ciencia.gob.es/Universidades/validate/nuevo_rd.html",
+   "label_es": "Ministerio · Nuevo Real Decreto 1074/2026",
+   "label_en": "Ministry · New Royal Decree 1074/2026",
+   "status": "verified",
+   "last_verified": "2026-12-09",
+   "expect": [
+    "17 de enero de 2027"
+   ]
+  },
+  {
+   "id": "es_nouni",
+   "url": "https://www.educacionfpydeportes.gob.es/servicios-al-ciudadano/catalogo/general/05/051270/ficha/051270.html",
+   "label_es": "Ministerio de Educación · Homologación no universitaria",
+   "label_en": "Ministry of Education · Non-university homologation",
+   "status": "verified",
+   "last_verified": "2026-12-09"
+  },
+  {
+   "id": "es_nouni_eso",
+   "url": "https://www.educacionfpydeportes.gob.es/mc/convalidacion-homologacion/convalidacion-no-universitaria/ensenanzas/homologacion-graduado.html",
+   "label_es": "Ministerio de Educación · Graduado en ESO y Bachiller",
+   "label_en": "Ministry of Education · Graduado en ESO and Bachiller",
+   "status": "verified",
+   "last_verified": "2026-12-09"
+  },
+  {
+   "id": "es_nouni_tasa",
+   "url": "https://www.educacionfpydeportes.gob.es/servicios-al-ciudadano/catalogo/general/0/tasa-790-079-ingreso.html",
+   "label_es": "Ministerio de Educación · Tasa 079",
+   "label_en": "Ministry of Education · Fee 079",
+   "status": "verified",
+   "last_verified": "2026-12-09"
+  },
+  {
+   "id": "es_sanidad",
+   "url": "https://www.sanidad.gob.es/profesionales/formacion/EspecialistasExtracomunitarios/homeExtracom.htm",
+   "label_es": "Ministerio de Sanidad · Especialistas extracomunitarios",
+   "label_en": "Ministry of Health · Non-EU specialists",
+   "status": "verify",
+   "last_verified": null
+  },
+  {
+   "id": "us_ed",
+   "url": "https://www.ed.gov/about/initiatives/international-affairs/recognition-of-foreign-qualifications",
+   "label_es": "U.S. Department of Education · Recognition of foreign qualifications",
+   "label_en": "U.S. Department of Education · Recognition of foreign qualifications",
+   "status": "verified",
+   "last_verified": "2026-12-09",
+   "expect": [
+    "not"
+   ]
+  },
+  {
+   "id": "us_naces",
+   "url": "https://naces.org/members/",
+   "label_es": "NACES · Miembros (evaluadoras de credenciales)",
+   "label_en": "NACES · Members (credential evaluators)",
+   "status": "verified",
+   "last_verified": "2026-12-09"
+  },
+  {
+   "id": "us_naces_docs",
+   "url": "https://naces.org/essential-documents-required-for-international-credential-evaluation/",
+   "label_es": "NACES · Documentos esenciales para la evaluación",
+   "label_en": "NACES · Essential documents for evaluation",
+   "status": "verified",
+   "last_verified": "2026-12-09"
+  },
+  {
+   "id": "us_wes",
+   "url": "https://www.wes.org/",
+   "label_es": "WES (miembro de NACES)",
+   "label_en": "WES (NACES member)",
+   "status": "verify",
+   "last_verified": null
+  },
+  {
+   "id": "us_ece",
+   "url": "https://www.ece.org/",
+   "label_es": "ECE (miembro de NACES)",
+   "label_en": "ECE (NACES member)",
+   "status": "verify",
+   "last_verified": null
+  },
+  {
+   "id": "us_ecfmg",
+   "url": "https://www.ecfmg.org/certification/",
+   "label_es": "ECFMG · Certificación",
+   "label_en": "ECFMG · Certification",
+   "status": "verified",
+   "last_verified": "2026-12-09"
+  },
+  {
+   "id": "us_ecfmg_ib",
+   "url": "https://www.ecfmg.org/certification/eligibility-for-examination.html",
+   "label_es": "ECFMG · Elegibilidad para USMLE",
+   "label_en": "ECFMG · Eligibility for USMLE",
+   "status": "verified",
+   "last_verified": "2026-12-09"
+  },
+  {
+   "id": "us_cgfns",
+   "url": "https://www.cgfns.org/services/credentials-evaluation/credentials-evaluation-service-professional-report/",
+   "label_es": "CGFNS/TruMerit · CES Professional Report",
+   "label_en": "CGFNS/TruMerit · CES Professional Report",
+   "status": "verified",
+   "last_verified": "2026-12-09"
+  },
+  {
+   "id": "us_cgfns_fee",
+   "url": "https://www.cgfns.org/support/fee-schedule/",
+   "label_es": "CGFNS/TruMerit · Tarifas",
+   "label_en": "CGFNS/TruMerit · Fee schedule",
+   "status": "verified",
+   "last_verified": "2026-12-09",
+   "expect": [
+    "295"
+   ]
+  },
+  {
+   "id": "us_cgfns_faq",
+   "url": "https://www.cgfns.org/faq/",
+   "label_es": "CGFNS/TruMerit · Preguntas frecuentes",
+   "label_en": "CGFNS/TruMerit · FAQ",
+   "status": "verified",
+   "last_verified": "2026-12-09"
+  },
+  {
+   "id": "us_ncbe",
+   "url": "https://reports.ncbex.org/charts/chart-4",
+   "label_es": "NCBE · Educación jurídica extranjera por estado",
+   "label_en": "NCBE · Foreign legal education by state",
+   "status": "verified",
+   "last_verified": "2026-12-09"
+  },
+  {
+   "id": "ca_eca",
+   "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/documents/education-assessment.html",
+   "label_es": "IRCC · Educational credential assessment",
+   "label_en": "IRCC · Educational credential assessment",
+   "status": "verified",
+   "last_verified": "2026-12-09",
+   "expect": [
+    "World Education Services"
+   ]
+  },
+  {
+   "id": "ca_cicic",
+   "url": "https://www.cicic.ca/",
+   "label_es": "CICIC · Centro canadiense de información sobre credenciales",
+   "label_en": "CICIC · Canadian Information Centre for International Credentials",
+   "status": "verified",
+   "last_verified": "2026-12-09"
+  },
+  {
+   "id": "uk_enic",
+   "url": "https://www.enic.org.uk/individuals/statement-of-comparability",
+   "label_es": "UK ENIC · Statement of Comparability",
+   "label_en": "UK ENIC · Statement of Comparability",
+   "status": "verified",
+   "last_verified": "2026-12-09"
+  },
+  {
+   "id": "uk_cost",
+   "url": "https://www.enic.org.uk/individuals/statement-of-comparability/cost",
+   "label_es": "UK ENIC · Coste",
+   "label_en": "UK ENIC · Cost",
+   "status": "verified",
+   "last_verified": "2026-12-09",
+   "expect": [
+    "69.60"
+   ]
+  },
+  {
+   "id": "uk_docs",
+   "url": "https://www.enic.org.uk/individuals/statement-of-comparability/documents-you-need",
+   "label_es": "UK ENIC · Documentos necesarios",
+   "label_en": "UK ENIC · Documents you need",
+   "status": "verified",
+   "last_verified": "2026-12-09"
+  },
+  {
+   "id": "uk_apply",
+   "url": "https://www.enic.org.uk/individuals/statement-of-comparability/apply",
+   "label_es": "UK ENIC · Solicitud",
+   "label_en": "UK ENIC · Apply",
+   "status": "verified",
+   "last_verified": "2026-12-09"
+  },
+  {
+   "id": "uk_gmc",
+   "url": "https://www.gmc-uk.org/registration-and-licensing",
+   "label_es": "General Medical Council · Registro",
+   "label_en": "General Medical Council · Registration",
+   "status": "verify",
+   "last_verified": null
+  },
+  {
+   "id": "uk_nmc",
+   "url": "https://www.nmc.org.uk/registration/joining-the-register/",
+   "label_es": "Nursing and Midwifery Council · Registro",
+   "label_en": "Nursing and Midwifery Council · Registration",
+   "status": "verify",
+   "last_verified": null
+  },
+  {
+   "id": "mx_dgair",
+   "url": "https://dgair.sep.gob.mx/revalidacion_superior",
+   "label_es": "SEP DGAIR · Revalidación de estudios superiores",
+   "label_en": "SEP DGAIR · Revalidation of higher-education studies",
+   "status": "verified",
+   "last_verified": "2026-12-09"
+  },
+  {
+   "id": "mx_faq",
+   "url": "https://www.gob.mx/sep/acciones-y-programas/revalidacion-de-estudios-del-tipo-superior-sep-18-019",
+   "label_es": "gob.mx · Revalidación (SEP-18-019) · Preguntas frecuentes",
+   "label_en": "gob.mx · Revalidation (SEP-18-019) · FAQ",
+   "status": "verified",
+   "last_verified": "2026-12-09"
+  },
+  {
+   "id": "mx_tramite",
+   "url": "https://www.gob.mx/public/tramites/detalleTramite.xhtml?homoclave=SEP-18-019",
+   "label_es": "gob.mx · Ficha del trámite SEP-18-019",
+   "label_en": "gob.mx · Procedure page SEP-18-019",
+   "status": "verified",
+   "last_verified": "2026-12-09"
+  },
+  {
+   "id": "de_anabin",
+   "url": "https://anabin.kmk.org/",
+   "label_es": "anabin · Portal de títulos extranjeros",
+   "label_en": "anabin · Foreign education information portal",
+   "status": "verified",
+   "last_verified": "2026-12-09"
+  },
+  {
+   "id": "de_zab",
+   "url": "https://zab.kmk.org/de/zeugnisbewertung",
+   "label_es": "ZAB · Zeugnisbewertung",
+   "label_en": "ZAB · Statement of comparability",
+   "status": "verified",
+   "last_verified": "2026-12-09"
+  },
+  {
+   "id": "de_anerk",
+   "url": "https://www.anerkennung-in-deutschland.de/",
+   "label_es": "Anerkennung in Deutschland (portal oficial)",
+   "label_en": "Recognition in Germany (official portal)",
+   "status": "verified",
+   "last_verified": "2026-12-09"
+  },
+  {
+   "id": "au_skills",
+   "url": "https://immi.homeaffairs.gov.au/visas/working-in-australia/skills-assessment",
+   "label_es": "Home Affairs · Skills assessment",
+   "label_en": "Home Affairs · Skills assessment",
+   "status": "verified",
+   "last_verified": "2026-12-09"
+  },
+  {
+   "id": "au_vetassess",
+   "url": "https://www.vetassess.com.au/",
+   "label_es": "VETASSESS",
+   "label_en": "VETASSESS",
+   "status": "verified",
+   "last_verified": "2026-12-09"
+  },
+  {
+   "id": "au_ea",
+   "url": "https://www.engineersaustralia.org.au/migrants/migration-skills-assessment",
+   "label_es": "Engineers Australia · Migration skills assessment",
+   "label_en": "Engineers Australia · Migration skills assessment",
+   "status": "verified",
+   "last_verified": "2026-12-09"
+  },
+  {
+   "id": "au_tra",
+   "url": "https://www.tradesrecognitionaustralia.gov.au/programs/migration-skills-assessment",
+   "label_es": "Trades Recognition Australia · Migration Skills Assessment",
+   "label_en": "Trades Recognition Australia · Migration Skills Assessment",
+   "status": "verified",
+   "last_verified": "2026-12-09"
+  },
+  {
+   "id": "au_dewr",
+   "url": "https://www.dewr.gov.au/assessing-authority-policy-and-assurance/skills-assessment-faqs",
+   "label_es": "DEWR · Skills assessment FAQs",
+   "label_en": "DEWR · Skills assessment FAQs",
+   "status": "verified",
+   "last_verified": "2026-12-09"
+  },
+  {
+   "id": "au_ahpra",
+   "url": "https://www.ahpra.gov.au/",
+   "label_es": "AHPRA",
+   "label_en": "AHPRA",
+   "status": "verify",
+   "last_verified": null
+  },
+  {
+   "id": "eu_getting",
+   "url": "https://employment-social-affairs.ec.europa.eu/policies-and-activities/skills-and-qualifications/recognition-professional-qualifications/getting-recognition-professional-qualifications_en",
+   "label_es": "Comisión Europea · Obtener el reconocimiento",
+   "label_en": "European Commission · Getting recognition",
+   "status": "verified",
+   "last_verified": "2026-12-09"
+  },
+  {
+   "id": "eu_auto",
+   "url": "https://employment-social-affairs.ec.europa.eu/policies-and-activities/skills-and-qualifications/recognition-professional-qualifications/automatic-recognition_en",
+   "label_es": "Comisión Europea · Reconocimiento automático",
+   "label_en": "European Commission · Automatic recognition",
+   "status": "verified",
+   "last_verified": "2026-12-09"
+  },
+  {
+   "id": "eu_regprof",
+   "url": "https://ec.europa.eu/growth/tools-databases/regprof/home",
+   "label_es": "Comisión Europea · Base de datos de profesiones reguladas",
+   "label_en": "European Commission · Regulated professions database",
+   "status": "verified",
+   "last_verified": "2026-12-09"
+  },
+  {
+   "id": "hcch",
+   "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+   "label_es": "HCCH · Tabla de estado del Convenio de la Apostilla",
+   "label_en": "HCCH · Apostille Convention status table",
+   "status": "verified",
+   "last_verified": "2026-12-09",
+   "expect": [
+    "Status table"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "es_t": "¿Sabías que el Departamento de Educación de EE. UU. no evalúa títulos extranjeros?",
+   "en_t": "Did you know the U.S. Department of Education does not evaluate foreign degrees?",
+   "es_b": "Para trabajar o estudiar en EE. UU., la mayoría pide un informe de una evaluadora de credenciales, como las que forman NACES.",
+   "en_b": "To work or study in the U.S., most employers and schools ask for a report from a credential evaluator, such as NACES members.",
+   "source": "us_ed",
+   "dest": "US"
+  },
+  {
+   "es_t": "¿Sabías que tu título extranjero no tiene efectos en España por sí solo?",
+   "en_t": "Did you know your foreign degree has no effect in Spain on its own?",
+   "es_b": "Homologación para ejercer una profesión regulada; equivalencia para nivel de Grado o Máster. Tasa oficial: 166,50 €.",
+   "en_b": "Homologación to practise a regulated profession; equivalencia for Grado or Máster level. Official fee: €166.50.",
+   "source": "es_tasa",
+   "dest": "ES"
+  },
+  {
+   "es_t": "Novedad en España: nuevo Real Decreto para reconocer títulos extranjeros",
+   "en_t": "New in Spain: new royal decree for recognising foreign degrees",
+   "es_b": "El RD 1074/2026 entra en vigor el 17 de enero de 2027. Si ya tienes una solicitud en trámite, no presentes otra.",
+   "en_b": "RD 1074/2026 enters into force on 17 January 2027. If you already have an application in progress, do not file another.",
+   "source": "es_nuevo",
+   "dest": "ES"
+  },
+  {
+   "es_t": "¿Sabías que UK ENIC compara tu título con el sistema británico?",
+   "en_t": "Did you know UK ENIC compares your degree with the UK system?",
+   "es_b": "La Statement of Comparability cuesta 69,60 £ con e-Statement, según su web oficial.",
+   "en_b": "The Statement of Comparability costs £69.60 including an e-Statement, according to its official website.",
+   "source": "uk_cost",
+   "dest": "GB"
+  },
+  {
+   "es_t": "Canadá: ¿qué es la ECA y quién la hace?",
+   "en_t": "Canada: what is an ECA and who issues it?",
+   "es_b": "IRCC acepta evaluaciones de organizaciones designadas como WES, ICAS o la Univ. de Toronto (CES).",
+   "en_b": "IRCC accepts assessments from designated organisations such as WES, ICAS or the University of Toronto (CES).",
+   "source": "ca_eca",
+   "dest": "CA"
+  },
+  {
+   "es_t": "Alemania: antes de pedir nada, mira anabin",
+   "en_t": "Germany: before applying for anything, check anabin",
+   "es_b": "Es la base de datos oficial y gratuita sobre universidades y títulos extranjeros.",
+   "en_b": "It is the official, free database of foreign institutions and degrees.",
+   "source": "de_anabin",
+   "dest": "DE"
+  },
+  {
+   "es_t": "¿Tu permiso de conducir se canjea en España?",
+   "en_t": "Can your driving licence be exchanged in Spain?",
+   "es_b": "La DGT lista los países con convenio (Argentina, Colombia, Perú, Ecuador, R. Dominicana…) y el canje de coche/moto no exige pruebas. México y Venezuela no figuran en la lista.",
+   "en_b": "The DGT lists countries with agreements (Argentina, Colombia, Peru, Ecuador, Dominican Republic…) and car/motorcycle exchange needs no tests. Mexico and Venezuela are not on the list.",
+   "source": "dgt_table",
+   "dest": "LIC"
+  },
+  {
+   "es_t": "Carnet extranjero en EE. UU.: depende del estado",
+   "en_t": "Foreign licence in the U.S.: it depends on the state",
+   "es_b": "Texas tiene reciprocidad con Francia, Alemania, Corea del Sur, EAU y Taiwán. Virginia, Florida y Colorado también tienen listas propias.",
+   "en_b": "Texas has reciprocity with France, Germany, South Korea, the UAE and Taiwan. Virginia, Florida and Colorado have their own lists too.",
+   "source": "us_tx",
+   "dest": "LIC"
+  },
+  {
+   "es_t": "Médicos formados fuera de EE. UU.: el camino empieza en ECFMG",
+   "en_t": "Physicians trained outside the U.S.: the path starts at ECFMG",
+   "es_b": "Hay que aprobar USMLE Step 1 y Step 2 CK para la certificación ECFMG.",
+   "en_b": "You must pass USMLE Step 1 and Step 2 CK for ECFMG Certification.",
+   "source": "us_ecfmg",
+   "dest": "US"
+  },
+  {
+   "es_t": "Canadá ya acepta la apostilla",
+   "en_t": "Canada now accepts the apostille",
+   "es_b": "El Convenio de la Apostilla entró en vigor para Canadá el 11 de enero de 2024, según la tabla de la HCCH.",
+   "en_b": "The Apostille Convention entered into force for Canada on 11 January 2024, according to the HCCH table.",
+   "source": "hcch",
+   "dest": "CA"
+  }
+ ],
+ "routes": {
+  "AR-US": {
+   "official_sources": 12
+  },
+  "AR-ES": {
+   "official_sources": 11
+  },
+  "AR-CA": {
+   "official_sources": 4
+  },
+  "AR-GB": {
+   "official_sources": 7
+  },
+  "AR-MX": {
+   "official_sources": 4
+  },
+  "AR-DE": {
+   "official_sources": 5
+  },
+  "AR-AU": {
+   "official_sources": 8
+  },
+  "CO-US": {
+   "official_sources": 12
+  },
+  "CO-ES": {
+   "official_sources": 11
+  },
+  "CO-CA": {
+   "official_sources": 4
+  },
+  "CO-GB": {
+   "official_sources": 7
+  },
+  "CO-MX": {
+   "official_sources": 4
+  },
+  "CO-DE": {
+   "official_sources": 5
+  },
+  "CO-AU": {
+   "official_sources": 8
+  },
+  "MX-US": {
+   "official_sources": 12
+  },
+  "MX-ES": {
+   "official_sources": 11
+  },
+  "MX-CA": {
+   "official_sources": 4
+  },
+  "MX-GB": {
+   "official_sources": 7
+  },
+  "MX-DE": {
+   "official_sources": 5
+  },
+  "MX-AU": {
+   "official_sources": 8
+  },
+  "VE-US": {
+   "official_sources": 12
+  },
+  "VE-ES": {
+   "official_sources": 11
+  },
+  "VE-CA": {
+   "official_sources": 4
+  },
+  "VE-GB": {
+   "official_sources": 7
+  },
+  "VE-MX": {
+   "official_sources": 4
+  },
+  "VE-DE": {
+   "official_sources": 5
+  },
+  "VE-AU": {
+   "official_sources": 8
+  },
+  "CU-US": {
+   "official_sources": 12
+  },
+  "CU-ES": {
+   "official_sources": 11
+  },
+  "CU-CA": {
+   "official_sources": 4
+  },
+  "CU-GB": {
+   "official_sources": 7
+  },
+  "CU-MX": {
+   "official_sources": 4
+  },
+  "CU-DE": {
+   "official_sources": 5
+  },
+  "CU-AU": {
+   "official_sources": 8
+  },
+  "PE-US": {
+   "official_sources": 12
+  },
+  "PE-ES": {
+   "official_sources": 11
+  },
+  "PE-CA": {
+   "official_sources": 4
+  },
+  "PE-GB": {
+   "official_sources": 7
+  },
+  "PE-MX": {
+   "official_sources": 4
+  },
+  "PE-DE": {
+   "official_sources": 5
+  },
+  "PE-AU": {
+   "official_sources": 8
+  },
+  "EC-US": {
+   "official_sources": 12
+  },
+  "EC-ES": {
+   "official_sources": 11
+  },
+  "EC-CA": {
+   "official_sources": 4
+  },
+  "EC-GB": {
+   "official_sources": 7
+  },
+  "EC-MX": {
+   "official_sources": 4
+  },
+  "EC-DE": {
+   "official_sources": 5
+  },
+  "EC-AU": {
+   "official_sources": 8
+  },
+  "DO-US": {
+   "official_sources": 12
+  },
+  "DO-ES": {
+   "official_sources": 11
+  },
+  "DO-CA": {
+   "official_sources": 4
+  },
+  "DO-GB": {
+   "official_sources": 7
+  },
+  "DO-MX": {
+   "official_sources": 4
+  },
+  "DO-DE": {
+   "official_sources": 5
+  },
+  "DO-AU": {
+   "official_sources": 8
+  },
+  "ES-US": {
+   "official_sources": 12
+  },
+  "ES-CA": {
+   "official_sources": 4
+  },
+  "ES-GB": {
+   "official_sources": 7
+  },
+  "ES-MX": {
+   "official_sources": 4
+  },
+  "ES-DE": {
+   "official_sources": 5
+  },
+  "ES-AU": {
+   "official_sources": 8
+  },
+  "OTHER-US": {
+   "official_sources": 12
+  },
+  "OTHER-ES": {
+   "official_sources": 11
+  },
+  "OTHER-CA": {
+   "official_sources": 4
+  },
+  "OTHER-GB": {
+   "official_sources": 7
+  },
+  "OTHER-MX": {
+   "official_sources": 4
+  },
+  "OTHER-DE": {
+   "official_sources": 5
+  },
+  "OTHER-AU": {
+   "official_sources": 8
+  }
+ },
+ "destinations_order": [
+  "US",
+  "ES",
+  "CA",
+  "GB",
+  "MX",
+  "DE",
+  "AU",
+  "EU"
+ ]
+}

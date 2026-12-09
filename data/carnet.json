@@ -1,0 +1,1948 @@
+{
+ "version": 1,
+ "updated": "2026-12-09",
+ "verified_on": "2026-12-09",
+ "disclaimer_es": "Información general, no asesoría legal. Las normas de tráfico y de canje cambian: comprueba siempre la web oficial del organismo antes de conducir o de solicitar.",
+ "disclaimer_en": "General information, not legal advice. Driving and exchange rules change: always check the official agency website before driving or applying.",
+ "spain": {
+  "country": {
+   "es": "España",
+   "en": "Spain"
+  },
+  "authority": {
+   "es": "Dirección General de Tráfico (DGT)",
+   "en": "Directorate-General of Traffic (DGT)"
+  },
+  "apply_url": "https://sede.dgt.gob.es/es/permisos-de-conducir/canjes-de-permisos/canjes-de-permisos-extranjeros/",
+  "list_url": "https://www.dgt.es/nuestros-servicios/permisos-de-conducir/permisos-extranjeros-y-de-fuerzas-y-cuerpos-de-seguridad/canjes-de-permisos/paises-con-convenio-de-canjes/",
+  "rules": {
+   "es": [
+    "Si vienes de la UE o del EEE (Islandia, Liechtenstein y Noruega), puedes conducir con tu permiso mientras esté en vigor.",
+    "Si vienes de fuera de la UE/EEE, tu permiso solo es válido durante seis meses contados desde que adquieres la residencia normal en España; después debes canjearlo si quieres seguir conduciendo.",
+    "El canje solo es posible si eres residente en España, tu permiso está en vigor y existe convenio con el país que lo expidió (tabla de abajo).",
+    "No se pueden canjear permisos obtenidos en fecha posterior a la firma del convenio cuando su titular ya era residente legal en España.",
+    "Se entrega siempre el permiso extranjero original. Con la solicitud registrada recibes un permiso temporal (6 meses de conducción, según la DGT).",
+    "Si tu país no está en la lista, no hay canje: hay que obtener el permiso español.",
+    "Los permisos de camión y autobús suelen exigir pruebas adicionales y tasa distinta (ver tabla)."
+   ],
+   "en": [
+    "If you come from the EU or EEA (Iceland, Liechtenstein, Norway), you can drive on your licence while it remains valid.",
+    "If you come from outside the EU/EEA, your licence is only valid for six months from the moment you become a normal resident in Spain; after that you must exchange it to keep driving.",
+    "An exchange is only possible if you are a resident in Spain, your licence is valid and Spain has an agreement with the issuing country (table below).",
+    "Licences obtained after the agreement was signed cannot be exchanged if the holder was already a legal resident in Spain at the time.",
+    "You always hand in the original foreign licence. Once your application is registered you receive a provisional permit (6 months of driving, according to the DGT).",
+    "If your country is not on the list, there is no exchange: you must obtain the Spanish licence.",
+    "Truck and bus licences usually require additional tests and a different fee (see table)."
+   ]
+  },
+  "steps": {
+   "es": [
+    "Comprueba tu país en la tabla oficial de la DGT y si tu permiso cumple (en vigor, sin haberlo obtenido siendo ya residente legal en España).",
+    "Entra en la sede electrónica de la DGT, elige el país de origen del permiso y sigue el asistente (puede pedirse una validación previa con el país emisor).",
+    "Rellena la solicitud de canje (en papel, impreso oficial Mod. 03; en línea, el formulario de registro) e indica qué permisos quieres canjear.",
+    "Paga la tasa que figura en la tabla (II.3 para moto o coche; II.1 si hay pruebas de camión o autobús).",
+    "Pide cita en tu Jefatura Provincial de Tráfico, entrega el permiso extranjero original y recoge tu permiso temporal.",
+    "Consulta en la sede si te piden certificado médico de aptitud u otros documentos: la DGT los detalla por país (verificar con la fuente oficial)."
+   ],
+   "en": [
+    "Check your country in the official DGT table and make sure your licence qualifies (valid, and not obtained while you were already a legal resident in Spain).",
+    "Go to the DGT online office, choose the country that issued your licence and follow the wizard (a prior validation with the issuing country may be requested).",
+    "Fill in the exchange application (paper: official form Mod. 03; online: the registration form) and say which categories you want to exchange.",
+    "Pay the fee shown in the table (II.3 for motorcycle or car; II.1 if truck or bus tests apply).",
+    "Book an appointment at your Provincial Traffic Office, hand in the original foreign licence and collect your provisional permit.",
+    "Check on the DGT site whether a medical fitness certificate or other documents are requested: the DGT details them by country (verify with the official source)."
+   ]
+  },
+  "visitors": {
+   "es": "Estancias cortas: puedes conducir con un permiso extranjero válido expedido conforme a los modelos de las Convenciones de Ginebra o Viena; si no, necesitas el Permiso Internacional. Comprueba los detalles en la DGT (verificar con la fuente oficial).",
+   "en": "Short stays: you can drive with a valid foreign licence issued under the Geneva or Vienna Convention models; otherwise you need an International Driving Permit. Check the details with the DGT (verify with the official source)."
+  },
+  "fees": {
+   "car_moto_eur": 28.87,
+   "truck_bus_eur": 94.05,
+   "note_es": "Tasas que publica la DGT en su tabla de canjes (códigos II.3 y II.1).",
+   "note_en": "Fees published by the DGT in its exchange table (codes II.3 and II.1)."
+  },
+  "countries": [
+   {
+    "iso": "AD",
+    "es": "Andorra",
+    "en": "Andorra",
+    "in_force": "03/02/2000",
+    "modified": null,
+    "car_moto": {
+     "tests_es": "Sin pruebas",
+     "tests_en": "No tests",
+     "fee_eur": 28.87,
+     "fee_code": "II.3"
+    },
+    "truck_bus": {
+     "tests_es": "Consulta la tabla oficial de la DGT (verificar con la fuente oficial)",
+     "tests_en": "See the official DGT table (verify with the official source)",
+     "fee_eur": null,
+     "fee_code": null
+    }
+   },
+   {
+    "iso": "DZ",
+    "es": "Argelia",
+    "en": "Algeria",
+    "in_force": "06/10/2006",
+    "modified": null,
+    "car_moto": {
+     "tests_es": "Sin pruebas",
+     "tests_en": "No tests",
+     "fee_eur": 28.87,
+     "fee_code": "II.3"
+    },
+    "truck_bus": {
+     "tests_es": "Teórico específico + circulación",
+     "tests_en": "Specific theory test + driving test",
+     "fee_eur": 94.05,
+     "fee_code": "II.1"
+    }
+   },
+   {
+    "iso": "AR",
+    "es": "Argentina",
+    "en": "Argentina",
+    "in_force": "31/07/2002",
+    "modified": null,
+    "car_moto": {
+     "tests_es": "Sin pruebas",
+     "tests_en": "No tests",
+     "fee_eur": 28.87,
+     "fee_code": "II.3"
+    },
+    "truck_bus": {
+     "tests_es": "Circulación (prueba práctica)",
+     "tests_en": "Driving test",
+     "fee_eur": 94.05,
+     "fee_code": "II.1"
+    }
+   },
+   {
+    "iso": "BO",
+    "es": "Bolivia",
+    "en": "Bolivia",
+    "in_force": "23/11/2007",
+    "modified": null,
+    "car_moto": {
+     "tests_es": "Sin pruebas",
+     "tests_en": "No tests",
+     "fee_eur": 28.87,
+     "fee_code": "II.3"
+    },
+    "truck_bus": {
+     "tests_es": "Específico + circulación",
+     "tests_en": "Specific test + driving test",
+     "fee_eur": 94.05,
+     "fee_code": "II.1"
+    }
+   },
+   {
+    "iso": "BR",
+    "es": "Brasil",
+    "en": "Brazil",
+    "in_force": "07/04/2009",
+    "modified": null,
+    "car_moto": {
+     "tests_es": "Sin pruebas",
+     "tests_en": "No tests",
+     "fee_eur": 28.87,
+     "fee_code": "II.3"
+    },
+    "truck_bus": {
+     "tests_es": "Específico + circulación",
+     "tests_en": "Specific test + driving test",
+     "fee_eur": 94.05,
+     "fee_code": "II.1"
+    }
+   },
+   {
+    "iso": "CL",
+    "es": "Chile",
+    "en": "Chile",
+    "in_force": "10/06/2005",
+    "modified": null,
+    "car_moto": {
+     "tests_es": "Sin pruebas",
+     "tests_en": "No tests",
+     "fee_eur": 28.87,
+     "fee_code": "II.3"
+    },
+    "truck_bus": {
+     "tests_es": "Circulación (prueba práctica)",
+     "tests_en": "Driving test",
+     "fee_eur": 94.05,
+     "fee_code": "II.1"
+    }
+   },
+   {
+    "iso": "CO",
+    "es": "Colombia",
+    "en": "Colombia",
+    "in_force": "31/07/2003",
+    "modified": null,
+    "car_moto": {
+     "tests_es": "Sin pruebas",
+     "tests_en": "No tests",
+     "fee_eur": 28.87,
+     "fee_code": "II.3"
+    },
+    "truck_bus": {
+     "tests_es": "Específico + circulación",
+     "tests_en": "Specific test + driving test",
+     "fee_eur": 94.05,
+     "fee_code": "II.1"
+    }
+   },
+   {
+    "iso": "KR",
+    "es": "Corea del Sur",
+    "en": "South Korea",
+    "in_force": "14/01/2000",
+    "modified": null,
+    "car_moto": {
+     "tests_es": "Sin pruebas",
+     "tests_en": "No tests",
+     "fee_eur": 28.87,
+     "fee_code": "II.3"
+    },
+    "truck_bus": {
+     "tests_es": "Consulta la tabla oficial de la DGT (verificar con la fuente oficial)",
+     "tests_en": "See the official DGT table (verify with the official source)",
+     "fee_eur": null,
+     "fee_code": null
+    }
+   },
+   {
+    "iso": "CR",
+    "es": "Costa Rica",
+    "en": "Costa Rica",
+    "in_force": "10/08/2020",
+    "modified": null,
+    "car_moto": {
+     "tests_es": "Sin pruebas",
+     "tests_en": "No tests",
+     "fee_eur": 28.87,
+     "fee_code": "II.3"
+    },
+    "truck_bus": {
+     "tests_es": "Circulación (prueba práctica)",
+     "tests_en": "Driving test",
+     "fee_eur": 94.05,
+     "fee_code": "II.1"
+    }
+   },
+   {
+    "iso": "EC",
+    "es": "Ecuador",
+    "en": "Ecuador",
+    "in_force": "25/09/2003",
+    "modified": "14/09/2024",
+    "car_moto": {
+     "tests_es": "Sin pruebas",
+     "tests_en": "No tests",
+     "fee_eur": 28.87,
+     "fee_code": "II.3"
+    },
+    "truck_bus": {
+     "tests_es": "Específico + circulación",
+     "tests_en": "Specific test + driving test",
+     "fee_eur": 94.05,
+     "fee_code": "II.1"
+    }
+   },
+   {
+    "iso": "PH",
+    "es": "Filipinas",
+    "en": "Philippines",
+    "in_force": "21/09/2008",
+    "modified": null,
+    "car_moto": {
+     "tests_es": "Sin pruebas",
+     "tests_en": "No tests",
+     "fee_eur": 28.87,
+     "fee_code": "II.3"
+    },
+    "truck_bus": {
+     "tests_es": "Específico + circulación",
+     "tests_en": "Specific test + driving test",
+     "fee_eur": 94.05,
+     "fee_code": "II.1"
+    }
+   },
+   {
+    "iso": "GE",
+    "es": "Georgia",
+    "en": "Georgia",
+    "in_force": "29/09/2024",
+    "modified": null,
+    "car_moto": {
+     "tests_es": "Sin pruebas",
+     "tests_en": "No tests",
+     "fee_eur": 28.87,
+     "fee_code": "II.3"
+    },
+    "truck_bus": {
+     "tests_es": "Circulación (prueba práctica)",
+     "tests_en": "Driving test",
+     "fee_eur": 94.05,
+     "fee_code": "II.1"
+    }
+   },
+   {
+    "iso": "GT",
+    "es": "Guatemala",
+    "en": "Guatemala",
+    "in_force": "21/09/2008",
+    "modified": null,
+    "car_moto": {
+     "tests_es": "Sin pruebas",
+     "tests_en": "No tests",
+     "fee_eur": 28.87,
+     "fee_code": "II.3"
+    },
+    "truck_bus": {
+     "tests_es": "Específico + circulación",
+     "tests_en": "Specific test + driving test",
+     "fee_eur": 94.05,
+     "fee_code": "II.1"
+    }
+   },
+   {
+    "iso": "HN",
+    "es": "Honduras",
+    "en": "Honduras",
+    "in_force": "26/11/2024",
+    "modified": null,
+    "car_moto": {
+     "tests_es": "Sin pruebas",
+     "tests_en": "No tests",
+     "fee_eur": 28.87,
+     "fee_code": "II.3"
+    },
+    "truck_bus": {
+     "tests_es": "Circulación (prueba práctica)",
+     "tests_en": "Driving test",
+     "fee_eur": 94.05,
+     "fee_code": "II.1"
+    }
+   },
+   {
+    "iso": "JP",
+    "es": "Japón",
+    "en": "Japan",
+    "in_force": "21/01/2000",
+    "modified": null,
+    "car_moto": {
+     "tests_es": "Sin pruebas",
+     "tests_en": "No tests",
+     "fee_eur": 28.87,
+     "fee_code": "II.3"
+    },
+    "truck_bus": {
+     "tests_es": "Consulta la tabla oficial de la DGT (verificar con la fuente oficial)",
+     "tests_en": "See the official DGT table (verify with the official source)",
+     "fee_eur": null,
+     "fee_code": null
+    }
+   },
+   {
+    "iso": "MK",
+    "es": "Macedonia del Norte",
+    "en": "North Macedonia",
+    "in_force": "05/11/2011",
+    "modified": null,
+    "car_moto": {
+     "tests_es": "Sin pruebas",
+     "tests_en": "No tests",
+     "fee_eur": 28.87,
+     "fee_code": "II.3"
+    },
+    "truck_bus": {
+     "tests_es": "Específico + circulación",
+     "tests_en": "Specific test + driving test",
+     "fee_eur": 94.05,
+     "fee_code": "II.1"
+    }
+   },
+   {
+    "iso": "MA",
+    "es": "Marruecos",
+    "en": "Morocco",
+    "in_force": "08/06/2004",
+    "modified": "07/04/2024",
+    "car_moto": {
+     "tests_es": "Sin pruebas",
+     "tests_en": "No tests",
+     "fee_eur": 28.87,
+     "fee_code": "II.3"
+    },
+    "truck_bus": {
+     "tests_es": "Circulación (prueba práctica)",
+     "tests_en": "Driving test",
+     "fee_eur": 94.05,
+     "fee_code": "II.1"
+    }
+   },
+   {
+    "iso": "MD",
+    "es": "Moldavia",
+    "en": "Moldova",
+    "in_force": "29/09/2024",
+    "modified": null,
+    "car_moto": {
+     "tests_es": "Sin pruebas",
+     "tests_en": "No tests",
+     "fee_eur": 28.87,
+     "fee_code": "II.3"
+    },
+    "truck_bus": {
+     "tests_es": "Destreza en circuito cerrado + circulación",
+     "tests_en": "Closed-circuit skills test + driving test",
+     "fee_eur": 94.05,
+     "fee_code": "II.1"
+    }
+   },
+   {
+    "iso": "MC",
+    "es": "Mónaco",
+    "en": "Monaco",
+    "in_force": "13/11/2013",
+    "modified": null,
+    "car_moto": {
+     "tests_es": "Sin pruebas",
+     "tests_en": "No tests",
+     "fee_eur": 28.87,
+     "fee_code": "II.3"
+    },
+    "truck_bus": {
+     "tests_es": "Consulta la tabla oficial de la DGT (verificar con la fuente oficial)",
+     "tests_en": "See the official DGT table (verify with the official source)",
+     "fee_eur": null,
+     "fee_code": null
+    }
+   },
+   {
+    "iso": "NI",
+    "es": "Nicaragua",
+    "en": "Nicaragua",
+    "in_force": "02/01/2012",
+    "modified": null,
+    "car_moto": {
+     "tests_es": "Sin pruebas",
+     "tests_en": "No tests",
+     "fee_eur": 28.87,
+     "fee_code": "II.3"
+    },
+    "truck_bus": {
+     "tests_es": "Específico + circulación",
+     "tests_en": "Specific test + driving test",
+     "fee_eur": 94.05,
+     "fee_code": "II.1"
+    }
+   },
+   {
+    "iso": "NZ",
+    "es": "Nueva Zelanda",
+    "en": "New Zealand",
+    "in_force": "02/06/2023",
+    "modified": null,
+    "car_moto": {
+     "tests_es": "Sin pruebas",
+     "tests_en": "No tests",
+     "fee_eur": 28.87,
+     "fee_code": "II.3"
+    },
+    "truck_bus": {
+     "tests_es": "Consulta la tabla oficial de la DGT (verificar con la fuente oficial)",
+     "tests_en": "See the official DGT table (verify with the official source)",
+     "fee_eur": null,
+     "fee_code": null
+    }
+   },
+   {
+    "iso": "PA",
+    "es": "Panamá",
+    "en": "Panama",
+    "in_force": "11/07/2014",
+    "modified": null,
+    "car_moto": {
+     "tests_es": "Sin pruebas",
+     "tests_en": "No tests",
+     "fee_eur": 28.87,
+     "fee_code": "II.3"
+    },
+    "truck_bus": {
+     "tests_es": "Específico + circulación",
+     "tests_en": "Specific test + driving test",
+     "fee_eur": 94.05,
+     "fee_code": "II.1"
+    }
+   },
+   {
+    "iso": "PY",
+    "es": "Paraguay",
+    "en": "Paraguay",
+    "in_force": "28/10/2007",
+    "modified": null,
+    "car_moto": {
+     "tests_es": "Sin pruebas",
+     "tests_en": "No tests",
+     "fee_eur": 28.87,
+     "fee_code": "II.3"
+    },
+    "truck_bus": {
+     "tests_es": "Específico + circulación",
+     "tests_en": "Specific test + driving test",
+     "fee_eur": 94.05,
+     "fee_code": "II.1"
+    }
+   },
+   {
+    "iso": "PE",
+    "es": "Perú",
+    "en": "Peru",
+    "in_force": "28/01/2004",
+    "modified": null,
+    "car_moto": {
+     "tests_es": "Sin pruebas",
+     "tests_en": "No tests",
+     "fee_eur": 28.87,
+     "fee_code": "II.3"
+    },
+    "truck_bus": {
+     "tests_es": "Circulación (prueba práctica)",
+     "tests_en": "Driving test",
+     "fee_eur": 94.05,
+     "fee_code": "II.1"
+    }
+   },
+   {
+    "iso": "GB",
+    "es": "Reino Unido e Irlanda del Norte",
+    "en": "United Kingdom and Northern Ireland",
+    "in_force": "16/03/2023",
+    "modified": null,
+    "car_moto": {
+     "tests_es": "Sin pruebas",
+     "tests_en": "No tests",
+     "fee_eur": 28.87,
+     "fee_code": "II.3"
+    },
+    "truck_bus": {
+     "tests_es": "Consulta la tabla oficial de la DGT (verificar con la fuente oficial)",
+     "tests_en": "See the official DGT table (verify with the official source)",
+     "fee_eur": null,
+     "fee_code": null
+    }
+   },
+   {
+    "iso": "DO",
+    "es": "República Dominicana",
+    "en": "Dominican Republic",
+    "in_force": "16/01/2007",
+    "modified": null,
+    "car_moto": {
+     "tests_es": "Sin pruebas",
+     "tests_en": "No tests",
+     "fee_eur": 28.87,
+     "fee_code": "II.3"
+    },
+    "truck_bus": {
+     "tests_es": "Específico + circulación",
+     "tests_en": "Specific test + driving test",
+     "fee_eur": 94.05,
+     "fee_code": "II.1"
+    }
+   },
+   {
+    "iso": "SV",
+    "es": "El Salvador",
+    "en": "El Salvador",
+    "in_force": "24/06/2009",
+    "modified": null,
+    "car_moto": {
+     "tests_es": "Sin pruebas",
+     "tests_en": "No tests",
+     "fee_eur": 28.87,
+     "fee_code": "II.3"
+    },
+    "truck_bus": {
+     "tests_es": "Específico + circulación",
+     "tests_en": "Specific test + driving test",
+     "fee_eur": 94.05,
+     "fee_code": "II.1"
+    }
+   },
+   {
+    "iso": "RS",
+    "es": "Serbia",
+    "en": "Serbia",
+    "in_force": "11/03/2009",
+    "modified": "24/05/2017",
+    "car_moto": {
+     "tests_es": "Sin pruebas",
+     "tests_en": "No tests",
+     "fee_eur": 28.87,
+     "fee_code": "II.3"
+    },
+    "truck_bus": {
+     "tests_es": "Teórica + circulación",
+     "tests_en": "Theory test + driving test",
+     "fee_eur": 94.05,
+     "fee_code": "II.1"
+    }
+   },
+   {
+    "iso": "CH",
+    "es": "Suiza",
+    "en": "Switzerland",
+    "in_force": "02/07/1998",
+    "modified": null,
+    "car_moto": {
+     "tests_es": "Sin pruebas",
+     "tests_en": "No tests",
+     "fee_eur": 28.87,
+     "fee_code": "II.3"
+    },
+    "truck_bus": {
+     "tests_es": "Consulta la tabla oficial de la DGT (verificar con la fuente oficial)",
+     "tests_en": "See the official DGT table (verify with the official source)",
+     "fee_eur": null,
+     "fee_code": null
+    }
+   },
+   {
+    "iso": "TN",
+    "es": "Túnez",
+    "en": "Tunisia",
+    "in_force": "29/07/2011",
+    "modified": null,
+    "car_moto": {
+     "tests_es": "Sin pruebas",
+     "tests_en": "No tests",
+     "fee_eur": 28.87,
+     "fee_code": "II.3"
+    },
+    "truck_bus": {
+     "tests_es": "Específico + circulación",
+     "tests_en": "Specific test + driving test",
+     "fee_eur": 94.05,
+     "fee_code": "II.1"
+    }
+   },
+   {
+    "iso": "TR",
+    "es": "Turquía",
+    "en": "Turkey",
+    "in_force": "25/04/2011",
+    "modified": null,
+    "car_moto": {
+     "tests_es": "Sin pruebas",
+     "tests_en": "No tests",
+     "fee_eur": 28.87,
+     "fee_code": "II.3"
+    },
+    "truck_bus": {
+     "tests_es": "Específico + circulación",
+     "tests_en": "Specific test + driving test",
+     "fee_eur": 94.05,
+     "fee_code": "II.1"
+    }
+   },
+   {
+    "iso": "UA",
+    "es": "Ucrania",
+    "en": "Ukraine",
+    "in_force": "31/10/2010",
+    "modified": null,
+    "car_moto": {
+     "tests_es": "Sin pruebas",
+     "tests_en": "No tests",
+     "fee_eur": 28.87,
+     "fee_code": "II.3"
+    },
+    "truck_bus": {
+     "tests_es": "Circulación (prueba práctica)",
+     "tests_en": "Driving test",
+     "fee_eur": 94.05,
+     "fee_code": "II.1"
+    }
+   },
+   {
+    "iso": "UY",
+    "es": "Uruguay",
+    "en": "Uruguay",
+    "in_force": "05/11/2003",
+    "modified": null,
+    "car_moto": {
+     "tests_es": "Sin pruebas",
+     "tests_en": "No tests",
+     "fee_eur": 28.87,
+     "fee_code": "II.3"
+    },
+    "truck_bus": {
+     "tests_es": "Específico + circulación (C1, C1+E, C, C+E); para D solo circulación",
+     "tests_en": "Specific + driving test (C1, C1+E, C, C+E); for D driving test only",
+     "fee_eur": 94.05,
+     "fee_code": "II.1"
+    }
+   }
+  ],
+  "not_listed": [
+   {
+    "iso": "US",
+    "es": "Estados Unidos",
+    "en": "United States"
+   },
+   {
+    "iso": "MX",
+    "es": "México",
+    "en": "Mexico"
+   },
+   {
+    "iso": "VE",
+    "es": "Venezuela",
+    "en": "Venezuela"
+   },
+   {
+    "iso": "CU",
+    "es": "Cuba",
+    "en": "Cuba"
+   },
+   {
+    "iso": "CA",
+    "es": "Canadá",
+    "en": "Canada"
+   }
+  ],
+  "sources": [
+   {
+    "id": "dgt_table",
+    "url": "https://www.dgt.es/nuestros-servicios/permisos-de-conducir/permisos-extranjeros-y-de-fuerzas-y-cuerpos-de-seguridad/canjes-de-permisos/paises-con-convenio-de-canjes/",
+    "label_es": "DGT · Países con convenio de canjes (tabla oficial)",
+    "label_en": "DGT · Countries with exchange agreements (official table)",
+    "status": "verified",
+    "last_verified": "2026-12-09",
+    "expect": [
+     "28,87",
+     "94,05"
+    ]
+   },
+   {
+    "id": "dgt_sede",
+    "url": "https://sede.dgt.gob.es/es/permisos-de-conducir/canjes-de-permisos/canjes-de-permisos-extranjeros/",
+    "label_es": "Sede electrónica DGT · Canje de permisos extranjeros",
+    "label_en": "DGT online office · Foreign licence exchange",
+    "status": "verified",
+    "last_verified": "2026-12-09",
+    "expect": [
+     "seis meses"
+    ]
+   },
+   {
+    "id": "dgt_g4",
+    "url": "https://sede.dgt.gob.es/es/permisos-de-conducir/canjes-de-permisos/canjes-de-permisos-extranjeros/extracomunitarios/canje-paises-G4-CL-CP/",
+    "label_es": "Sede DGT · Canje de permisos de países extracomunitarios",
+    "label_en": "DGT online office · Exchange of non-EU licences",
+    "status": "verified",
+    "last_verified": "2026-12-09"
+   },
+   {
+    "id": "dgt_g3",
+    "url": "https://sede.dgt.gob.es/es/permisos-de-conducir/canjes-de-permisos/canjes-de-permisos-extranjeros/extracomunitarios/canje-paises-G3-SL-CP/index.html",
+    "label_es": "Sede DGT · Canje (Argentina, Perú, Uruguay)",
+    "label_en": "DGT online office · Exchange (Argentina, Peru, Uruguay)",
+    "status": "verified",
+    "last_verified": "2026-12-09"
+   },
+   {
+    "id": "dgt_foreign",
+    "url": "https://www.dgt.es/nuestros-servicios/permisos-de-conducir/permisos-extranjeros-y-de-fuerzas-y-cuerpos-de-seguridad/conducir-con-un-permiso-extranjero/",
+    "label_es": "DGT · Conducir con un permiso extranjero",
+    "label_en": "DGT · Driving with a foreign licence",
+    "status": "verified",
+    "last_verified": "2026-12-09"
+   },
+   {
+    "id": "dgt_idp",
+    "url": "https://www.dgt.es/nuestros-servicios/permisos-de-conducir/validez-de-tu-permiso-permiso-internacional/",
+    "label_es": "DGT · Permiso internacional y conducir en el extranjero",
+    "label_en": "DGT · International permit and driving abroad",
+    "status": "verified",
+    "last_verified": "2026-12-09"
+   }
+  ]
+ },
+ "us": {
+  "country": {
+   "es": "Estados Unidos",
+   "en": "United States"
+  },
+  "intro": {
+   "es": [
+    "En EE. UU. no hay una norma federal única: cada estado (y el Distrito de Columbia) decide cuánto tiempo puede conducir un visitante con permiso extranjero, cuándo debes sacar la licencia local como residente y si tu país tiene reciprocidad.",
+    "Los acuerdos de reciprocidad que aparecen con más frecuencia en las páginas oficiales de los estados son con Francia, Alemania, Corea del Sur y Taiwán (algunos estados añaden Canadá, Japón o Emiratos Árabes Unidos). No hemos encontrado en las páginas oficiales consultadas ningún acuerdo con España: si eres de España, espera examen escrito y de conducción salvo que tu estado diga lo contrario.",
+    "Si tu país no tiene reciprocidad, normalmente toca examen de visión, examen escrito y prueba de conducción."
+   ],
+   "en": [
+    "There is no single federal rule in the U.S.: each state (and the District of Columbia) decides how long a visitor may drive on a foreign licence, when you must get the local licence as a resident and whether your country has reciprocity.",
+    "The reciprocity agreements that appear most often on official state pages are with France, Germany, South Korea and Taiwan (some states add Canada, Japan or the United Arab Emirates). We found no agreement with Spain on the official pages we read: if you are from Spain, expect a written and a driving test unless your state says otherwise.",
+    "If your country has no reciprocity, you normally need a vision exam, a written exam and a driving test."
+   ]
+  },
+  "idp": {
+   "es": [
+    "El Permiso Internacional de Conducción es un documento complementario: no vale por sí solo y se usa siempre con el permiso nacional y el pasaporte.",
+    "El que expide la DGT tiene validez de un año y es un permiso temporal: si cambias de residencia a otro país, debes informarte allí del canje.",
+    "Se puede usar en los países que firmaron el convenio de Ginebra; cada país decide cuánto tiempo vale para visitantes (verificar con la fuente oficial)."
+   ],
+   "en": [
+    "The International Driving Permit is a complementary document: it is not valid on its own and is always used with your national licence and passport.",
+    "The one issued by the DGT is valid for one year and is a temporary permit: if you change residence to another country, you must find out there how to exchange your licence.",
+    "It can be used in countries that signed the Geneva Convention; each country decides how long it is valid for visitors (verify with the official source)."
+   ],
+   "url": "https://sede.dgt.gob.es/en/permisos-de-conducir/permiso-internacional/",
+   "source": {
+    "id": "dgt_ip",
+    "url": "https://sede.dgt.gob.es/en/permisos-de-conducir/permiso-internacional/",
+    "label_es": "Sede DGT · Permiso internacional",
+    "label_en": "DGT online office · International driving permit",
+    "status": "verified",
+    "last_verified": "2026-12-09"
+   }
+  },
+  "states": [
+   {
+    "abbr": "AL",
+    "name": "Alabama",
+    "agency": "Alabama Law Enforcement Agency (ALEA)",
+    "url": "https://www.alea.gov/dps/driver-license",
+    "foreign_url": null,
+    "reciprocity": null,
+    "rule_es": "Regla no comprobada todavía para este estado: consulta la web oficial del organismo antes de conducir o de pedir la licencia (verificar con la fuente oficial).",
+    "rule_en": "Rule not yet checked for this state: see the agency's official site before driving or applying (verify with the official source).",
+    "status": "verify",
+    "sources": [
+     {
+      "id": "us_al",
+      "url": "https://www.alea.gov/dps/driver-license",
+      "label_es": "Alabama Law Enforcement Agency (ALEA)",
+      "label_en": "Alabama Law Enforcement Agency (ALEA)",
+      "status": "verify",
+      "last_verified": null
+     }
+    ]
+   },
+   {
+    "abbr": "AK",
+    "name": "Alaska",
+    "agency": "Division of Motor Vehicles",
+    "url": "https://doa.alaska.gov/dmv/",
+    "foreign_url": null,
+    "reciprocity": null,
+    "rule_es": "Regla no comprobada todavía para este estado: consulta la web oficial del organismo antes de conducir o de pedir la licencia (verificar con la fuente oficial).",
+    "rule_en": "Rule not yet checked for this state: see the agency's official site before driving or applying (verify with the official source).",
+    "status": "verify",
+    "sources": [
+     {
+      "id": "us_ak",
+      "url": "https://doa.alaska.gov/dmv/",
+      "label_es": "Division of Motor Vehicles",
+      "label_en": "Division of Motor Vehicles",
+      "status": "verify",
+      "last_verified": null
+     }
+    ]
+   },
+   {
+    "abbr": "AZ",
+    "name": "Arizona",
+    "agency": "ADOT Motor Vehicle Division",
+    "url": "https://azdot.gov/mvd",
+    "foreign_url": null,
+    "reciprocity": null,
+    "rule_es": "Regla no comprobada todavía para este estado: consulta la web oficial del organismo antes de conducir o de pedir la licencia (verificar con la fuente oficial).",
+    "rule_en": "Rule not yet checked for this state: see the agency's official site before driving or applying (verify with the official source).",
+    "status": "verify",
+    "sources": [
+     {
+      "id": "us_az",
+      "url": "https://azdot.gov/mvd",
+      "label_es": "ADOT Motor Vehicle Division",
+      "label_en": "ADOT Motor Vehicle Division",
+      "status": "verify",
+      "last_verified": null
+     }
+    ]
+   },
+   {
+    "abbr": "AR",
+    "name": "Arkansas",
+    "agency": "Office of Driver Services (DFA)",
+    "url": "https://www.dfa.arkansas.gov/driver-services/",
+    "foreign_url": null,
+    "reciprocity": null,
+    "rule_es": "Regla no comprobada todavía para este estado: consulta la web oficial del organismo antes de conducir o de pedir la licencia (verificar con la fuente oficial).",
+    "rule_en": "Rule not yet checked for this state: see the agency's official site before driving or applying (verify with the official source).",
+    "status": "verify",
+    "sources": [
+     {
+      "id": "us_ar",
+      "url": "https://www.dfa.arkansas.gov/driver-services/",
+      "label_es": "Office of Driver Services (DFA)",
+      "label_en": "Office of Driver Services (DFA)",
+      "status": "verify",
+      "last_verified": null
+     }
+    ]
+   },
+   {
+    "abbr": "CA",
+    "name": "California",
+    "agency": "Department of Motor Vehicles",
+    "url": "https://www.dmv.ca.gov/",
+    "foreign_url": "https://www.dmv.ca.gov/portal/driver-licenses-identification-cards/driver-licenses-dl/",
+    "reciprocity": null,
+    "rule_es": "El DMV de California distingue tres situaciones; para quien tiene un permiso de otro país, la página oficial indica que hay que pasar las pruebas de conocimientos y la prueba práctica de conducción. Comprueba en la página oficial si tu país tiene alguna excepción (verificar con la fuente oficial).",
+    "rule_en": "California DMV distinguishes three situations; for holders of a licence from another country, the official page says you must pass the knowledge test(s) and the drive test. Check the official page for any country exception (verify with the official source).",
+    "status": "verified",
+    "sources": [
+     {
+      "id": "us_ca",
+      "url": "https://www.dmv.ca.gov/portal/driver-licenses-identification-cards/driver-licenses-dl/",
+      "label_es": "California DMV · Driver's licenses",
+      "label_en": "California DMV · Driver's licenses",
+      "status": "verified",
+      "last_verified": "2026-12-09"
+     }
+    ]
+   },
+   {
+    "abbr": "CO",
+    "name": "Colorado",
+    "agency": "Department of Revenue · Division of Motor Vehicles",
+    "url": "https://dmv.colorado.gov/",
+    "foreign_url": "https://dmv.colorado.gov/new-colorado-another-country",
+    "reciprocity": [
+     "CA",
+     "FR",
+     "DE",
+     "KR",
+     "TW"
+    ],
+    "rule_es": "Colorado tiene acuerdos con Canadá, Francia, Alemania, Corea del Sur y Taiwán. Si eres ciudadano o residente permanente y tienes un permiso válido de uno de esos países, no necesitas permiso de aprendizaje ni las pruebas escritas y de conducción. Para Taiwán hay que traer una declaración oficial de la Oficina Económica y Cultural de Taipéi en Denver. Los demás países: consulta la página oficial.",
+    "rule_en": "Colorado has agreements with Canada, France, Germany, South Korea and Taiwan. If you are a U.S. citizen or permanent resident with a valid licence from one of those countries, you do not need a permit or the written and driving skills tests. For Taiwan you must bring an official statement from the Taipei Economic and Cultural Office in Denver. Other countries: see the official page.",
+    "status": "verified",
+    "sources": [
+     {
+      "id": "us_co",
+      "url": "https://dmv.colorado.gov/new-colorado-another-country",
+      "label_es": "Colorado DMV · Out-of-country licence",
+      "label_en": "Colorado DMV · Out-of-country licence",
+      "status": "verified",
+      "last_verified": "2026-12-09",
+      "expect": [
+       "Reciprocal"
+      ]
+     }
+    ]
+   },
+   {
+    "abbr": "CT",
+    "name": "Connecticut",
+    "agency": "Department of Motor Vehicles",
+    "url": "https://portal.ct.gov/dmv",
+    "foreign_url": null,
+    "reciprocity": null,
+    "rule_es": "Regla no comprobada todavía para este estado: consulta la web oficial del organismo antes de conducir o de pedir la licencia (verificar con la fuente oficial).",
+    "rule_en": "Rule not yet checked for this state: see the agency's official site before driving or applying (verify with the official source).",
+    "status": "verify",
+    "sources": [
+     {
+      "id": "us_ct",
+      "url": "https://portal.ct.gov/dmv",
+      "label_es": "Department of Motor Vehicles",
+      "label_en": "Department of Motor Vehicles",
+      "status": "verify",
+      "last_verified": null
+     }
+    ]
+   },
+   {
+    "abbr": "DE",
+    "name": "Delaware",
+    "agency": "Division of Motor Vehicles",
+    "url": "https://dmv.de.gov/",
+    "foreign_url": null,
+    "reciprocity": null,
+    "rule_es": "Regla no comprobada todavía para este estado: consulta la web oficial del organismo antes de conducir o de pedir la licencia (verificar con la fuente oficial).",
+    "rule_en": "Rule not yet checked for this state: see the agency's official site before driving or applying (verify with the official source).",
+    "status": "verify",
+    "sources": [
+     {
+      "id": "us_de",
+      "url": "https://dmv.de.gov/",
+      "label_es": "Division of Motor Vehicles",
+      "label_en": "Division of Motor Vehicles",
+      "status": "verify",
+      "last_verified": null
+     }
+    ]
+   },
+   {
+    "abbr": "DC",
+    "name": "District of Columbia",
+    "agency": "Department of Motor Vehicles",
+    "url": "https://dmv.dc.gov/",
+    "foreign_url": null,
+    "reciprocity": null,
+    "rule_es": "Regla no comprobada todavía para este estado: consulta la web oficial del organismo antes de conducir o de pedir la licencia (verificar con la fuente oficial).",
+    "rule_en": "Rule not yet checked for this state: see the agency's official site before driving or applying (verify with the official source).",
+    "status": "verify",
+    "sources": [
+     {
+      "id": "us_dc",
+      "url": "https://dmv.dc.gov/",
+      "label_es": "Department of Motor Vehicles",
+      "label_en": "Department of Motor Vehicles",
+      "status": "verify",
+      "last_verified": null
+     }
+    ]
+   },
+   {
+    "abbr": "FL",
+    "name": "Florida",
+    "agency": "Florida Highway Safety and Motor Vehicles (FLHSMV)",
+    "url": "https://www.flhsmv.gov/",
+    "foreign_url": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf",
+    "reciprocity": [
+     "CA",
+     "FR",
+     "DE",
+     "TW",
+     "KR"
+    ],
+    "rule_es": "Según el manual oficial del conductor (edición 2023), las pruebas de conocimientos y de conducción de la Clase E se dispensan con un permiso válido de Canadá, Francia, Alemania (solo la prueba de conducción), Taiwán o Corea del Sur; la prueba de visión sigue siendo obligatoria. Para el resto de países hay que hacer ambas pruebas. Comprueba que la lista no haya cambiado desde esa edición (verificar con la fuente oficial).",
+    "rule_en": "According to the official driver handbook (2023 edition), the Class E knowledge and driving skills exams are waived with a valid licence from Canada, France, Germany (driving skills test only), Taiwan or South Korea; a vision exam is still required. All other countries take both exams. Check that the list has not changed since that edition (verify with the official source).",
+    "status": "verified",
+    "sources": [
+     {
+      "id": "us_fl",
+      "url": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf",
+      "label_es": "Florida · Class E Driver License Handbook (2023)",
+      "label_en": "Florida · Class E Driver License Handbook (2023)",
+      "status": "verified",
+      "last_verified": "2026-12-09"
+     },
+     {
+      "id": "us_fl2",
+      "url": "https://www.flhsmv.gov/driver-licenses-id-cards/driver-license-exams/",
+      "label_es": "FLHSMV · Driver license exams",
+      "label_en": "FLHSMV · Driver license exams",
+      "status": "verified",
+      "last_verified": "2026-12-09"
+     }
+    ]
+   },
+   {
+    "abbr": "GA",
+    "name": "Georgia",
+    "agency": "Department of Driver Services",
+    "url": "https://dds.georgia.gov/",
+    "foreign_url": null,
+    "reciprocity": null,
+    "rule_es": "Regla no comprobada todavía para este estado: consulta la web oficial del organismo antes de conducir o de pedir la licencia (verificar con la fuente oficial).",
+    "rule_en": "Rule not yet checked for this state: see the agency's official site before driving or applying (verify with the official source).",
+    "status": "verify",
+    "sources": [
+     {
+      "id": "us_ga",
+      "url": "https://dds.georgia.gov/",
+      "label_es": "Department of Driver Services",
+      "label_en": "Department of Driver Services",
+      "status": "verify",
+      "last_verified": null
+     }
+    ]
+   },
+   {
+    "abbr": "HI",
+    "name": "Hawaii",
+    "agency": "Hawaii Department of Transportation",
+    "url": "https://hidot.hawaii.gov/",
+    "foreign_url": null,
+    "reciprocity": null,
+    "rule_es": "Regla no comprobada todavía para este estado: consulta la web oficial del organismo antes de conducir o de pedir la licencia (verificar con la fuente oficial).",
+    "rule_en": "Rule not yet checked for this state: see the agency's official site before driving or applying (verify with the official source).",
+    "status": "verify",
+    "sources": [
+     {
+      "id": "us_hi",
+      "url": "https://hidot.hawaii.gov/",
+      "label_es": "Hawaii Department of Transportation",
+      "label_en": "Hawaii Department of Transportation",
+      "status": "verify",
+      "last_verified": null
+     }
+    ]
+   },
+   {
+    "abbr": "ID",
+    "name": "Idaho",
+    "agency": "Idaho Transportation Department · DMV",
+    "url": "https://itd.idaho.gov/dmv/",
+    "foreign_url": null,
+    "reciprocity": null,
+    "rule_es": "Regla no comprobada todavía para este estado: consulta la web oficial del organismo antes de conducir o de pedir la licencia (verificar con la fuente oficial).",
+    "rule_en": "Rule not yet checked for this state: see the agency's official site before driving or applying (verify with the official source).",
+    "status": "verify",
+    "sources": [
+     {
+      "id": "us_id",
+      "url": "https://itd.idaho.gov/dmv/",
+      "label_es": "Idaho Transportation Department · DMV",
+      "label_en": "Idaho Transportation Department · DMV",
+      "status": "verify",
+      "last_verified": null
+     }
+    ]
+   },
+   {
+    "abbr": "IL",
+    "name": "Illinois",
+    "agency": "Secretary of State · Driver Services",
+    "url": "https://www.ilsos.gov/departments/drivers/home.html",
+    "foreign_url": "https://www.ilsos.gov/services/newresidents.html",
+    "reciprocity": null,
+    "rule_es": "Illinois dice que puedes conducir con tu permiso válido de tu propio país durante tu estancia como visitante, y que el Permiso Internacional no es válido en Illinois (se recomienda una traducción al inglés). Para sacar la licencia de Illinois como residente se exigen examen de visión, escrito y de conducción. Comprueba excepciones en la página oficial.",
+    "rule_en": "Illinois says you may drive with your valid licence from your own country during a visit, and that the International Driving Permit is not valid in Illinois (an English translation is recommended). To obtain an Illinois licence as a resident you must pass vision, written and road exams. Check the official page for exceptions.",
+    "status": "verified",
+    "sources": [
+     {
+      "id": "us_il",
+      "url": "https://www.ilsos.gov/services/newresidents.html",
+      "label_es": "Illinois SOS · New to Illinois driving",
+      "label_en": "Illinois SOS · New to Illinois driving",
+      "status": "verified",
+      "last_verified": "2026-12-09"
+     },
+     {
+      "id": "us_il2",
+      "url": "https://www.ilsos.gov/services/newresidents/newresidentshowdoi.html",
+      "label_es": "Illinois SOS · New residents FAQ",
+      "label_en": "Illinois SOS · New residents FAQ",
+      "status": "verified",
+      "last_verified": "2026-12-09"
+     }
+    ]
+   },
+   {
+    "abbr": "IN",
+    "name": "Indiana",
+    "agency": "Bureau of Motor Vehicles",
+    "url": "https://www.in.gov/bmv/",
+    "foreign_url": null,
+    "reciprocity": null,
+    "rule_es": "Regla no comprobada todavía para este estado: consulta la web oficial del organismo antes de conducir o de pedir la licencia (verificar con la fuente oficial).",
+    "rule_en": "Rule not yet checked for this state: see the agency's official site before driving or applying (verify with the official source).",
+    "status": "verify",
+    "sources": [
+     {
+      "id": "us_in",
+      "url": "https://www.in.gov/bmv/",
+      "label_es": "Bureau of Motor Vehicles",
+      "label_en": "Bureau of Motor Vehicles",
+      "status": "verify",
+      "last_verified": null
+     }
+    ]
+   },
+   {
+    "abbr": "IA",
+    "name": "Iowa",
+    "agency": "Iowa DOT · Motor Vehicle Division",
+    "url": "https://iowadot.gov/mvd",
+    "foreign_url": null,
+    "reciprocity": null,
+    "rule_es": "Regla no comprobada todavía para este estado: consulta la web oficial del organismo antes de conducir o de pedir la licencia (verificar con la fuente oficial).",
+    "rule_en": "Rule not yet checked for this state: see the agency's official site before driving or applying (verify with the official source).",
+    "status": "verify",
+    "sources": [
+     {
+      "id": "us_ia",
+      "url": "https://iowadot.gov/mvd",
+      "label_es": "Iowa DOT · Motor Vehicle Division",
+      "label_en": "Iowa DOT · Motor Vehicle Division",
+      "status": "verify",
+      "last_verified": null
+     }
+    ]
+   },
+   {
+    "abbr": "KS",
+    "name": "Kansas",
+    "agency": "Department of Revenue · Driver Licensing",
+    "url": "https://www.ksrevenue.gov/dovindex.html",
+    "foreign_url": null,
+    "reciprocity": null,
+    "rule_es": "Regla no comprobada todavía para este estado: consulta la web oficial del organismo antes de conducir o de pedir la licencia (verificar con la fuente oficial).",
+    "rule_en": "Rule not yet checked for this state: see the agency's official site before driving or applying (verify with the official source).",
+    "status": "verify",
+    "sources": [
+     {
+      "id": "us_ks",
+      "url": "https://www.ksrevenue.gov/dovindex.html",
+      "label_es": "Department of Revenue · Driver Licensing",
+      "label_en": "Department of Revenue · Driver Licensing",
+      "status": "verify",
+      "last_verified": null
+     }
+    ]
+   },
+   {
+    "abbr": "KY",
+    "name": "Kentucky",
+    "agency": "Transportation Cabinet · Drive Kentucky",
+    "url": "https://drive.ky.gov/",
+    "foreign_url": null,
+    "reciprocity": null,
+    "rule_es": "Regla no comprobada todavía para este estado: consulta la web oficial del organismo antes de conducir o de pedir la licencia (verificar con la fuente oficial).",
+    "rule_en": "Rule not yet checked for this state: see the agency's official site before driving or applying (verify with the official source).",
+    "status": "verify",
+    "sources": [
+     {
+      "id": "us_ky",
+      "url": "https://drive.ky.gov/",
+      "label_es": "Transportation Cabinet · Drive Kentucky",
+      "label_en": "Transportation Cabinet · Drive Kentucky",
+      "status": "verify",
+      "last_verified": null
+     }
+    ]
+   },
+   {
+    "abbr": "LA",
+    "name": "Louisiana",
+    "agency": "Office of Motor Vehicles",
+    "url": "https://www.expresslane.org/",
+    "foreign_url": null,
+    "reciprocity": null,
+    "rule_es": "Regla no comprobada todavía para este estado: consulta la web oficial del organismo antes de conducir o de pedir la licencia (verificar con la fuente oficial).",
+    "rule_en": "Rule not yet checked for this state: see the agency's official site before driving or applying (verify with the official source).",
+    "status": "verify",
+    "sources": [
+     {
+      "id": "us_la",
+      "url": "https://www.expresslane.org/",
+      "label_es": "Office of Motor Vehicles",
+      "label_en": "Office of Motor Vehicles",
+      "status": "verify",
+      "last_verified": null
+     }
+    ]
+   },
+   {
+    "abbr": "ME",
+    "name": "Maine",
+    "agency": "Bureau of Motor Vehicles",
+    "url": "https://www.maine.gov/sos/bmv/",
+    "foreign_url": null,
+    "reciprocity": null,
+    "rule_es": "Regla no comprobada todavía para este estado: consulta la web oficial del organismo antes de conducir o de pedir la licencia (verificar con la fuente oficial).",
+    "rule_en": "Rule not yet checked for this state: see the agency's official site before driving or applying (verify with the official source).",
+    "status": "verify",
+    "sources": [
+     {
+      "id": "us_me",
+      "url": "https://www.maine.gov/sos/bmv/",
+      "label_es": "Bureau of Motor Vehicles",
+      "label_en": "Bureau of Motor Vehicles",
+      "status": "verify",
+      "last_verified": null
+     }
+    ]
+   },
+   {
+    "abbr": "MD",
+    "name": "Maryland",
+    "agency": "Motor Vehicle Administration",
+    "url": "https://mva.maryland.gov/",
+    "foreign_url": null,
+    "reciprocity": null,
+    "rule_es": "Regla no comprobada todavía para este estado: consulta la web oficial del organismo antes de conducir o de pedir la licencia (verificar con la fuente oficial).",
+    "rule_en": "Rule not yet checked for this state: see the agency's official site before driving or applying (verify with the official source).",
+    "status": "verify",
+    "sources": [
+     {
+      "id": "us_md",
+      "url": "https://mva.maryland.gov/",
+      "label_es": "Motor Vehicle Administration",
+      "label_en": "Motor Vehicle Administration",
+      "status": "verify",
+      "last_verified": null
+     }
+    ]
+   },
+   {
+    "abbr": "MA",
+    "name": "Massachusetts",
+    "agency": "Registry of Motor Vehicles",
+    "url": "https://www.mass.gov/orgs/massachusetts-registry-of-motor-vehicles",
+    "foreign_url": null,
+    "reciprocity": null,
+    "rule_es": "Regla no comprobada todavía para este estado: consulta la web oficial del organismo antes de conducir o de pedir la licencia (verificar con la fuente oficial).",
+    "rule_en": "Rule not yet checked for this state: see the agency's official site before driving or applying (verify with the official source).",
+    "status": "verify",
+    "sources": [
+     {
+      "id": "us_ma",
+      "url": "https://www.mass.gov/orgs/massachusetts-registry-of-motor-vehicles",
+      "label_es": "Registry of Motor Vehicles",
+      "label_en": "Registry of Motor Vehicles",
+      "status": "verify",
+      "last_verified": null
+     }
+    ]
+   },
+   {
+    "abbr": "MI",
+    "name": "Michigan",
+    "agency": "Secretary of State",
+    "url": "https://www.michigan.gov/sos",
+    "foreign_url": null,
+    "reciprocity": null,
+    "rule_es": "Regla no comprobada todavía para este estado: consulta la web oficial del organismo antes de conducir o de pedir la licencia (verificar con la fuente oficial).",
+    "rule_en": "Rule not yet checked for this state: see the agency's official site before driving or applying (verify with the official source).",
+    "status": "verify",
+    "sources": [
+     {
+      "id": "us_mi",
+      "url": "https://www.michigan.gov/sos",
+      "label_es": "Secretary of State",
+      "label_en": "Secretary of State",
+      "status": "verify",
+      "last_verified": null
+     }
+    ]
+   },
+   {
+    "abbr": "MN",
+    "name": "Minnesota",
+    "agency": "Driver and Vehicle Services",
+    "url": "https://dps.mn.gov/divisions/dvs",
+    "foreign_url": null,
+    "reciprocity": null,
+    "rule_es": "Regla no comprobada todavía para este estado: consulta la web oficial del organismo antes de conducir o de pedir la licencia (verificar con la fuente oficial).",
+    "rule_en": "Rule not yet checked for this state: see the agency's official site before driving or applying (verify with the official source).",
+    "status": "verify",
+    "sources": [
+     {
+      "id": "us_mn",
+      "url": "https://dps.mn.gov/divisions/dvs",
+      "label_es": "Driver and Vehicle Services",
+      "label_en": "Driver and Vehicle Services",
+      "status": "verify",
+      "last_verified": null
+     }
+    ]
+   },
+   {
+    "abbr": "MS",
+    "name": "Mississippi",
+    "agency": "Department of Public Safety · Driver Services",
+    "url": "https://www.dps.ms.gov/driver-services",
+    "foreign_url": null,
+    "reciprocity": null,
+    "rule_es": "Regla no comprobada todavía para este estado: consulta la web oficial del organismo antes de conducir o de pedir la licencia (verificar con la fuente oficial).",
+    "rule_en": "Rule not yet checked for this state: see the agency's official site before driving or applying (verify with the official source).",
+    "status": "verify",
+    "sources": [
+     {
+      "id": "us_ms",
+      "url": "https://www.dps.ms.gov/driver-services",
+      "label_es": "Department of Public Safety · Driver Services",
+      "label_en": "Department of Public Safety · Driver Services",
+      "status": "verify",
+      "last_verified": null
+     }
+    ]
+   },
+   {
+    "abbr": "MO",
+    "name": "Missouri",
+    "agency": "Department of Revenue · Driver License",
+    "url": "https://dor.mo.gov/driver-license/",
+    "foreign_url": null,
+    "reciprocity": null,
+    "rule_es": "Regla no comprobada todavía para este estado: consulta la web oficial del organismo antes de conducir o de pedir la licencia (verificar con la fuente oficial).",
+    "rule_en": "Rule not yet checked for this state: see the agency's official site before driving or applying (verify with the official source).",
+    "status": "verify",
+    "sources": [
+     {
+      "id": "us_mo",
+      "url": "https://dor.mo.gov/driver-license/",
+      "label_es": "Department of Revenue · Driver License",
+      "label_en": "Department of Revenue · Driver License",
+      "status": "verify",
+      "last_verified": null
+     }
+    ]
+   },
+   {
+    "abbr": "MT",
+    "name": "Montana",
+    "agency": "Motor Vehicle Division",
+    "url": "https://dojmt.gov/driving/",
+    "foreign_url": null,
+    "reciprocity": null,
+    "rule_es": "Regla no comprobada todavía para este estado: consulta la web oficial del organismo antes de conducir o de pedir la licencia (verificar con la fuente oficial).",
+    "rule_en": "Rule not yet checked for this state: see the agency's official site before driving or applying (verify with the official source).",
+    "status": "verify",
+    "sources": [
+     {
+      "id": "us_mt",
+      "url": "https://dojmt.gov/driving/",
+      "label_es": "Motor Vehicle Division",
+      "label_en": "Motor Vehicle Division",
+      "status": "verify",
+      "last_verified": null
+     }
+    ]
+   },
+   {
+    "abbr": "NE",
+    "name": "Nebraska",
+    "agency": "Department of Motor Vehicles",
+    "url": "https://dmv.nebraska.gov/",
+    "foreign_url": null,
+    "reciprocity": null,
+    "rule_es": "Regla no comprobada todavía para este estado: consulta la web oficial del organismo antes de conducir o de pedir la licencia (verificar con la fuente oficial).",
+    "rule_en": "Rule not yet checked for this state: see the agency's official site before driving or applying (verify with the official source).",
+    "status": "verify",
+    "sources": [
+     {
+      "id": "us_ne",
+      "url": "https://dmv.nebraska.gov/",
+      "label_es": "Department of Motor Vehicles",
+      "label_en": "Department of Motor Vehicles",
+      "status": "verify",
+      "last_verified": null
+     }
+    ]
+   },
+   {
+    "abbr": "NV",
+    "name": "Nevada",
+    "agency": "Department of Motor Vehicles",
+    "url": "https://dmv.nv.gov/",
+    "foreign_url": null,
+    "reciprocity": null,
+    "rule_es": "Regla no comprobada todavía para este estado: consulta la web oficial del organismo antes de conducir o de pedir la licencia (verificar con la fuente oficial).",
+    "rule_en": "Rule not yet checked for this state: see the agency's official site before driving or applying (verify with the official source).",
+    "status": "verify",
+    "sources": [
+     {
+      "id": "us_nv",
+      "url": "https://dmv.nv.gov/",
+      "label_es": "Department of Motor Vehicles",
+      "label_en": "Department of Motor Vehicles",
+      "status": "verify",
+      "last_verified": null
+     }
+    ]
+   },
+   {
+    "abbr": "NH",
+    "name": "New Hampshire",
+    "agency": "Division of Motor Vehicles",
+    "url": "https://www.nh.gov/safety/divisions/dmv/",
+    "foreign_url": null,
+    "reciprocity": null,
+    "rule_es": "Regla no comprobada todavía para este estado: consulta la web oficial del organismo antes de conducir o de pedir la licencia (verificar con la fuente oficial).",
+    "rule_en": "Rule not yet checked for this state: see the agency's official site before driving or applying (verify with the official source).",
+    "status": "verify",
+    "sources": [
+     {
+      "id": "us_nh",
+      "url": "https://www.nh.gov/safety/divisions/dmv/",
+      "label_es": "Division of Motor Vehicles",
+      "label_en": "Division of Motor Vehicles",
+      "status": "verify",
+      "last_verified": null
+     }
+    ]
+   },
+   {
+    "abbr": "NJ",
+    "name": "New Jersey",
+    "agency": "Motor Vehicle Commission",
+    "url": "https://www.nj.gov/mvc/",
+    "foreign_url": null,
+    "reciprocity": null,
+    "rule_es": "Regla no comprobada todavía para este estado: consulta la web oficial del organismo antes de conducir o de pedir la licencia (verificar con la fuente oficial).",
+    "rule_en": "Rule not yet checked for this state: see the agency's official site before driving or applying (verify with the official source).",
+    "status": "verify",
+    "sources": [
+     {
+      "id": "us_nj",
+      "url": "https://www.nj.gov/mvc/",
+      "label_es": "Motor Vehicle Commission",
+      "label_en": "Motor Vehicle Commission",
+      "status": "verify",
+      "last_verified": null
+     }
+    ]
+   },
+   {
+    "abbr": "NM",
+    "name": "New Mexico",
+    "agency": "Motor Vehicle Division",
+    "url": "https://www.mvd.newmexico.gov/",
+    "foreign_url": null,
+    "reciprocity": null,
+    "rule_es": "Regla no comprobada todavía para este estado: consulta la web oficial del organismo antes de conducir o de pedir la licencia (verificar con la fuente oficial).",
+    "rule_en": "Rule not yet checked for this state: see the agency's official site before driving or applying (verify with the official source).",
+    "status": "verify",
+    "sources": [
+     {
+      "id": "us_nm",
+      "url": "https://www.mvd.newmexico.gov/",
+      "label_es": "Motor Vehicle Division",
+      "label_en": "Motor Vehicle Division",
+      "status": "verify",
+      "last_verified": null
+     }
+    ]
+   },
+   {
+    "abbr": "NY",
+    "name": "New York",
+    "agency": "Department of Motor Vehicles",
+    "url": "https://dmv.ny.gov/",
+    "foreign_url": "https://dmv.ny.gov/driver-license/drivers-from-other-countries",
+    "reciprocity": null,
+    "rule_es": "La página oficial «Drivers from Other Countries» explica que, al aprobar el examen práctico, debes entregar tu permiso extranjero al examinador del DMV; la ruta habitual incluye examen escrito y examen práctico. Consulta en la página oficial si tu país tiene alguna excepción (verificar con la fuente oficial). Para permisos de otros estados de EE. UU. el plazo de canje es de 30 días tras hacerte residente.",
+    "rule_en": "The official «Drivers from Other Countries» page explains that when you pass the road test you must give your foreign licence to the DMV road test examiner; the usual route includes a written test and a road test. Check the official page for any country exception (verify with the official source). For licences from other U.S. states the exchange deadline is 30 days after becoming a resident.",
+    "status": "verified",
+    "sources": [
+     {
+      "id": "us_ny",
+      "url": "https://dmv.ny.gov/driver-license/drivers-from-other-countries",
+      "label_es": "New York DMV · Drivers from other countries",
+      "label_en": "New York DMV · Drivers from other countries",
+      "status": "verified",
+      "last_verified": "2026-12-09"
+     },
+     {
+      "id": "us_ny2",
+      "url": "https://dmv.ny.gov/driver-license/exchange-out-of-state-driver-license",
+      "label_es": "New York DMV · Exchange an out-of-state licence",
+      "label_en": "New York DMV · Exchange an out-of-state licence",
+      "status": "verified",
+      "last_verified": "2026-12-09"
+     }
+    ]
+   },
+   {
+    "abbr": "NC",
+    "name": "North Carolina",
+    "agency": "Division of Motor Vehicles",
+    "url": "https://www.ncdot.gov/dmv/",
+    "foreign_url": null,
+    "reciprocity": null,
+    "rule_es": "Regla no comprobada todavía para este estado: consulta la web oficial del organismo antes de conducir o de pedir la licencia (verificar con la fuente oficial).",
+    "rule_en": "Rule not yet checked for this state: see the agency's official site before driving or applying (verify with the official source).",
+    "status": "verify",
+    "sources": [
+     {
+      "id": "us_nc",
+      "url": "https://www.ncdot.gov/dmv/",
+      "label_es": "Division of Motor Vehicles",
+      "label_en": "Division of Motor Vehicles",
+      "status": "verify",
+      "last_verified": null
+     }
+    ]
+   },
+   {
+    "abbr": "ND",
+    "name": "North Dakota",
+    "agency": "Driver License Division",
+    "url": "https://www.dot.nd.gov/divisions/driverslicense/",
+    "foreign_url": null,
+    "reciprocity": null,
+    "rule_es": "Regla no comprobada todavía para este estado: consulta la web oficial del organismo antes de conducir o de pedir la licencia (verificar con la fuente oficial).",
+    "rule_en": "Rule not yet checked for this state: see the agency's official site before driving or applying (verify with the official source).",
+    "status": "verify",
+    "sources": [
+     {
+      "id": "us_nd",
+      "url": "https://www.dot.nd.gov/divisions/driverslicense/",
+      "label_es": "Driver License Division",
+      "label_en": "Driver License Division",
+      "status": "verify",
+      "last_verified": null
+     }
+    ]
+   },
+   {
+    "abbr": "OH",
+    "name": "Ohio",
+    "agency": "Bureau of Motor Vehicles",
+    "url": "https://www.bmv.ohio.gov/",
+    "foreign_url": null,
+    "reciprocity": null,
+    "rule_es": "Regla no comprobada todavía para este estado: consulta la web oficial del organismo antes de conducir o de pedir la licencia (verificar con la fuente oficial).",
+    "rule_en": "Rule not yet checked for this state: see the agency's official site before driving or applying (verify with the official source).",
+    "status": "verify",
+    "sources": [
+     {
+      "id": "us_oh",
+      "url": "https://www.bmv.ohio.gov/",
+      "label_es": "Bureau of Motor Vehicles",
+      "label_en": "Bureau of Motor Vehicles",
+      "status": "verify",
+      "last_verified": null
+     }
+    ]
+   },
+   {
+    "abbr": "OK",
+    "name": "Oklahoma",
+    "agency": "Service Oklahoma",
+    "url": "https://oklahoma.gov/service.html",
+    "foreign_url": null,
+    "reciprocity": null,
+    "rule_es": "Regla no comprobada todavía para este estado: consulta la web oficial del organismo antes de conducir o de pedir la licencia (verificar con la fuente oficial).",
+    "rule_en": "Rule not yet checked for this state: see the agency's official site before driving or applying (verify with the official source).",
+    "status": "verify",
+    "sources": [
+     {
+      "id": "us_ok",
+      "url": "https://oklahoma.gov/service.html",
+      "label_es": "Service Oklahoma",
+      "label_en": "Service Oklahoma",
+      "status": "verify",
+      "last_verified": null
+     }
+    ]
+   },
+   {
+    "abbr": "OR",
+    "name": "Oregon",
+    "agency": "DMV Oregon",
+    "url": "https://www.oregon.gov/odot/dmv",
+    "foreign_url": null,
+    "reciprocity": null,
+    "rule_es": "Regla no comprobada todavía para este estado: consulta la web oficial del organismo antes de conducir o de pedir la licencia (verificar con la fuente oficial).",
+    "rule_en": "Rule not yet checked for this state: see the agency's official site before driving or applying (verify with the official source).",
+    "status": "verify",
+    "sources": [
+     {
+      "id": "us_or",
+      "url": "https://www.oregon.gov/odot/dmv",
+      "label_es": "DMV Oregon",
+      "label_en": "DMV Oregon",
+      "status": "verify",
+      "last_verified": null
+     }
+    ]
+   },
+   {
+    "abbr": "PA",
+    "name": "Pennsylvania",
+    "agency": "PennDOT · Driver and Vehicle Services",
+    "url": "https://www.dmv.pa.gov/",
+    "foreign_url": null,
+    "reciprocity": null,
+    "rule_es": "Regla no comprobada todavía para este estado: consulta la web oficial del organismo antes de conducir o de pedir la licencia (verificar con la fuente oficial).",
+    "rule_en": "Rule not yet checked for this state: see the agency's official site before driving or applying (verify with the official source).",
+    "status": "verify",
+    "sources": [
+     {
+      "id": "us_pa",
+      "url": "https://www.dmv.pa.gov/",
+      "label_es": "PennDOT · Driver and Vehicle Services",
+      "label_en": "PennDOT · Driver and Vehicle Services",
+      "status": "verify",
+      "last_verified": null
+     }
+    ]
+   },
+   {
+    "abbr": "RI",
+    "name": "Rhode Island",
+    "agency": "Division of Motor Vehicles",
+    "url": "https://dmv.ri.gov/",
+    "foreign_url": null,
+    "reciprocity": null,
+    "rule_es": "Regla no comprobada todavía para este estado: consulta la web oficial del organismo antes de conducir o de pedir la licencia (verificar con la fuente oficial).",
+    "rule_en": "Rule not yet checked for this state: see the agency's official site before driving or applying (verify with the official source).",
+    "status": "verify",
+    "sources": [
+     {
+      "id": "us_ri",
+      "url": "https://dmv.ri.gov/",
+      "label_es": "Division of Motor Vehicles",
+      "label_en": "Division of Motor Vehicles",
+      "status": "verify",
+      "last_verified": null
+     }
+    ]
+   },
+   {
+    "abbr": "SC",
+    "name": "South Carolina",
+    "agency": "Department of Motor Vehicles",
+    "url": "https://www.scdmvonline.com/",
+    "foreign_url": null,
+    "reciprocity": null,
+    "rule_es": "Regla no comprobada todavía para este estado: consulta la web oficial del organismo antes de conducir o de pedir la licencia (verificar con la fuente oficial).",
+    "rule_en": "Rule not yet checked for this state: see the agency's official site before driving or applying (verify with the official source).",
+    "status": "verify",
+    "sources": [
+     {
+      "id": "us_sc",
+      "url": "https://www.scdmvonline.com/",
+      "label_es": "Department of Motor Vehicles",
+      "label_en": "Department of Motor Vehicles",
+      "status": "verify",
+      "last_verified": null
+     }
+    ]
+   },
+   {
+    "abbr": "SD",
+    "name": "South Dakota",
+    "agency": "Driver Licensing Program",
+    "url": "https://dps.sd.gov/driver-licensing",
+    "foreign_url": null,
+    "reciprocity": null,
+    "rule_es": "Regla no comprobada todavía para este estado: consulta la web oficial del organismo antes de conducir o de pedir la licencia (verificar con la fuente oficial).",
+    "rule_en": "Rule not yet checked for this state: see the agency's official site before driving or applying (verify with the official source).",
+    "status": "verify",
+    "sources": [
+     {
+      "id": "us_sd",
+      "url": "https://dps.sd.gov/driver-licensing",
+      "label_es": "Driver Licensing Program",
+      "label_en": "Driver Licensing Program",
+      "status": "verify",
+      "last_verified": null
+     }
+    ]
+   },
+   {
+    "abbr": "TN",
+    "name": "Tennessee",
+    "agency": "Department of Safety · Driver Services",
+    "url": "https://www.tn.gov/safety/driver-services.html",
+    "foreign_url": null,
+    "reciprocity": null,
+    "rule_es": "Regla no comprobada todavía para este estado: consulta la web oficial del organismo antes de conducir o de pedir la licencia (verificar con la fuente oficial).",
+    "rule_en": "Rule not yet checked for this state: see the agency's official site before driving or applying (verify with the official source).",
+    "status": "verify",
+    "sources": [
+     {
+      "id": "us_tn",
+      "url": "https://www.tn.gov/safety/driver-services.html",
+      "label_es": "Department of Safety · Driver Services",
+      "label_en": "Department of Safety · Driver Services",
+      "status": "verify",
+      "last_verified": null
+     }
+    ]
+   },
+   {
+    "abbr": "TX",
+    "name": "Texas",
+    "agency": "Department of Public Safety (DPS)",
+    "url": "https://www.dps.texas.gov/section/driver-license",
+    "foreign_url": "https://www.dps.texas.gov/section/driver-license/moving-texas-guide-driver-licenses-and-ids",
+    "reciprocity": [
+     "FR",
+     "DE",
+     "KR",
+     "AE",
+     "TW"
+    ],
+    "rule_es": "Texas tiene reciprocidad con Francia, Alemania, Corea del Sur, Emiratos Árabes Unidos y Taiwán: con un permiso válido de esos países, las pruebas de conocimientos y de conducción pueden dispensarse (salvo que decidas conservar tu permiso extranjero). Con permisos de otros países hay que hacer los exámenes.",
+    "rule_en": "Texas has licence reciprocity with France, Germany, South Korea, the United Arab Emirates and Taiwan: with a valid, unexpired licence from one of those countries the knowledge and skills exams may be waived (unless you choose to keep your foreign licence). Licences from other countries require the exams.",
+    "status": "verified",
+    "sources": [
+     {
+      "id": "us_tx",
+      "url": "https://www.dps.texas.gov/section/driver-license/moving-texas-guide-driver-licenses-and-ids",
+      "label_es": "Texas DPS · Moving to Texas guide",
+      "label_en": "Texas DPS · Moving to Texas guide",
+      "status": "verified",
+      "last_verified": "2026-12-09",
+      "expect": [
+       "reciprocity"
+      ]
+     }
+    ]
+   },
+   {
+    "abbr": "UT",
+    "name": "Utah",
+    "agency": "Driver License Division",
+    "url": "https://dld.utah.gov/",
+    "foreign_url": null,
+    "reciprocity": null,
+    "rule_es": "Regla no comprobada todavía para este estado: consulta la web oficial del organismo antes de conducir o de pedir la licencia (verificar con la fuente oficial).",
+    "rule_en": "Rule not yet checked for this state: see the agency's official site before driving or applying (verify with the official source).",
+    "status": "verify",
+    "sources": [
+     {
+      "id": "us_ut",
+      "url": "https://dld.utah.gov/",
+      "label_es": "Driver License Division",
+      "label_en": "Driver License Division",
+      "status": "verify",
+      "last_verified": null
+     }
+    ]
+   },
+   {
+    "abbr": "VT",
+    "name": "Vermont",
+    "agency": "Department of Motor Vehicles",
+    "url": "https://dmv.vermont.gov/",
+    "foreign_url": null,
+    "reciprocity": null,
+    "rule_es": "Regla no comprobada todavía para este estado: consulta la web oficial del organismo antes de conducir o de pedir la licencia (verificar con la fuente oficial).",
+    "rule_en": "Rule not yet checked for this state: see the agency's official site before driving or applying (verify with the official source).",
+    "status": "verify",
+    "sources": [
+     {
+      "id": "us_vt",
+      "url": "https://dmv.vermont.gov/",
+      "label_es": "Department of Motor Vehicles",
+      "label_en": "Department of Motor Vehicles",
+      "status": "verify",
+      "last_verified": null
+     }
+    ]
+   },
+   {
+    "abbr": "VA",
+    "name": "Virginia",
+    "agency": "Department of Motor Vehicles",
+    "url": "https://www.dmv.virginia.gov/",
+    "foreign_url": "https://www.dmv.virginia.gov/licenses-ids/license/applying/exchange-foreign-dl",
+    "reciprocity": [
+     "FR",
+     "DE",
+     "KR",
+     "TW"
+    ],
+    "rule_es": "Virginia reconoce como «recíprocos» a Francia, Alemania, Corea del Sur y Taiwán (con Taiwán hay que pasar el examen de conocimientos); el DMV valida tu permiso con el país emisor (también para Japón). Si tienes 18 años o más y tu permiso es de otro país que no sea Canadá, Francia, Alemania, Japón, Corea del Sur o Taiwán, no hay reciprocidad: examen de conocimientos en dos partes, prueba de conducción y examen de visión.",
+    "rule_en": "Virginia lists France, Germany, South Korea and Taiwan as «reciprocal» (Taiwan still requires the knowledge test); DMV verifies your licence with the issuing country (also for Japan). If you are 18 or older and hold a licence from a country other than Canada, France, Germany, Japan, South Korea or Taiwan, there is no reciprocity: two-part knowledge exam, road skills test and vision screening.",
+    "status": "verified",
+    "sources": [
+     {
+      "id": "us_va",
+      "url": "https://www.dmv.virginia.gov/licenses-ids/license/applying/exchange-foreign-dl",
+      "label_es": "Virginia DMV · Exchange a foreign driver's licence",
+      "label_en": "Virginia DMV · Exchange a foreign driver's licence",
+      "status": "verified",
+      "last_verified": "2026-12-09",
+      "expect": [
+       "reciprocal"
+      ]
+     }
+    ]
+   },
+   {
+    "abbr": "WA",
+    "name": "Washington",
+    "agency": "Department of Licensing",
+    "url": "https://www.dol.wa.gov/",
+    "foreign_url": null,
+    "reciprocity": null,
+    "rule_es": "Regla no comprobada todavía para este estado: consulta la web oficial del organismo antes de conducir o de pedir la licencia (verificar con la fuente oficial).",
+    "rule_en": "Rule not yet checked for this state: see the agency's official site before driving or applying (verify with the official source).",
+    "status": "verify",
+    "sources": [
+     {
+      "id": "us_wa",
+      "url": "https://www.dol.wa.gov/",
+      "label_es": "Department of Licensing",
+      "label_en": "Department of Licensing",
+      "status": "verify",
+      "last_verified": null
+     }
+    ]
+   },
+   {
+    "abbr": "WV",
+    "name": "West Virginia",
+    "agency": "Division of Motor Vehicles",
+    "url": "https://transportation.wv.gov/DMV",
+    "foreign_url": null,
+    "reciprocity": null,
+    "rule_es": "Regla no comprobada todavía para este estado: consulta la web oficial del organismo antes de conducir o de pedir la licencia (verificar con la fuente oficial).",
+    "rule_en": "Rule not yet checked for this state: see the agency's official site before driving or applying (verify with the official source).",
+    "status": "verify",
+    "sources": [
+     {
+      "id": "us_wv",
+      "url": "https://transportation.wv.gov/DMV",
+      "label_es": "Division of Motor Vehicles",
+      "label_en": "Division of Motor Vehicles",
+      "status": "verify",
+      "last_verified": null
+     }
+    ]
+   },
+   {
+    "abbr": "WI",
+    "name": "Wisconsin",
+    "agency": "Division of Motor Vehicles",
+    "url": "https://wisconsindot.gov/Pages/dmv/default.aspx",
+    "foreign_url": null,
+    "reciprocity": null,
+    "rule_es": "Regla no comprobada todavía para este estado: consulta la web oficial del organismo antes de conducir o de pedir la licencia (verificar con la fuente oficial).",
+    "rule_en": "Rule not yet checked for this state: see the agency's official site before driving or applying (verify with the official source).",
+    "status": "verify",
+    "sources": [
+     {
+      "id": "us_wi",
+      "url": "https://wisconsindot.gov/Pages/dmv/default.aspx",
+      "label_es": "Division of Motor Vehicles",
+      "label_en": "Division of Motor Vehicles",
+      "status": "verify",
+      "last_verified": null
+     }
+    ]
+   },
+   {
+    "abbr": "WY",
+    "name": "Wyoming",
+    "agency": "Department of Transportation · Driver Services",
+    "url": "https://www.dot.state.wy.us/home/driver_license_records.html",
+    "foreign_url": null,
+    "reciprocity": null,
+    "rule_es": "Regla no comprobada todavía para este estado: consulta la web oficial del organismo antes de conducir o de pedir la licencia (verificar con la fuente oficial).",
+    "rule_en": "Rule not yet checked for this state: see the agency's official site before driving or applying (verify with the official source).",
+    "status": "verify",
+    "sources": [
+     {
+      "id": "us_wy",
+      "url": "https://www.dot.state.wy.us/home/driver_license_records.html",
+      "label_es": "Department of Transportation · Driver Services",
+      "label_en": "Department of Transportation · Driver Services",
+      "status": "verify",
+      "last_verified": null
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -136,6 +136,7 @@ footer a{color:var(--mut);display:block;padding:2px 0}
    <a href="#parejas" data-i="nav_couples">Parejas</a>
    <a href="#recursos" data-i="nav_res">Trucos y recursos</a>
    <a href="#comunidad" data-i="nav_comm">Comunidad</a>
+   <a href="#homologa" data-i="nav_hom">Título y carnet</a>
    <a href="#planes" data-i="nav_plans">Planes</a>
   </nav>
   <div class="tools">
@@ -207,6 +208,16 @@ footer a{color:var(--mut);display:block;padding:2px 0}
  <input id="gSearch" placeholder="Buscar país…" style="max-width:420px;margin-bottom:16px">
  <div class="grid g4" id="destGrid"></div>
  <div id="destDetail" style="margin-top:20px"></div>
+</section>
+
+<!-- HOMOLOGA -->
+<section class="page" id="p-homologa">
+ <h2 data-i="hm_h">Homologa tu título y tu carnet de conducir</h2>
+ <p class="sub" data-i="hm_p">Elige de qué país vienes y adónde vas: qué se reconoce, pasos, documentos, apostilla y la web oficial. Cada regla lleva su fuente y la fecha de revisión.</p>
+ <div class="row" style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px"><button class="btn pri" id="hmTabDeg" onclick="hmSet('tab','deg')"></button><button class="btn" id="hmTabLic" onclick="hmSet('tab','lic')"></button></div>
+ <div id="homRoot"></div>
+ <div class="card" style="margin-top:20px;border-color:var(--gold)"><b data-i="hm_prem_h">Premium (opcional)</b><p class="sub" style="margin:6px 0 10px" data-i="hm_prem_p">Con Premium te avisamos cuando cambie una norma de homologación o de canje de carnet que te afecte. Todo lo de esta sección sigue siendo gratis.</p><a class="btn gold" href="#planes" data-i="cta_prem">Premium · 5 €/mes</a></div>
+ <p class="n" style="margin-top:14px" id="hmDisc"></p>
 </section>
 
 <!-- DERECHOS -->
@@ -299,7 +310,7 @@ footer a{color:var(--mut);display:block;padding:2px 0}
  <div class="wrap cols">
   <div><a class="brand" href="#inicio" style="color:var(--txt)"><img src="logo.svg" alt="" style="width:30px">VisaGlobo</a>
    <p data-i="ft_p">Información con fuentes oficiales para personas migrantes. No sustituye el asesoramiento de un abogado.</p><div class="soc" id="socials"></div></div>
-  <div><b data-i="ft_s">Secciones</b><a href="#guias" data-i="nav_guides">Guías por país</a><a id="ftGuides" href="guias/es/index.html" data-i="all_guides">Todas las guías</a><a href="#derechos" data-i="nav_rights">Derechos y leyes</a><a href="#ayuda" data-i="nav_help">Abogados y ayuda</a><a href="#llegada" data-i="nav_arr">Al llegar</a><a href="#parejas" data-i="nav_couples">Parejas</a><a href="#planes" data-i="nav_plans">Planes</a></div>
+  <div><b data-i="ft_s">Secciones</b><a href="#guias" data-i="nav_guides">Guías por país</a><a id="ftGuides" href="guias/es/index.html" data-i="all_guides">Todas las guías</a><a href="#homologa" data-i="nav_hom">Título y carnet</a><a href="#derechos" data-i="nav_rights">Derechos y leyes</a><a href="#ayuda" data-i="nav_help">Abogados y ayuda</a><a href="#llegada" data-i="nav_arr">Al llegar</a><a href="#parejas" data-i="nav_couples">Parejas</a><a href="#planes" data-i="nav_plans">Planes</a></div>
   <div><b data-i="ft_l">Legal</b><a id="lgP" href="privacidad.html" data-i="privacy">Política de privacidad</a><a id="lgT" href="condiciones.html" data-i="terms">Condiciones de uso y aviso legal</a><a id="lgC" href="cookies.html" data-i="cookies">Política de cookies</a></div>
   <div><b data-i="ft_c">Contacto y Empresa</b><span style="display:block;margin-top:4px;color:var(--txt);font-weight:600">Community16 LLC</span><span style="display:block;font-size:13px;line-height:1.4;margin:4px 0">500 4th St NW, Suite 102 #1327<br>Albuquerque, NM 87102, USA</span><a href="tel:+15054375675" style="display:block;color:var(--acc2);margin-top:4px">+1 505 437 5675</a><a id="ftMail" href="mailto:info@visaglobo.com" style="display:block;color:var(--acc2)">info@visaglobo.com</a><span id="ftCo" style="display:none"></span></div>
  </div>
@@ -326,6 +337,65 @@ const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e)
 let L=qs.get("lang")||store.get("gvh_lang",null)||((navigator.language||"es").startsWith("es")?"es":"en");
 if(L!=="es"&&L!=="en")L="es";
 
+/* HOMOLOGA: título y carnet de conducir */
+Object.assign(T.es,{nav_hom:"Título y carnet",hm_h:"Homologa tu título y tu carnet de conducir",hm_p:"Elige de qué país vienes y adónde vas: qué se reconoce, pasos, documentos, apostilla y la web oficial. Cada regla lleva su fuente y la fecha de revisión.",hm_prem_h:"Premium (opcional)",hm_prem_p:"Con Premium te avisamos cuando cambie una norma de homologación o de canje de carnet que te afecte. Todo lo de esta sección sigue siendo gratis."});
+Object.assign(T.en,{nav_hom:"Degree & licence",hm_h:"Validate your degree and driver's licence abroad",hm_p:"Pick where you are from and where you are going: what is recognised, steps, documents, apostille and the official website. Every rule carries its source and review date.",hm_prem_h:"Premium (optional)",hm_prem_p:"With Premium we alert you when a degree-recognition or licence-exchange rule that affects you changes. Everything in this section stays free."});
+const HM={tab:"deg",from:"CO",to:"ES",lic:"es",lcountry:"AR",state:"TX",lfrom:"DE"};
+function hmSet(k,v){HM[k]=v;renderHom()}
+async function loadHom(){if(D.hom||D._hl)return;D._hl=1;[D.hom,D.car]=await Promise.all([j("data/homologacion.json"),j("data/carnet.json")]);D._hl=0;renderHom()}
+const hmB=(ok)=>ok==="verified"?`<span class="tag">${tr("verificado","verified")}</span>`:`<span class="tag g">${tr("verificar con la fuente oficial","verify with the official source")}</span>`;
+function hmSrc(ids){const m={};(D.hom.sources||[]).forEach(x=>m[x.id]=x);return"<ul>"+ids.map(i=>m[i]).filter(Boolean).map(x=>`<li><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x["label_"+L])}</a> <span class="mono" style="font-size:12px;color:var(--mut)">${x.last_verified?tr("revisado el ","checked on ")+esc(x.last_verified):tr("sin revisar: verificar con la fuente oficial","not read: verify with the official source")}</span></li>`).join("")+"</ul>"}
+function hmSel(id,key,opts){return`<select id="${id}" onchange="hmSet('${key}',this.value)" style="max-width:340px">${opts.map(o=>`<option value="${esc(o[0])}"${o[0]===HM[key]?" selected":""}>${esc(o[1])}</option>`).join("")}</select>`}
+function renderHom(){
+ const root=$("#homRoot");if(!root)return;
+ $("#hmTabDeg").textContent="🎓 "+tr("Título universitario","University degree");$("#hmTabLic").textContent="🚗 "+tr("Carnet de conducir","Driving licence");
+ $("#hmTabDeg").className="btn"+(HM.tab==="deg"?" pri":"");$("#hmTabLic").className="btn"+(HM.tab==="lic"?" pri":"");
+ if(!D.hom||!D.car){root.innerHTML=`<p class="sub">${tr("Cargando…","Loading…")}</p>`;loadHom();return}
+ $("#hmDisc").textContent=D.hom["disclaimer_"+L]+" · "+tr("Datos revisados el ","Data reviewed on ")+D.hom.verified_on;
+ root.innerHTML=HM.tab==="deg"?hmDeg():hmLic();
+}
+function hmDeg(){
+ const H=D.hom,o=H.origins.find(x=>x.code===HM.from)||H.origins[0],d=H.destinations[HM.to]||H.destinations.ES;
+ let h=`<div style="display:flex;gap:12px;flex-wrap:wrap;margin-bottom:16px"><label>${tr("Mi título es de","My degree is from")}<br>${hmSel("hmFrom","from",H.origins.map(x=>[x.code,x.flag+" "+x[L]]))}</label><label>${tr("Quiero validarlo en","I want to validate it in")}<br>${hmSel("hmTo","to",H.destinations_order.map(c=>[c,H.destinations[c].flag+" "+H.destinations[c][L]]))}</label></div>`;
+ h+=`<div class="card"><h3>${d.flag} ${esc(d[L])}</h3><p>${esc(d.summary[L])}</p><p><b>${tr("Autoridad","Authority")}:</b> ${esc(d.authority[L])}</p>`;
+ (d.alerts||[]).forEach(a=>{h+=`<div class="n" style="border-color:#ff7a59;background:#2a1510;color:#ffd9cf"><b>${tr("Aviso","Alert")}:</b> ${esc(a[L])}</div>`});
+ const ap=o.apostille,ar=d.apostille_rule;
+ h+=`<h4>${tr("Apostilla, legalización y traducción","Apostille, legalisation and translation")}</h4><p><b>${o.flag} ${esc(o[L])}:</b> ${esc(ap["note_"+L])} <a href="${esc(ap.authority_url||ap.source_url)}" target="_blank" rel="noopener">HCCH</a></p><p><b>${d.flag} ${esc(d[L])}:</b> ${esc(ar[L])} ${hmB(ar.status)}</p></div>`;
+ d.tracks.forEach((t,i)=>{
+  h+=`<details class="card" style="margin-top:14px"${i===0?" open":""}><summary style="cursor:pointer;font-weight:800;font-size:17px">${esc(t.title[L])}</summary>
+  <p><b>${tr("Para quién","Who it is for")}:</b> ${esc(t.applies[L])}</p><p><b>${tr("Qué efecto tiene","What it does")}:</b> ${esc(t.effect[L])}</p>
+  <h4>${tr("Pasos","Steps")}</h4><ol>${t.steps[L].map(x=>`<li>${esc(x)}</li>`).join("")}</ol>
+  <h4>${tr("Documentos","Documents")}</h4><ul>${t.docs[L].map(x=>`<li>${esc(x)}</li>`).join("")}</ul>
+  <p><b>${tr("Coste","Cost")}:</b> ${esc(t.cost[L])} ${hmB(t.cost_status)}</p><p><b>${tr("Plazo","Time")}:</b> ${esc(t.time[L])} ${hmB(t.time_status)}</p>
+  <p><a class="btn pri" href="${esc(t.apply_url)}" target="_blank" rel="noopener">${tr("Solicitud oficial","Official application")}</a></p>`;
+  if(t.form)h+=`<h4>${tr("Cómo rellenar el formulario, campo a campo","How to fill in the form, field by field")} ${hmB(t.form_status)}</h4><ol>${t.form[L].map(x=>`<li>${esc(x)}</li>`).join("")}</ol>`;
+  h+=`<h4>${tr("Fuentes oficiales","Official sources")}</h4>${hmSrc(t.sources)}</details>`});
+ if(d.regulated&&d.regulated.length)h+=`<div class="card" style="margin-top:14px"><h4>${tr("Profesiones reguladas","Regulated professions")}</h4><ul>${d.regulated.map(r=>`<li><b>${esc(r.profession[L])}</b>: ${esc(r.body[L])} · <a href="${esc(r.url)}" target="_blank" rel="noopener">${tr("oficial","official")}</a> ${hmB(r.status)}</li>`).join("")}</ul></div>`;
+ h+=`<p style="margin-top:14px"><a class="btn" href="guias/${L}/${L==="es"?"homologar-titulo-en-":"validate-degree-in-"}${d.code==="EU"?(L==="es"?"union-europea":"european-union"):hmSlug(d[L])}.html">${tr("Abrir esta guía como página completa","Open this guide as a full page")}</a></p>`;
+ return h;
+}
+function hmSlug(t){return t.normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"")}
+function hmLic(){
+ const C=D.car,sp=C.spain;
+ let h=`<div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px"><button class="btn${HM.lic==="es"?" pri":""}" onclick="hmSet('lic','es')">🇪🇸 ${tr("Canje en España (DGT)","Exchange in Spain (DGT)")}</button><button class="btn${HM.lic==="us"?" pri":""}" onclick="hmSet('lic','us')">🇺🇸 ${tr("En EE. UU. por estado","In the U.S. by state")}</button><button class="btn${HM.lic==="idp"?" pri":""}" onclick="hmSet('lic','idp')">🌐 ${tr("Permiso Internacional","International Driving Permit")}</button></div>`;
+ if(HM.lic==="idp")return h+`<div class="card"><h3>${tr("Permiso Internacional de Conducción","International Driving Permit")}</h3><ul>${C.us.idp[L].map(x=>`<li>${esc(x)}</li>`).join("")}</ul><p><a class="btn" href="${esc(sp.sources.find(s=>s.id==="dgt_idp").url)}" target="_blank" rel="noopener">DGT</a></p></div>`;
+ if(HM.lic==="es"){
+  const all=sp.countries.map(c=>[c.iso,c[L]]).concat(sp.not_listed.map(c=>[c.iso,c[L]])).sort((a,b)=>a[1].localeCompare(b[1]));
+  const c=sp.countries.find(x=>x.iso===HM.lcountry),nl=sp.not_listed.find(x=>x.iso===HM.lcountry);
+  h+=`<label>${tr("Mi carnet es de","My licence is from")}<br>${hmSel("hmLc","lcountry",all)}</label><div class="card" style="margin-top:14px">`;
+  if(c)h+=`<h3>✅ ${esc(c[L])}: ${tr("hay convenio de canje","exchange agreement exists")}</h3><p>${tr("En vigor","In force")}: ${esc(c.in_force||"")}${c.modified?" · "+tr("modificado","modified")+": "+esc(c.modified):""}</p><p><b>${tr("Coche y moto","Car and motorcycle")}:</b> ${esc(c.car_moto["tests_"+L])} · ${tr("tasa","fee")} ${c.car_moto.fee_eur} € <span class="mono">(${esc(c.car_moto.fee_code)})</span></p><p><b>${tr("Camión y autobús","Truck and bus")}:</b> ${esc(c.truck_bus["tests_"+L])}</p>`;
+  else h+=`<h3>⚠️ ${esc((nl||{[L]:HM.lcountry})[L])}: ${tr("no figura en la tabla de la DGT","not on the DGT table")}</h3><p>${tr("Con carnet de un país sin convenio normalmente hay que hacer el examen en España. Confirma en la fuente oficial","With a licence from a country without an agreement you normally have to take the Spanish test. Confirm on the official source")} ${hmB("verify")}</p>`;
+  h+=`<h4>${tr("Condiciones","Conditions")}</h4><ul>${sp.rules[L].map(x=>`<li>${esc(x)}</li>`).join("")}</ul><h4>${tr("Cómo se pide","How to apply")}</h4><ol>${sp.steps[L].map(x=>`<li>${esc(x)}</li>`).join("")}</ol><p>${esc(sp.visitors[L])}</p><p><a class="btn pri" href="${esc(sp.apply_url)}" target="_blank" rel="noopener">${tr("Solicitud oficial (sede DGT)","Official application (DGT)")}</a> <a class="btn" href="${esc(sp.list_url)}" target="_blank" rel="noopener">${tr("Tabla oficial","Official table")}</a></p><h4>${tr("Fuentes oficiales","Official sources")}</h4><ul>${sp.sources.map(x=>`<li><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x["label_"+L])}</a> <span class="mono" style="font-size:12px;color:var(--mut)">${x.last_verified?tr("revisado el ","checked on ")+esc(x.last_verified):tr("verificar con la fuente oficial","verify with the official source")}</span></li>`).join("")}</ul></div><p><a class="btn" href="guias/${L}/${L==="es"?"canje-carnet-conducir-espana":"exchange-foreign-license-spain"}.html">${tr("Abrir como página completa","Open as a full page")}</a></p>`;
+  return h;
+ }
+ const st=C.us.states,s=st.find(x=>x.abbr===HM.state)||st[0];
+ const cs=sp.countries.map(c=>[c.iso,c[L]]).sort((a,b)=>a[1].localeCompare(b[1]));
+ h+=`<div style="display:flex;gap:12px;flex-wrap:wrap"><label>${tr("Estado","State")}<br>${hmSel("hmSt","state",st.map(x=>[x.abbr,x.name]))}</label><label>${tr("Mi carnet es de","My licence is from")}<br>${hmSel("hmLf","lfrom",cs)}</label></div><div class="card" style="margin-top:14px"><h3>${esc(s.name)} · ${esc(s.agency)} ${hmB(s.status)}</h3><p>${esc(s["rule_"+L])}</p>`;
+ if(s.reciprocity&&s.reciprocity.length)h+=`<p><b>${tr("Reciprocidad","Reciprocity")}:</b> ${s.reciprocity.includes(HM.lfrom)?"✅ "+tr("tu país figura en la lista de este estado","your country is on this state's list"):"❌ "+tr("tu país no figura en la lista que hemos leído","your country is not on the list we read")} (${esc(s.reciprocity.join(", "))})</p>`;
+ h+=`<p><a class="btn pri" href="${esc(s.url)}" target="_blank" rel="noopener">${tr("Web oficial","Official site")}</a>${s.foreign_url?` <a class="btn" href="${esc(s.foreign_url)}" target="_blank" rel="noopener">${tr("Carnet extranjero","Foreign licences")}</a>`:""}</p></div><p class="sub" style="margin-top:12px">${C.us.intro[L].map(esc).join(" ")}</p><p><a class="btn" href="guias/${L}/${L==="es"?"carnet-extranjero-en-estados-unidos":"foreign-license-in-the-united-states"}.html">${tr("Ver los 51 estados en una página","See all 51 states on one page")}</a></p>`;
+ return h;
+}
+
 async function j(u){try{const r=await fetch(u+"?v="+Date.now());return r.ok?r.json():null}catch(e){return null}}
 async function boot(){try{
  [D.countries,D.guides,D.news,D.status,D.cfg,D.links,D.posts,D.maint,D.imp,D.hidden,D.arr,D.pk,D.cp]=await Promise.all(["data/countries.json","data/global_guides.json","data/news_feed.json","data/status.json","data/site_config.json","data/link_check.json","data/social_posts.json","data/maintenance.json","data/improvements.json","data/hidden_links.json","data/llegada.json","data/derechos_bolsillo.json","data/pareja.json"].map(j));
@@ -344,7 +414,7 @@ function applyLang(){
 }
 $("#langBtn").onclick=()=>{L=L==="es"?"en":"es";applyLang()};
 
-function renderAll(){[renderHubs,renderWhy,renderArrival,renderPocket,renderCouples,renderPost,renderFinder,renderNews,renderKpis,renderDest,renderRights,renderHelp,renderTips,renderComm,renderPlans,renderFooter,renderAccount,renderTicker].forEach(f=>{try{f()}catch(e){console.error(f.name,e)}});if(!$("#msgs").children.length)botHello()}
+function renderAll(){[renderHubs,renderWhy,renderArrival,renderPocket,renderCouples,renderPost,renderFinder,renderNews,renderKpis,renderDest,renderRights,renderHelp,renderTips,renderComm,renderPlans,renderFooter,renderAccount,renderTicker,renderHom].forEach(f=>{try{f()}catch(e){console.error(f.name,e)}});if(!$("#msgs").children.length)botHello()}
 
 
 function slugify(t){return t.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"")}

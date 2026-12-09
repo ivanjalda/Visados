@@ -1,0 +1,40 @@
+name: Homologa · vigilante de fuentes oficiales (semanal)
+
+on:
+  schedule:
+    - cron: "41 6 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: homologa-check
+  cancel-in-progress: false
+
+env:
+  PYTHONDONTWRITEBYTECODE: "1"
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Revisar todas las URL oficiales y avisar por Telegram si algo cambia
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_ADMIN_CHAT: ${{ secrets.TELEGRAM_ADMIN_CHAT }}
+        run: python scripts/homologa_check.py
+      - name: Regenerar páginas con el estado actual
+        continue-on-error: true
+        run: python scripts/homologa_engine.py
+      - name: Guardar informe
+        run: |
+          git config user.name "homologa-check"
+          git config user.email "homologa-check@users.noreply.github.com"
+          git add data/homologa_report.json data/status.json
+          git diff --cached --quiet || (git commit -m "Homologa: informe semanal de fuentes oficiales" && git pull --rebase -q && git push)

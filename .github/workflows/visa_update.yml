@@ -51,6 +51,10 @@ jobs:
         continue-on-error: true
         run: python scripts/boletin_engine.py
 
+      - name: Homologa tu título y tu carnet (páginas ES/EN desde data/homologacion.json y carnet.json)
+        continue-on-error: true
+        run: python scripts/homologa_engine.py
+
       - name: Escaparate, publicación diaria para redes y aviso a Bing
         id: growth
         continue-on-error: true

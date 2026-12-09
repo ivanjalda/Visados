@@ -208,6 +208,9 @@ def build_index(countries):
         desc = ("Todas las guías de VisaGlobo: vías legales, documentos al llegar, derechos y parejas, con enlaces oficiales. En español e inglés."
                 if es else "All VisaGlobo guides: legal routes, documents on arrival, rights and partner routes, with official links. In English and Spanish.")
         blocks = []
+        hp = "homologar-titulo-y-carnet.html" if es else "validate-degree-and-license.html"
+        if os.path.exists(os.path.join(folder, hp)):
+            blocks.append(f'<div class="c" id="homologa"><h2>🎓 {"Homologa tu título y tu carnet de conducir" if es else "Validate your degree and driver\'s licence"}</h2><a class="t" href="{hp}">{"Ver guías" if es else "See guides"}</a></div>')
         for d in dests:
             name = d[lang]
             main = []
@@ -646,6 +649,17 @@ def pick_topic(countries, guides, news, n=None):
     if n is None:
         n = (date.today() - date(2026, 1, 1)).days
     kind = ["country", "right", "tip", "help", "news"][n % 5]
+    hom = load("homologacion.json", {}) or {}
+    if hom.get("facts") and n % 7 == 3:
+        f = hom["facts"][(n // 7) % len(hom["facts"])]
+        pg = {"LIC": ("canje-carnet-conducir-espana", "exchange-foreign-license-spain")}.get(f["dest"])
+        if pg:
+            u_es, u_en = f"{SITE}guias/es/{pg[0]}.html", f"{SITE}guias/en/{pg[1]}.html"
+        else:
+            u_es, u_en = f"{SITE}guias/es/homologar-titulo-y-carnet.html", f"{SITE}guias/en/validate-degree-and-license.html"
+        return {"kind": "homologa", "label_es": "¿SABÍAS QUE TU TÍTULO…?", "label_en": "DID YOU KNOW YOUR DEGREE…?",
+                "title_es": f["es_t"], "title_en": f["en_t"], "body_es": f["es_b"] + " Verifica siempre la fuente oficial.",
+                "body_en": f["en_b"] + " Always check the official source.", "url_es": u_es, "url_en": u_en, "tags": ["homologacion", "validateyourdegree"]}
     dests, rights, tips, helps = countries["destinations"], guides["rights"], guides["tips"], guides["legal_help"]
     items = (news or {}).get("items") or []
     if kind == "news" and not items:
@@ -865,6 +879,7 @@ def main():
     urls += build_bulletin()  # boletín de visas de EE. UU. (motor 11)
     urls += build_normas()  # cambios oficiales de inmigración (motores 14 y 15)
     urls += build_tps()  # TPS por país (motor 22)
+    urls += (load("homologa_urls.json", {}) or {}).get("urls", [])  # homologa título y carnet (motor 25)
     urls += build_index(countries)  # índice de todas las guías (EE. UU. primero)
     build_sitemap(urls)
     write(INDEXNOW_KEY + ".txt", INDEXNOW_KEY)

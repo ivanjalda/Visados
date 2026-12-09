@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T17:38:17.972050+00:00",
+ "updated": "2026-12-09T20:51:17.878559+00:00",
  "pairs": [
   "AR-AE",
   "AR-AU",
@@ -131,6 +131,17 @@
   "DO-NZ",
   "DO-PT",
   "DO-US",
+  "DZ-AU",
+  "DZ-CA",
+  "DZ-CH",
+  "DZ-DE",
+  "DZ-ES",
+  "DZ-FR",
+  "DZ-GB",
+  "DZ-IT",
+  "DZ-MX",
+  "DZ-PT",
+  "DZ-US",
   "EC-AE",
   "EC-AR",
   "EC-AU",
@@ -371,6 +382,7 @@
   "SN-GB",
   "SN-IE",
   "SN-IT",
+  "SN-JP",
   "SN-MX",
   "SN-NL",
   "SN-NZ",
@@ -695,6 +707,28 @@
   "https://visaglobo.com/guias/en/from-dominican-republic-to-portugal.html",
   "https://visaglobo.com/guias/es/de-republica-dominicana-a-estados-unidos.html",
   "https://visaglobo.com/guias/en/from-dominican-republic-to-united-states.html",
+  "https://visaglobo.com/guias/es/de-argelia-a-australia.html",
+  "https://visaglobo.com/guias/en/from-algeria-to-australia.html",
+  "https://visaglobo.com/guias/es/de-argelia-a-canada.html",
+  "https://visaglobo.com/guias/en/from-algeria-to-canada.html",
+  "https://visaglobo.com/guias/es/de-argelia-a-suiza.html",
+  "https://visaglobo.com/guias/en/from-algeria-to-switzerland.html",
+  "https://visaglobo.com/guias/es/de-argelia-a-alemania.html",
+  "https://visaglobo.com/guias/en/from-algeria-to-germany.html",
+  "https://visaglobo.com/guias/es/de-argelia-a-espana.html",
+  "https://visaglobo.com/guias/en/from-algeria-to-spain.html",
+  "https://visaglobo.com/guias/es/de-argelia-a-francia.html",
+  "https://visaglobo.com/guias/en/from-algeria-to-france.html",
+  "https://visaglobo.com/guias/es/de-argelia-a-reino-unido.html",
+  "https://visaglobo.com/guias/en/from-algeria-to-united-kingdom.html",
+  "https://visaglobo.com/guias/es/de-argelia-a-italia.html",
+  "https://visaglobo.com/guias/en/from-algeria-to-italy.html",
+  "https://visaglobo.com/guias/es/de-argelia-a-mexico.html",
+  "https://visaglobo.com/guias/en/from-algeria-to-mexico.html",
+  "https://visaglobo.com/guias/es/de-argelia-a-portugal.html",
+  "https://visaglobo.com/guias/en/from-algeria-to-portugal.html",
+  "https://visaglobo.com/guias/es/de-argelia-a-estados-unidos.html",
+  "https://visaglobo.com/guias/en/from-algeria-to-united-states.html",
   "https://visaglobo.com/guias/es/de-ecuador-a-emiratos-arabes-unidos.html",
   "https://visaglobo.com/guias/en/from-ecuador-to-united-arab-emirates.html",
   "https://visaglobo.com/guias/es/de-ecuador-a-argentina.html",
@@ -1175,6 +1209,8 @@
   "https://visaglobo.com/guias/en/from-senegal-to-ireland.html",
   "https://visaglobo.com/guias/es/de-senegal-a-italia.html",
   "https://visaglobo.com/guias/en/from-senegal-to-italy.html",
+  "https://visaglobo.com/guias/es/de-senegal-a-japon.html",
+  "https://visaglobo.com/guias/en/from-senegal-to-japan.html",
   "https://visaglobo.com/guias/es/de-senegal-a-mexico.html",
   "https://visaglobo.com/guias/en/from-senegal-to-mexico.html",
   "https://visaglobo.com/guias/es/de-senegal-a-paises-bajos.html",
@@ -1320,7 +1356,7 @@
   "https://visaglobo.com/guias/es/noticias-2026-11-29.html",
   "https://visaglobo.com/guias/en/news-2026-11-29.html"
  ],
- "remaining": 332,
+ "remaining": 320,
  "quality_issues": [],
  "digests": [
   "https://visaglobo.com/guias/es/noticias-2026-12-09.html",
@@ -1344,7 +1380,7 @@
   "https://visaglobo.com/guias/es/noticias-2026-11-29.html",
   "https://visaglobo.com/guias/en/news-2026-11-29.html"
  ],
- "score": 99,
+ "score": 100,
  "log": [
   {
    "date": "2026-11-29",
@@ -1448,13 +1484,13 @@
   {
    "date": "2026-12-09",
    "actions": [
-    "+24 páginas nuevas de rutas (SN-PT, SN-AU, SN-FR, SN-MX, SN-CH, SN-NL…)",
-    "Calidad revisada en 1012 páginas, 0 corregidas automáticamente",
+    "+24 páginas nuevas de rutas (SN-JP, DZ-ES, DZ-US, DZ-CA, DZ-DE, DZ-GB…)",
+    "Calidad revisada en 1036 páginas, 0 corregidas automáticamente",
     "Nueva página de noticias del día (español e inglés)",
-    "Puntuación de la web: 99/100 (ayer 99)"
+    "Puntuación de la web: 100/100 (ayer 99)"
    ],
    "new_pages": 24,
-   "score": 99
+   "score": 100
   }
  ]
 }

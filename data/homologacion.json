@@ -446,7 +446,7 @@
       "en": "Verify with the official source."
      },
      "time_status": "verify",
-     "apply_url": "https://www.msps.es/areas/profesionesSanitarias/profesiones/RetornoProfesionales/ProfesionesSanitarias.htm",
+     "apply_url": "https://www.sanidad.gob.es/",
      "form": null,
      "form_status": "verify",
      "sources": [
@@ -1837,7 +1837,7 @@
   },
   {
    "id": "es_sanidad",
-   "url": "https://www.msps.es/areas/profesionesSanitarias/profesiones/RetornoProfesionales/ProfesionesSanitarias.htm",
+   "url": "https://www.sanidad.gob.es/",
    "label_es": "Ministerio de Sanidad · Especialistas extracomunitarios",
    "label_en": "Ministry of Health · Non-EU specialists",
    "status": "verify",

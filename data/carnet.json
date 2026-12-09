@@ -1905,7 +1905,7 @@
     "abbr": "WI",
     "name": "Wisconsin",
     "agency": "Division of Motor Vehicles",
-    "url": "https://wisconsindot.gov/Pages/dmv/dmv-home.aspx",
+    "url": "https://wisconsindot.gov/",
     "foreign_url": null,
     "reciprocity": null,
     "rule_es": "Regla no comprobada todavía para este estado: consulta la web oficial del organismo antes de conducir o de pedir la licencia (verificar con la fuente oficial).",
@@ -1914,7 +1914,7 @@
     "sources": [
      {
       "id": "us_wi",
-      "url": "https://wisconsindot.gov/Pages/dmv/dmv-home.aspx",
+      "url": "https://wisconsindot.gov/",
       "label_es": "Division of Motor Vehicles",
       "label_en": "Division of Motor Vehicles",
       "status": "verify",

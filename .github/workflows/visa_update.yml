@@ -56,6 +56,10 @@ jobs:
         continue-on-error: true
         run: python scripts/growth_engine.py || (sleep 20 && python scripts/growth_engine.py)
 
+      - name: Enlazado interno automático («Sigue con tu plan» en cada guía De X a Y)
+        continue-on-error: true
+        run: python scripts/enlazado_engine.py
+
       - name: Frescura de datos oficiales y revisión SEO de cada página (se arregla sola)
         continue-on-error: true
         run: python scripts/calidad_engine.py

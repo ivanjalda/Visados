@@ -1,9 +1,13 @@
-name: Guardián (relanza motores que fallaron)
+name: Guardián (relanza motores que fallaron o se retrasaron)
 
 on:
   schedule:
     - cron: "37 */3 * * *"
   workflow_dispatch: {}
+  # GitHub retrasa los horarios: el guardián también se despierta cada vez que termina otro motor frecuente
+  workflow_run:
+    workflows: ["Publicación diaria con veto", "Director (informa a YARVIS)"]
+    types: [completed]
 
 permissions:
   contents: write

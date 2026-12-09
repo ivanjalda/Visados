@@ -5,10 +5,16 @@ Si vuelve a fallar el mismo dia, avisa al dueno por Telegram (una sola vez). Nec
 import json
 import sys
 import urllib.request
+from datetime import datetime, timezone
 
 from kit_comun import E, config, guardar, hoy, leer, telegram
 
 PROPIO = "guardian"
+# Motor 23 · despertador: GitHub a veces retrasa o se salta los horarios. Si un motor lleva más horas de las
+# que tocan sin ejecutarse, se lanza a mano (como mucho 4 veces al día cada uno).
+MAX_HORAS = {"visa_update.yml": 26, "kit-motores.yml": 26, "director-yarvis.yml": 8, "social_publisher.yml": 4,
+             "kit-predicciones.yml": 8 * 24}
+MAX_DESPERTAR = 4
 
 
 def api(ruta, datos=None, metodo=None):
@@ -30,11 +36,26 @@ def main():
     cfg = config()
     est = leer("data/guardian.json", {}) or {}
     if est.get("dia") != hoy():
-        est = {"dia": hoy(), "relanzados": [], "avisados": []}
+        est = {"dia": hoy(), "relanzados": [], "avisados": [], "despertados": {}}
+    est.setdefault("despertados", {})
+    ahora = datetime.now(timezone.utc)
     for w in api("/actions/workflows?per_page=100").get("workflows", []):
         if w.get("state") != "active" or PROPIO in w["path"]:
             continue
         runs = api("/actions/workflows/%d/runs?per_page=1&branch=main" % w["id"]).get("workflow_runs", [])
+        fichero = w["path"].split("/")[-1]
+        limite = MAX_HORAS.get(fichero)
+        if limite and runs and runs[0].get("status") == "completed":
+            horas = (ahora - datetime.fromisoformat(runs[0]["created_at"].replace("Z", "+00:00"))).total_seconds() / 3600
+            veces = est["despertados"].get(fichero, 0)
+            if horas > limite and veces < MAX_DESPERTAR:
+                try:
+                    api("/actions/workflows/%d/dispatches" % w["id"], {"ref": "main"})
+                    est["despertados"][fichero] = veces + 1
+                    print("Despertado (llevaba %.0f h sin ejecutarse): %s" % (horas, w["name"]))
+                    continue
+                except Exception as ex:
+                    print("No se puede despertar", w["name"], type(ex).__name__)
         if not runs or runs[0].get("status") != "completed" or runs[0].get("conclusion") != "failure":
             continue
         nombre = w["name"]

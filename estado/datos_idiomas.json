@@ -1,0 +1,34 @@
+{
+ "motor": "datos_idiomas",
+ "firma": "— Mapa, Datos y fiabilidad de VisaGlobo",
+ "fecha": "2026-12-09",
+ "resultado": {
+  "paginas_por_idioma": {
+   "es": 510,
+   "en": 509
+  },
+  "sin_version_en_otro_idioma": 20,
+  "ejemplos": [
+   "guias/en/news-2026-11-29.html",
+   "guias/en/news-2026-11-30.html",
+   "guias/en/news-2026-12-02.html",
+   "guias/en/news-2026-12-03.html",
+   "guias/en/news-2026-12-04.html",
+   "guias/en/news-2026-12-05.html",
+   "guias/en/news-2026-12-06.html",
+   "guias/en/news-2026-12-07.html",
+   "guias/en/news-2026-12-08.html",
+   "guias/en/news-2026-12-09.html",
+   "guias/es/noticias-2026-11-29.html",
+   "guias/es/noticias-2026-11-30.html",
+   "guias/es/noticias-2026-12-02.html",
+   "guias/es/noticias-2026-12-03.html",
+   "guias/es/noticias-2026-12-04.html",
+   "guias/es/noticias-2026-12-05.html",
+   "guias/es/noticias-2026-12-06.html",
+   "guias/es/noticias-2026-12-07.html",
+   "guias/es/noticias-2026-12-08.html",
+   "guias/es/noticias-2026-12-09.html"
+  ]
+ }
+}

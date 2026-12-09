@@ -1,0 +1,33 @@
+{
+ "motor": "leg_fuentes",
+ "firma": "— Sello, Legal y cumplimiento de VisaGlobo",
+ "fecha": "2026-12-09",
+ "resultado": {
+  "paginas_revisadas": 1012,
+  "sin_fuente": 22,
+  "ejemplos": [
+   "guias/en/arriving-in-germany.html",
+   "guias/en/index.html",
+   "guias/en/partner-spouse-visa-germany.html",
+   "guias/en/validate-degree-and-license.html",
+   "guias/en/validate-degree-in-germany.html",
+   "guias/en/validate-degree-in-united-kingdom.html",
+   "guias/es/al-llegar-a-alemania.html",
+   "guias/es/homologar-titulo-en-alemania.html",
+   "guias/es/homologar-titulo-en-reino-unido.html",
+   "guias/es/homologar-titulo-y-carnet.html",
+   "guias/es/index.html",
+   "guias/es/noticias-2026-11-29.html",
+   "guias/es/noticias-2026-11-30.html",
+   "guias/es/noticias-2026-12-02.html",
+   "guias/es/noticias-2026-12-03.html",
+   "guias/es/noticias-2026-12-04.html",
+   "guias/es/noticias-2026-12-05.html",
+   "guias/es/noticias-2026-12-06.html",
+   "guias/es/noticias-2026-12-07.html",
+   "guias/es/noticias-2026-12-08.html",
+   "guias/es/noticias-2026-12-09.html",
+   "guias/es/pareja-matrimonio-alemania.html"
+  ]
+ }
+}

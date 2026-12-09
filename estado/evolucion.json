@@ -1,0 +1,151 @@
+{
+ "motor": "evolucion",
+ "firma": "— Astrolabio, Aprendizaje y evolucion de VisaGlobo",
+ "fecha": "2026-12-09",
+ "resultado": {
+  "fecha": "2026-12-09",
+  "confianza": "baja",
+  "reemplazos": [
+   {
+    "motor": "datos_cambios_dia",
+    "puntos": 40.0,
+    "ejecuciones": 1,
+    "accion": "ajustar",
+    "motivo": "utilidad baja frente al resto (40.0 puntos)",
+    "propuesta_reemplazo": {
+     "id": "datos_embudo_real",
+     "rol": "datos",
+     "ventas": true,
+     "desc": "Calcula el embudo visita-alta-premium cuando la analitica propia tenga datos."
+    }
+   },
+   {
+    "motor": "datos_kpi",
+    "puntos": 40.0,
+    "ejecuciones": 1,
+    "accion": "ajustar",
+    "motivo": "utilidad baja frente al resto (40.0 puntos)",
+    "propuesta_reemplazo": {
+     "id": "datos_competencia_precios",
+     "rol": "datos",
+     "ventas": true,
+     "desc": "Compara la estructura de planes con los competidores publicos."
+    }
+   },
+   {
+    "motor": "kw_briefs",
+    "puntos": 40.0,
+    "ejecuciones": 1,
+    "accion": "ajustar",
+    "motivo": "utilidad baja frente al resto (40.0 puntos)",
+    "propuesta_reemplazo": {
+     "id": "idiomas_nuevos",
+     "rol": "contenido",
+     "ventas": true,
+     "desc": "Propone el siguiente idioma a anadir segun demanda de busquedas."
+    }
+   },
+   {
+    "motor": "leg_avisos_pie",
+    "puntos": 40.0,
+    "ejecuciones": 1,
+    "accion": "ajustar",
+    "motivo": "utilidad baja frente al resto (40.0 puntos)",
+    "propuesta_reemplazo": {
+     "id": "cumplimiento_cambios_normativa",
+     "rol": "cumplimiento",
+     "ventas": false,
+     "desc": "Vigila cambios en las normas oficiales que afectan al negocio."
+    }
+   },
+   {
+    "motor": "leg_enlaces_legales",
+    "puntos": 40.0,
+    "ejecuciones": 1,
+    "accion": "ajustar",
+    "motivo": "utilidad baja frente al resto (40.0 puntos)",
+    "propuesta_reemplazo": {
+     "id": "seo_titulos_arreglo",
+     "rol": "seo",
+     "ventas": true,
+     "desc": "Reescribe y aplica titulos demasiado largos o cortos pasando la puerta de calidad."
+    }
+   }
+  ],
+  "nuevos": [
+   {
+    "hueco": "el rol «calidad» tiene solo 1 motores",
+    "propuesta": {
+     "id": "calidad_velocidad_real",
+     "rol": "calidad",
+     "ventas": false,
+     "desc": "Mide la velocidad real con PageSpeed (API gratuita) de las 10 paginas clave."
+    }
+   },
+   {
+    "hueco": "el rol «captacion» tiene solo 2 motores",
+    "propuesta": {
+     "id": "captacion_directorios",
+     "rol": "captacion",
+     "ventas": true,
+     "desc": "Lista de directorios gratuitos del sector con el estado de alta de cada uno."
+    }
+   },
+   {
+    "hueco": "el rol «comunidad» tiene solo 2 motores",
+    "propuesta": {
+     "id": "com_respuestas_resenas",
+     "rol": "comunidad",
+     "ventas": true,
+     "desc": "Redacta respuestas a resenas recibidas para aprobar."
+    }
+   },
+   {
+    "hueco": "el rol «contenido» tiene solo 1 motores",
+    "propuesta": {
+     "id": "contenido_actualizacion",
+     "rol": "contenido",
+     "ventas": true,
+     "desc": "Reescribe las paginas mas antiguas con datos de este mes."
+    }
+   },
+   {
+    "hueco": "idea con impacto en ventas aun sin cubrir",
+    "propuesta": {
+     "id": "seo_migas_schema",
+     "rol": "seo",
+     "ventas": true,
+     "desc": "Anade datos estructurados de migas de pan (BreadcrumbList) a las secciones con carpetas."
+    }
+   },
+   {
+    "hueco": "idea con impacto en ventas aun sin cubrir",
+    "propuesta": {
+     "id": "seo_paginas_pais_ciudad",
+     "rol": "seo",
+     "ventas": true,
+     "desc": "Crea paginas de aterrizaje nuevas para huecos de busqueda con datos propios de la web."
+    }
+   },
+   {
+    "hueco": "idea con impacto en ventas aun sin cubrir",
+    "propuesta": {
+     "id": "cro_prueba_ab_real",
+     "rol": "conversion",
+     "ventas": true,
+     "desc": "Reparte variantes de titular y mide cual consigue mas altas con la analitica propia."
+    }
+   },
+   {
+    "hueco": "idea con impacto en ventas aun sin cubrir",
+    "propuesta": {
+     "id": "cro_popup_salida",
+     "rol": "conversion",
+     "ventas": true,
+     "desc": "Propone un aviso de salida que ofrece el iman de captacion mas relevante a cada pagina."
+    }
+   }
+  ],
+  "nota": "Solo propuestas. Ningun motor se borra ni se cambia solo; Claude y el dueno deciden."
+ }
+}

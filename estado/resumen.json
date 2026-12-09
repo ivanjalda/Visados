@@ -1,0 +1,418 @@
+{
+ "fecha": "2026-12-09",
+ "segundos": 7.1,
+ "motores_ejecutados": 51,
+ "fallos": [],
+ "aplicados_total": 19,
+ "ia_usada": {},
+ "motores": {
+  "aprendizaje": {
+   "ok": true,
+   "resumen": "48 motores puntuados (confianza baja); peores: datos_cambios_dia, datos_kpi, kw_briefs, leg_avisos_pie, leg_enlaces_legales",
+   "h": 5,
+   "a": 1,
+   "ap": 0,
+   "s": 0.0
+  },
+  "com_nps": {
+   "ok": true,
+   "resumen": "encuesta NPS (plantilla)",
+   "h": 0,
+   "a": 1,
+   "ap": 0,
+   "s": 0.1
+  },
+  "com_resenas": {
+   "ok": true,
+   "resumen": "peticiones de resena (plantilla)",
+   "h": 0,
+   "a": 2,
+   "ap": 0,
+   "s": 0.02
+  },
+  "cro_cta_paginas": {
+   "ok": true,
+   "resumen": "48 paginas sin llamada a la accion hacia el alta/suscripcion",
+   "h": 48,
+   "a": 1,
+   "ap": 0,
+   "s": 1.62
+  },
+  "cro_embudo_pasos": {
+   "ok": true,
+   "resumen": "alta a 1 clic(s) de la portada; 11 paginas a 4+ clics; 20 inalcanzables desde la portada",
+   "h": 20,
+   "a": 0,
+   "ap": 0,
+   "s": 1.71
+  },
+  "cro_estacional": {
+   "ok": true,
+   "resumen": "3 fechas con demanda en los proximos 90 dias",
+   "h": 0,
+   "a": 3,
+   "ap": 0,
+   "s": 0.36
+  },
+  "cro_faq_objeciones": {
+   "ok": true,
+   "resumen": "5 objeciones preparadas (plantilla)",
+   "h": 0,
+   "a": 5,
+   "ap": 0,
+   "s": 1.68
+  },
+  "cro_imanes": {
+   "ok": true,
+   "resumen": "5 imanes de captacion propuestos (plantilla)",
+   "h": 0,
+   "a": 5,
+   "ap": 0,
+   "s": 1.55
+  },
+  "cro_paquetes": {
+   "ok": true,
+   "resumen": "propuesta de estructura de planes (plantilla)",
+   "h": 0,
+   "a": 1,
+   "ap": 0,
+   "s": 1.21
+  },
+  "cro_prueba_social": {
+   "ok": true,
+   "resumen": "2 cifras reales disponibles para la web y las redes",
+   "h": 0,
+   "a": 1,
+   "ap": 0,
+   "s": 0.25
+  },
+  "cro_titulares": {
+   "ok": true,
+   "resumen": "variantes A/B para las paginas clave (plantilla)",
+   "h": 0,
+   "a": 8,
+   "ap": 0,
+   "s": 1.65
+  },
+  "datos_cambios_dia": {
+   "ok": true,
+   "resumen": "1019 paginas: 1018 nuevas, 0 cambiadas, 0 borradas desde la ultima vez",
+   "h": 0,
+   "a": 0,
+   "ap": 0,
+   "s": 0.16
+  },
+  "datos_ejecuciones": {
+   "ok": true,
+   "resumen": "7 flujos leidos, 1 con fiabilidad baja o fallos seguidos (homologa_check.yml)",
+   "h": 1,
+   "a": 1,
+   "ap": 0,
+   "s": 4.44
+  },
+  "datos_idiomas": {
+   "ok": true,
+   "resumen": "{'es': 510, 'en': 509}; 20 de 1019 paginas sin enlace a su version en el otro idioma",
+   "h": 20,
+   "a": 1,
+   "ap": 0,
+   "s": 0.03
+  },
+  "datos_kpi": {
+   "ok": true,
+   "resumen": "4 cifras clave recogidas",
+   "h": 0,
+   "a": 0,
+   "ap": 0,
+   "s": 0.22
+  },
+  "datos_presupuesto_minutos": {
+   "ok": true,
+   "resumen": "59.7 min/dia estimados en todos los flujos (tope 20; repositorio publico: minutos gratis)",
+   "h": 1,
+   "a": 1,
+   "ap": 0,
+   "s": 4.72
+  },
+  "evolucion": {
+   "ok": true,
+   "resumen": "5 sustituciones y 8 motores nuevos propuestos (confianza baja)",
+   "h": 5,
+   "a": 13,
+   "ap": 0,
+   "s": 0.0
+  },
+  "informe_director": {
+   "ok": true,
+   "resumen": "informe diario escrito (5 acciones, 3 necesidades del dueno)",
+   "h": 0,
+   "a": 1,
+   "ap": 0,
+   "s": 0.0
+  },
+  "kw_briefs": {
+   "ok": true,
+   "resumen": "sin huecos pendientes: el motor kw_huecos no ha encontrado ninguno",
+   "h": 0,
+   "a": 0,
+   "ap": 0,
+   "s": 0.01
+  },
+  "kw_huecos": {
+   "ok": true,
+   "resumen": "19 busquedas sin pagina propia, 5 ya cubiertas",
+   "h": 19,
+   "a": 10,
+   "ap": 0,
+   "s": 0.18
+  },
+  "kw_preguntas": {
+   "ok": true,
+   "resumen": "48 preguntas nuevas para anadir como FAQ",
+   "h": 48,
+   "a": 20,
+   "ap": 0,
+   "s": 1.63
+  },
+  "leg_avisos_pie": {
+   "ok": true,
+   "resumen": "0 avisos anadidos; 0 paginas aun por cubrir",
+   "h": 0,
+   "a": 0,
+   "ap": 0,
+   "s": 0.01
+  },
+  "leg_enlaces_legales": {
+   "ok": true,
+   "resumen": "sin enlaces legales configurados",
+   "h": 0,
+   "a": 0,
+   "ap": 0,
+   "s": 0.0
+  },
+  "leg_frases_prohibidas": {
+   "ok": true,
+   "resumen": "0 textos con frases a revisar",
+   "h": 0,
+   "a": 0,
+   "ap": 0,
+   "s": 0.31
+  },
+  "leg_fuentes": {
+   "ok": true,
+   "resumen": "22 de 1012 paginas sin enlace a fuente oficial",
+   "h": 22,
+   "a": 1,
+   "ap": 0,
+   "s": 0.09
+  },
+  "leg_paginas_legales": {
+   "ok": true,
+   "resumen": "faltan: ninguna; 970 paginas sin enlace a lo legal",
+   "h": 970,
+   "a": 1,
+   "ap": 0,
+   "s": 0.23
+  },
+  "mail_alta_abandonada": {
+   "ok": true,
+   "resumen": "2 correos de recuperacion (plantilla)",
+   "h": 0,
+   "a": 2,
+   "ap": 0,
+   "s": 0.06
+  },
+  "mail_asuntos": {
+   "ok": true,
+   "resumen": "20 asuntos listos",
+   "h": 0,
+   "a": 1,
+   "ap": 0,
+   "s": 0.04
+  },
+  "mail_bienvenida": {
+   "ok": true,
+   "resumen": "secuencia de 5 correos (plantilla)",
+   "h": 0,
+   "a": 5,
+   "ap": 0,
+   "s": 0.02
+  },
+  "mail_boletin_semanal": {
+   "ok": true,
+   "resumen": "boletin semanal (plantilla); 0 paginas nuevas esta semana",
+   "h": 0,
+   "a": 1,
+   "ap": 0,
+   "s": 0.03
+  },
+  "mail_reactivacion": {
+   "ok": true,
+   "resumen": "3 correos de reactivacion (plantilla)",
+   "h": 0,
+   "a": 3,
+   "ap": 0,
+   "s": 0.04
+  },
+  "seo_canibalizacion": {
+   "ok": true,
+   "resumen": "16 grupos de paginas que compiten entre si",
+   "h": 16,
+   "a": 1,
+   "ap": 0,
+   "s": 0.01
+  },
+  "seo_indexnow": {
+   "ok": true,
+   "resumen": "IndexNow no disponible hoy (URLError)",
+   "h": 0,
+   "a": 0,
+   "ap": 0,
+   "s": 0.89
+  },
+  "seo_og": {
+   "ok": true,
+   "resumen": "18 paginas completadas con Open Graph; quedan 8",
+   "h": 26,
+   "a": 0,
+   "ap": 18,
+   "s": 0.36
+  },
+  "seo_robots": {
+   "ok": true,
+   "resumen": "robots.txt revisado y corregido",
+   "h": 0,
+   "a": 0,
+   "ap": 1,
+   "s": 0.01
+  },
+  "soc_backlinks": {
+   "ok": true,
+   "resumen": "4 tipos de objetivo de enlaces (plantilla)",
+   "h": 0,
+   "a": 1,
+   "ap": 0,
+   "s": 0.02
+  },
+  "soc_calendario": {
+   "ok": true,
+   "resumen": "30 publicaciones planificadas a 30 dias",
+   "h": 0,
+   "a": 30,
+   "ap": 0,
+   "s": 1.33
+  },
+  "soc_calidad_filtro": {
+   "ok": true,
+   "resumen": "30 piezas revisadas, 0 rechazadas por calidad",
+   "h": 0,
+   "a": 0,
+   "ap": 0,
+   "s": 0.13
+  },
+  "soc_foros": {
+   "ok": true,
+   "resumen": "borradores para 5 comunidades (plantilla)",
+   "h": 0,
+   "a": 6,
+   "ap": 0,
+   "s": 0.05
+  },
+  "soc_ganchos": {
+   "ok": true,
+   "resumen": "banco de ganchos listo (plantilla)",
+   "h": 0,
+   "a": 1,
+   "ap": 0,
+   "s": 0.02
+  },
+  "soc_hashtags": {
+   "ok": true,
+   "resumen": "hashtags actualizados: es=15, en=15",
+   "h": 0,
+   "a": 1,
+   "ap": 0,
+   "s": 0.08
+  },
+  "soc_instagram": {
+   "ok": true,
+   "resumen": "16 ideas para Instagram/Facebook (plantilla)",
+   "h": 0,
+   "a": 8,
+   "ap": 0,
+   "s": 0.11
+  },
+  "soc_pinterest": {
+   "ok": true,
+   "resumen": "16 ideas para Pinterest (plantilla)",
+   "h": 0,
+   "a": 8,
+   "ap": 0,
+   "s": 0.25
+  },
+  "soc_prensa": {
+   "ok": true,
+   "resumen": "angulos de prensa (plantilla)",
+   "h": 0,
+   "a": 1,
+   "ap": 0,
+   "s": 0.04
+  },
+  "soc_telegram_posts": {
+   "ok": true,
+   "resumen": "12 ideas para Telegram (plantilla)",
+   "h": 0,
+   "a": 6,
+   "ap": 0,
+   "s": 0.03
+  },
+  "soc_tiktok": {
+   "ok": true,
+   "resumen": "16 ideas para TikTok (plantilla)",
+   "h": 0,
+   "a": 8,
+   "ap": 0,
+   "s": 0.12
+  },
+  "soc_utm": {
+   "ok": true,
+   "resumen": "90 enlaces con UTM listos",
+   "h": 0,
+   "a": 1,
+   "ap": 0,
+   "s": 0.04
+  },
+  "visa_destinos_nuevos": {
+   "ok": true,
+   "resumen": "0 destinos populares aun sin guia: ",
+   "h": 0,
+   "a": 0,
+   "ap": 0,
+   "s": 0.06
+  },
+  "visa_pares_sin_guia": {
+   "ok": true,
+   "resumen": "332 de 764 rutas sin guia propia",
+   "h": 332,
+   "a": 1,
+   "ap": 0,
+   "s": 0.06
+  },
+  "visa_verificado_vencido": {
+   "ok": true,
+   "resumen": "0 guias con verificacion anterior a 2026-10-10",
+   "h": 0,
+   "a": 0,
+   "ap": 0,
+   "s": 0.06
+  },
+  "web_correo_marca": {
+   "ok": true,
+   "resumen": "ninguna pagina muestra el correo personal",
+   "h": 0,
+   "a": 0,
+   "ap": 0,
+   "s": 0.02
+  }
+ }
+}

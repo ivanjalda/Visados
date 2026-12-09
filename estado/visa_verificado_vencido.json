@@ -1,0 +1,10 @@
+{
+ "motor": "visa_verificado_vencido",
+ "firma": "— Visa, Especialista en visados de VisaGlobo",
+ "fecha": "2026-12-09",
+ "resultado": {
+  "limite": "2026-10-10",
+  "vencidas": 0,
+  "mas_antiguas": []
+ }
+}

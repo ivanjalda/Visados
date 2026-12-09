@@ -1,0 +1,36 @@
+{
+ "motor": "leg_paginas_legales",
+ "firma": "— Sello, Legal y cumplimiento de VisaGlobo",
+ "fecha": "2026-12-09",
+ "resultado": {
+  "paginas_legales_que_faltan": [],
+  "paginas_sin_enlace_legal": 970,
+  "ejemplos": [
+   "guias/en/arriving-in-australia.html",
+   "guias/en/arriving-in-canada.html",
+   "guias/en/arriving-in-germany.html",
+   "guias/en/arriving-in-ireland.html",
+   "guias/en/arriving-in-spain.html",
+   "guias/en/arriving-in-united-kingdom.html",
+   "guias/en/arriving-in-united-states.html",
+   "guias/en/exchange-foreign-license-spain.html",
+   "guias/en/foreign-license-in-the-united-states.html",
+   "guias/en/from-argentina-to-australia.html",
+   "guias/en/from-argentina-to-brazil.html",
+   "guias/en/from-argentina-to-canada.html",
+   "guias/en/from-argentina-to-chile.html",
+   "guias/en/from-argentina-to-france.html",
+   "guias/en/from-argentina-to-germany.html",
+   "guias/en/from-argentina-to-ireland.html",
+   "guias/en/from-argentina-to-italy.html",
+   "guias/en/from-argentina-to-japan.html",
+   "guias/en/from-argentina-to-mexico.html",
+   "guias/en/from-argentina-to-netherlands.html",
+   "guias/en/from-argentina-to-new-zealand.html",
+   "guias/en/from-argentina-to-portugal.html",
+   "guias/en/from-argentina-to-spain.html",
+   "guias/en/from-argentina-to-switzerland.html",
+   "guias/en/from-argentina-to-united-arab-emirates.html"
+  ]
+ }
+}

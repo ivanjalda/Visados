@@ -1,0 +1,82 @@
+{
+ "motor": "datos_ejecuciones",
+ "firma": "— Mapa, Datos y fiabilidad de VisaGlobo",
+ "fecha": "2026-12-09",
+ "resultado": {
+  "flujos": {
+   "asistente.yml": {
+    "nombre": "Asistente virtual (conocimiento)",
+    "ejecuciones": 2,
+    "exitos": 2,
+    "fiabilidad": 1.0,
+    "seg_medio": 14.5,
+    "racha_fallos": 0,
+    "ultima": "success",
+    "ejec_por_dia": 2.0
+   },
+   "director-yarvis.yml": {
+    "nombre": "Director (informa a YARVIS)",
+    "ejecuciones": 7,
+    "exitos": 7,
+    "fiabilidad": 1.0,
+    "seg_medio": 16.4,
+    "racha_fallos": 0,
+    "ultima": "success",
+    "ejec_por_dia": 2.44
+   },
+   "homologa_check.yml": {
+    "nombre": "Homologa · vigilante de fuentes oficiales (semanal)",
+    "ejecuciones": 3,
+    "exitos": 2,
+    "fiabilidad": 0.67,
+    "seg_medio": 344.3,
+    "racha_fallos": 0,
+    "ultima": "success",
+    "ejec_por_dia": 3.0
+   },
+   "kit-guardian.yml": {
+    "nombre": "Guardián (relanza motores que fallaron o se retrasaron)",
+    "ejecuciones": 6,
+    "exitos": 6,
+    "fiabilidad": 1.0,
+    "seg_medio": 14.0,
+    "racha_fallos": 0,
+    "ultima": "success",
+    "ejec_por_dia": 4.14
+   },
+   "kit-motores.yml": {
+    "nombre": "Kit de motores diario (analítica, suscriptores, viralidad, competencia)",
+    "ejecuciones": 4,
+    "exitos": 4,
+    "fiabilidad": 1.0,
+    "seg_medio": 27.2,
+    "racha_fallos": 0,
+    "ultima": "success",
+    "ejec_por_dia": 2.0
+   },
+   "social_publisher.yml": {
+    "nombre": "Publicación diaria con veto",
+    "ejecuciones": 7,
+    "exitos": 7,
+    "fiabilidad": 1.0,
+    "seg_medio": 11.3,
+    "racha_fallos": 0,
+    "ultima": "success",
+    "ejec_por_dia": 2.74
+   },
+   "visa_update.yml": {
+    "nombre": "Motor diario de visados",
+    "ejecuciones": 30,
+    "exitos": 30,
+    "fiabilidad": 1.0,
+    "seg_medio": 83.4,
+    "racha_fallos": 0,
+    "ultima": "success",
+    "ejec_por_dia": 28.03
+   }
+  },
+  "con_problemas": [
+   "homologa_check.yml"
+  ]
+ }
+}

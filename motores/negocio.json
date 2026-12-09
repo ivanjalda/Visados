@@ -1,0 +1,452 @@
+{
+ "marca": "VisaGlobo",
+ "equipo": "Meridiano",
+ "repo": "ivanjalda/Visados",
+ "web": "https://visaglobo.com",
+ "idiomas": [
+  "es",
+  "en"
+ ],
+ "idioma_base": "es",
+ "portadas": [
+  "index.html"
+ ],
+ "correo_marca": "info@visaglobo.com",
+ "correo_confirmado": true,
+ "correos_personales": [
+  "community16jalda@gmail.com"
+ ],
+ "logo_archivo": "logo",
+ "logo_url": "https://visaglobo.com/logo.png",
+ "og_imagen": "https://visaglobo.com/logo.png",
+ "audiencia": "personas que quieren emigrar o tramitar visados por vias legales, en espanol e ingles",
+ "propuesta": {
+  "es": "Ayuda directa para emigrar legalmente: guias por pais, que hacer al llegar, derechos y enlaces oficiales.",
+  "en": "Straight-to-the-point help to move abroad legally: country guides, what to do on arrival, your rights and official links."
+ },
+ "cta": {
+  "es": "Mira la guia en visaglobo.com",
+  "en": "See the guide at visaglobo.com"
+ },
+ "cta_destinos": "#planes|#cuenta|premium|#ayuda",
+ "canales": [
+  "pinterest",
+  "tiktok",
+  "instagram",
+  "facebook",
+  "youtube_shorts",
+  "telegram"
+ ],
+ "roles": {
+  "seo": {
+   "nombre": "Brujula",
+   "cargo": "Jefa de SEO"
+  },
+  "contenido": {
+   "nombre": "Atlas",
+   "cargo": "Editor de guias"
+  },
+  "conversion": {
+   "nombre": "Puente",
+   "cargo": "Jefe de conversion"
+  },
+  "captacion": {
+   "nombre": "Faro",
+   "cargo": "Captacion y alianzas"
+  },
+  "social": {
+   "nombre": "Eco",
+   "cargo": "Redes sociales"
+  },
+  "email": {
+   "nombre": "Correo",
+   "cargo": "Email y retencion"
+  },
+  "calidad": {
+   "nombre": "Aduana",
+   "cargo": "Calidad tecnica"
+  },
+  "datos": {
+   "nombre": "Mapa",
+   "cargo": "Datos y fiabilidad"
+  },
+  "cumplimiento": {
+   "nombre": "Sello",
+   "cargo": "Legal y cumplimiento"
+  },
+  "comunidad": {
+   "nombre": "Acogida",
+   "cargo": "Atencion y comunidad"
+  },
+  "aprendizaje": {
+   "nombre": "Astrolabio",
+   "cargo": "Aprendizaje y evolucion"
+  },
+  "negocio": {
+   "nombre": "Visa",
+   "cargo": "Especialista en visados"
+  }
+ },
+ "semillas": {
+  "es": [
+   "visado de trabajo en estados unidos",
+   "como emigrar a canada",
+   "requisitos para vivir en espana",
+   "homologar titulo extranjero en espana",
+   "canjear carnet de conducir extranjero",
+   "que hacer al llegar a alemania",
+   "visado de pareja legal",
+   "derechos si te para inmigracion",
+   "visado de estudiante",
+   "nomada digital visado",
+   "residencia por arraigo",
+   "tps estados unidos"
+  ],
+  "en": [
+   "work visa for the united states",
+   "how to immigrate to canada",
+   "requirements to live in spain",
+   "foreign degree recognition",
+   "driver license exchange abroad",
+   "what to do when you arrive in germany",
+   "partner visa legal route",
+   "your rights if immigration stops you",
+   "student visa guide",
+   "digital nomad visa",
+   "visa bulletin explained",
+   "tps by country"
+  ]
+ },
+ "prohibido_regex": "(?<!no )(?<!not )garantiz(amos|ado|ada)\\s+(tu\\s+|su\\s+|la\\s+)?(visa|visado|residencia|aprobaci)|100\\s?%\\s+(aprobad|garantiz)|guaranteed\\s+(visa|approval|residen)|(?<!not )(?<!n't )we\\s+guarantee\\s+(your\\s+)?(visa|approval)|matrimonio(s)?\\s+por\\s+(papeles|conveniencia)\\s+(funcion|recomend)",
+ "reglas_ia": [
+  "Solo vias legales de inmigracion, siempre con enlace a la fuente oficial; nunca prometas que un visado sera aprobado ni des asesoria legal.",
+  "Nunca sugieras matrimonios por papeles ni vias irregulares."
+ ],
+ "colas_redes": [
+  "data/social_posts.json"
+ ],
+ "avisos": [
+  {
+   "nombre": "asesoria",
+   "aplicar_a": "^guias/",
+   "detectar": "no es asesor|not legal advice|no constituye asesor|no sustituye|does not replace|not a substitute|no sustituyen|general information|informaci[oó]n general",
+   "etiqueta": "Aviso",
+   "por_dia": 120,
+   "es": "VisaGlobo ofrece informacion general con enlaces oficiales; no es asesoria legal ni sustituye a un abogado o representante acreditado. Comprueba siempre los requisitos en la fuente oficial.",
+   "en": "VisaGlobo gives general information with official links; it is not legal advice and does not replace an accredited lawyer or representative. Always check requirements with the official source."
+  }
+ ],
+ "requiere_fuente_regex": "^guias/",
+ "dominios_fuente": "\\.gov|\\.gob\\.|europa\\.eu|unhcr|\\.gc\\.ca|gov\\.uk|uscis|canada\\.ca|bund\\.de|\\.gouv\\.|\\.admin\\.ch|homeaffairs|immi\\.|\\.govt\\.|\\.gv\\.|migrationsverket|ind\\.nl|boe\\.es|exteriores",
+ "foros": [
+  "r/immigration",
+  "r/expats",
+  "r/spain",
+  "Quora (visados y emigracion)",
+  "foros de expatriados por pais"
+ ],
+ "backlinks": [
+  "blogs de expatriados",
+  "servicios al estudiante internacional de universidades",
+  "directorios de recursos para inmigrantes",
+  "medios locales de comunidades hispanas"
+ ],
+ "alianzas": [
+  "academias de idiomas",
+  "gestorias y asesorias con abogados acreditados",
+  "comunidades de expatriados",
+  "servicios de envio de dinero (afiliacion)",
+  "escuelas de ingles"
+ ],
+ "prensa": [
+  "Cuanto cambia cada tramite segun fuentes oficiales",
+  "Primeros 30 dias en cada pais: lo que dicen los datos de la web"
+ ],
+ "mercados": [
+  "Gumroad",
+  "Hotmart",
+  "Amazon KDP"
+ ],
+ "objeciones": [
+  "¿VisaGlobo es una asesoria legal?",
+  "¿La informacion es oficial y esta actualizada?",
+  "¿Que incluye Premium frente al plan gratis?",
+  "¿Puedo cancelar cuando quiera?",
+  "¿Que haceis con mis datos?"
+ ],
+ "estacional": [
+  {
+   "mes": 1,
+   "dia": 2,
+   "es": "Inicio de ano: propositos y planes nuevos",
+   "en": "New year: goals and fresh plans"
+  },
+  {
+   "mes": 3,
+   "dia": 1,
+   "es": "Primavera: temporada alta de planes y viajes",
+   "en": "Spring: peak season for plans and travel"
+  },
+  {
+   "mes": 6,
+   "dia": 1,
+   "es": "Inicio del verano",
+   "en": "Start of summer"
+  },
+  {
+   "mes": 9,
+   "dia": 1,
+   "es": "Vuelta a la rutina de septiembre",
+   "en": "September back-to-routine"
+  },
+  {
+   "mes": 11,
+   "dia": 25,
+   "es": "Viernes negro y fin de ano: campanas y regalos",
+   "en": "Black Friday and year-end season"
+  },
+  {
+   "mes": 12,
+   "dia": 26,
+   "es": "Despues de Navidad: nuevos objetivos de ano",
+   "en": "After Christmas: new-year goals"
+  }
+ ],
+ "kpi": [
+  {
+   "etiqueta": "premium_registrados",
+   "archivo": "data/suscriptores.json",
+   "ruta": "historial.<ultimo>.premium"
+  },
+  {
+   "etiqueta": "enlace_de_pago_activo",
+   "archivo": "data/ventas.json",
+   "ruta": "checks.enlace_pago"
+  },
+  {
+   "etiqueta": "noticias_en_el_feed",
+   "archivo": "data/news_feed.json",
+   "ruta": "len:items"
+  }
+ ],
+ "ventas_nota": [
+  "Premium solo por reserva por correo; el enlace de pago de Stripe espera tu aprobacion (no se toca desde los motores)."
+ ],
+ "necesita_dueno": [
+  "Aprobar o no el enlace de pago de Stripe de Premium (hoy solo hay reservas por correo).",
+  "Servidor de analitica sin direccion: sin visitas medidas no se pueden puntuar bien las paginas."
+ ],
+ "telegram_env": {
+  "token": [
+   "VISAGLOBO_BOT_TOKEN",
+   "TELEGRAM_BOT_TOKEN",
+   "TELEGRAM_TOKEN"
+  ],
+  "chat": [
+   "OWNER_CHAT_ID",
+   "TELEGRAM_ADMIN_CHAT"
+  ]
+ },
+ "limite_aplicar": 60,
+ "tope_minutos_dia": 20,
+ "existentes": [
+  {
+   "nombre": "Datos, guias y noticias del dia",
+   "archivo": "scripts/visa_engine.py",
+   "estado": "operativo"
+  },
+  {
+   "nombre": "Mejora diaria (paginas nuevas y puntuacion)",
+   "archivo": "scripts/improve_engine.py",
+   "estado": "operativo"
+  },
+  {
+   "nombre": "Crecimiento: escaparate, mapas y aviso a Bing",
+   "archivo": "scripts/growth_engine.py",
+   "estado": "operativo"
+  },
+  {
+   "nombre": "Homologa tu titulo y carnet (paginas)",
+   "archivo": "scripts/homologa_engine.py",
+   "estado": "operativo"
+  },
+  {
+   "nombre": "Homologa: vigilante de fuentes oficiales (semanal)",
+   "archivo": "scripts/homologa_check.py",
+   "estado": "operativo"
+  },
+  {
+   "nombre": "Mantenimiento y reparacion automatica",
+   "archivo": "scripts/maintenance_engine.py",
+   "estado": "operativo"
+  },
+  {
+   "nombre": "Frescura de datos oficiales (motor 12)",
+   "archivo": "scripts/calidad_engine.py",
+   "estado": "operativo"
+  },
+  {
+   "nombre": "Revision SEO por pagina (motor 13)",
+   "archivo": "scripts/calidad_engine.py",
+   "estado": "operativo"
+  },
+  {
+   "nombre": "Normas oficiales nuevas (motor 14)",
+   "archivo": "scripts/normas_engine.py",
+   "estado": "operativo"
+  },
+  {
+   "nombre": "Cambios de normas: avisos (motor 15)",
+   "archivo": "scripts/normas_engine.py",
+   "estado": "operativo"
+  },
+  {
+   "nombre": "Enlaces internos rotos (motor 16)",
+   "archivo": "scripts/salud_web_engine.py",
+   "estado": "operativo"
+  },
+  {
+   "nombre": "Accesibilidad (motor 17)",
+   "archivo": "scripts/salud_web_engine.py",
+   "estado": "operativo"
+  },
+  {
+   "nombre": "Titulos y descripciones repetidos (motor 18)",
+   "archivo": "scripts/salud_web_engine.py",
+   "estado": "operativo"
+  },
+  {
+   "nombre": "Peso de cada pagina (motor 19)",
+   "archivo": "scripts/salud_web_engine.py",
+   "estado": "operativo"
+  },
+  {
+   "nombre": "Salud del mapa del sitio (motor 20)",
+   "archivo": "scripts/salud_web_engine.py",
+   "estado": "operativo"
+  },
+  {
+   "nombre": "Ventas y suscripciones (motor 8)",
+   "archivo": "scripts/ventas_engine.py",
+   "estado": "operativo (Premium por reserva; Stripe pendiente de tu si)"
+  },
+  {
+   "nombre": "Boletin de visas de EE. UU. (motor 11)",
+   "archivo": "scripts/boletin_engine.py",
+   "estado": "operativo"
+  },
+  {
+   "nombre": "Enlazado interno automatico (motor 24)",
+   "archivo": "scripts/enlazado_engine.py",
+   "estado": "operativo"
+  },
+  {
+   "nombre": "Guia PDF primeros 30 dias",
+   "archivo": "scripts/guia_pdf.py",
+   "estado": "operativo"
+  },
+  {
+   "nombre": "Publicacion diaria con veto",
+   "archivo": "scripts/social_publisher.py",
+   "estado": "en seco hasta tener token de Meta"
+  },
+  {
+   "nombre": "Resumen diario a Telegram",
+   "archivo": "scripts/telegram_notifier.py",
+   "estado": "operativo"
+  },
+  {
+   "nombre": "Asistente virtual (conocimiento)",
+   "archivo": "asistente/motor.py",
+   "estado": "operativo"
+  },
+  {
+   "nombre": "Director: informa a YARVIS",
+   "archivo": "yarvis/director.py",
+   "estado": "operativo"
+  },
+  {
+   "nombre": "Analitica propia con consentimiento",
+   "archivo": "kit/analitica_engine.py",
+   "estado": "en seco hasta tener servidor"
+  },
+  {
+   "nombre": "Suscriptores gratis y Premium",
+   "archivo": "kit/suscriptores_engine.py",
+   "estado": "en seco hasta tener canal"
+  },
+  {
+   "nombre": "Viralidad",
+   "archivo": "kit/viralidad_engine.py",
+   "estado": "en seco hasta tener token de Meta"
+  },
+  {
+   "nombre": "Competencia (mapas publicos)",
+   "archivo": "kit/competencia_engine.py",
+   "estado": "operativo"
+  },
+  {
+   "nombre": "Prevision semanal a Telegram",
+   "archivo": "kit/predicciones_engine.py",
+   "estado": "operativo"
+  },
+  {
+   "nombre": "Guardian: relanza motores que fallaron",
+   "archivo": "kit/relanzar_motores.py",
+   "estado": "operativo"
+  }
+ ],
+ "motores": [
+  "seo_canibalizacion",
+  "seo_robots",
+  "seo_indexnow",
+  "seo_og",
+  "web_correo_marca",
+  "kw_huecos",
+  "kw_briefs",
+  "kw_preguntas",
+  "cro_cta_paginas",
+  "cro_embudo_pasos",
+  "cro_prueba_social",
+  "cro_titulares",
+  "cro_faq_objeciones",
+  "cro_imanes",
+  "cro_estacional",
+  "cro_paquetes",
+  "soc_calendario",
+  "soc_calidad_filtro",
+  "soc_pinterest",
+  "soc_tiktok",
+  "soc_instagram",
+  "soc_ganchos",
+  "soc_hashtags",
+  "soc_utm",
+  "soc_telegram_posts",
+  "soc_foros",
+  "soc_backlinks",
+  "soc_prensa",
+  "mail_bienvenida",
+  "mail_reactivacion",
+  "mail_alta_abandonada",
+  "mail_asuntos",
+  "mail_boletin_semanal",
+  "com_resenas",
+  "com_nps",
+  "datos_kpi",
+  "datos_ejecuciones",
+  "datos_presupuesto_minutos",
+  "datos_cambios_dia",
+  "datos_idiomas",
+  "leg_frases_prohibidas",
+  "leg_paginas_legales",
+  "leg_avisos_pie",
+  "leg_fuentes",
+  "leg_enlaces_legales",
+  "visa_pares_sin_guia",
+  "visa_verificado_vencido",
+  "visa_destinos_nuevos",
+  "aprendizaje",
+  "evolucion",
+  "informe_director"
+ ]
+}

@@ -3,7 +3,7 @@
  "repo": "Visados",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-09T17:01:20+00:00",
+ "actualizado": "2026-12-09T20:43:44+00:00",
  "dominio": "visaglobo.com",
  "web": {
   "responde": true,
@@ -33,6 +33,9 @@
   "telegram": true
  },
  "automatizaciones": {
+  "asistente.yml": [
+   "37 5 * * *"
+  ],
   "director-yarvis.yml": [
    "11 */3 * * *"
   ],
@@ -48,6 +51,9 @@
   "kit-predicciones.yml": [
    "43 7 * * 1"
   ],
+  "motores80.yml": [
+   "23 9 * * *"
+  ],
   "social_publisher.yml": [
    "23 * * * *"
   ],
@@ -56,35 +62,45 @@
   ]
  },
  "ejecuciones": {
-  "social_publisher.yml": {
+  "motores80.yml": {
    "resultado": "success",
-   "fecha": "2026-12-09T17:00:56Z",
+   "fecha": "2026-12-09T20:00:33Z",
+   "fallos_recientes": 0
+  },
+  "kit-motores.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-09T19:03:14Z",
+   "fallos_recientes": 0
+  },
+  "asistente.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-09T17:38:54Z",
    "fallos_recientes": 0
   },
   "visa_update.yml": {
    "resultado": "success",
-   "fecha": "2026-12-09T15:57:43Z",
+   "fecha": "2026-12-09T17:38:38Z",
+   "fallos_recientes": 0
+  },
+  "director-yarvis.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-09T17:01:30Z",
+   "fallos_recientes": 0
+  },
+  "kit-guardian.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-09T17:01:21Z",
+   "fallos_recientes": 0
+  },
+  "social_publisher.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-09T17:00:56Z",
    "fallos_recientes": 0
   },
   "homologa_check.yml": {
    "resultado": "success",
    "fecha": "2026-12-09T15:05:52Z",
    "fallos_recientes": 1
-  },
-  "kit-guardian.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-09T09:47:57Z",
-   "fallos_recientes": 0
-  },
-  "kit-motores.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-09T04:47:25Z",
-   "fallos_recientes": 0
-  },
-  "director-yarvis.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-09T03:43:30Z",
-   "fallos_recientes": 0
   }
  },
  "problemas": [],

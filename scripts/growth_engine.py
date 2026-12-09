@@ -560,6 +560,9 @@ def build_normas():
 def build_sitemap(urls):
     items = [f"<url><loc>{SITE}</loc><lastmod>{TODAY}</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>"]
     items += [f"<url><loc>{xesc(u)}</loc><lastmod>{TODAY}</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>" for u in urls]
+    for legal in ("privacidad.html", "privacy.html", "condiciones.html", "terms.html", "cookies.html", "cookie-policy.html"):
+        if os.path.exists(os.path.join(ROOT, legal)):
+            items.append(f"<url><loc>{SITE}{legal}</loc><lastmod>{TODAY}</lastmod><changefreq>monthly</changefreq><priority>0.3</priority></url>")
     write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
           + "\n".join(items) + "\n</urlset>\n")
 

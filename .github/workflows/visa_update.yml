@@ -39,6 +39,10 @@ jobs:
         continue-on-error: true
         run: python scripts/improve_engine.py
 
+      - name: Páginas legales (privacidad, condiciones y cookies, ES/EN)
+        continue-on-error: true
+        run: python scripts/legal_pages.py
+
       - name: Normas nuevas de inmigración (Federal Register de EE. UU. y BOE de España)
         continue-on-error: true
         run: python scripts/normas_engine.py
@@ -71,7 +75,7 @@ jobs:
         run: |
           git config user.name "visa-engine-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data/ guias/ social/ feed.xml sitemap.xml *.txt
+          git add data/ guias/ social/ feed.xml sitemap.xml *.txt privacidad.html privacy.html condiciones.html terms.html cookies.html cookie-policy.html
           git diff --cached --quiet || git commit -m "Datos diarios $(date -u +%F)"
           for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
 

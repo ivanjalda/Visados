@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T06:47:57.974641+00:00",
+ "updated": "2026-12-09T07:48:38.707395+00:00",
  "sources": {
   "US": "https://www.federalregister.gov/",
   "ES": "https://www.boe.es/"
@@ -171,5 +171,156 @@
   "ok": true,
   "checked": "2026-12-09",
   "new_today": []
+ },
+ "plazos": [],
+ "tps": {
+  "items": [
+   {
+    "pais": "Afghanistan",
+    "accion_es": "fin",
+    "accion_en": "end",
+    "fecha": "2025-05-13",
+    "vigor": "2025-07-14",
+    "titulo": "Termination of the Designation of Afghanistan for Temporary Protected Status",
+    "url": "https://www.federalregister.gov/documents/2025/05/13/2025-08201/termination-of-the-designation-of-afghanistan-for-temporary-protected-status"
+   },
+   {
+    "pais": "Burma (Myanmar)",
+    "accion_es": "fin",
+    "accion_en": "end",
+    "fecha": "2025-11-25",
+    "vigor": "2026-01-26",
+    "titulo": "Termination of the Designation of Burma (Myanmar) for Temporary Protected Status",
+    "url": "https://www.federalregister.gov/documents/2025/11/25/2025-21069/termination-of-the-designation-of-burma-myanmar-for-temporary-protected-status"
+   },
+   {
+    "pais": "Cameroon",
+    "accion_es": "fin",
+    "accion_en": "end",
+    "fecha": "2025-06-04",
+    "vigor": "2025-08-04",
+    "titulo": "Termination of the Designation of Cameroon for Temporary Protected Status",
+    "url": "https://www.federalregister.gov/documents/2025/06/04/2025-10236/termination-of-the-designation-of-cameroon-for-temporary-protected-status"
+   },
+   {
+    "pais": "El Salvador",
+    "accion_es": "prórroga",
+    "accion_en": "extension",
+    "fecha": "2025-01-17",
+    "vigor": null,
+    "titulo": "Extension of the Designation of El Salvador for Temporary Protected Status",
+    "url": "https://www.federalregister.gov/documents/2025/01/17/2025-00626/extension-of-the-designation-of-el-salvador-for-temporary-protected-status"
+   },
+   {
+    "pais": "Ethiopia",
+    "accion_es": "fin",
+    "accion_en": "end",
+    "fecha": "2025-12-15",
+    "vigor": "2026-02-13",
+    "titulo": "Termination of the Designation of Ethiopia for Temporary Protected Status",
+    "url": "https://www.federalregister.gov/documents/2025/12/15/2025-22746/termination-of-the-designation-of-ethiopia-for-temporary-protected-status"
+   },
+   {
+    "pais": "Haiti",
+    "accion_es": "fin",
+    "accion_en": "end",
+    "fecha": "2025-11-28",
+    "vigor": "2026-02-03",
+    "titulo": "Termination of the Designation of Haiti for Temporary Protected Status",
+    "url": "https://www.federalregister.gov/documents/2025/11/28/2025-21379/termination-of-the-designation-of-haiti-for-temporary-protected-status"
+   },
+   {
+    "pais": "Honduras",
+    "accion_es": "fin",
+    "accion_en": "end",
+    "fecha": "2025-07-08",
+    "vigor": "2025-09-08",
+    "titulo": "Termination of the Designation of Honduras for Temporary Protected Status",
+    "url": "https://www.federalregister.gov/documents/2025/07/08/2025-12621/termination-of-the-designation-of-honduras-for-temporary-protected-status"
+   },
+   {
+    "pais": "Nepal",
+    "accion_es": "fin",
+    "accion_en": "end",
+    "fecha": "2025-06-06",
+    "vigor": "2025-08-05",
+    "titulo": "Termination of the Designation of Nepal for Temporary Protected Status",
+    "url": "https://www.federalregister.gov/documents/2025/06/06/2025-10363/termination-of-the-designation-of-nepal-for-temporary-protected-status"
+   },
+   {
+    "pais": "Nicaragua",
+    "accion_es": "fin",
+    "accion_en": "end",
+    "fecha": "2025-07-08",
+    "vigor": "2025-09-08",
+    "titulo": "Termination of the Designation of Nicaragua for Temporary Protected Status",
+    "url": "https://www.federalregister.gov/documents/2025/07/08/2025-12688/termination-of-the-designation-of-nicaragua-for-temporary-protected-status"
+   },
+   {
+    "pais": "Somalia",
+    "accion_es": "fin",
+    "accion_en": "end",
+    "fecha": "2026-01-14",
+    "vigor": "2026-03-17",
+    "titulo": "Termination of the Designation of Somalia for Temporary Protected Status",
+    "url": "https://www.federalregister.gov/documents/2026/01/14/2026-00596/termination-of-the-designation-of-somalia-for-temporary-protected-status"
+   },
+   {
+    "pais": "South Sudan",
+    "accion_es": "fin",
+    "accion_en": "end",
+    "fecha": "2025-11-06",
+    "vigor": "2026-01-05",
+    "titulo": "Termination of the Designation of South Sudan for Temporary Protected Status",
+    "url": "https://www.federalregister.gov/documents/2025/11/06/2025-19800/termination-of-the-designation-of-south-sudan-for-temporary-protected-status"
+   },
+   {
+    "pais": "Sudan",
+    "accion_es": "prórroga",
+    "accion_en": "extension",
+    "fecha": "2025-01-17",
+    "vigor": null,
+    "titulo": "Extension of the Designation of Sudan for Temporary Protected Status",
+    "url": "https://www.federalregister.gov/documents/2025/01/17/2025-00770/extension-of-the-designation-of-sudan-for-temporary-protected-status"
+   },
+   {
+    "pais": "Syria",
+    "accion_es": "fin",
+    "accion_en": "end",
+    "fecha": "2025-09-22",
+    "vigor": "2025-11-21",
+    "titulo": "Termination of the Designation of Syria for Temporary Protected Status",
+    "url": "https://www.federalregister.gov/documents/2025/09/22/2025-18322/termination-of-the-designation-of-syria-for-temporary-protected-status"
+   },
+   {
+    "pais": "Ukraine",
+    "accion_es": "prórroga",
+    "accion_en": "extension",
+    "fecha": "2025-01-17",
+    "vigor": null,
+    "titulo": "Extension of the Designation of Ukraine for Temporary Protected Status",
+    "url": "https://www.federalregister.gov/documents/2025/01/17/2025-00771/extension-of-the-designation-of-ukraine-for-temporary-protected-status"
+   },
+   {
+    "pais": "Venezuela",
+    "accion_es": "fin",
+    "accion_en": "end",
+    "fecha": "2025-09-08",
+    "vigor": "2025-11-07",
+    "titulo": "Termination of the 2021 Designation of Venezuela for Temporary Protected Status",
+    "url": "https://www.federalregister.gov/documents/2025/09/08/2025-17087/termination-of-the-2021-designation-of-venezuela-for-temporary-protected-status"
+   },
+   {
+    "pais": "Yemen",
+    "accion_es": "fin",
+    "accion_en": "end",
+    "fecha": "2026-03-03",
+    "vigor": "2026-05-04",
+    "titulo": "Termination of the Designation of Yemen for Temporary Protected Status",
+    "url": "https://www.federalregister.gov/documents/2026/03/03/2026-04179/termination-of-the-designation-of-yemen-for-temporary-protected-status"
+   }
+  ],
+  "checked": "2026-12-09",
+  "ok": true
  }
 }

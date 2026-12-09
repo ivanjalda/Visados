@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09T06:47:38.749354+00:00",
- "seconds": 18.5,
+ "updated": "2026-12-09T07:48:15.534383+00:00",
+ "seconds": 22.6,
  "engines": [
   {
    "id": "data",
@@ -51,6 +51,22 @@
    "detail_en": "BOE read today: 0 new, 3 in the last 90 days"
   },
   {
+   "id": "plazos",
+   "es": "Plazos abiertos para opinar (EE. UU.)",
+   "en": "Open comment periods (US)",
+   "ok": true,
+   "detail_es": "0 normas de EE. UU. con plazo abierto para opinar",
+   "detail_en": "0 rules de EE. UU. con plazo abierto para opinar"
+  },
+  {
+   "id": "tps",
+   "es": "TPS por país (EE. UU.)",
+   "en": "TPS by country (US)",
+   "ok": true,
+   "detail_es": "TPS: 16 países con su último aviso oficial",
+   "detail_en": "TPS: 16 países con su último aviso oficial"
+  },
+  {
    "id": "boletin",
    "es": "Boletín de visas de EE. UU.",
    "en": "US Visa Bulletin",
@@ -63,8 +79,8 @@
    "es": "Escaparate: páginas para Google y Bing",
    "en": "Showcase: pages for Google & Bing",
    "ok": true,
-   "detail_es": "796 páginas de guías + mapa del sitio",
-   "detail_en": "796 guide pages + sitemap"
+   "detail_es": "822 páginas de guías + mapa del sitio",
+   "detail_en": "822 guide pages + sitemap"
   },
   {
    "id": "social",
@@ -95,24 +111,24 @@
    "es": "Revisión SEO de cada página",
    "en": "On-page SEO check",
    "ok": true,
-   "detail_es": "796 páginas revisadas; 0 arregladas solas hoy; 0 con algo pendiente",
-   "detail_en": "796 pages checked; 0 fixed automatically today; 0 pending"
+   "detail_es": "822 páginas revisadas; 0 arregladas solas hoy; 0 con algo pendiente",
+   "detail_en": "822 pages checked; 0 fixed automatically today; 0 pending"
   },
   {
    "id": "enlaces_internos",
    "es": "Enlaces internos rotos",
    "en": "Broken internal links",
    "ok": true,
-   "detail_es": "802 páginas; 0 enlaces internos rotos",
-   "detail_en": "802 pages; 0 broken internal links"
+   "detail_es": "828 páginas; 0 enlaces internos rotos",
+   "detail_en": "828 pages; 0 broken internal links"
   },
   {
    "id": "accesibilidad",
    "es": "Accesibilidad de cada página",
    "en": "Accessibility of every page",
    "ok": true,
-   "detail_es": "802 páginas; 0 con algo que mejorar (idioma, texto alternativo, enlaces o botones sin texto)",
-   "detail_en": "802 pages; 0 to improve (language, alt text, empty links or buttons)"
+   "detail_es": "828 páginas; 0 con algo que mejorar (idioma, texto alternativo, enlaces o botones sin texto)",
+   "detail_en": "828 pages; 0 to improve (language, alt text, empty links or buttons)"
   },
   {
    "id": "duplicados",
@@ -135,8 +151,8 @@
    "es": "Salud del mapa del sitio",
    "en": "Sitemap health",
    "ok": true,
-   "detail_es": "803 direcciones en el mapa; 0 páginas fuera y 0 direcciones sin página",
-   "detail_en": "803 URLs in the sitemap; 0 pages missing and 0 URLs without a page"
+   "detail_es": "829 direcciones en el mapa; 0 páginas fuera y 0 direcciones sin página",
+   "detail_en": "829 URLs in the sitemap; 0 pages missing and 0 URLs without a page"
   },
   {
    "id": "ventas",
@@ -151,8 +167,8 @@
    "es": "Mejora diaria automática",
    "en": "Daily auto-improvement",
    "ok": true,
-   "detail_es": "Hoy +24 páginas · 672 páginas de rutas · quedan 428 rutas",
-   "detail_en": "Today +24 pages · 672 route pages · 428 routes left"
+   "detail_es": "Hoy +24 páginas · 696 páginas de rutas · quedan 416 rutas",
+   "detail_en": "Today +24 pages · 696 route pages · 416 routes left"
   },
   {
    "id": "maint",
@@ -165,12 +181,6 @@
  ],
  "news_errors": [],
  "history": [
-  {
-   "date": "2026-11-29",
-   "ok": true,
-   "news": 40,
-   "broken": 0
-  },
   {
    "date": "2026-11-29",
    "ok": true,
@@ -344,6 +354,12 @@
    "ok": true,
    "news": 40,
    "broken": 0
+  },
+  {
+   "date": "2026-12-09",
+   "ok": true,
+   "news": 40,
+   "broken": 0
   }
  ],
  "totals": {
@@ -353,8 +369,8 @@
   "rights": 6,
   "legal": 11,
   "news": 40,
-  "pages": 796,
+  "pages": 822,
   "posts": 10,
-  "route_pages": 672
+  "route_pages": 696
  }
 }

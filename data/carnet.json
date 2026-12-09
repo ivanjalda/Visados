@@ -1355,7 +1355,7 @@
     "abbr": "MS",
     "name": "Mississippi",
     "agency": "Department of Public Safety · Driver Services",
-    "url": "https://www.dps.ms.gov/driver-services",
+    "url": "https://www.driverservicebureau.dps.ms.gov/",
     "foreign_url": null,
     "reciprocity": null,
     "rule_es": "Regla no comprobada todavía para este estado: consulta la web oficial del organismo antes de conducir o de pedir la licencia (verificar con la fuente oficial).",
@@ -1364,7 +1364,7 @@
     "sources": [
      {
       "id": "us_ms",
-      "url": "https://www.dps.ms.gov/driver-services",
+      "url": "https://www.driverservicebureau.dps.ms.gov/",
       "label_es": "Department of Public Safety · Driver Services",
       "label_en": "Department of Public Safety · Driver Services",
       "status": "verify",
@@ -1573,7 +1573,7 @@
     "abbr": "ND",
     "name": "North Dakota",
     "agency": "Driver License Division",
-    "url": "https://www.dot.nd.gov/divisions/driverslicense/",
+    "url": "https://www.dot.nd.gov/driver/driver-license",
     "foreign_url": null,
     "reciprocity": null,
     "rule_es": "Regla no comprobada todavía para este estado: consulta la web oficial del organismo antes de conducir o de pedir la licencia (verificar con la fuente oficial).",
@@ -1582,7 +1582,7 @@
     "sources": [
      {
       "id": "us_nd",
-      "url": "https://www.dot.nd.gov/divisions/driverslicense/",
+      "url": "https://www.dot.nd.gov/driver/driver-license",
       "label_es": "Driver License Division",
       "label_en": "Driver License Division",
       "status": "verify",
@@ -1720,7 +1720,7 @@
     "abbr": "SD",
     "name": "South Dakota",
     "agency": "Driver Licensing Program",
-    "url": "https://dps.sd.gov/driver-licensing",
+    "url": "https://www.sd.gov/dps?id=kb_article_view&sysparm_article=KB0043703",
     "foreign_url": null,
     "reciprocity": null,
     "rule_es": "Regla no comprobada todavía para este estado: consulta la web oficial del organismo antes de conducir o de pedir la licencia (verificar con la fuente oficial).",
@@ -1729,7 +1729,7 @@
     "sources": [
      {
       "id": "us_sd",
-      "url": "https://dps.sd.gov/driver-licensing",
+      "url": "https://www.sd.gov/dps?id=kb_article_view&sysparm_article=KB0043703",
       "label_es": "Driver Licensing Program",
       "label_en": "Driver Licensing Program",
       "status": "verify",
@@ -1905,7 +1905,7 @@
     "abbr": "WI",
     "name": "Wisconsin",
     "agency": "Division of Motor Vehicles",
-    "url": "https://wisconsindot.gov/Pages/dmv/default.aspx",
+    "url": "https://wisconsindot.gov/Pages/dmv/dmv-home.aspx",
     "foreign_url": null,
     "reciprocity": null,
     "rule_es": "Regla no comprobada todavía para este estado: consulta la web oficial del organismo antes de conducir o de pedir la licencia (verificar con la fuente oficial).",
@@ -1914,7 +1914,7 @@
     "sources": [
      {
       "id": "us_wi",
-      "url": "https://wisconsindot.gov/Pages/dmv/default.aspx",
+      "url": "https://wisconsindot.gov/Pages/dmv/dmv-home.aspx",
       "label_es": "Division of Motor Vehicles",
       "label_en": "Division of Motor Vehicles",
       "status": "verify",

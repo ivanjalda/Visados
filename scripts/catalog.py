@@ -254,6 +254,6 @@ TIPS = [
 # Fuentes de noticias (RSS públicos). Se muestra siempre la fuente.
 NEWS_FEEDS = [
     ("GOV.UK", "en", "https://www.gov.uk/search/news-and-communications.atom?keywords=visa"),
-    ("Google News", "es", "https://news.google.com/rss/search?q=visados+inmigraci%C3%B3n+nueva+ley&hl=es&gl=ES&ceid=ES:es"),
-    ("Google News", "en", "https://news.google.com/rss/search?q=visa+policy+immigration+rules&hl=en-US&gl=US&ceid=US:en"),
+    ("Google News", "es", "https://news.google.com/rss/search?q=visados+inmigraci%C3%B3n+nueva+ley+when%3A30d&hl=es&gl=ES&ceid=ES:es"),
+    ("Google News", "en", "https://news.google.com/rss/search?q=visa+policy+immigration+rules+when%3A30d&hl=en-US&gl=US&ceid=US:en"),
 ]

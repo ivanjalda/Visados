@@ -7,21 +7,21 @@ Ranking de utilidad de los motores (ultimas 30 ejecuciones). Confianza global: *
 
 | Motor | Rol | Puntos | Ejec. | Fiab. | Product. | Novedad | Impacto |
 |---|---|---|---|---|---|---|---|
-| visa_pares_sin_guia | negocio | 90.0 | 1 | 1.0 | 1.0 | 0.5 | 1.0 |
-| soc_tiktok | social | 90.0 | 1 | 1.0 | 1.0 | 0.5 | 1.0 |
-| soc_pinterest | social | 90.0 | 1 | 1.0 | 1.0 | 0.5 | 1.0 |
-| soc_instagram | social | 90.0 | 1 | 1.0 | 1.0 | 0.5 | 1.0 |
-| soc_calendario | social | 90.0 | 1 | 1.0 | 1.0 | 0.5 | 1.0 |
-| seo_og | seo | 90.0 | 1 | 1.0 | 1.0 | 0.5 | 1.0 |
-| leg_paginas_legales | cumplimiento | 90.0 | 1 | 1.0 | 1.0 | 0.5 | 1.0 |
-| kw_preguntas | seo | 90.0 | 1 | 1.0 | 1.0 | 0.5 | 1.0 |
-| kw_huecos | seo | 90.0 | 1 | 1.0 | 1.0 | 0.5 | 1.0 |
-| cro_titulares | conversion | 90.0 | 1 | 1.0 | 1.0 | 0.5 | 1.0 |
+| seo_og | seo | 100.0 | 2 | 1.0 | 1.0 | 1.0 | 1.0 |
+| visa_pares_sin_guia | negocio | 80.0 | 2 | 1.0 | 1.0 | 0.0 | 1.0 |
+| soc_tiktok | social | 80.0 | 2 | 1.0 | 1.0 | 0.0 | 1.0 |
+| soc_pinterest | social | 80.0 | 2 | 1.0 | 1.0 | 0.0 | 1.0 |
+| soc_instagram | social | 80.0 | 2 | 1.0 | 1.0 | 0.0 | 1.0 |
+| soc_calendario | social | 80.0 | 2 | 1.0 | 1.0 | 0.0 | 1.0 |
+| leg_paginas_legales | cumplimiento | 80.0 | 2 | 1.0 | 1.0 | 0.0 | 1.0 |
+| kw_preguntas | seo | 80.0 | 2 | 1.0 | 1.0 | 0.0 | 1.0 |
+| kw_huecos | seo | 80.0 | 2 | 1.0 | 1.0 | 0.0 | 1.0 |
+| cro_titulares | conversion | 80.0 | 2 | 1.0 | 1.0 | 0.0 | 1.0 |
 | ... | | | | | | | |
-| datos_cambios_dia | datos | 40.0 | 1 | 1.0 | 0.0 | 0.5 | 0.0 |
-| datos_kpi | datos | 40.0 | 1 | 1.0 | 0.0 | 0.5 | 0.0 |
-| kw_briefs | contenido | 40.0 | 1 | 1.0 | 0.0 | 0.5 | 0.0 |
-| leg_avisos_pie | cumplimiento | 40.0 | 1 | 1.0 | 0.0 | 0.5 | 0.0 |
-| leg_enlaces_legales | cumplimiento | 40.0 | 1 | 1.0 | 0.0 | 0.5 | 0.0 |
+| datos_kpi | datos | 30.0 | 2 | 1.0 | 0.0 | 0.0 | 0.0 |
+| leg_avisos_pie | cumplimiento | 30.0 | 2 | 1.0 | 0.0 | 0.0 | 0.0 |
+| leg_enlaces_legales | cumplimiento | 30.0 | 2 | 1.0 | 0.0 | 0.0 | 0.0 |
+| leg_frases_prohibidas | cumplimiento | 30.0 | 2 | 1.0 | 0.0 | 0.0 | 0.0 |
+| soc_calidad_filtro | calidad | 30.0 | 2 | 1.0 | 0.0 | 0.0 | 0.0 |
 
 — Astrolabio, Aprendizaje y evolucion de VisaGlobo

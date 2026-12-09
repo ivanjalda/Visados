@@ -13,17 +13,15 @@
 1. Anadir llamada a la accion en condiciones.html _(motor cro_cta_paginas)_
 2. Preparar contenido para Despues de Navidad: nuevos objetivos de ano (2026-12-26) _(motor cro_estacional)_
 3. Decidir estructura de planes (propuesta cro_paquetes) _(motor cro_paquetes)_
-4. Crear pagina para «visado de trabajo en estados unidos» _(motor kw_huecos)_
-5. Revisar el calendario de redes de 30 dias _(motor soc_calendario)_
+4. Revisar y aprobar los briefs de paginas nuevas _(motor kw_briefs)_
+5. Crear pagina para «visado de trabajo en estados unidos» _(motor kw_huecos)_
 
 ## 3. Aplicado hoy en la web (solo cambios seguros que pasaron la puerta de calidad)
-- Archivos cambiados: **19**; revertidos por la puerta de calidad: **0**
-  - seo_og: 18
-  - seo_robots: 1
+- Archivos cambiados: **0**; revertidos por la puerta de calidad: **0**
 - Precios, pagos, Stripe, descuentos, correos a clientes y publicaciones en redes: **no se tocan**; solo propuestas.
 
-## 4. Propuestas y borradores pendientes de revision (25)
-Estan en `propuestas/`: aprendizaje, com_nps, com_resenas, cro_estacional, cro_faq_objeciones, cro_imanes, cro_paquetes, cro_prueba_social, cro_titulares, evolucion, kw_huecos, kw_preguntas, mail_alta_abandonada, mail_bienvenida, mail_boletin_semanal, mail_reactivacion, soc_backlinks, soc_calendario, soc_foros, soc_ganchos, soc_instagram, soc_pinterest, soc_prensa, soc_telegram_posts, soc_tiktok
+## 4. Propuestas y borradores pendientes de revision (26)
+Estan en `propuestas/`: aprendizaje, com_nps, com_resenas, cro_estacional, cro_faq_objeciones, cro_imanes, cro_paquetes, cro_prueba_social, cro_titulares, evolucion, kw_briefs, kw_huecos, kw_preguntas, mail_alta_abandonada, mail_bienvenida, mail_boletin_semanal, mail_reactivacion, soc_backlinks, soc_calendario, soc_foros, soc_ganchos, soc_instagram, soc_pinterest, soc_prensa, soc_telegram_posts ...
 Todo lo que redacte una IA de respaldo lo revisa Claude antes de publicarse.
 
 ## 5. Necesita al dueno
@@ -33,7 +31,7 @@ Todo lo que redacte una IA de respaldo lo revisa Claude antes de publicarse.
 
 ## 6. Salud de los motores
 - Ejecutados hoy: **50**, con fallo: **0**
-- Tiempo total: 7 s · IA usada: ninguna (plantillas propias)
-- Aprendizaje: 48 motores puntuados, confianza baja; menos utiles: datos_cambios_dia, datos_kpi, kw_briefs, leg_avisos_pie, leg_enlaces_legales
+- Tiempo total: 8 s · IA usada: ninguna (plantillas propias)
+- Aprendizaje: 48 motores puntuados, confianza baja; menos utiles: datos_kpi, leg_avisos_pie, leg_enlaces_legales, leg_frases_prohibidas, soc_calidad_filtro
 
 — Meridiano, equipo de VisaGlobo · reporta a ALTAIR

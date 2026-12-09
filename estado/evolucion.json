@@ -7,11 +7,11 @@
   "confianza": "baja",
   "reemplazos": [
    {
-    "motor": "datos_cambios_dia",
-    "puntos": 40.0,
-    "ejecuciones": 1,
-    "accion": "ajustar",
-    "motivo": "utilidad baja frente al resto (40.0 puntos)",
+    "motor": "datos_kpi",
+    "puntos": 30.0,
+    "ejecuciones": 2,
+    "accion": "sustituir o bajar a semanal",
+    "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
     "propuesta_reemplazo": {
      "id": "datos_embudo_real",
      "rol": "datos",
@@ -20,37 +20,11 @@
     }
    },
    {
-    "motor": "datos_kpi",
-    "puntos": 40.0,
-    "ejecuciones": 1,
-    "accion": "ajustar",
-    "motivo": "utilidad baja frente al resto (40.0 puntos)",
-    "propuesta_reemplazo": {
-     "id": "datos_competencia_precios",
-     "rol": "datos",
-     "ventas": true,
-     "desc": "Compara la estructura de planes con los competidores publicos."
-    }
-   },
-   {
-    "motor": "kw_briefs",
-    "puntos": 40.0,
-    "ejecuciones": 1,
-    "accion": "ajustar",
-    "motivo": "utilidad baja frente al resto (40.0 puntos)",
-    "propuesta_reemplazo": {
-     "id": "idiomas_nuevos",
-     "rol": "contenido",
-     "ventas": true,
-     "desc": "Propone el siguiente idioma a anadir segun demanda de busquedas."
-    }
-   },
-   {
     "motor": "leg_avisos_pie",
-    "puntos": 40.0,
-    "ejecuciones": 1,
-    "accion": "ajustar",
-    "motivo": "utilidad baja frente al resto (40.0 puntos)",
+    "puntos": 30.0,
+    "ejecuciones": 2,
+    "accion": "sustituir o bajar a semanal",
+    "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
     "propuesta_reemplazo": {
      "id": "cumplimiento_cambios_normativa",
      "rol": "cumplimiento",
@@ -60,15 +34,41 @@
    },
    {
     "motor": "leg_enlaces_legales",
-    "puntos": 40.0,
-    "ejecuciones": 1,
-    "accion": "ajustar",
-    "motivo": "utilidad baja frente al resto (40.0 puntos)",
+    "puntos": 30.0,
+    "ejecuciones": 2,
+    "accion": "sustituir o bajar a semanal",
+    "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
     "propuesta_reemplazo": {
      "id": "seo_titulos_arreglo",
      "rol": "seo",
      "ventas": true,
      "desc": "Reescribe y aplica titulos demasiado largos o cortos pasando la puerta de calidad."
+    }
+   },
+   {
+    "motor": "leg_frases_prohibidas",
+    "puntos": 30.0,
+    "ejecuciones": 2,
+    "accion": "sustituir o bajar a semanal",
+    "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
+    "propuesta_reemplazo": {
+     "id": "seo_migas_schema",
+     "rol": "seo",
+     "ventas": true,
+     "desc": "Anade datos estructurados de migas de pan (BreadcrumbList) a las secciones con carpetas."
+    }
+   },
+   {
+    "motor": "soc_calidad_filtro",
+    "puntos": 30.0,
+    "ejecuciones": 2,
+    "accion": "sustituir o bajar a semanal",
+    "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
+    "propuesta_reemplazo": {
+     "id": "calidad_velocidad_real",
+     "rol": "calidad",
+     "ventas": false,
+     "desc": "Mide la velocidad real con PageSpeed (API gratuita) de las 10 paginas clave."
     }
    }
   ],
@@ -76,10 +76,10 @@
    {
     "hueco": "el rol «calidad» tiene solo 1 motores",
     "propuesta": {
-     "id": "calidad_velocidad_real",
+     "id": "calidad_contraste",
      "rol": "calidad",
      "ventas": false,
-     "desc": "Mide la velocidad real con PageSpeed (API gratuita) de las 10 paginas clave."
+     "desc": "Comprueba el contraste de colores de texto y fondo en las paginas clave."
     }
    },
    {
@@ -103,19 +103,10 @@
    {
     "hueco": "el rol «contenido» tiene solo 1 motores",
     "propuesta": {
-     "id": "contenido_actualizacion",
+     "id": "idiomas_nuevos",
      "rol": "contenido",
      "ventas": true,
-     "desc": "Reescribe las paginas mas antiguas con datos de este mes."
-    }
-   },
-   {
-    "hueco": "idea con impacto en ventas aun sin cubrir",
-    "propuesta": {
-     "id": "seo_migas_schema",
-     "rol": "seo",
-     "ventas": true,
-     "desc": "Anade datos estructurados de migas de pan (BreadcrumbList) a las secciones con carpetas."
+     "desc": "Propone el siguiente idioma a anadir segun demanda de busquedas."
     }
    },
    {
@@ -143,6 +134,15 @@
      "rol": "conversion",
      "ventas": true,
      "desc": "Propone un aviso de salida que ofrece el iman de captacion mas relevante a cada pagina."
+    }
+   },
+   {
+    "hueco": "idea con impacto en ventas aun sin cubrir",
+    "propuesta": {
+     "id": "soc_mejor_hora",
+     "rol": "social",
+     "ventas": true,
+     "desc": "Aprende el mejor dia y hora de publicacion con los datos de viralidad y ajusta el calendario."
     }
    }
   ],

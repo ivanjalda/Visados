@@ -54,6 +54,16 @@
     "ultima": "success",
     "ejec_por_dia": 2.0
    },
+   "motores80.yml": {
+    "nombre": "Motores del equipo (una vuelta diaria, en paralelo)",
+    "ejecuciones": 1,
+    "exitos": 0,
+    "fiabilidad": 0.0,
+    "seg_medio": 4.0,
+    "racha_fallos": 0,
+    "ultima": null,
+    "ejec_por_dia": 1.0
+   },
    "social_publisher.yml": {
     "nombre": "Publicación diaria con veto",
     "ejecuciones": 7,
@@ -76,7 +86,8 @@
    }
   },
   "con_problemas": [
-   "homologa_check.yml"
+   "homologa_check.yml",
+   "motores80.yml"
   ]
  }
 }

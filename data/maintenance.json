@@ -1,19 +1,15 @@
 {
- "updated": "2026-12-10T05:51:14.604253+00:00",
+ "updated": "2026-12-10T22:52:27.346126+00:00",
  "broken_streak": {
-  "https://www.exteriores.gob.es/Consulados/washington/es/ServiciosConsulares/Paginas/index.aspx?scca=Pasaportes+y+otros+documentos&scco=Estados+Unidos&scd=288&scs=N%C3%BAmero+de+Identidad+de+Extranjero+(NIE)": 1
+  "https://www.exteriores.gob.es/Consulados/washington/es/ServiciosConsulares/Paginas/index.aspx?scca=Pasaportes+y+otros+documentos&scco=Estados+Unidos&scd=288&scs=N%C3%BAmero+de+Identidad+de+Extranjero+(NIE)": 2,
+  "https://www.gob.mx/public/tramites/detalleTramite.xhtml?homoclave=SEGOB-2021-069-009-A": 1
  },
  "fixes": [
-  "Enlace recuperado y visible de nuevo: https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?artigo_id=920A0186&ficha=1&nid=920&pagina=1&tabela=leis"
+  "Enlace caído 2 días, ocultado en la web: https://www.exteriores.gob.es/Consulados/washington/es/ServiciosConsulares/Paginas/index.aspx?scca=Pasaportes+y+otros+documentos&scco=Estados+Unidos&scd=288&scs=N%C3%BAmero+de+Identidad+de+Extranjero+(NIE)"
  ],
  "warnings": [],
  "live": true,
  "history": [
-  {
-   "date": "2026-12-06",
-   "fixes": 0,
-   "warnings": 1
-  },
   {
    "date": "2026-12-06",
    "fixes": 0,
@@ -152,6 +148,11 @@
   {
    "date": "2026-12-09",
    "fixes": 0,
+   "warnings": 0
+  },
+  {
+   "date": "2026-12-10",
+   "fixes": 1,
    "warnings": 0
   },
   {

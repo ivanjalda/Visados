@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-10T05:50:09.885708+00:00",
- "seconds": 54.9,
+ "updated": "2026-12-10T22:51:21.953280+00:00",
+ "seconds": 55.2,
  "engines": [
   {
    "id": "data",
@@ -15,16 +15,16 @@
    "es": "Motor de noticias",
    "en": "News engine",
    "ok": true,
-   "detail_es": "34 noticias",
-   "detail_en": "34 news"
+   "detail_es": "36 noticias",
+   "detail_en": "36 news"
   },
   {
    "id": "links",
    "es": "Revisor de enlaces oficiales",
    "en": "Official link checker",
    "ok": false,
-   "detail_es": "132/133 enlaces correctos",
-   "detail_en": "132/133 links working"
+   "detail_es": "131/133 enlaces correctos",
+   "detail_en": "131/133 links working"
   },
   {
    "id": "assistant",
@@ -87,8 +87,8 @@
    "es": "Escaparate: páginas para Google y Bing",
    "en": "Showcase: pages for Google & Bing",
    "ok": true,
-   "detail_es": "1088 páginas de guías + mapa del sitio",
-   "detail_en": "1088 guide pages + sitemap"
+   "detail_es": "1112 páginas de guías + mapa del sitio",
+   "detail_en": "1112 guide pages + sitemap"
   },
   {
    "id": "social",
@@ -107,6 +107,14 @@
    "detail_en": "Bing notified today"
   },
   {
+   "id": "enlazado",
+   "es": "Enlazado interno automático",
+   "en": "Automatic internal linking",
+   "ok": true,
+   "detail_es": "520 guías (rutas y páginas de país) con su bloque «Sigue con tu plan» (520 actualizadas hoy)",
+   "detail_en": "520 guides (routes and country pages) with a «Keep going with your plan» block (520 updated today)"
+  },
+  {
    "id": "frescura",
    "es": "Frescura de datos oficiales",
    "en": "Official data freshness",
@@ -119,24 +127,24 @@
    "es": "Revisión SEO de cada página",
    "en": "On-page SEO check",
    "ok": true,
-   "detail_es": "1088 páginas revisadas; 0 arregladas solas hoy; 0 con algo pendiente",
-   "detail_en": "1088 pages checked; 0 fixed automatically today; 0 pending"
+   "detail_es": "1112 páginas revisadas; 0 arregladas solas hoy; 0 con algo pendiente",
+   "detail_en": "1112 pages checked; 0 fixed automatically today; 0 pending"
   },
   {
    "id": "enlaces_internos",
    "es": "Enlaces internos rotos",
    "en": "Broken internal links",
    "ok": true,
-   "detail_es": "1094 páginas; 0 enlaces internos rotos",
-   "detail_en": "1094 pages; 0 broken internal links"
+   "detail_es": "1118 páginas; 0 enlaces internos rotos",
+   "detail_en": "1118 pages; 0 broken internal links"
   },
   {
    "id": "accesibilidad",
    "es": "Accesibilidad de cada página",
    "en": "Accessibility of every page",
    "ok": true,
-   "detail_es": "1094 páginas; 0 con algo que mejorar (idioma, texto alternativo, enlaces o botones sin texto)",
-   "detail_en": "1094 pages; 0 to improve (language, alt text, empty links or buttons)"
+   "detail_es": "1118 páginas; 0 con algo que mejorar (idioma, texto alternativo, enlaces o botones sin texto)",
+   "detail_en": "1118 pages; 0 to improve (language, alt text, empty links or buttons)"
   },
   {
    "id": "duplicados",
@@ -159,8 +167,8 @@
    "es": "Salud del mapa del sitio",
    "en": "Sitemap health",
    "ok": true,
-   "detail_es": "1095 direcciones en el mapa; 0 páginas fuera y 0 direcciones sin página",
-   "detail_en": "1095 URLs in the sitemap; 0 pages missing and 0 URLs without a page"
+   "detail_es": "1119 direcciones en el mapa; 0 páginas fuera y 0 direcciones sin página",
+   "detail_en": "1119 URLs in the sitemap; 0 pages missing and 0 URLs without a page"
   },
   {
    "id": "ventas",
@@ -175,8 +183,8 @@
    "es": "Mejora diaria automática",
    "en": "Daily auto-improvement",
    "ok": true,
-   "detail_es": "Hoy +24 páginas · 936 páginas de rutas · quedan 296 rutas",
-   "detail_en": "Today +24 pages · 936 route pages · 296 routes left"
+   "detail_es": "Hoy +24 páginas · 960 páginas de rutas · quedan 284 rutas",
+   "detail_en": "Today +24 pages · 960 route pages · 284 routes left"
   },
   {
    "id": "maint",
@@ -185,24 +193,10 @@
    "ok": true,
    "detail_es": "1 arreglos automáticos · 0 avisos · web en línea",
    "detail_en": "1 auto-fixes · 0 warnings · site online"
-  },
-  {
-   "id": "enlazado",
-   "es": "Enlazado interno automático",
-   "en": "Automatic internal linking",
-   "ok": true,
-   "detail_es": "506 guías (rutas y páginas de país) con su bloque «Sigue con tu plan» (506 actualizadas hoy)",
-   "detail_en": "506 guides (routes and country pages) with a «Keep going with your plan» block (506 updated today)"
   }
  ],
  "news_errors": [],
  "history": [
-  {
-   "date": "2026-12-06",
-   "ok": false,
-   "news": 40,
-   "broken": 0
-  },
   {
    "date": "2026-12-06",
    "ok": true,
@@ -376,6 +370,12 @@
    "ok": false,
    "news": 34,
    "broken": 1
+  },
+  {
+   "date": "2026-12-10",
+   "ok": false,
+   "news": 36,
+   "broken": 2
   }
  ],
  "totals": {
@@ -384,9 +384,9 @@
   "pairs": 779,
   "rights": 6,
   "legal": 11,
-  "news": 34,
-  "pages": 1088,
+  "news": 36,
+  "pages": 1112,
   "posts": 11,
-  "route_pages": 936
+  "route_pages": 960
  }
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T05:51:04.879451+00:00",
+ "updated": "2026-12-10T22:52:17.326750+00:00",
  "pairs": [
   "AR-AE",
   "AR-AU",
@@ -377,6 +377,15 @@
   "PY-NZ",
   "PY-PT",
   "PY-US",
+  "RU-AU",
+  "RU-CA",
+  "RU-DE",
+  "RU-ES",
+  "RU-FR",
+  "RU-GB",
+  "RU-IT",
+  "RU-PT",
+  "RU-US",
   "SN-AE",
   "SN-AR",
   "SN-AU",
@@ -415,8 +424,10 @@
   "SV-NZ",
   "SV-PT",
   "SV-US",
+  "UA-AE",
   "UA-AR",
   "UA-AU",
+  "UA-BR",
   "UA-CA",
   "UA-CH",
   "UA-CL",
@@ -426,6 +437,7 @@
   "UA-GB",
   "UA-IE",
   "UA-IT",
+  "UA-JP",
   "UA-MX",
   "UA-NL",
   "UA-NZ",
@@ -1223,6 +1235,24 @@
   "https://visaglobo.com/guias/en/from-paraguay-to-portugal.html",
   "https://visaglobo.com/guias/es/de-paraguay-a-estados-unidos.html",
   "https://visaglobo.com/guias/en/from-paraguay-to-united-states.html",
+  "https://visaglobo.com/guias/es/de-rusia-a-australia.html",
+  "https://visaglobo.com/guias/en/from-russia-to-australia.html",
+  "https://visaglobo.com/guias/es/de-rusia-a-canada.html",
+  "https://visaglobo.com/guias/en/from-russia-to-canada.html",
+  "https://visaglobo.com/guias/es/de-rusia-a-alemania.html",
+  "https://visaglobo.com/guias/en/from-russia-to-germany.html",
+  "https://visaglobo.com/guias/es/de-rusia-a-espana.html",
+  "https://visaglobo.com/guias/en/from-russia-to-spain.html",
+  "https://visaglobo.com/guias/es/de-rusia-a-francia.html",
+  "https://visaglobo.com/guias/en/from-russia-to-france.html",
+  "https://visaglobo.com/guias/es/de-rusia-a-reino-unido.html",
+  "https://visaglobo.com/guias/en/from-russia-to-united-kingdom.html",
+  "https://visaglobo.com/guias/es/de-rusia-a-italia.html",
+  "https://visaglobo.com/guias/en/from-russia-to-italy.html",
+  "https://visaglobo.com/guias/es/de-rusia-a-portugal.html",
+  "https://visaglobo.com/guias/en/from-russia-to-portugal.html",
+  "https://visaglobo.com/guias/es/de-rusia-a-estados-unidos.html",
+  "https://visaglobo.com/guias/en/from-russia-to-united-states.html",
   "https://visaglobo.com/guias/es/de-senegal-a-emiratos-arabes-unidos.html",
   "https://visaglobo.com/guias/en/from-senegal-to-united-arab-emirates.html",
   "https://visaglobo.com/guias/es/de-senegal-a-argentina.html",
@@ -1299,10 +1329,14 @@
   "https://visaglobo.com/guias/en/from-el-salvador-to-portugal.html",
   "https://visaglobo.com/guias/es/de-el-salvador-a-estados-unidos.html",
   "https://visaglobo.com/guias/en/from-el-salvador-to-united-states.html",
+  "https://visaglobo.com/guias/es/de-ucrania-a-emiratos-arabes-unidos.html",
+  "https://visaglobo.com/guias/en/from-ukraine-to-united-arab-emirates.html",
   "https://visaglobo.com/guias/es/de-ucrania-a-argentina.html",
   "https://visaglobo.com/guias/en/from-ukraine-to-argentina.html",
   "https://visaglobo.com/guias/es/de-ucrania-a-australia.html",
   "https://visaglobo.com/guias/en/from-ukraine-to-australia.html",
+  "https://visaglobo.com/guias/es/de-ucrania-a-brasil.html",
+  "https://visaglobo.com/guias/en/from-ukraine-to-brazil.html",
   "https://visaglobo.com/guias/es/de-ucrania-a-canada.html",
   "https://visaglobo.com/guias/en/from-ukraine-to-canada.html",
   "https://visaglobo.com/guias/es/de-ucrania-a-suiza.html",
@@ -1321,6 +1355,8 @@
   "https://visaglobo.com/guias/en/from-ukraine-to-ireland.html",
   "https://visaglobo.com/guias/es/de-ucrania-a-italia.html",
   "https://visaglobo.com/guias/en/from-ukraine-to-italy.html",
+  "https://visaglobo.com/guias/es/de-ucrania-a-japon.html",
+  "https://visaglobo.com/guias/en/from-ukraine-to-japan.html",
   "https://visaglobo.com/guias/es/de-ucrania-a-mexico.html",
   "https://visaglobo.com/guias/en/from-ukraine-to-mexico.html",
   "https://visaglobo.com/guias/es/de-ucrania-a-paises-bajos.html",
@@ -1430,7 +1466,7 @@
   "https://visaglobo.com/guias/es/noticias-2026-11-29.html",
   "https://visaglobo.com/guias/en/news-2026-11-29.html"
  ],
- "remaining": 296,
+ "remaining": 284,
  "quality_issues": [],
  "digests": [
   "https://visaglobo.com/guias/es/noticias-2026-12-10.html",
@@ -1456,7 +1492,7 @@
   "https://visaglobo.com/guias/es/noticias-2026-11-29.html",
   "https://visaglobo.com/guias/en/news-2026-11-29.html"
  ],
- "score": 100,
+ "score": 99,
  "log": [
   {
    "date": "2026-11-29",
@@ -1571,13 +1607,13 @@
   {
    "date": "2026-12-10",
    "actions": [
-    "+24 páginas nuevas de rutas (UA-GB, UA-IT, UA-PT, UA-AU, UA-FR, UA-MX…)",
-    "Calidad revisada en 1084 páginas, 0 corregidas automáticamente",
+    "+24 páginas nuevas de rutas (UA-BR, UA-AE, UA-JP, RU-ES, RU-US, RU-CA…)",
+    "Calidad revisada en 1112 páginas, 0 corregidas automáticamente",
     "Nueva página de noticias del día (español e inglés)",
-    "Puntuación de la web: 100/100 (ayer 100)"
+    "Puntuación de la web: 99/100 (ayer 100)"
    ],
    "new_pages": 24,
-   "score": 100
+   "score": 99
   }
  ]
 }

@@ -6,6 +6,8 @@ Cada guía «De X a Y» recibe abajo un bloque «Sigue con tu plan» con las gu�
 después en ese mismo destino (guía completa del país, qué hacer al llegar, derechos, parejas) y, si el
 destino es EE. UU., el boletín de visas, el TPS por país y los cambios oficiales. Solo enlaza páginas que
 existen. Ayuda a Google a entender la web y al visitante a seguir leyendo (más páginas por visita).
+Desde el 10/12/2026 también lo llevan las guías de cada país (guía completa, al llegar, derechos, pareja),
+que antes eran un callejón sin salida, y todos los bloques enlazan al índice de guías y a los planes.
 Se recalcula cada día, así que las páginas nuevas entran solas.
 """
 import glob
@@ -29,29 +31,39 @@ US_EN = [("us-work-visas", "💼 US work visas"), ("us-visa-bulletin", "🟢 Thi
          ("official-immigration-changes", "📜 New rules and fees")]
 
 
-def bloque(lang, dest):
+HUB_ES = r"^(?:emigrar-a|al-llegar-a|derechos-policia-inmigracion|pareja-matrimonio)-(.+)\.html$"
+HUB_EN = r"^(?:move-to|arriving-in|rights-police-immigration|partner-spouse-visa)-(.+)\.html$"
+
+
+def bloque(lang, dest, propia=""):
     folder = os.path.join(ROOT, "guias", lang)
     pares = [(slug.format(d=dest), t) for slug, t in (ES if lang == "es" else EN)]
     if dest in ("estados-unidos", "united-states"):
         pares += US_ES if lang == "es" else US_EN
-    links = [(s, t) for s, t in pares if os.path.exists(os.path.join(folder, s + ".html"))]
+    links = [(s, t) for s, t in pares if s != propia and os.path.exists(os.path.join(folder, s + ".html"))]
     if not links:
         return ""
     tit = "Sigue con tu plan" if lang == "es" else "Keep going with your plan"
     a = "".join(f'<a class="btn" href="{s}.html" style="margin:4px 6px 4px 0">{t}</a>' for s, t in links)
+    # Siempre: índice de guías y los planes (alta gratis y Premium) en la portada, en el idioma de la página
+    if os.path.exists(os.path.join(folder, "index.html")):
+        a += f'<a class="btn" href="index.html" style="margin:4px 6px 4px 0">{"📚 Todas las guías" if lang == "es" else "📚 All guides"}</a>'
+    a += (f'<a class="btn p" href="../../?lang={lang}#planes" style="margin:4px 6px 4px 0">'
+          f'{"⭐ Avisos diarios: plan gratis y Premium" if lang == "es" else "⭐ Daily alerts: free and Premium plans"}</a>')
     return f'<div class="c" data-rel="1" style="margin:18px 0"><h2 style="margin-top:0">{tit}</h2>{a}</div>\n'
 
 
 def main():
     puestos, cambiados = 0, 0
-    for lang, patron in (("es", r"^de-.+-a-(.+)\.html$"), ("en", r"^from-.+-to-(.+)\.html$")):
+    for lang, patron, hub in (("es", r"^de-.+-a-(.+)\.html$", HUB_ES), ("en", r"^from-.+-to-(.+)\.html$", HUB_EN)):
         for p in sorted(glob.glob(os.path.join(ROOT, "guias", lang, "*.html"))):
-            m = re.match(patron, os.path.basename(p))
+            base = os.path.basename(p)
+            m = re.match(patron, base) or re.match(hub, base)
             if not m:
                 continue
             s = open(p, encoding="utf-8").read()
             s0 = re.sub(r'<div class="c" data-rel="1".*?</div>\n?', "", s, count=1, flags=re.S)
-            b = bloque(lang, m.group(1))
+            b = bloque(lang, m.group(1), base[:-5])
             if not b or "</main>" not in s0:
                 continue
             new = s0.replace("</main>", b + "</main>", 1)
@@ -67,8 +79,8 @@ def main():
         st = {}
     eng = [e for e in st.get("engines", []) if e.get("id") != "enlazado"]
     eng.append({"id": "enlazado", "es": "Enlazado interno automático", "en": "Automatic internal linking", "ok": puestos > 0,
-                "detail_es": f"{puestos} guías «De X a Y» con su bloque «Sigue con tu plan» ({cambiados} actualizadas hoy)",
-                "detail_en": f"{puestos} route guides with a «Keep going with your plan» block ({cambiados} updated today)"})
+                "detail_es": f"{puestos} guías (rutas y páginas de país) con su bloque «Sigue con tu plan» ({cambiados} actualizadas hoy)",
+                "detail_en": f"{puestos} guides (routes and country pages) with a «Keep going with your plan» block ({cambiados} updated today)"})
     st["engines"] = eng
     with open(st_path, "w", encoding="utf-8") as f:
         json.dump(st, f, ensure_ascii=False, indent=1)

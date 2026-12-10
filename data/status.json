@@ -107,14 +107,6 @@
    "detail_en": "Bing notified today"
   },
   {
-   "id": "enlazado",
-   "es": "Enlazado interno automático",
-   "en": "Automatic internal linking",
-   "ok": true,
-   "detail_es": "448 guías «De X a Y» con su bloque «Sigue con tu plan» (448 actualizadas hoy)",
-   "detail_en": "448 route guides with a «Keep going with your plan» block (448 updated today)"
-  },
-  {
    "id": "frescura",
    "es": "Frescura de datos oficiales",
    "en": "Official data freshness",
@@ -193,6 +185,14 @@
    "ok": true,
    "detail_es": "1 arreglos automáticos · 0 avisos · web en línea",
    "detail_en": "1 auto-fixes · 0 warnings · site online"
+  },
+  {
+   "id": "enlazado",
+   "es": "Enlazado interno automático",
+   "en": "Automatic internal linking",
+   "ok": true,
+   "detail_es": "506 guías (rutas y páginas de país) con su bloque «Sigue con tu plan» (506 actualizadas hoy)",
+   "detail_en": "506 guides (routes and country pages) with a «Keep going with your plan» block (506 updated today)"
   }
  ],
  "news_errors": [],

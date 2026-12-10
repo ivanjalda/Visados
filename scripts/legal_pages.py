@@ -14,7 +14,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CFG = json.load(open(os.path.join(ROOT, "data", "site_config.json"), encoding="utf-8"))
 SITE = (CFG.get("site_url") or "https://visaglobo.com/").rstrip("/") + "/"
 YEAR = datetime.now(timezone.utc).year
-FECHA = {"es": "9 de diciembre de 2026", "en": "December 9, 2026"}
+FECHA = {"es": "10 de diciembre de 2026", "en": "December 10, 2026"}
 
 
 def h(t):
@@ -43,24 +43,32 @@ BODY = {
 <h2>Qué datos tratamos</h2><p>Si creas tu espacio, tu nombre, correo, favoritos y preferencias se guardan en tu propio navegador. Si te suscribes a Premium, el pago lo gestiona Stripe; nunca vemos tus datos de tarjeta. Si confirmas tu alta o reservas Premium por correo, guardamos tu nombre, tu correo y tu ruta solo para enviarte lo que pediste; puedes pedir que lo borremos cuando quieras. Para medir visitas usamos Cloudflare Web Analytics, que no usa cookies ni rastrea a personas. Además, solo si pulsas «Aceptar» en el aviso de medición, registramos eventos anónimos de esta web (página vista, registro, clic en Premium) sin IP guardada, sin datos personales y sin terceros.</p>
 <h2>Para qué</h2><p>Para mostrarte tu espacio, enviarte los avisos que pidas y mejorar la web. No vendemos datos a terceros.</p>
 <h2>Tus derechos</h2><p>Puedes pedir acceso, corrección o borrado de tus datos escribiendo a {M}. También puedes borrarlos tú mismo pulsando «Salir» en Mi espacio.</p>
-<h2>Datos sensibles</h2><p>Nunca te pediremos tu situación migratoria, pasaporte ni documentos de identidad. No los compartas en la web ni en la comunidad.</p>""",
+<h2>Datos sensibles</h2><p>Nunca te pediremos tu situación migratoria, pasaporte ni documentos de identidad. No los compartas en la web ni en la comunidad.</p>
+<h2>Menores</h2><p>VisaGlobo está pensada para personas mayores de 18 años. No recogemos a sabiendas datos de menores; si eres madre, padre o tutor y crees que un menor nos ha dado datos, escríbenos a {M} y los borramos.</p>
+<h2>Transferencias internacionales</h2><p>{CO} es una empresa de EE. UU. y algunos proveedores que usamos (Stripe para los pagos, Cloudflare para la web y la medición sin cookies, Google Fonts para las letras) tratan datos en EE. UU. u otros países. Cuando vives en la Unión Europea, esas transferencias se hacen con las garantías que ofrecen esos proveedores: cláusulas contractuales tipo aprobadas por la Comisión Europea o el Marco de Privacidad de Datos UE-EE. UU.</p>
+<h2>Cuánto tiempo guardamos los datos</h2><p>Lo que está en tu navegador lo controlas tú. Lo que nos envías por correo lo guardamos mientras sea necesario para atenderte o hasta que pidas que lo borremos.</p>""",
         "en": f"""<p>Controller: {CO}, {ADDR}. Contact: {M}.</p>
 <h2>What data we process</h2><p>If you create your space, your name, email, favourites and preferences are stored in your own browser. If you subscribe to Premium, payment is handled by Stripe; we never see your card details. If you confirm your sign-up or reserve Premium by email, we keep your name, email and route only to send you what you asked for; you can ask us to delete it at any time. We use Cloudflare Web Analytics, which uses no cookies and does not track individuals. In addition, only if you press "Accept" on the measurement notice, we record anonymous events on this site (page view, sign-up, Premium click) with no stored IP, no personal data and no third parties.</p>
 <h2>Why</h2><p>To show your space, send the alerts you request and improve the site. We do not sell data.</p>
 <h2>Your rights</h2><p>You can request access, correction or deletion by writing to {M}, or delete it yourself by tapping "Log out" in My space.</p>
-<h2>Sensitive data</h2><p>We will never ask for your immigration status, passport or ID documents. Do not share them on the site or in the community.</p>""",
+<h2>Sensitive data</h2><p>We will never ask for your immigration status, passport or ID documents. Do not share them on the site or in the community.</p>
+<h2>Children</h2><p>VisaGlobo is intended for people aged 18 or over. We do not knowingly collect data from minors; if you are a parent or guardian and believe a minor has given us data, write to {M} and we will delete it.</p>
+<h2>International transfers</h2><p>{CO} is a US company and some providers we use (Stripe for payments, Cloudflare for hosting and cookie-free measurement, Google Fonts for typefaces) process data in the US or other countries. If you live in the European Union, these transfers rely on the safeguards those providers offer: European Commission standard contractual clauses or the EU-US Data Privacy Framework.</p>
+<h2>How long we keep data</h2><p>What is stored in your browser is under your control. What you send us by email is kept as long as needed to help you or until you ask us to delete it.</p>""",
     },
     "condiciones": {
         "es": f"""<p>Titular: {CO}. {REG['es']}. Domicilio: {ADDR}. Teléfono: {PHONE}. Contacto: {M}.</p>
 <h2>Qué es VisaGlobo</h2><p>VisaGlobo ofrece información general recopilada de fuentes oficiales y enlaces a organismos públicos. <b>No es un despacho de abogados, no tramita visados y no es asesoría legal</b>: no sustituye el consejo de un abogado colegiado o de un representante acreditado. La normativa migratoria cambia: la fuente oficial siempre prevalece.</p>
 <h2>Uso de la web</h2><p>Puedes usar la web y el plan gratis sin pagar nada. Te comprometes a no publicar datos personales de terceros, a no ofrecer ni pedir visados a cambio de dinero y a respetar las normas de la comunidad. VisaGlobo solo informa de vías legales: nunca ayuda con matrimonios de conveniencia ni con trucos para saltarse la ley.</p>
 <h2>Plan Premium</h2><p>Premium es una suscripción opcional. El precio y la periodicidad se muestran antes de pagar; el cobro lo gestiona Stripe. Puedes cancelar cuando quieras y conservas el acceso hasta el final del periodo pagado.</p>
+<h2>Reembolsos</h2><p>Si te cobramos por error o dos veces, te devolvemos ese importe. Si vives en la Unión Europea, tienes derecho a desistir en los 14 días siguientes a la contratación, salvo que hayas pedido empezar a usar Premium antes y aceptado perder ese derecho. Para cualquier reembolso escribe a {M} con el correo que usaste al pagar; el dinero vuelve al mismo medio de pago a través de Stripe.</p>
 <h2>Responsabilidad</h2><p>Revisamos los enlaces oficiales cada día, pero no respondemos de cambios en webs de terceros. Nadie puede garantizar la concesión de un visado: la decisión es siempre de la autoridad competente.</p>
 <h2>Propiedad</h2><p>Diseño y textos propios © {YEAR} {CO}. Los textos oficiales enlazados pertenecen a sus organismos.</p>""",
         "en": f"""<p>Owner: {CO}. {REG['en']}. Address: {ADDR}. Phone: {PHONE}. Contact: {M}.</p>
 <h2>What VisaGlobo is</h2><p>VisaGlobo provides general information gathered from official sources and links to public bodies. <b>It is not a law firm, does not process visas and is not legal advice</b>: it is not a substitute for a licensed attorney or accredited representative. Immigration rules change: the official source always prevails.</p>
 <h2>Using the site</h2><p>You can use the site and the free plan at no cost. You agree not to post other people's personal data, not to offer or request visas for money, and to follow the community rules. VisaGlobo only covers legal routes: it never helps with sham marriages or ways around the law.</p>
 <h2>Premium plan</h2><p>Premium is an optional subscription. Price and billing period are shown before you pay; payment is handled by Stripe. You can cancel at any time and keep access until the end of the paid period.</p>
+<h2>Refunds</h2><p>If we charge you by mistake or twice, we refund that amount. If you live in the European Union, you may withdraw within 14 days of subscribing, unless you asked to start using Premium earlier and accepted losing that right. For any refund write to {M} from the email you used to pay; the money goes back to the same payment method through Stripe.</p>
 <h2>Liability</h2><p>We check official links daily but are not responsible for changes on third-party sites. Nobody can guarantee a visa: the decision always belongs to the competent authority.</p>
 <h2>Ownership</h2><p>Original design and texts © {YEAR} {CO}. Linked official texts belong to their agencies.</p>""",
     },

@@ -14,10 +14,14 @@
 <link rel="alternate" hreflang="es" href="https://visaglobo.com/?lang=es">
 <link rel="alternate" hreflang="en" href="https://visaglobo.com/?lang=en">
 <meta property="og:type" content="website">
-<meta property="og:title" content="VisaGlobo · Visados y residencia con fuentes oficiales">
-<meta property="og:description" content="Soy de un país y quiero ir a otro: pasos, enlaces oficiales, derechos y ayuda legal. Gratis.">
+<meta property="og:url" content="https://visaglobo.com/">
+<meta property="og:title" content="VisaGlobo · Visados, residencia y fuentes oficiales">
+<meta property="og:description" content="Vías legales para emigrar, pasos oficiales, derechos del inmigrante y ayuda gratuita. En español e inglés.">
 <meta property="og:image" content="https://visaglobo.com/logo.png">
-<meta name="twitter:card" content="summary">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="VisaGlobo · Visados, residencia y fuentes oficiales">
+<meta name="twitter:description" content="Vías legales para emigrar, pasos oficiales, derechos del inmigrante y ayuda gratuita. En español e inglés.">
+<meta name="twitter:image" content="https://visaglobo.com/logo.png">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
  {"@type":"Organization","name":"VisaGlobo","url":"https://visaglobo.com/","logo":"https://visaglobo.com/logo.png","parentOrganization":{"@type":"Organization","name":"Community16 LLC"},"email":"info@visaglobo.com"},
@@ -247,7 +251,7 @@ footer a{color:var(--mut);display:block;padding:2px 0}
  <div class="sec-head"><h2 data-i="alt_h">Situaciones difíciles: alternativas legales</h2></div>
  <div class="grid g3">
   <div class="card"><h3 data-i="a1h">Estancia prolongada o papeles caducados</h3><p class="sub" data-i="a1p">Muchos países tienen vías de regularización (por ejemplo, el arraigo en España). Consulta a un abogado colegiado o a una ONG antes de dar ningún paso.</p><a href="#ayuda" data-i="see_help">Ver ayuda legal →</a></div>
-  <div class="card"><h3 data-i="a2h">Persecución o peligro en tu país</h3><p class="sub" data-i="a2p">Tienes derecho a pedir protección internacional. ACNUR informa gratis por país.</p><a href="https://help.unhcr.org/" target="_blank" rel="noopener">help.unhcr.org →</a></div>
+  <div class="card"><h3 data-i="a2h">Persecución o peligro en tu país</h3><p class="sub" data-i="a2p">Tienes derecho a pedir protección internacional. ACNUR informs gratis por país.</p><a href="https://help.unhcr.org/" target="_blank" rel="noopener">help.unhcr.org →</a></div>
   <div class="card"><h3 data-i="a3h">Has perdido el contacto con tu familia</h3><p class="sub" data-i="a3p">La Cruz Roja ayuda gratis a localizar y reunir familias separadas.</p><a href="https://familylinks.icrc.org/" target="_blank" rel="noopener">familylinks.icrc.org →</a></div>
  </div>
 </section>
@@ -331,7 +335,7 @@ const S={es:{},en:{}};
 const qs=new URLSearchParams(location.search);
 let D={countries:null,guides:null,news:null,status:null,cfg:null,links:null,posts:null,maint:null,imp:null,hidden:null,arr:null,pk:null,cp:null};
 const $=s=>document.querySelector(s);
-const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const esc=s=>String(s?="" ).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const tr=(es,en)=>L==="es"?es:en;
 const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
 let L=qs.get("lang")||store.get("gvh_lang",null)||((navigator.language||"es").startsWith("es")?"es":"en");
@@ -450,7 +454,7 @@ function renderPocket(){
 function renderCouples(){
  const k=D.cp;if(!k||!k.countries){$("#cpBox").innerHTML=soon();return}
  const codes=Object.keys(k.countries);tabs("#cpTabs",codes,"cp","renderCouples");const c=k.countries[SEL.cp];
- $("#cpBox").innerHTML=`<div class="steps2">${c.routes.map(r=>`<div class="card"><h3>${esc(r[L])}</h3><p class="sub" style="margin:0 0 8px">${esc(r["for_"+L])}</p>${(r["evidence_"+L]||[]).length?`<b style="font-size:13px">${tr("Pruebas que pide la página oficial","Evidence the official page asks for")}</b><ul style="margin:6px 0;padding-left:18px;font-size:14px">${r["evidence_"+L].map(e=>`<li>${esc(e)}</li>`).join("")}</ul>`:""}<a class="btn" href="${esc(r.url)}" target="_blank" rel="noopener">${tr("Página oficial","Official page")} ↗</a></div>`).join("")}</div>
+ $("#cpBox").innerHTML=`<div class="steps2">${c.routes.map(r=>`<div class="card"><h3>${esc(r[L])}</h3><p class="sub" style="margin:0 0 8px">${esc(r["for_"+L])}</p>${(r["evidence_"+L]||[]).length?`<b style="font-size:13px">${tr("Pruebas que pide la página oficial","Evidence the official page asks for")}</b><ul style="margin:6px 0;padding-left:18px;font-size:14px">${r["evidence_"+L].map(e=>`<li>${esc(e)}</li>`).join("")}</ul>`:""}<a class="btn" href="${esc(r.url)}" target="_blank" rel="noopener">${tr("Página oficial","Official page")} ↗</a></div>`).join("")}
  ${c.warning?`<p class="notice" style="margin-top:16px">⚠️ ${esc(c.warning[L])} <a href="${esc(c.warning.url)}" target="_blank" rel="noopener">↗</a></p>`:""}${verifiedLine(k.verified)}`;
 }
 
@@ -614,7 +618,7 @@ function mailLink(kind){const p=store.get("gvh_profile",{})||{};const to=(D.cfg&
  const body=(kind==="premium"?tr("Quiero reservar mi plaza en VisaGlobo Premium (avisos diarios en Telegram). Avisadme cuando abra.","I want to reserve my spot in VisaGlobo Premium (daily Telegram alerts). Let me know when it opens."):tr("Quiero recibir los avisos gratis de VisaGlobo y la invitación a mi Telegram personal.","I want VisaGlobo's free alerts and my personal Telegram invitation."))
   +"\n\n"+tr("Nombre","Name")+": "+(p.name||"")+"\n"+tr("Correo","Email")+": "+(p.email||"")+"\n"+tr("Mi ruta","My route")+": "+route+"\n"+tr("Idioma","Language")+": "+L.toUpperCase();
  return "mailto:"+to+"?subject="+encodeURIComponent(subj)+"&body="+encodeURIComponent(body)}
-function confirmBlock(){if((D.cfg||{}).api_url||store.get("gvh_tg",null))return "";const done=store.get("gvh_mail_ok",false);
+ function confirmBlock(){if((D.cfg||{}).api_url||store.get("gvh_tg",null))return "";const done=store.get("gvh_mail_ok",false);
  return `<div class="card" style="margin-top:16px;border-color:var(--gold)"><h3 style="margin:0 0 6px">✉️ ${done?tr("Alta enviada","Sign-up sent"):tr("Último paso: confirma tu alta","Last step: confirm your sign-up")}</h3><p class="sub" style="margin:0 0 10px">${done?tr("Gracias. Te escribiremos a tu correo con tu invitación al Telegram personal en cuanto abramos los avisos.","Thanks. We'll email you your personal Telegram invitation as soon as alerts open."):tr("Pulsa el botón: se abre tu correo con el mensaje ya escrito para info@visaglobo.com. Solo tienes que enviarlo y quedas apuntado a los avisos gratis.","Tap the button: your email opens with the message ready for info@visaglobo.com. Just send it and you're on the free alerts list.")}</p>${done?"":`<a class="btn pri" href="${mailLink("free")}" onclick="store.set('gvh_mail_ok',true);setTimeout(renderAccount,400)">${tr("Confirmar mi alta por correo","Confirm my sign-up by email")}</a>`}</div>`}
 function logout(){["gvh_profile","gvh_tg","gvh_code"].forEach(k=>{try{localStorage.removeItem(k)}catch(e){}});renderAccount()}
 function renderAccount(){
@@ -679,7 +683,7 @@ $("#asstForm").onsubmit=async e=>{e.preventDefault();const q=$("#asstIn").value.
 function answer(q){
  const n=norm(q);
  if(/persona|humano|human|agente|agent|hablar con|talk to|contact/.test(n))return humanForm();
- if(/papeles.*(casar|boda|matrimonio)|(casar|boda|matrimonio|marry|marriage).*(papeles|papers|convenien|fake|falso|arregl)/.test(n))return tr("Eso no: los matrimonios por papeles son delito y pueden acabar en expulsión. Si sois pareja de verdad, aquí tienes las vías oficiales: ","No: marriages for papers are a crime and can lead to removal. If you are a genuine couple, here are the official routes: ")+`<a href="#parejas">${tr("Parejas →","Couples →")}</a>`;
+ if(/papeles.*(casar|boda|matrimonio)|(casar|boda|matrimonio|marry|marriage).*(papeles|papers|convenien|fake|falso|arregl)/.test(n))return tr("Eso no: los matrimonios por papeles sindelito y pueden acabar en expulsión. Si sois pareja de verdad, aquí tienes las vías oficiales: ","No: marriages for papers are a crime and can lead to removal. If you are a genuine couple, here are the official routes: ")+`<a href="#parejas">${tr("Parejas →","Couples →")}</a>`;
  if(/casar|boda|matrimonio|pareja|prometid|novi|marry|marriage|spouse|fianc|partner/.test(n))return tr("Si sois pareja real, cada país tiene su vía oficial (prometido/a, cónyuge, pareja de hecho). ","If you are a genuine couple, each country has its official route (fiancé(e), spouse, partner). ")+`<a href="#parejas">${tr("Ver vías por país →","See routes by country →")}</a>`;
  if(/polic|police|inmigracion|immigration officer|ice\b|me para|stopped|deten|arrest|redada|raid/.test(n))return tr("Ten a mano tu ficha de bolsillo con tus derechos si te para la policía o inmigración: ","Keep your pocket rights card handy in case police or immigration stop you: ")+`<a href="#derechos">${tr("Ver ficha →","See card →")}</a>`;
  if(/dormir|alojamiento|albergue|refugio|donde vivir|sleep|shelter|hostel|housing|accommodation/.test(n))return tr("En la sección Al llegar tienes, por país, dónde pedir ayuda para dormir los primeros días: ","In On arrival you'll find, by country, where to get help with a place to sleep the first days: ")+`<a href="#llegada">${tr("Al llegar →","On arrival →")}</a>`;

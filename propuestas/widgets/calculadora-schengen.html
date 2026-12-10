@@ -20,4 +20,5 @@ function dia(s){return Date.UTC(+s.slice(0,4),+s.slice(5,7)-1,+s.slice(8,10))/86
 function usados(stays,ref){var a=ref-179,n=0;stays.forEach(function(x){var i=Math.max(x[0],a),f=Math.min(x[1],ref);if(f>=i)n+=f-i+1;});return n;}
 document.getElementById('go').onclick=function(){var st=[],ok=true;box.querySelectorAll('div').forEach(function(d){var e=d.querySelector('.e').value,s=d.querySelector('.s').value;if(e&&s){var a=dia(e),b=dia(s);if(b<a)ok=false;st.push([a,b]);}});
 var r=document.getElementById('ref').value;var o=document.getElementById('out');if(!ok||!r){o.textContent=T.bad;return;}var u=usados(st,dia(r));o.textContent=u>90?T.over+' ('+u+')':T.used+u+' · '+T.left+(90-u);};
-</script></main></body></html>
+</script></main><script src="/asistente/asistente.js" defer></script>
+</body></html>

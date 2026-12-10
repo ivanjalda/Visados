@@ -620,6 +620,75 @@ def build_normas():
     return urls
 
 
+# ---------- Visado de trabajo en EE. UU. (hueco de búsqueda nº 1 de Brújula, revisado por Claude 10/12) ----------
+WORK_SLUG = {"es": "visado-de-trabajo-en-estados-unidos", "en": "us-work-visas"}
+WORK_SRC = "https://travel.state.gov/content/travel/en/us-visas/employment/temporary-worker-visas.html"
+WORK = [  # (código, ES, EN) · texto de travel.state.gov «Temporary Worker Visas», comprobado el 2026-12-10
+    ("H-1B", "Profesión especializada: hace falta como mínimo un grado universitario o experiencia equivalente. Incluye médicos y modelos.",
+     "Specialty occupation: at least a bachelor's degree or equivalent experience. Includes physicians and fashion models."),
+    ("H-1B1", "Profesionales de Chile o Singapur por tratado de libre comercio. No necesita petición del empleador: se pide en la embajada de EE. UU. en Chile o Singapur.",
+     "Free Trade Agreement professionals from Chile or Singapore. Not petition-based: apply through the US Embassy in Chile or Singapore."),
+    ("H-2A", "Trabajo agrícola temporal o de temporada. Solo para ciudadanos de los países designados (con pocas excepciones).",
+     "Temporary or seasonal agricultural work. Only for citizens of designated countries (limited exceptions)."),
+    ("H-2B", "Trabajo temporal o de temporada no agrícola (hostelería, jardinería, construcción…). Solo para países designados.",
+     "Temporary or seasonal non-agricultural work. Only for citizens of designated countries."),
+    ("H-3", "Formación que no existe en tu país (no médica ni académica de posgrado), o prácticas en educación especial.",
+     "Training not available in your home country (not graduate medical or academic), or special-education practical training."),
+    ("L", "Traslado dentro de la misma empresa (directivos o conocimiento especializado). Hace falta 1 año trabajado para esa empresa en el extranjero en los últimos 3.",
+     "Intracompany transferee (managers or specialized knowledge). Requires 1 year with the same employer abroad within the last 3 years."),
+    ("O", "Capacidad o logros extraordinarios en ciencia, arte, educación, negocios, deporte, cine o televisión, y sus asistentes.",
+     "Extraordinary ability or achievement in science, arts, education, business, athletics, film or TV, plus support staff."),
+    ("P-1 / P-2 / P-3", "Deportistas y artistas reconocidos, intercambios recíprocos o programas culturales únicos.",
+     "Recognized athletes and entertainers, reciprocal exchanges or culturally unique programs."),
+    ("Q-1", "Programa internacional de intercambio cultural.", "International cultural exchange program."),
+]
+
+
+def build_work_visas():
+    urls = []
+    for lang in ("es", "en"):
+        es, other = lang == "es", ("en" if lang == "es" else "es")
+        title = "Visado de trabajo en Estados Unidos: los 11 tipos temporales y cómo se piden" if es else "US work visas: the 11 temporary worker categories and how to apply"
+        desc = ("Qué visado de trabajo te corresponde en EE. UU. (H-1B, H-2A, H-2B, L, O, P, Q y TN para mexicanos y canadienses), quién lo pide y los pasos oficiales, con enlaces al Departamento de Estado y a USCIS."
+                if es else "Which US work visa fits you (H-1B, H-2A, H-2B, L, O, P, Q and TN for Mexicans and Canadians), who files it and the official steps, with links to the State Department and USCIS.")
+        rows = "".join(f"<tr><th style='text-align:left;white-space:nowrap'>{h(c)}</th><td style='text-align:left'>{h(e if es else n)}</td></tr>" for c, e, n in WORK)
+        pasos = (["Un empleador de EE. UU. te ofrece el trabajo. En casi todos los tipos es el empleador quien pide el visado por ti, no tú.",
+                  "Algunos tipos necesitan antes un certificado laboral del Departamento de Trabajo (por ejemplo H-2A y H-2B).",
+                  "El empleador presenta la petición I-129 a USCIS. Algunos tipos tienen cupo anual (como el H-1B).",
+                  "Si USCIS la aprueba, el empleador recibe el aviso I-797.",
+                  "Con la petición aprobada pides el visado en la embajada o consulado de EE. UU. de tu país (formulario DS-160 y entrevista)."]
+                 if es else
+                 ["A US employer offers you the job. In almost every category the employer files for you, not you.",
+                  "Some categories first need a labor certification from the Department of Labor (for example H-2A and H-2B).",
+                  "The employer files Form I-129 with USCIS. Some categories have an annual cap (such as H-1B).",
+                  "If USCIS approves it, the employer receives Form I-797.",
+                  "With the approved petition you apply at the US embassy or consulate in your country (DS-160 form and interview)."])
+        li = "".join(f"<li style='margin:6px 0'>{h(x)}</li>" for x in pasos)
+        tn = ("<b>Si eres de México o Canadá:</b> existe además el estatus TN para profesionales del tratado T-MEC (USMCA). Consulta la lista de profesiones en la página oficial de USCIS."
+              if es else "<b>If you are from Mexico or Canada:</b> there is also TN status for USMCA professionals. Check the list of professions on the official USCIS page.")
+        alerta = ("<b>Cuidado con las estafas:</b> nadie puede venderte un visado de trabajo ni garantizarlo. Desconfía de quien cobre por «conseguirte» una oferta o un cupo H-2A/H-2B: el proceso lo hace el empleador con el Gobierno."
+                  if es else "<b>Beware of scams:</b> nobody can sell or guarantee you a work visa. Be wary of anyone charging to «get you» an offer or an H-2A/H-2B slot: the employer handles the process with the government.")
+        rel = f"guias/{lang}/{WORK_SLUG[lang]}.html"
+        write(rel, f"""<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{h(title)} | {h(BRAND)}</title><meta name="description" content="{h(desc)}"><link rel="canonical" href="{SITE}{rel}">
+<link rel="alternate" hreflang="{lang}" href="{SITE}{rel}"><link rel="alternate" hreflang="{other}" href="{SITE}guias/{other}/{WORK_SLUG[other]}.html"><link rel="icon" href="../../logo.svg">
+<meta property="og:title" content="{h(title)}"><meta property="og:description" content="{h(desc)}"><meta property="og:image" content="{SITE}logo.png">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet"><style>{CSS} td,th{{border-bottom:1px solid var(--line);padding:8px 6px;vertical-align:top}}</style></head><body>
+<header><div class="w"><a class="b" href="../../?lang={lang}"><img src="../../logo.svg" alt="{h(BRAND)}">{h(BRAND)}</a></div></header>
+<main class="w"><h1>{h(title)}</h1><p style="color:var(--mut)">{h(desc)}</p>
+<a class="btn" href="../{other}/{WORK_SLUG[other]}.html">{'English' if es else 'Español'}</a> <a class="btn" href="{'emigrar-a-estados-unidos' if es else 'move-to-united-states'}.html">{'Guía completa de EE. UU.' if es else 'Full US guide'}</a>
+<h2>{'Los tipos de visado de trabajo temporal' if es else 'Temporary worker visa categories'}</h2>
+<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;font-size:14px">{rows}</table></div>
+<div class="c" style="margin-top:16px">{tn} <a href="https://www.uscis.gov/working-in-the-united-states/temporary-workers/tn-usmca-professionals" rel="noopener">uscis.gov · TN</a></div>
+<h2>{'Cómo se consigue, paso a paso' if es else 'How it works, step by step'}</h2><ol style="padding-left:20px">{li}</ol>
+<div class="c" style="margin-top:16px;border-left:3px solid #e5534b">{alerta}</div>
+<p style="margin-top:16px">{'Fuentes oficiales' if es else 'Official sources'}: <a href="{WORK_SRC}" rel="noopener">travel.state.gov · Temporary Worker Visas</a> · <a href="https://www.uscis.gov/working-in-the-united-states/temporary-nonimmigrant-workers" rel="noopener">uscis.gov · Temporary Workers</a> ({'comprobadas el' if es else 'checked on'} 2026-12-10).</p>
+{cta_html(lang)}<p class="n" style="margin-top:18px">{h(TX[lang]['note'])}</p></main>
+<footer><div class="w">© {NOW.year} {h(CFG.get('company', 'Community16 LLC'))} · <a href="mailto:{h(CFG.get('contact_email', ''))}">{h(CFG.get('contact_email', ''))}</a></div></footer></body></html>""")
+        urls.append(SITE + rel)
+    return urls
+
+
 def build_sitemap(urls):
     items = [f"<url><loc>{SITE}</loc><lastmod>{TODAY}</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>"]
     items += [f"<url><loc>{xesc(u)}</loc><lastmod>{TODAY}</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>" for u in urls]
@@ -879,6 +948,7 @@ def main():
     urls += build_bulletin()  # boletín de visas de EE. UU. (motor 11)
     urls += build_normas()  # cambios oficiales de inmigración (motores 14 y 15)
     urls += build_tps()  # TPS por país (motor 22)
+    urls += build_work_visas()  # visado de trabajo en EE. UU.
     urls += (load("homologa_urls.json", {}) or {}).get("urls", [])  # homologa título y carnet (motor 25)
     urls += build_index(countries)  # índice de todas las guías (EE. UU. primero)
     build_sitemap(urls)

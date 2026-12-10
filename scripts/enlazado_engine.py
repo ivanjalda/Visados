@@ -23,9 +23,9 @@ ES = [("emigrar-a-{d}", "🧭 Guía completa del país"), ("al-llegar-a-{d}", "�
 EN = [("move-to-{d}", "🧭 Full country guide"), ("arriving-in-{d}", "🛬 What to do on arrival"),
       ("rights-police-immigration-{d}", "🪪 Your rights with police or immigration"),
       ("partner-spouse-visa-{d}", "💍 If you go with your partner")]
-US_ES = [("boletin-de-visas-estados-unidos", "🟢 Boletín de visas de este mes"), ("tps-estados-unidos-por-pais", "🛡️ TPS por país"),
+US_ES = [("visado-de-trabajo-en-estados-unidos", "💼 Visado de trabajo en EE. UU."), ("boletin-de-visas-estados-unidos", "🟢 Boletín de visas de este mes"), ("tps-estados-unidos-por-pais", "🛡️ TPS por país"),
          ("cambios-oficiales-de-inmigracion", "📜 Normas nuevas y tasas")]
-US_EN = [("us-visa-bulletin", "🟢 This month’s Visa Bulletin"), ("tps-united-states-by-country", "🛡️ TPS by country"),
+US_EN = [("us-work-visas", "💼 US work visas"), ("us-visa-bulletin", "🟢 This month’s Visa Bulletin"), ("tps-united-states-by-country", "🛡️ TPS by country"),
          ("official-immigration-changes", "📜 New rules and fees")]
 
 

@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-09T21:08:00.172660+00:00",
+ "updated": "2026-12-10T05:51:10.039295+00:00",
  "posts": [
+  {
+   "date": "2026-12-10",
+   "kind": "help",
+   "image_es": "social/2026-12-10-es.png",
+   "image_en": "social/2026-12-10-en.png",
+   "caption_es": "Lista oficial de abogados gratuitos (EOIR, Dpto. de Justicia)\n\nServicio gratuito. Enlace oficial en nuestra web.\n\n👉 https://visaglobo.com/?lang=es#ayuda\n\n#visados #inmigracion #emigrar #extranjeria #residencia #immigrationlawyer",
+   "caption_en": "Official pro bono providers list (EOIR, DOJ)\n\nFree service. Official link on our site.\n\n👉 https://visaglobo.com/?lang=en#ayuda\n\n#visa #immigration #moveabroad #expat #residency #immigrationlawyer",
+   "url_es": "https://visaglobo.com/?lang=es#ayuda",
+   "url_en": "https://visaglobo.com/?lang=en#ayuda",
+   "title_es": "Lista oficial de abogados gratuitos (EOIR, Dpto. de Justicia)",
+   "title_en": "Official pro bono providers list (EOIR, DOJ)"
+  },
   {
    "date": "2026-12-09",
    "kind": "tip",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T21:07:51.363293+00:00",
+ "updated": "2026-12-10T05:51:05.362876+00:00",
  "sources": {
   "US": "https://www.federalregister.gov/",
   "ES": "https://www.boe.es/"
@@ -125,20 +125,10 @@
     "url": "https://www.federalregister.gov/documents/2026/09/16/2026-18949/registration-of-lawful-permanent-residence-for-children-born-to-foreign-government-employees-in-the",
     "effective": "2026-09-16",
     "comments_until": null
-   },
-   {
-    "id": "C1-2026-17324",
-    "date": "2026-09-10",
-    "title": "Fee for Certain H-1B Petitions",
-    "type": "Proposed Rule",
-    "tag": "tasas",
-    "url": "https://www.federalregister.gov/documents/2026/09/10/C1-2026-17324/fee-for-certain-h-1b-petitions",
-    "effective": null,
-    "comments_until": null
    }
   ],
   "ok": true,
-  "checked": "2026-12-09",
+  "checked": "2026-12-10",
   "new_today": []
  },
  "ES": {
@@ -169,7 +159,7 @@
    }
   ],
   "ok": true,
-  "checked": "2026-12-09",
+  "checked": "2026-12-10",
   "new_today": []
  },
  "plazos": [],
@@ -320,7 +310,7 @@
     "url": "https://www.federalregister.gov/documents/2026/03/03/2026-04179/termination-of-the-designation-of-yemen-for-temporary-protected-status"
    }
   ],
-  "checked": "2026-12-09",
+  "checked": "2026-12-10",
   "ok": true
  }
 }

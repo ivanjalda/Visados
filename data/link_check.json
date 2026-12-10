@@ -3,9 +3,9 @@
  "ok": 132,
  "broken": [
   {
-   "url": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?artigo_id=920A0186&ficha=1&nid=920&pagina=1&tabela=leis",
-   "code": "RemoteDisconnected"
+   "url": "https://www.exteriores.gob.es/Consulados/washington/es/ServiciosConsulares/Paginas/index.aspx?scca=Pasaportes+y+otros+documentos&scco=Estados+Unidos&scd=288&scs=N%C3%BAmero+de+Identidad+de+Extranjero+(NIE)",
+   "code": "504"
   }
  ],
- "date": "2026-12-09T21:07:30.357961+00:00"
+ "date": "2026-12-10T05:50:09.885708+00:00"
 }

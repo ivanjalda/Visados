@@ -1,18 +1,7 @@
 {
- "actualizado": "2026-12-09T21:08:00.172660+00:00",
+ "actualizado": "2026-12-10T05:51:10.039295+00:00",
  "regla": "auto_con_veto_2h",
  "posts": [
-  {
-   "id": "2026-12-09-hub",
-   "date": "2026-12-09",
-   "kind": "hub",
-   "image_es": "social/q-2026-12-09-es.png",
-   "image_en": "social/q-2026-12-09-en.png",
-   "caption_es": "Emigrar a Estados Unidos: la guía completa\n\nVías legales, documentos al llegar, dónde dormir los primeros días y tus derechos. Con enlaces oficiales.\n\n👉 https://visaglobo.com/guias/es/emigrar-a-estados-unidos.html\n\n#emigrar #inmigracion #visados #latinosenusa #residencia",
-   "caption_en": "Moving to the United States: the complete guide\n\nLegal routes, documents on arrival, where to sleep the first days and your rights. With official links.\n\n👉 https://visaglobo.com/guias/en/move-to-united-states.html\n\n#immigration #moveabroad #visa #immigrants #newcomers",
-   "revisado": true,
-   "estado": {}
-  },
   {
    "id": "2026-12-10-help",
    "date": "2026-12-10",
@@ -30,8 +19,8 @@
    "kind": "news",
    "image_es": "social/q-2026-12-11-es.png",
    "image_en": "social/q-2026-12-11-en.png",
-   "caption_es": "Buckinghamshire New University’s student sponsor licence revoked\n\nFuente: GOV.UK. Resumen y guías oficiales en nuestra web.\n\n👉 https://visaglobo.com/?lang=es\n\n#emigrar #inmigracion #visados #latinosenusa #residencia",
-   "caption_en": "Buckinghamshire New University’s student sponsor licence revoked\n\nSource: GOV.UK. Summary and official guides on our site.\n\n👉 https://visaglobo.com/?lang=en\n\n#immigration #moveabroad #visa #immigrants #newcomers",
+   "caption_es": "Revocación de visa a Francisco Javier fue hecha bajo sección 221 sobre Inmigración y Nacionalidad - Listín Diario\n\nFuente: Listín Diario. Resumen y guías oficiales en nuestra web.\n\n👉 https://visaglobo.com/?lang=es\n\n#emigrar #inmigracion #visados #latinosenusa #residencia",
+   "caption_en": "Revocación de visa a Francisco Javier fue hecha bajo sección 221 sobre Inmigración y Nacionalidad - Listín Diario\n\nSource: Listín Diario. Summary and official guides on our site.\n\n👉 https://visaglobo.com/?lang=en\n\n#immigration #moveabroad #visa #immigrants #newcomers",
    "revisado": true,
    "estado": {}
   },
@@ -153,6 +142,17 @@
    "image_en": "social/q-2026-12-22-en.png",
    "caption_es": "¿Quieres vivir en Chile?\n\n4 vías legales: Turista, Residencia temporal, Residencia definitiva, Refugio.\n\n👉 https://visaglobo.com/guias/es/chile.html\n\n#emigrar #inmigracion #visados #latinosenusa #residencia",
    "caption_en": "Want to live in Chile?\n\n4 legal routes: Tourist, Temporary residence, Permanent residence, Refugee status.\n\n👉 https://visaglobo.com/guias/en/chile.html\n\n#immigration #moveabroad #visa #immigrants #newcomers",
+   "revisado": true,
+   "estado": {}
+  },
+  {
+   "id": "2026-12-23-right",
+   "date": "2026-12-23",
+   "kind": "right",
+   "image_es": "social/q-2026-12-23-es.png",
+   "image_en": "social/q-2026-12-23-en.png",
+   "caption_es": "Conoce tus derechos (EE. UU.) – ACLU\n\nGuía práctica sobre qué hacer ante controles migratorios en Estados Unidos.\n\n👉 https://visaglobo.com/?lang=es#derechos\n\n#emigrar #inmigracion #visados #latinosenusa #residencia",
+   "caption_en": "Know your rights (USA) – ACLU\n\nPractical guide on what to do during immigration encounters in the US.\n\n👉 https://visaglobo.com/?lang=en#derechos\n\n#immigration #moveabroad #visa #immigrants #newcomers",
    "revisado": true,
    "estado": {}
   }

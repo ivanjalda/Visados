@@ -8,9 +8,12 @@
   },
   "2026-12-09": {
    "premium": null
+  },
+  "2026-12-10": {
+   "premium": null
   }
  },
- "actualizado": "2026-12-09T19:02:56+00:00",
+ "actualizado": "2026-12-10T20:57:39+00:00",
  "estado": "en seco: sin canal de Telegram ni analitica todavia",
  "premium_nota": "Premium solo se cuenta con data/premium_manual.json; el cobro (Stripe) no se toca desde aqui."
 }

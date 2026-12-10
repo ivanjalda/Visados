@@ -57,8 +57,8 @@ DESTINATIONS = {
             ("ESTA (Programa de Exención de Visado)", "ESTA (Visa Waiver Program)", "https://esta.cbp.dhs.gov/"),
             ("Evitar estafas de inmigración (USCIS)", "Avoid immigration scams (USCIS)", "https://www.uscis.gov/scams-fraud-and-misconduct"),
         ],
-        "routes_es": ["Turismo y negocios (B1/B2 o ESTA)", "Estudiantes (F/M/J)", "Trabajo temporal (H, L, O)", "Residencia por familia", "Residencia por empleo", "Lotería de visas de diversidad", "Asilo y refugio"],
-        "routes_en": ["Tourism & business (B1/B2 or ESTA)", "Students (F/M/J)", "Temporary work (H, L, O)", "Family-based green card", "Employment-based green card", "Diversity Visa lottery", "Asylum & refugee"],
+        "routes_es": ["Turismo y negocios (visado B1/B2; ESTA solo si tu país está en el Programa de Exención de Visado)", "Estudiantes (F/M/J)", "Trabajo temporal (H, L, O)", "Residencia por familia", "Residencia por empleo", "Lotería de visas de diversidad (solo nacidos en países admitidos ese año)", "Asilo y refugio"],
+        "routes_en": ["Tourism & business (B1/B2 visa; ESTA only if your country is in the Visa Waiver Program)", "Students (F/M/J)", "Temporary work (H, L, O)", "Family-based green card", "Employment-based green card", "Diversity Visa lottery (only natives of countries eligible that year)", "Asylum & refugee"],
     },
     "GB": {
         "es": "Reino Unido", "en": "United Kingdom", "flag": "🇬🇧", "region": "europe",

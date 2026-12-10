@@ -1,0 +1,71 @@
+{
+ "motor": "cro_prueba_ab_real",
+ "firma": "— Puente, Jefe de conversion de VisaGlobo",
+ "fecha": "2026-12-10",
+ "resultado": {
+  "experimentos": [
+   {
+    "id": "ab-es-guias-es-index-html",
+    "pagina": "guias/es/index.html",
+    "idioma": "es",
+    "elemento": "titular",
+    "A": "Guías para emigrar legalmente, país por país",
+    "B": "Guías para emigrar legalmente, país por país: lo esencial, paso a paso",
+    "metrica": "clic en el boton de conversion",
+    "muestra_minima_por_variante": 400
+   },
+   {
+    "id": "ab-es-guias-es-espana-html",
+    "pagina": "guias/es/espana.html",
+    "idioma": "es",
+    "elemento": "titular",
+    "A": "🇪🇸 España",
+    "B": "🇪🇸 España: lo esencial, paso a paso",
+    "metrica": "clic en el boton de conversion",
+    "muestra_minima_por_variante": 400
+   },
+   {
+    "id": "ab-es-guias-es-estados-unidos-html",
+    "pagina": "guias/es/estados-unidos.html",
+    "idioma": "es",
+    "elemento": "titular",
+    "A": "🇺🇸 Estados Unidos",
+    "B": "🇺🇸 Estados Unidos: lo esencial, paso a paso",
+    "metrica": "clic en el boton de conversion",
+    "muestra_minima_por_variante": 400
+   },
+   {
+    "id": "ab-en-guias-en-index-html",
+    "pagina": "guias/en/index.html",
+    "idioma": "en",
+    "elemento": "titular",
+    "A": "Guides to move abroad legally, country by country",
+    "B": "Guides to move abroad legally, country by country: the essentials, step by step",
+    "metrica": "clic en el boton de conversion",
+    "muestra_minima_por_variante": 400
+   },
+   {
+    "id": "ab-en-guias-en-spain-html",
+    "pagina": "guias/en/spain.html",
+    "idioma": "en",
+    "elemento": "titular",
+    "A": "🇪🇸 Spain",
+    "B": "🇪🇸 Spain: the essentials, step by step",
+    "metrica": "clic en el boton de conversion",
+    "muestra_minima_por_variante": 400
+   },
+   {
+    "id": "ab-en-guias-en-united-states-html",
+    "pagina": "guias/en/united-states.html",
+    "idioma": "en",
+    "elemento": "titular",
+    "A": "🇺🇸 United States",
+    "B": "🇺🇸 United States: the essentials, step by step",
+    "metrica": "clic en el boton de conversion",
+    "muestra_minima_por_variante": 400
+   }
+  ],
+  "analitica_con_datos": false,
+  "clave": "614713a28123"
+ }
+}

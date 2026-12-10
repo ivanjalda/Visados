@@ -1,0 +1,91 @@
+{
+ "motor": "calidad_imagenes_dimensiones",
+ "firma": "— Aduana, Calidad tecnica de VisaGlobo",
+ "fecha": "2026-12-10",
+ "resultado": {
+  "imagenes": 1098,
+  "sin_dimensiones": 1096,
+  "top": [
+   [
+    "index.html",
+    2
+   ],
+   [
+    "condiciones.html",
+    1
+   ],
+   [
+    "cookie-policy.html",
+    1
+   ],
+   [
+    "cookies.html",
+    1
+   ],
+   [
+    "guias/en/argentina.html",
+    1
+   ],
+   [
+    "guias/en/arriving-in-australia.html",
+    1
+   ],
+   [
+    "guias/en/arriving-in-canada.html",
+    1
+   ],
+   [
+    "guias/en/arriving-in-germany.html",
+    1
+   ],
+   [
+    "guias/en/arriving-in-ireland.html",
+    1
+   ],
+   [
+    "guias/en/arriving-in-mexico.html",
+    1
+   ],
+   [
+    "guias/en/arriving-in-spain.html",
+    1
+   ],
+   [
+    "guias/en/arriving-in-united-kingdom.html",
+    1
+   ],
+   [
+    "guias/en/arriving-in-united-states.html",
+    1
+   ],
+   [
+    "guias/en/australia.html",
+    1
+   ],
+   [
+    "guias/en/brazil.html",
+    1
+   ],
+   [
+    "guias/en/canada.html",
+    1
+   ],
+   [
+    "guias/en/chile.html",
+    1
+   ],
+   [
+    "guias/en/exchange-foreign-license-spain.html",
+    1
+   ],
+   [
+    "guias/en/foreign-license-in-the-united-states.html",
+    1
+   ],
+   [
+    "guias/en/france.html",
+    1
+   ]
+  ]
+ }
+}

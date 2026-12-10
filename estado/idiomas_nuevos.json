@@ -1,0 +1,47 @@
+{
+ "motor": "idiomas_nuevos",
+ "firma": "— Atlas, Editor de guias de VisaGlobo",
+ "fecha": "2026-12-10",
+ "resultado": {
+  "candidatos": [
+   {
+    "idioma": "fr",
+    "puntos": 9,
+    "paises": [
+     "Francia (origen)",
+     "Marruecos (origen)",
+     "Senegal (origen)",
+     "Argelia (origen)",
+     "Francia (destino)"
+    ]
+   },
+   {
+    "idioma": "pt",
+    "puntos": 6,
+    "paises": [
+     "Brasil (origen)",
+     "Portugal (origen)",
+     "Portugal (destino)",
+     "Brasil (destino)"
+    ]
+   },
+   {
+    "idioma": "de",
+    "puntos": 3,
+    "paises": [
+     "Alemania (origen)",
+     "Alemania (destino)"
+    ]
+   },
+   {
+    "idioma": "it",
+    "puntos": 3,
+    "paises": [
+     "Italia (origen)",
+     "Italia (destino)"
+    ]
+   }
+  ],
+  "paginas_en_idioma_base": 548
+ }
+}

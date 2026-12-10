@@ -1,0 +1,23 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Calculadora de dias Schengen (regla 90/180) | VisaGlobo</title><meta name="robots" content="noindex">
+<style>:root{--bg:#0b1118;--card:#131f2c;--txt:#e7eef6;--mut:#a9bccf;--acc:#2ee6a6;--line:#1f3042}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.6 system-ui,sans-serif}
+main{width:100%;padding:24px clamp(16px,4vw,64px)}h1{margin:.2em 0}.c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin:14px 0}
+label{display:block;margin:6px 0;color:var(--mut)}input{padding:8px;border-radius:8px;border:1px solid var(--line);background:#0b1118;color:var(--txt)}button{padding:10px 16px;border:0;border-radius:10px;background:var(--acc);color:#04121a;font-weight:700;cursor:pointer}
+.r{font-size:1.3rem;font-weight:700}a{color:#7cc7ff}</style></head><body><main>
+<img src="https://visaglobo.com/logo.png" alt="VisaGlobo" width="40" height="40"><h1 id="t">Calculadora de dias Schengen (regla 90/180)</h1>
+<p id="d">Introduce tus estancias en el espacio Schengen y la fecha que quieres comprobar. Es una ayuda orientativa: la cuenta oficial la hace la autoridad fronteriza.</p>
+<div class="c" id="stays"></div><button type="button" id="add">+ estancia</button>
+<div class="c"><label>Fecha a comprobar <input type="date" id="ref"></label><button type="button" id="go">Calcular</button><p class="r" id="out" aria-live="polite"></p></div>
+<p><small id="av">Informacion general, no es asesoria legal. Comprueba siempre con la fuente oficial: <a href="https://travel-europe.europa.eu/">travel-europe.europa.eu</a>.</small></p>
+<script>
+var L=(new URLSearchParams(location.search).get('lang')||'es')==='en'?'en':'es';
+var T={es:{t:'Calculadora de dias Schengen (regla 90/180)',add:'+ estancia',go:'Calcular',in:'Entrada',out:'Salida',ref:'Fecha a comprobar',used:'Dias usados en los 180 anteriores: ',left:'Dias que te quedan: ',over:'Has superado el limite de 90 dias.',bad:'Revisa las fechas.'},
+en:{t:'Schengen days calculator (90/180 rule)',add:'+ stay',go:'Calculate',in:'Entry',out:'Exit',ref:'Date to check',used:'Days used in the previous 180: ',left:'Days left: ',over:'You have exceeded the 90-day limit.',bad:'Check the dates.'}}[L];
+document.documentElement.lang=L;document.getElementById('t').textContent=T.t;document.getElementById('add').textContent=T.add;document.getElementById('go').textContent=T.go;
+var box=document.getElementById('stays');function add(){var d=document.createElement('div');d.innerHTML='<label>'+T.in+' <input type="date" class="e"></label> <label>'+T.out+' <input type="date" class="s"></label>';box.appendChild(d);}
+add();document.getElementById('add').onclick=add;document.getElementById('ref').valueAsDate=new Date();
+function dia(s){return Date.UTC(+s.slice(0,4),+s.slice(5,7)-1,+s.slice(8,10))/864e5;}
+function usados(stays,ref){var a=ref-179,n=0;stays.forEach(function(x){var i=Math.max(x[0],a),f=Math.min(x[1],ref);if(f>=i)n+=f-i+1;});return n;}
+document.getElementById('go').onclick=function(){var st=[],ok=true;box.querySelectorAll('div').forEach(function(d){var e=d.querySelector('.e').value,s=d.querySelector('.s').value;if(e&&s){var a=dia(e),b=dia(s);if(b<a)ok=false;st.push([a,b]);}});
+var r=document.getElementById('ref').value;var o=document.getElementById('out');if(!ok||!r){o.textContent=T.bad;return;}var u=usados(st,dia(r));o.textContent=u>90?T.over+' ('+u+')':T.used+u+' · '+T.left+(90-u);};
+</script></main></body></html>

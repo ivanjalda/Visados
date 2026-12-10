@@ -1,0 +1,122 @@
+{
+ "motor": "visa_pilar_cluster_enlaces",
+ "firma": "— Visa, Especialista en visados de VisaGlobo",
+ "fecha": "2026-12-10",
+ "resultado": {
+  "guias_hijas": 509,
+  "la_hija_no_enlaza_a_la_principal": 41,
+  "la_principal_no_enlaza_a_la_tipada": 7,
+  "ejemplos_ida": [
+   [
+    "España",
+    "guias/es/homologar-titulo-en-espana.html"
+   ],
+   [
+    "Estados Unidos",
+    "guias/es/homologar-titulo-en-estados-unidos.html"
+   ],
+   [
+    "Reino Unido",
+    "guias/es/homologar-titulo-en-reino-unido.html"
+   ],
+   [
+    "Canadá",
+    "guias/es/homologar-titulo-en-canada.html"
+   ],
+   [
+    "Australia",
+    "guias/es/homologar-titulo-en-australia.html"
+   ],
+   [
+    "Alemania",
+    "guias/es/homologar-titulo-en-alemania.html"
+   ],
+   [
+    "México",
+    "guias/es/homologar-titulo-en-mexico.html"
+   ]
+  ],
+  "ejemplos_vuelta": [
+   [
+    "España",
+    "guias/es/al-llegar-a-espana.html"
+   ],
+   [
+    "España",
+    "guias/es/canje-carnet-conducir-espana.html"
+   ],
+   [
+    "España",
+    "guias/es/derechos-policia-inmigracion-espana.html"
+   ],
+   [
+    "España",
+    "guias/es/emigrar-a-espana.html"
+   ],
+   [
+    "España",
+    "guias/es/homologar-titulo-en-espana.html"
+   ],
+   [
+    "España",
+    "guias/es/pareja-matrimonio-espana.html"
+   ],
+   [
+    "Estados Unidos",
+    "guias/es/al-llegar-a-estados-unidos.html"
+   ],
+   [
+    "Estados Unidos",
+    "guias/es/boletin-de-visas-estados-unidos.html"
+   ],
+   [
+    "Estados Unidos",
+    "guias/es/carnet-extranjero-en-estados-unidos.html"
+   ],
+   [
+    "Estados Unidos",
+    "guias/es/derechos-policia-inmigracion-estados-unidos.html"
+   ],
+   [
+    "Estados Unidos",
+    "guias/es/emigrar-a-estados-unidos.html"
+   ],
+   [
+    "Estados Unidos",
+    "guias/es/homologar-titulo-en-estados-unidos.html"
+   ],
+   [
+    "Estados Unidos",
+    "guias/es/pareja-matrimonio-estados-unidos.html"
+   ],
+   [
+    "Estados Unidos",
+    "guias/es/visado-de-trabajo-en-estados-unidos.html"
+   ],
+   [
+    "Reino Unido",
+    "guias/es/al-llegar-a-reino-unido.html"
+   ],
+   [
+    "Reino Unido",
+    "guias/es/derechos-policia-inmigracion-reino-unido.html"
+   ],
+   [
+    "Reino Unido",
+    "guias/es/emigrar-a-reino-unido.html"
+   ],
+   [
+    "Reino Unido",
+    "guias/es/homologar-titulo-en-reino-unido.html"
+   ],
+   [
+    "Reino Unido",
+    "guias/es/pareja-matrimonio-reino-unido.html"
+   ],
+   [
+    "Canadá",
+    "guias/es/al-llegar-a-canada.html"
+   ]
+  ]
+ }
+}

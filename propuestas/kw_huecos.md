@@ -1,11 +1,10 @@
 # Paginas nuevas por crear (huecos de busqueda)
 
-> Motor `kw_huecos` · VisaGlobo · 2026-12-09
+> Motor `kw_huecos` · VisaGlobo · 2026-12-10
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 Busquedas que la web todavia no responde con una pagina propia (ordenadas por prioridad del negocio):
 
-- [es] **visado de trabajo en estados unidos** → pagina nueva `/visado-de-trabajo-en-estados-unidos`
 - [es] **como emigrar a canada** → pagina nueva `/como-emigrar-a-canada`
 - [es] **requisitos para vivir en espana** → pagina nueva `/requisitos-para-vivir-en-espana`
 - [es] **homologar titulo extranjero en espana** → pagina nueva `/homologar-titulo-extranjero-en-espana`

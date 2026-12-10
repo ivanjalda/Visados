@@ -1,0 +1,24 @@
+{
+ "motor": "datos_competencia_precios",
+ "firma": "— Mapa, Datos y fiabilidad de VisaGlobo",
+ "fecha": "2026-12-10",
+ "resultado": {
+  "competidores": [
+   {
+    "competidor": "Immigration Pathways",
+    "url": "https://www.immigration-pathways.com/",
+    "precios_vistos": []
+   },
+   {
+    "competidor": "Imiatlas",
+    "url": "https://imiatlas.com/",
+    "precios_vistos": []
+   },
+   {
+    "competidor": "iAmerica",
+    "url": "https://iamerica.org/",
+    "precios_vistos": []
+   }
+  ]
+ }
+}

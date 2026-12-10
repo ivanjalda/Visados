@@ -1,0 +1,20 @@
+{
+ "motor": "mail_pruebas_asunto",
+ "firma": "— Correo, Email y retencion de VisaGlobo",
+ "fecha": "2026-12-10",
+ "resultado": {
+  "asuntos": 20,
+  "distintos": 4,
+  "repetidos": [
+   [
+    "Guía de visados y residencia: lo que debes saber",
+    9
+   ],
+   [
+    "Visa & residence guide: what you need to know",
+    9
+   ]
+  ],
+  "problemas": 2
+ }
+}

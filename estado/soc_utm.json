@@ -1,7 +1,7 @@
 {
  "motor": "soc_utm",
  "firma": "— Mapa, Datos y fiabilidad de VisaGlobo",
- "fecha": "2026-12-09",
+ "fecha": "2026-12-10",
  "resultado": {
   "enlaces": 90,
   "hoja": [
@@ -96,6 +96,36 @@
     "url": "https://visaglobo.com/guias/es/espana.html?utm_source=telegram&utm_medium=social&utm_campaign=organico"
    },
    {
+    "tema": "Guía de visados y residencia: Estados Unidos",
+    "canal": "pinterest",
+    "url": "https://visaglobo.com/guias/es/estados-unidos.html?utm_source=pinterest&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Guía de visados y residencia: Estados Unidos",
+    "canal": "tiktok",
+    "url": "https://visaglobo.com/guias/es/estados-unidos.html?utm_source=tiktok&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Guía de visados y residencia: Estados Unidos",
+    "canal": "instagram",
+    "url": "https://visaglobo.com/guias/es/estados-unidos.html?utm_source=instagram&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Guía de visados y residencia: Estados Unidos",
+    "canal": "facebook",
+    "url": "https://visaglobo.com/guias/es/estados-unidos.html?utm_source=facebook&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Guía de visados y residencia: Estados Unidos",
+    "canal": "youtube_shorts",
+    "url": "https://visaglobo.com/guias/es/estados-unidos.html?utm_source=youtube_shorts&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Guía de visados y residencia: Estados Unidos",
+    "canal": "telegram",
+    "url": "https://visaglobo.com/guias/es/estados-unidos.html?utm_source=telegram&utm_medium=social&utm_campaign=organico"
+   },
+   {
     "tema": "Visa & residence guide: Spain",
     "canal": "pinterest",
     "url": "https://visaglobo.com/guias/en/spain.html?utm_source=pinterest&utm_medium=social&utm_campaign=organico"
@@ -126,34 +156,34 @@
     "url": "https://visaglobo.com/guias/en/spain.html?utm_source=telegram&utm_medium=social&utm_campaign=organico"
    },
    {
-    "tema": "Guía de visados y residencia: Estados Unidos",
+    "tema": "Visa & residence guide: United States",
     "canal": "pinterest",
-    "url": "https://visaglobo.com/guias/es/estados-unidos.html?utm_source=pinterest&utm_medium=social&utm_campaign=organico"
+    "url": "https://visaglobo.com/guias/en/united-states.html?utm_source=pinterest&utm_medium=social&utm_campaign=organico"
    },
    {
-    "tema": "Guía de visados y residencia: Estados Unidos",
+    "tema": "Visa & residence guide: United States",
     "canal": "tiktok",
-    "url": "https://visaglobo.com/guias/es/estados-unidos.html?utm_source=tiktok&utm_medium=social&utm_campaign=organico"
+    "url": "https://visaglobo.com/guias/en/united-states.html?utm_source=tiktok&utm_medium=social&utm_campaign=organico"
    },
    {
-    "tema": "Guía de visados y residencia: Estados Unidos",
+    "tema": "Visa & residence guide: United States",
     "canal": "instagram",
-    "url": "https://visaglobo.com/guias/es/estados-unidos.html?utm_source=instagram&utm_medium=social&utm_campaign=organico"
+    "url": "https://visaglobo.com/guias/en/united-states.html?utm_source=instagram&utm_medium=social&utm_campaign=organico"
    },
    {
-    "tema": "Guía de visados y residencia: Estados Unidos",
+    "tema": "Visa & residence guide: United States",
     "canal": "facebook",
-    "url": "https://visaglobo.com/guias/es/estados-unidos.html?utm_source=facebook&utm_medium=social&utm_campaign=organico"
+    "url": "https://visaglobo.com/guias/en/united-states.html?utm_source=facebook&utm_medium=social&utm_campaign=organico"
    },
    {
-    "tema": "Guía de visados y residencia: Estados Unidos",
+    "tema": "Visa & residence guide: United States",
     "canal": "youtube_shorts",
-    "url": "https://visaglobo.com/guias/es/estados-unidos.html?utm_source=youtube_shorts&utm_medium=social&utm_campaign=organico"
+    "url": "https://visaglobo.com/guias/en/united-states.html?utm_source=youtube_shorts&utm_medium=social&utm_campaign=organico"
    },
    {
-    "tema": "Guía de visados y residencia: Estados Unidos",
+    "tema": "Visa & residence guide: United States",
     "canal": "telegram",
-    "url": "https://visaglobo.com/guias/es/estados-unidos.html?utm_source=telegram&utm_medium=social&utm_campaign=organico"
+    "url": "https://visaglobo.com/guias/en/united-states.html?utm_source=telegram&utm_medium=social&utm_campaign=organico"
    },
    {
     "tema": "Guía de visados y residencia: Alemania",
@@ -214,36 +244,6 @@
     "tema": "Guía de visados y residencia: Portugal",
     "canal": "telegram",
     "url": "https://visaglobo.com/guias/es/portugal.html?utm_source=telegram&utm_medium=social&utm_campaign=organico"
-   },
-   {
-    "tema": "Visa & residence guide: United States",
-    "canal": "pinterest",
-    "url": "https://visaglobo.com/guias/en/united-states.html?utm_source=pinterest&utm_medium=social&utm_campaign=organico"
-   },
-   {
-    "tema": "Visa & residence guide: United States",
-    "canal": "tiktok",
-    "url": "https://visaglobo.com/guias/en/united-states.html?utm_source=tiktok&utm_medium=social&utm_campaign=organico"
-   },
-   {
-    "tema": "Visa & residence guide: United States",
-    "canal": "instagram",
-    "url": "https://visaglobo.com/guias/en/united-states.html?utm_source=instagram&utm_medium=social&utm_campaign=organico"
-   },
-   {
-    "tema": "Visa & residence guide: United States",
-    "canal": "facebook",
-    "url": "https://visaglobo.com/guias/en/united-states.html?utm_source=facebook&utm_medium=social&utm_campaign=organico"
-   },
-   {
-    "tema": "Visa & residence guide: United States",
-    "canal": "youtube_shorts",
-    "url": "https://visaglobo.com/guias/en/united-states.html?utm_source=youtube_shorts&utm_medium=social&utm_campaign=organico"
-   },
-   {
-    "tema": "Visa & residence guide: United States",
-    "canal": "telegram",
-    "url": "https://visaglobo.com/guias/en/united-states.html?utm_source=telegram&utm_medium=social&utm_campaign=organico"
    },
    {
     "tema": "Visa & residence guide: Germany",

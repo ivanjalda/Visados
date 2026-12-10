@@ -1,6 +1,6 @@
 # Preguntas largas para responder en la web
 
-> Motor `kw_preguntas` · VisaGlobo · 2026-12-09
+> Motor `kw_preguntas` · VisaGlobo · 2026-12-10
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 - [es] ¿Como funciona guías para emigrar legalmente, país por país? → anadir a https://visaglobo.com/guias/es/

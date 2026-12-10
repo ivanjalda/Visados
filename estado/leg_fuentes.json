@@ -1,10 +1,10 @@
 {
  "motor": "leg_fuentes",
  "firma": "— Sello, Legal y cumplimiento de VisaGlobo",
- "fecha": "2026-12-09",
+ "fecha": "2026-12-10",
  "resultado": {
-  "paginas_revisadas": 1012,
-  "sin_fuente": 22,
+  "paginas_revisadas": 1088,
+  "sin_fuente": 23,
   "ejemplos": [
    "guias/en/arriving-in-germany.html",
    "guias/en/index.html",
@@ -27,6 +27,7 @@
    "guias/es/noticias-2026-12-07.html",
    "guias/es/noticias-2026-12-08.html",
    "guias/es/noticias-2026-12-09.html",
+   "guias/es/noticias-2026-12-10.html",
    "guias/es/pareja-matrimonio-alemania.html"
   ]
  }

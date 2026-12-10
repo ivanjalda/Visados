@@ -1,0 +1,28 @@
+{
+ "motor": "captacion_directorios",
+ "firma": "— Faro, Captacion y alianzas de VisaGlobo",
+ "fecha": "2026-12-10",
+ "resultado": {
+  "verificaciones": {
+   "Google Search Console": false,
+   "Bing Webmaster Tools": false,
+   "Pinterest (reclamar sitio)": false,
+   "Facebook / Meta (dominio)": false,
+   "Yandex Webmaster": false
+  },
+  "perfiles": {
+   "instagram": false,
+   "facebook": false,
+   "tiktok": false,
+   "pinterest": false,
+   "x": false,
+   "youtube": false
+  },
+  "directorios": [
+   "Directorios de recursos para inmigrantes y expatriados (alta gratuita, un perfil por marca)",
+   "Paginas de recursos de servicios al estudiante internacional de universidades (solicitar enlace, sin pago)",
+   "Perfil de empresa en LinkedIn y Crunchbase con la direccion y el correo de la marca",
+   "Quora y Reddit: responder con ayuda real y declarar la relacion, sin enlaces en cada respuesta"
+  ]
+ }
+}

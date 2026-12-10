@@ -1,7 +1,7 @@
 {
  "motor": "leg_frases_prohibidas",
  "firma": "— Sello, Legal y cumplimiento de VisaGlobo",
- "fecha": "2026-12-09",
+ "fecha": "2026-12-10",
  "resultado": {
   "hallazgos": [],
   "regla": "(?<!no )(?<!not )garantiz(amos|ado|ada)\\s+(tu\\s+|su\\s+|la\\s+)?(visa|visado|residencia|aprobaci)|100\\s?%\\s+(aprobad|garantiz)|guaranteed\\s+(visa|approval|residen)|(?<!not )(?<!n't )we\\s+guarantee\\s+(yo"

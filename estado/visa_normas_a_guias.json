@@ -1,0 +1,70 @@
+{
+ "motor": "visa_normas_a_guias",
+ "firma": "— Visa, Especialista en visados de VisaGlobo",
+ "fecha": "2026-12-10",
+ "resultado": {
+  "cambios_recientes": 4,
+  "cola": [
+   {
+    "pais": "US",
+    "fecha": "2026-12-07",
+    "titulo": "Update to Notification of Travel Authorization Validity Period Changes Under the Visa Waiver Program",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24768/update-to-notification-of-travel-authorization-validity-period-changes-under-the-visa-waiver-program",
+    "guias_a_revisar": [
+     "guias/en/arriving-in-united-states.html",
+     "guias/en/foreign-license-in-the-united-states.html",
+     "guias/en/from-algeria-to-united-states.html",
+     "guias/en/from-argentina-to-united-states.html",
+     "guias/en/from-bolivia-to-united-states.html",
+     "guias/en/from-brazil-to-united-states.html"
+    ],
+    "total_guias": 40
+   },
+   {
+    "pais": "ES",
+    "fecha": "2026-12-07",
+    "titulo": "Entrada en vigor del Acuerdo entre el Gobierno del Reino de España y el Gobierno de Granada sobre supresión recíproca de visados para titula",
+    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25630",
+    "guias_a_revisar": [
+     "guias/en/arriving-in-spain.html",
+     "guias/en/exchange-foreign-license-spain.html",
+     "guias/en/from-algeria-to-spain.html",
+     "guias/en/from-argentina-to-spain.html",
+     "guias/en/from-bolivia-to-spain.html",
+     "guias/en/from-brazil-to-spain.html"
+    ],
+    "total_guias": 40
+   },
+   {
+    "pais": "ES",
+    "fecha": "2026-12-07",
+    "titulo": "Resolución de 1 de diciembre de 2026, de la Secretaría General Técnica, por la que se publica el Convenio entre la Secretaría de Estado de S",
+    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25703",
+    "guias_a_revisar": [
+     "guias/en/arriving-in-spain.html",
+     "guias/en/exchange-foreign-license-spain.html",
+     "guias/en/from-algeria-to-spain.html",
+     "guias/en/from-argentina-to-spain.html",
+     "guias/en/from-bolivia-to-spain.html",
+     "guias/en/from-brazil-to-spain.html"
+    ],
+    "total_guias": 40
+   },
+   {
+    "pais": "ES",
+    "fecha": "2026-12-03",
+    "titulo": "Real Decreto 1080/2026, de 26 de noviembre, de traspaso de funciones y servicios a la Comunidad Autónoma de Galicia en materia de ejecución ",
+    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25445",
+    "guias_a_revisar": [
+     "guias/en/arriving-in-spain.html",
+     "guias/en/exchange-foreign-license-spain.html",
+     "guias/en/from-algeria-to-spain.html",
+     "guias/en/from-argentina-to-spain.html",
+     "guias/en/from-bolivia-to-spain.html",
+     "guias/en/from-brazil-to-spain.html"
+    ],
+    "total_guias": 40
+   }
+  ]
+ }
+}

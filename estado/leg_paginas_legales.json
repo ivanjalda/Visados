@@ -1,10 +1,10 @@
 {
  "motor": "leg_paginas_legales",
  "firma": "— Sello, Legal y cumplimiento de VisaGlobo",
- "fecha": "2026-12-09",
+ "fecha": "2026-12-10",
  "resultado": {
   "paginas_legales_que_faltan": [],
-  "paginas_sin_enlace_legal": 970,
+  "paginas_sin_enlace_legal": 1046,
   "ejemplos": [
    "guias/en/arriving-in-australia.html",
    "guias/en/arriving-in-canada.html",
@@ -15,22 +15,22 @@
    "guias/en/arriving-in-united-states.html",
    "guias/en/exchange-foreign-license-spain.html",
    "guias/en/foreign-license-in-the-united-states.html",
-   "guias/en/from-argentina-to-australia.html",
-   "guias/en/from-argentina-to-brazil.html",
-   "guias/en/from-argentina-to-canada.html",
-   "guias/en/from-argentina-to-chile.html",
-   "guias/en/from-argentina-to-france.html",
-   "guias/en/from-argentina-to-germany.html",
-   "guias/en/from-argentina-to-ireland.html",
-   "guias/en/from-argentina-to-italy.html",
-   "guias/en/from-argentina-to-japan.html",
-   "guias/en/from-argentina-to-mexico.html",
-   "guias/en/from-argentina-to-netherlands.html",
-   "guias/en/from-argentina-to-new-zealand.html",
-   "guias/en/from-argentina-to-portugal.html",
-   "guias/en/from-argentina-to-spain.html",
-   "guias/en/from-argentina-to-switzerland.html",
-   "guias/en/from-argentina-to-united-arab-emirates.html"
+   "guias/en/from-algeria-to-argentina.html",
+   "guias/en/from-algeria-to-australia.html",
+   "guias/en/from-algeria-to-brazil.html",
+   "guias/en/from-algeria-to-canada.html",
+   "guias/en/from-algeria-to-chile.html",
+   "guias/en/from-algeria-to-france.html",
+   "guias/en/from-algeria-to-germany.html",
+   "guias/en/from-algeria-to-ireland.html",
+   "guias/en/from-algeria-to-italy.html",
+   "guias/en/from-algeria-to-japan.html",
+   "guias/en/from-algeria-to-mexico.html",
+   "guias/en/from-algeria-to-netherlands.html",
+   "guias/en/from-algeria-to-new-zealand.html",
+   "guias/en/from-algeria-to-portugal.html",
+   "guias/en/from-algeria-to-spain.html",
+   "guias/en/from-algeria-to-switzerland.html"
   ]
  }
 }

@@ -1,0 +1,161 @@
+{
+ "motor": "visa_huecos_tipo_guia",
+ "firma": "— Visa, Especialista en visados de VisaGlobo",
+ "fecha": "2026-12-10",
+ "resultado": {
+  "existentes": 37,
+  "faltan": 58,
+  "siguientes": [
+   {
+    "pais": "Alemania",
+    "tipo": "Tus derechos ante inmigracion",
+    "archivo": "derechos-policia-inmigracion-alemania.html"
+   },
+   {
+    "pais": "Francia",
+    "tipo": "Que hacer al llegar",
+    "archivo": "al-llegar-a-francia.html"
+   },
+   {
+    "pais": "Francia",
+    "tipo": "Como emigrar",
+    "archivo": "emigrar-a-francia.html"
+   },
+   {
+    "pais": "Francia",
+    "tipo": "Visado de pareja y matrimonio",
+    "archivo": "pareja-matrimonio-francia.html"
+   },
+   {
+    "pais": "Francia",
+    "tipo": "Tus derechos ante inmigracion",
+    "archivo": "derechos-policia-inmigracion-francia.html"
+   },
+   {
+    "pais": "Francia",
+    "tipo": "Homologar el titulo",
+    "archivo": "homologar-titulo-en-francia.html"
+   },
+   {
+    "pais": "Italia",
+    "tipo": "Que hacer al llegar",
+    "archivo": "al-llegar-a-italia.html"
+   },
+   {
+    "pais": "Italia",
+    "tipo": "Como emigrar",
+    "archivo": "emigrar-a-italia.html"
+   },
+   {
+    "pais": "Italia",
+    "tipo": "Visado de pareja y matrimonio",
+    "archivo": "pareja-matrimonio-italia.html"
+   },
+   {
+    "pais": "Italia",
+    "tipo": "Tus derechos ante inmigracion",
+    "archivo": "derechos-policia-inmigracion-italia.html"
+   },
+   {
+    "pais": "Italia",
+    "tipo": "Homologar el titulo",
+    "archivo": "homologar-titulo-en-italia.html"
+   },
+   {
+    "pais": "Portugal",
+    "tipo": "Que hacer al llegar",
+    "archivo": "al-llegar-a-portugal.html"
+   },
+   {
+    "pais": "Portugal",
+    "tipo": "Como emigrar",
+    "archivo": "emigrar-a-portugal.html"
+   },
+   {
+    "pais": "Portugal",
+    "tipo": "Tus derechos ante inmigracion",
+    "archivo": "derechos-policia-inmigracion-portugal.html"
+   },
+   {
+    "pais": "Portugal",
+    "tipo": "Homologar el titulo",
+    "archivo": "homologar-titulo-en-portugal.html"
+   },
+   {
+    "pais": "Países Bajos",
+    "tipo": "Que hacer al llegar",
+    "archivo": "al-llegar-a-paises-bajos.html"
+   },
+   {
+    "pais": "Países Bajos",
+    "tipo": "Como emigrar",
+    "archivo": "emigrar-a-paises-bajos.html"
+   },
+   {
+    "pais": "Países Bajos",
+    "tipo": "Visado de pareja y matrimonio",
+    "archivo": "pareja-matrimonio-paises-bajos.html"
+   },
+   {
+    "pais": "Países Bajos",
+    "tipo": "Tus derechos ante inmigracion",
+    "archivo": "derechos-policia-inmigracion-paises-bajos.html"
+   },
+   {
+    "pais": "Países Bajos",
+    "tipo": "Homologar el titulo",
+    "archivo": "homologar-titulo-en-paises-bajos.html"
+   },
+   {
+    "pais": "Irlanda",
+    "tipo": "Tus derechos ante inmigracion",
+    "archivo": "derechos-policia-inmigracion-irlanda.html"
+   },
+   {
+    "pais": "Irlanda",
+    "tipo": "Homologar el titulo",
+    "archivo": "homologar-titulo-en-irlanda.html"
+   },
+   {
+    "pais": "Suiza",
+    "tipo": "Que hacer al llegar",
+    "archivo": "al-llegar-a-suiza.html"
+   },
+   {
+    "pais": "Suiza",
+    "tipo": "Como emigrar",
+    "archivo": "emigrar-a-suiza.html"
+   },
+   {
+    "pais": "Suiza",
+    "tipo": "Visado de pareja y matrimonio",
+    "archivo": "pareja-matrimonio-suiza.html"
+   },
+   {
+    "pais": "Suiza",
+    "tipo": "Tus derechos ante inmigracion",
+    "archivo": "derechos-policia-inmigracion-suiza.html"
+   },
+   {
+    "pais": "Suiza",
+    "tipo": "Homologar el titulo",
+    "archivo": "homologar-titulo-en-suiza.html"
+   },
+   {
+    "pais": "México",
+    "tipo": "Visado de pareja y matrimonio",
+    "archivo": "pareja-matrimonio-mexico.html"
+   },
+   {
+    "pais": "Argentina",
+    "tipo": "Que hacer al llegar",
+    "archivo": "al-llegar-a-argentina.html"
+   },
+   {
+    "pais": "Argentina",
+    "tipo": "Como emigrar",
+    "archivo": "emigrar-a-argentina.html"
+   }
+  ]
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "motor": "seo_profundidad_clics",
+ "firma": "— Brujula, Jefa de SEO de VisaGlobo",
+ "fecha": "2026-12-10",
+ "resultado": {
+  "distribucion": {
+   "0": 1,
+   "1": 5,
+   "2": 524,
+   "3": 531,
+   "4": 12
+  },
+  "a_mas_de_3_clics": 12,
+  "sin_camino": 22,
+  "ejemplos": [
+   "guias/en/us-work-visas.html",
+   "guias/en/foreign-license-in-the-united-states.html",
+   "guias/en/validate-degree-in-canada.html",
+   "guias/en/validate-degree-in-spain.html",
+   "guias/en/validate-degree-in-united-states.html",
+   "guias/en/validate-degree-in-european-union.html",
+   "guias/en/validate-degree-in-germany.html",
+   "guias/en/tps-united-states-by-country.html",
+   "guias/en/validate-degree-in-united-kingdom.html",
+   "guias/en/validate-degree-in-australia.html",
+   "guias/en/validate-degree-in-mexico.html",
+   "guias/en/exchange-foreign-license-spain.html"
+  ],
+  "sin_camino_ejemplos": [
+   "guias/en/news-2026-11-29.html",
+   "guias/en/news-2026-11-30.html",
+   "guias/en/news-2026-12-02.html",
+   "guias/en/news-2026-12-03.html",
+   "guias/en/news-2026-12-04.html",
+   "guias/en/news-2026-12-05.html",
+   "guias/en/news-2026-12-06.html",
+   "guias/en/news-2026-12-07.html",
+   "guias/en/news-2026-12-08.html",
+   "guias/en/news-2026-12-09.html",
+   "guias/en/news-2026-12-10.html",
+   "guias/es/noticias-2026-11-29.html",
+   "guias/es/noticias-2026-11-30.html",
+   "guias/es/noticias-2026-12-02.html",
+   "guias/es/noticias-2026-12-03.html",
+   "guias/es/noticias-2026-12-04.html",
+   "guias/es/noticias-2026-12-05.html",
+   "guias/es/noticias-2026-12-06.html",
+   "guias/es/noticias-2026-12-07.html",
+   "guias/es/noticias-2026-12-08.html"
+  ]
+ }
+}

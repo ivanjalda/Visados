@@ -11,14 +11,18 @@
 - Premium solo por reserva por correo; el enlace de pago de Stripe espera tu aprobacion (no se toca desde los motores).
 
 ## 2. Cinco acciones principales para ALTAIR
-1. Renovar guias/es/tps-estados-unidos-por-pais.html (268 dias sin comprobar) _(motor contenido_actualizacion)_
-2. Poner captura de contactos en 26 guias largas _(motor cro_captura_email_cobertura)_
-3. Pegar los bloques «sigue con tu plan» en las paginas mas visitadas _(motor cro_cross_sell_guias)_
-4. Poner una llamada a la accion a mitad de 18 guias largas _(motor cro_cta_mitad_pagina)_
-5. Anadir llamada a la accion en condiciones.html _(motor cro_cta_paginas)_
+1. Verificar el sitio en: Google Search Console, Bing Webmaster Tools, Pinterest (reclamar sitio) _(motor captacion_directorios)_
+2. Renovar guias/es/tps-estados-unidos-por-pais.html (268 dias sin comprobar) _(motor contenido_actualizacion)_
+3. Publicar una 404 util (borrador listo) _(motor cro_404_util)_
+4. Poner captura de contactos en 26 guias largas _(motor cro_captura_email_cobertura)_
+5. Pegar los bloques «sigue con tu plan» en las paginas mas visitadas _(motor cro_cross_sell_guias)_
 
 ## 3. Aplicado hoy en la web (solo cambios seguros que pasaron la puerta de calidad)
-- Archivos cambiados: **0**; revertidos por la puerta de calidad: **0**
+- Archivos cambiados: **37**; revertidos por la puerta de calidad: **0**
+  - seo_migas_schema: 36
+  - seo_og: 2
+  - seo_twitter_cards: 34
+  - seo_x_default: 17
 - Precios, pagos, Stripe, descuentos, correos a clientes y publicaciones en redes: **no se tocan**; solo propuestas.
 
 ## 4. Propuestas y borradores pendientes de revision (79)
@@ -31,8 +35,8 @@ Todo lo que redacte una IA de respaldo lo revisa Claude antes de publicarse.
 - Anadir al menos una clave de IA gratuita como secreto del repositorio (GEMINI_API_KEY, GROQ_API_KEY u OPENROUTER_API_KEY): hasta entonces los borradores usan plantillas propias.
 
 ## 6. Salud de los motores
-- Ejecutados hoy: **73**, con fallo: **0**
-- Tiempo total: 10 s · IA usada: ninguna (plantillas propias)
-- Aprendizaje: 120 motores puntuados, confianza baja; menos utiles: calidad_schema_valido, cro_checkout_friccion, cro_embudo_por_idioma, datos_embudo_real, leg_afiliados_rel, leg_afirmaciones_absolutas
+- Ejecutados hoy: **107**, con fallo: **0**
+- Tiempo total: 23 s · IA usada: ninguna (plantillas propias)
+- Aprendizaje: 120 motores puntuados, confianza baja; menos utiles: leg_avisos_pie, leg_enlaces_legales, leg_frases_prohibidas, soc_calidad_filtro, visa_destinos_nuevos, web_correo_marca
 
 — Meridiano, equipo de VisaGlobo · reporta a ALTAIR

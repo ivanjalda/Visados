@@ -1,0 +1,42 @@
+{
+ "motor": "visa_fuente_pais_coherente",
+ "firma": "— Visa, Especialista en visados de VisaGlobo",
+ "fecha": "2026-12-10",
+ "resultado": {
+  "coherentes": 1042,
+  "fuente_de_otro_pais": 4,
+  "sin_fuente_oficial": 8,
+  "ejemplos": [
+   [
+    "guias/en/foreign-license-in-the-united-states.html",
+    "US",
+    "www.alea.gov"
+   ],
+   [
+    "guias/en/validate-degree-in-united-states.html",
+    "US",
+    "www.ed.gov"
+   ],
+   [
+    "guias/es/carnet-extranjero-en-estados-unidos.html",
+    "US",
+    "www.alea.gov"
+   ],
+   [
+    "guias/es/homologar-titulo-en-estados-unidos.html",
+    "US",
+    "www.ed.gov"
+   ]
+  ],
+  "sin_ejemplos": [
+   "guias/en/arriving-in-germany.html",
+   "guias/en/partner-spouse-visa-germany.html",
+   "guias/en/validate-degree-in-germany.html",
+   "guias/en/validate-degree-in-united-kingdom.html",
+   "guias/es/al-llegar-a-alemania.html",
+   "guias/es/homologar-titulo-en-alemania.html",
+   "guias/es/homologar-titulo-en-reino-unido.html",
+   "guias/es/pareja-matrimonio-alemania.html"
+  ]
+ }
+}

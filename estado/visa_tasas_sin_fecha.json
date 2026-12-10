@@ -1,0 +1,17 @@
+{
+ "motor": "visa_tasas_sin_fecha",
+ "firma": "— Visa, Especialista en visados de VisaGlobo",
+ "fecha": "2026-12-10",
+ "resultado": {
+  "paginas_con_importes": 5,
+  "sin_fecha_o_fuente": 1,
+  "lista": [
+   [
+    "guias/es/homologar-titulo-en-reino-unido.html",
+    "69,60 £",
+    "",
+    "sin fuente oficial"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "motor": "cro_cta_flotante_movil",
+ "firma": "— Puente, Jefe de conversion de VisaGlobo",
+ "fecha": "2026-12-10",
+ "resultado": {
+  "sin_barra": 612,
+  "ejemplos": [
+   "guias/en/arriving-in-australia.html",
+   "guias/en/arriving-in-canada.html",
+   "guias/en/arriving-in-germany.html",
+   "guias/en/arriving-in-ireland.html",
+   "guias/en/arriving-in-mexico.html",
+   "guias/en/arriving-in-spain.html",
+   "guias/en/arriving-in-united-kingdom.html",
+   "guias/en/arriving-in-united-states.html",
+   "guias/en/australia.html",
+   "guias/en/canada.html",
+   "guias/en/exchange-foreign-license-spain.html",
+   "guias/en/foreign-license-in-the-united-states.html",
+   "guias/en/france.html",
+   "guias/en/from-algeria-to-australia.html",
+   "guias/en/from-algeria-to-canada.html",
+   "guias/en/from-algeria-to-germany.html",
+   "guias/en/from-algeria-to-ireland.html",
+   "guias/en/from-algeria-to-mexico.html",
+   "guias/en/from-algeria-to-portugal.html",
+   "guias/en/from-algeria-to-spain.html",
+   "guias/en/from-algeria-to-united-kingdom.html",
+   "guias/en/from-algeria-to-united-states.html",
+   "guias/en/from-argentina-to-australia.html",
+   "guias/en/from-argentina-to-canada.html",
+   "guias/en/from-argentina-to-germany.html",
+   "guias/en/from-argentina-to-ireland.html",
+   "guias/en/from-argentina-to-mexico.html",
+   "guias/en/from-argentina-to-portugal.html",
+   "guias/en/from-argentina-to-spain.html",
+   "guias/en/from-argentina-to-united-kingdom.html"
+  ]
+ }
+}

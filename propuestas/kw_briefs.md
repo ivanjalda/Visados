@@ -1,6 +1,6 @@
 # Briefs de paginas nuevas
 
-> Motor `kw_briefs` · VisaGlobo · 2026-12-09
+> Motor `kw_briefs` · VisaGlobo · 2026-12-10
 > Estado: **borrador** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 **Origen:** plantilla propia con datos reales de la web (sin IA hoy)
@@ -16,7 +16,7 @@
 - URL propuesta: `/como-emigrar-a-canada`
 - H1: Como emigrar a canada
 - H2: que es y para quien · pasos · errores comunes · preguntas frecuentes · siguientes pasos
-- Enlaces internos: https://visaglobo.com/guias/es/, https://visaglobo.com/guias/es/emigrar-a-espana.html, https://visaglobo.com/guias/es/emigrar-a-reino-unido.html
+- Enlaces internos: https://visaglobo.com/guias/es/, https://visaglobo.com/guias/es/emigrar-a-estados-unidos.html, https://visaglobo.com/guias/es/emigrar-a-espana.html
 - Llamada a la accion: Mira la guia en visaglobo.com
 
 ## requisitos para vivir en espana (es)

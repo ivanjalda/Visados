@@ -1,0 +1,48 @@
+{
+ "motor": "leg_terminos_cancelacion",
+ "firma": "— Sello, Legal y cumplimiento de VisaGlobo",
+ "fecha": "2026-12-10",
+ "resultado": {
+  "paginas": [
+   "condiciones.html",
+   "terms.html"
+  ],
+  "comprobaciones": [
+   [
+    "Como cancelar",
+    "si"
+   ],
+   [
+    "Reembolsos o devoluciones",
+    "FALTA"
+   ],
+   [
+    "Renovacion automatica o no",
+    "si"
+   ],
+   [
+    "Cambios de precio con aviso",
+    "si"
+   ],
+   [
+    "Edad minima",
+    "si"
+   ],
+   [
+    "Ley aplicable o jurisdiccion",
+    "si"
+   ],
+   [
+    "Limitacion de responsabilidad",
+    "si"
+   ],
+   [
+    "Servicio informativo, no asesoria",
+    "si"
+   ]
+  ],
+  "faltan": [
+   "Reembolsos o devoluciones"
+  ]
+ }
+}

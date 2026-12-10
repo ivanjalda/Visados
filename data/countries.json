@@ -279,21 +279,21 @@
    "region": "america",
    "schengen": false,
    "routes_es": [
-    "Turismo y negocios (B1/B2 o ESTA)",
+    "Turismo y negocios (visado B1/B2; ESTA solo si tu país está en el Programa de Exención de Visado)",
     "Estudiantes (F/M/J)",
     "Trabajo temporal (H, L, O)",
     "Residencia por familia",
     "Residencia por empleo",
-    "Lotería de visas de diversidad",
+    "Lotería de visas de diversidad (solo nacidos en países admitidos ese año)",
     "Asilo y refugio"
    ],
    "routes_en": [
-    "Tourism & business (B1/B2 or ESTA)",
+    "Tourism & business (B1/B2 visa; ESTA only if your country is in the Visa Waiver Program)",
     "Students (F/M/J)",
     "Temporary work (H, L, O)",
     "Family-based green card",
     "Employment-based green card",
-    "Diversity Visa lottery",
+    "Diversity Visa lottery (only natives of countries eligible that year)",
     "Asylum & refugee"
    ],
    "links": [

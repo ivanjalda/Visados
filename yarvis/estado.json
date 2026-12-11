@@ -3,7 +3,7 @@
  "repo": "Visados",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-11T15:30:07+00:00",
+ "actualizado": "2026-12-11T23:19:12+00:00",
  "dominio": "visaglobo.com",
  "web": {
   "responde": true,
@@ -62,19 +62,29 @@
   ]
  },
  "ejecuciones": {
-  "social_publisher.yml": {
+  "asistente.yml": {
    "resultado": "success",
-   "fecha": "2026-12-11T15:29:49Z",
+   "fecha": "2026-12-11T22:19:22Z",
    "fallos_recientes": 0
   },
-  "kit-guardian.yml": {
+  "kit-motores.yml": {
    "resultado": "success",
-   "fecha": "2026-12-11T07:48:13Z",
+   "fecha": "2026-12-11T22:03:44Z",
    "fallos_recientes": 0
   },
   "director-yarvis.yml": {
    "resultado": "success",
-   "fecha": "2026-12-11T05:48:20Z",
+   "fecha": "2026-12-11T15:30:15Z",
+   "fallos_recientes": 0
+  },
+  "kit-guardian.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-11T15:30:10Z",
+   "fallos_recientes": 0
+  },
+  "social_publisher.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-11T15:29:49Z",
    "fallos_recientes": 0
   },
   "motores80.yml": {
@@ -82,25 +92,15 @@
    "fecha": "2026-12-11T02:47:03Z",
    "fallos_recientes": 0
   },
-  "asistente.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-10T22:52:47Z",
-   "fallos_recientes": 0
-  },
   "visa_update.yml": {
    "resultado": "success",
    "fecha": "2026-12-10T22:52:34Z",
    "fallos_recientes": 0
   },
-  "kit-motores.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-10T20:57:58Z",
-   "fallos_recientes": 0
-  },
   "homologa_check.yml": {
    "resultado": "success",
    "fecha": "2026-12-09T15:05:52Z",
-   "fallos_recientes": 1
+   "fallos_recientes": 0
   }
  },
  "problemas": [],

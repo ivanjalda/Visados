@@ -3,7 +3,7 @@
  "repo": "Visados",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-11T05:48:14+00:00",
+ "actualizado": "2026-12-11T15:30:07+00:00",
  "dominio": "visaglobo.com",
  "web": {
   "responde": true,
@@ -62,24 +62,24 @@
   ]
  },
  "ejecuciones": {
-  "motores80.yml": {
+  "social_publisher.yml": {
    "resultado": "success",
-   "fecha": "2026-12-11T02:47:03Z",
-   "fallos_recientes": 0
-  },
-  "director-yarvis.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-11T00:23:02Z",
+   "fecha": "2026-12-11T15:29:49Z",
    "fallos_recientes": 0
   },
   "kit-guardian.yml": {
    "resultado": "success",
-   "fecha": "2026-12-11T00:22:55Z",
+   "fecha": "2026-12-11T07:48:13Z",
    "fallos_recientes": 0
   },
-  "social_publisher.yml": {
+  "director-yarvis.yml": {
    "resultado": "success",
-   "fecha": "2026-12-11T00:22:38Z",
+   "fecha": "2026-12-11T05:48:20Z",
+   "fallos_recientes": 0
+  },
+  "motores80.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-11T02:47:03Z",
    "fallos_recientes": 0
   },
   "asistente.yml": {

@@ -1,11 +1,31 @@
 {
- "updated": "2026-12-10T22:52:17.759735+00:00",
+ "updated": "2026-12-11T23:35:57.476696+00:00",
  "sources": {
   "US": "https://www.federalregister.gov/",
   "ES": "https://www.boe.es/"
  },
  "US": {
   "items": [
+   {
+    "id": "2026-25257",
+    "date": "2026-12-11",
+    "title": "Exercise of Time-Limited Authority To Increase the Fiscal Year 2027 Numerical Limitation for the H-2B Temporary Nonagricultural Worker Program",
+    "type": "Rule",
+    "tag": "norma",
+    "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25257/exercise-of-time-limited-authority-to-increase-the-fiscal-year-2027-numerical-limitation-for-the",
+    "effective": "2026-12-10",
+    "comments_until": null
+   },
+   {
+    "id": "2026-25224",
+    "date": "2026-12-11",
+    "title": "Termination of Family Reunification Parole Processes for Colombians, Cubans, Ecuadorians, Guatemalans, Haitians, Hondurans, and Salvadorans",
+    "type": "Notice",
+    "tag": "aviso",
+    "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25224/termination-of-family-reunification-parole-processes-for-colombians-cubans-ecuadorians-guatemalans",
+    "effective": null,
+    "comments_until": null
+   },
    {
     "id": "2026-24768",
     "date": "2026-12-07",
@@ -128,8 +148,11 @@
    }
   ],
   "ok": true,
-  "checked": "2026-12-10",
-  "new_today": []
+  "checked": "2026-12-11",
+  "new_today": [
+   "2026-25257",
+   "2026-25224"
+  ]
  },
  "ES": {
   "items": [
@@ -159,7 +182,7 @@
    }
   ],
   "ok": true,
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "new_today": []
  },
  "plazos": [],
@@ -310,7 +333,7 @@
     "url": "https://www.federalregister.gov/documents/2026/03/03/2026-04179/termination-of-the-designation-of-yemen-for-temporary-protected-status"
    }
   ],
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "ok": true
  }
 }

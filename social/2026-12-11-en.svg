@@ -8,9 +8,9 @@
 <path d="M300 372l92-92m0 0h-64m64 0v64" fill="none" stroke="#f5c451" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/></g>
 <text x="240" y="150" font-size="46" font-weight="800" fill="#e7eef6" font-family="DejaVu Sans, Arial, sans-serif">Visa<tspan fill="#2ee6a6">Globo</tspan></text>
 <g font-family="DejaVu Sans, Arial, sans-serif">
-<rect x="80" y="280" rx="26" width="326" height="56" fill="#0f2a24"/>
-<text x="100" y="319" font-size="30" font-weight="700" fill="#2ee6a6" letter-spacing="2">AYUDA LEGAL</text>
-<text x="80" y="430" font-size="68" font-weight="800" fill="#e7eef6">Lista oficial de</text><text x="80" y="514" font-size="68" font-weight="800" fill="#e7eef6">abogados gratuitos</text><text x="80" y="598" font-size="68" font-weight="800" fill="#e7eef6">(EOIR, Dpto. de</text><text x="80" y="682" font-size="68" font-weight="800" fill="#e7eef6">Justicia)</text><text x="80" y="796" font-size="40" fill="#b9c8d8">Servicio gratuito. Enlace oficial en</text><text x="80" y="854" font-size="40" fill="#b9c8d8">nuestra web.</text>
+<rect x="80" y="280" rx="26" width="248" height="56" fill="#0f2a24"/>
+<text x="100" y="319" font-size="30" font-weight="700" fill="#2ee6a6" letter-spacing="2">BREAKING</text>
+<text x="80" y="430" font-size="68" font-weight="800" fill="#e7eef6">«¿Tiene intención de</text><text x="80" y="514" font-size="68" font-weight="800" fill="#e7eef6">respetar nuestras</text><text x="80" y="598" font-size="68" font-weight="800" fill="#e7eef6">leyes?»: la nueva</text><text x="80" y="682" font-size="68" font-weight="800" fill="#e7eef6">pregunta que espera a</text><text x="80" y="796" font-size="40" fill="#b9c8d8">Source: VisasNews. Summary and</text><text x="80" y="854" font-size="40" fill="#b9c8d8">official guides on our site.</text>
 <rect x="80" y="1150" rx="20" width="920" height="110" fill="url(#g)"/>
-<text x="120" y="1200" font-size="34" font-weight="800" fill="#04121a">Guía gratis con enlaces oficiales</text>
+<text x="120" y="1200" font-size="34" font-weight="800" fill="#04121a">Free guide with official links</text>
 <text x="120" y="1240" font-size="28" fill="#04121a">visaglobo.com</text></g></svg>

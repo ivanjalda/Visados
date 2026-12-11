@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-10T22:51:21.953280+00:00",
- "seconds": 55.2,
+ "updated": "2026-12-11T23:35:27.310370+00:00",
+ "seconds": 29.5,
  "engines": [
   {
    "id": "data",
@@ -39,8 +39,8 @@
    "es": "Normas nuevas de inmigración · EE. UU.",
    "en": "New immigration rules · US",
    "ok": true,
-   "detail_es": "Federal Register leído hoy: 0 novedades, 12 en los últimos 90 días",
-   "detail_en": "Federal Register read today: 0 new, 12 in the last 90 days"
+   "detail_es": "Federal Register leído hoy: 2 novedades, 14 en los últimos 90 días",
+   "detail_en": "Federal Register read today: 2 new, 14 in the last 90 days"
   },
   {
    "id": "normas_es",
@@ -87,16 +87,16 @@
    "es": "Escaparate: páginas para Google y Bing",
    "en": "Showcase: pages for Google & Bing",
    "ok": true,
-   "detail_es": "1112 páginas de guías + mapa del sitio",
-   "detail_en": "1112 guide pages + sitemap"
+   "detail_es": "1138 páginas de guías + mapa del sitio",
+   "detail_en": "1138 guide pages + sitemap"
   },
   {
    "id": "social",
    "es": "Distribución: publicación diaria para redes",
    "en": "Distribution: daily social post",
    "ok": true,
-   "detail_es": "Hoy: Lista oficial de abogados gratuitos (EOIR, Dpto. de Justicia · 11 en archivo",
-   "detail_en": "Today: Official pro bono providers list (EOIR, DOJ) · 11 archived"
+   "detail_es": "Hoy: «¿Tiene intención de respetar nuestras leyes?»: la nueva pre · 12 en archivo",
+   "detail_en": "Today: «¿Tiene intención de respetar nuestras leyes?»: la nueva pre · 12 archived"
   },
   {
    "id": "search",
@@ -111,8 +111,8 @@
    "es": "Enlazado interno automático",
    "en": "Automatic internal linking",
    "ok": true,
-   "detail_es": "520 guías (rutas y páginas de país) con su bloque «Sigue con tu plan» (520 actualizadas hoy)",
-   "detail_en": "520 guides (routes and country pages) with a «Keep going with your plan» block (520 updated today)"
+   "detail_es": "528 guías (rutas y páginas de país) con su bloque «Sigue con tu plan» (528 actualizadas hoy)",
+   "detail_en": "528 guides (routes and country pages) with a «Keep going with your plan» block (528 updated today)"
   },
   {
    "id": "frescura",
@@ -127,24 +127,24 @@
    "es": "Revisión SEO de cada página",
    "en": "On-page SEO check",
    "ok": true,
-   "detail_es": "1112 páginas revisadas; 0 arregladas solas hoy; 0 con algo pendiente",
-   "detail_en": "1112 pages checked; 0 fixed automatically today; 0 pending"
+   "detail_es": "1138 páginas revisadas; 0 arregladas solas hoy; 0 con algo pendiente",
+   "detail_en": "1138 pages checked; 0 fixed automatically today; 0 pending"
   },
   {
    "id": "enlaces_internos",
    "es": "Enlaces internos rotos",
    "en": "Broken internal links",
    "ok": true,
-   "detail_es": "1118 páginas; 0 enlaces internos rotos",
-   "detail_en": "1118 pages; 0 broken internal links"
+   "detail_es": "1144 páginas; 0 enlaces internos rotos",
+   "detail_en": "1144 pages; 0 broken internal links"
   },
   {
    "id": "accesibilidad",
    "es": "Accesibilidad de cada página",
    "en": "Accessibility of every page",
    "ok": true,
-   "detail_es": "1118 páginas; 0 con algo que mejorar (idioma, texto alternativo, enlaces o botones sin texto)",
-   "detail_en": "1118 pages; 0 to improve (language, alt text, empty links or buttons)"
+   "detail_es": "1144 páginas; 0 con algo que mejorar (idioma, texto alternativo, enlaces o botones sin texto)",
+   "detail_en": "1144 pages; 0 to improve (language, alt text, empty links or buttons)"
   },
   {
    "id": "duplicados",
@@ -167,8 +167,8 @@
    "es": "Salud del mapa del sitio",
    "en": "Sitemap health",
    "ok": true,
-   "detail_es": "1119 direcciones en el mapa; 0 páginas fuera y 0 direcciones sin página",
-   "detail_en": "1119 URLs in the sitemap; 0 pages missing and 0 URLs without a page"
+   "detail_es": "1145 direcciones en el mapa; 0 páginas fuera y 0 direcciones sin página",
+   "detail_en": "1145 URLs in the sitemap; 0 pages missing and 0 URLs without a page"
   },
   {
    "id": "ventas",
@@ -183,26 +183,20 @@
    "es": "Mejora diaria automática",
    "en": "Daily auto-improvement",
    "ok": true,
-   "detail_es": "Hoy +24 páginas · 960 páginas de rutas · quedan 284 rutas",
-   "detail_en": "Today +24 pages · 960 route pages · 284 routes left"
+   "detail_es": "Hoy +24 páginas · 984 páginas de rutas · quedan 272 rutas",
+   "detail_en": "Today +24 pages · 984 route pages · 272 routes left"
   },
   {
    "id": "maint",
    "es": "Mantenimiento automático",
    "en": "Automatic maintenance",
    "ok": true,
-   "detail_es": "1 arreglos automáticos · 0 avisos · web en línea",
-   "detail_en": "1 auto-fixes · 0 warnings · site online"
+   "detail_es": "2 arreglos automáticos · 0 avisos · web en línea",
+   "detail_en": "2 auto-fixes · 0 warnings · site online"
   }
  ],
  "news_errors": [],
  "history": [
-  {
-   "date": "2026-12-06",
-   "ok": true,
-   "news": 40,
-   "broken": 0
-  },
   {
    "date": "2026-12-06",
    "ok": false,
@@ -376,6 +370,12 @@
    "ok": false,
    "news": 36,
    "broken": 2
+  },
+  {
+   "date": "2026-12-11",
+   "ok": false,
+   "news": 36,
+   "broken": 2
   }
  ],
  "totals": {
@@ -385,8 +385,8 @@
   "rights": 6,
   "legal": 11,
   "news": 36,
-  "pages": 1112,
-  "posts": 11,
-  "route_pages": 960
+  "pages": 1138,
+  "posts": 12,
+  "route_pages": 984
  }
 }

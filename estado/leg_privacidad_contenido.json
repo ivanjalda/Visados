@@ -1,7 +1,7 @@
 {
  "motor": "leg_privacidad_contenido",
  "firma": "— Sello, Legal y cumplimiento de VisaGlobo",
- "fecha": "2026-12-10",
+ "fecha": "2026-12-11",
  "resultado": {
   "paginas": [
    "privacidad.html",
@@ -38,16 +38,13 @@
    ],
    [
     "Menores de edad",
-    "FALTA"
+    "si"
    ],
    [
     "Transferencias internacionales",
-    "FALTA"
+    "si"
    ]
   ],
-  "faltan": [
-   "Menores de edad",
-   "Transferencias internacionales"
-  ]
+  "faltan": []
  }
 }

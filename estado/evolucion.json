@@ -1,15 +1,63 @@
 {
  "motor": "evolucion",
  "firma": "— Astrolabio, Aprendizaje y evolucion de VisaGlobo",
- "fecha": "2026-12-10",
+ "fecha": "2026-12-11",
  "resultado": {
-  "fecha": "2026-12-10",
+  "fecha": "2026-12-11",
   "confianza": "baja",
   "reemplazos": [
    {
+    "motor": "calidad_contraste",
+    "puntos": 30.0,
+    "ejecuciones": 2,
+    "accion": "sustituir o bajar a semanal",
+    "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
+    "propuesta_reemplazo": null
+   },
+   {
+    "motor": "cro_checkout_friccion",
+    "puntos": 30.0,
+    "ejecuciones": 2,
+    "accion": "sustituir o bajar a semanal",
+    "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
+    "propuesta_reemplazo": null
+   },
+   {
+    "motor": "cro_microcopy_botones",
+    "puntos": 30.0,
+    "ejecuciones": 2,
+    "accion": "sustituir o bajar a semanal",
+    "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
+    "propuesta_reemplazo": null
+   },
+   {
+    "motor": "datos_embudo_real",
+    "puntos": 30.0,
+    "ejecuciones": 2,
+    "accion": "sustituir o bajar a semanal",
+    "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
+    "propuesta_reemplazo": null
+   },
+   {
+    "motor": "leg_afiliados_rel",
+    "puntos": 30.0,
+    "ejecuciones": 2,
+    "accion": "sustituir o bajar a semanal",
+    "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
+    "propuesta_reemplazo": null
+   },
+   {
+    "motor": "leg_afirmaciones_absolutas",
+    "puntos": 30.0,
+    "ejecuciones": 2,
+    "accion": "sustituir o bajar a semanal",
+    "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
+    "propuesta_reemplazo": null
+   },
+   {
     "motor": "leg_avisos_pie",
     "puntos": 30.0,
-    "ejecuciones": 5,
+    "ejecuciones": 6,
     "accion": "sustituir o bajar a semanal",
     "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
     "propuesta_reemplazo": null
@@ -17,7 +65,15 @@
    {
     "motor": "leg_enlaces_legales",
     "puntos": 30.0,
-    "ejecuciones": 5,
+    "ejecuciones": 6,
+    "accion": "sustituir o bajar a semanal",
+    "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
+    "propuesta_reemplazo": null
+   },
+   {
+    "motor": "leg_formularios_privacidad",
+    "puntos": 30.0,
+    "ejecuciones": 2,
     "accion": "sustituir o bajar a semanal",
     "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
     "propuesta_reemplazo": null
@@ -25,7 +81,7 @@
    {
     "motor": "leg_frases_prohibidas",
     "puntos": 30.0,
-    "ejecuciones": 5,
+    "ejecuciones": 6,
     "accion": "sustituir o bajar a semanal",
     "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
     "propuesta_reemplazo": null
@@ -33,86 +89,21 @@
    {
     "motor": "soc_calidad_filtro",
     "puntos": 30.0,
-    "ejecuciones": 5,
+    "ejecuciones": 6,
     "accion": "sustituir o bajar a semanal",
     "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
     "propuesta_reemplazo": null
    },
    {
-    "motor": "visa_destinos_nuevos",
+    "motor": "soc_reciclaje_contenido",
     "puntos": 30.0,
-    "ejecuciones": 5,
+    "ejecuciones": 2,
     "accion": "sustituir o bajar a semanal",
     "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
-    "propuesta_reemplazo": null
-   },
-   {
-    "motor": "web_correo_marca",
-    "puntos": 30.0,
-    "ejecuciones": 5,
-    "accion": "sustituir o bajar a semanal",
-    "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
-    "propuesta_reemplazo": null
-   },
-   {
-    "motor": "datos_kpi",
-    "puntos": 35.0,
-    "ejecuciones": 5,
-    "accion": "sustituir o bajar a semanal",
-    "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.25)",
-    "propuesta_reemplazo": null
-   },
-   {
-    "motor": "visa_verificado_vencido",
-    "puntos": 35.0,
-    "ejecuciones": 5,
-    "accion": "sustituir o bajar a semanal",
-    "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.25)",
-    "propuesta_reemplazo": null
-   },
-   {
-    "motor": "apr_ranking_ventas",
-    "puntos": 40.0,
-    "ejecuciones": 1,
-    "accion": "ajustar",
-    "motivo": "utilidad baja frente al resto (40.0 puntos)",
-    "propuesta_reemplazo": null
-   },
-   {
-    "motor": "calidad_accesibilidad_extra",
-    "puntos": 40.0,
-    "ejecuciones": 1,
-    "accion": "ajustar",
-    "motivo": "utilidad baja frente al resto (40.0 puntos)",
-    "propuesta_reemplazo": null
-   },
-   {
-    "motor": "calidad_contraste",
-    "puntos": 40.0,
-    "ejecuciones": 1,
-    "accion": "ajustar",
-    "motivo": "utilidad baja frente al resto (40.0 puntos)",
-    "propuesta_reemplazo": null
-   },
-   {
-    "motor": "calidad_og_imagen",
-    "puntos": 40.0,
-    "ejecuciones": 1,
-    "accion": "ajustar",
-    "motivo": "utilidad baja frente al resto (40.0 puntos)",
     "propuesta_reemplazo": null
    }
   ],
   "nuevos": [
-   {
-    "hueco": "«datos_presupuesto_minutos» encuentra problemas casi todos los dias y nadie los corrige",
-    "propuesta": {
-     "id": "datos_presupuesto_minutos_arreglo",
-     "rol": "datos",
-     "ventas": false,
-     "desc": "Aplica automaticamente la correccion segura del hallazgo de datos_presupuesto_minutos y pasa la puerta de calidad."
-    }
-   },
    {
     "hueco": "«datos_ejecuciones» encuentra problemas casi todos los dias y nadie los corrige",
     "propuesta": {
@@ -132,6 +123,15 @@
     }
    },
    {
+    "hueco": "«evolucion» encuentra problemas casi todos los dias y nadie los corrige",
+    "propuesta": {
+     "id": "evolucion_arreglo",
+     "rol": "aprendizaje",
+     "ventas": false,
+     "desc": "Aplica automaticamente la correccion segura del hallazgo de evolucion y pasa la puerta de calidad."
+    }
+   },
+   {
     "hueco": "«leg_fuentes» encuentra problemas casi todos los dias y nadie los corrige",
     "propuesta": {
      "id": "leg_fuentes_arreglo",
@@ -141,21 +141,21 @@
     }
    },
    {
-    "hueco": "«datos_idiomas» encuentra problemas casi todos los dias y nadie los corrige",
-    "propuesta": {
-     "id": "datos_idiomas_arreglo",
-     "rol": "datos",
-     "ventas": false,
-     "desc": "Aplica automaticamente la correccion segura del hallazgo de datos_idiomas y pasa la puerta de calidad."
-    }
-   },
-   {
     "hueco": "«leg_paginas_legales» encuentra problemas casi todos los dias y nadie los corrige",
     "propuesta": {
      "id": "leg_paginas_legales_arreglo",
      "rol": "cumplimiento",
      "ventas": false,
      "desc": "Aplica automaticamente la correccion segura del hallazgo de leg_paginas_legales y pasa la puerta de calidad."
+    }
+   },
+   {
+    "hueco": "«datos_idiomas» encuentra problemas casi todos los dias y nadie los corrige",
+    "propuesta": {
+     "id": "datos_idiomas_arreglo",
+     "rol": "datos",
+     "ventas": false,
+     "desc": "Aplica automaticamente la correccion segura del hallazgo de datos_idiomas y pasa la puerta de calidad."
     }
    }
   ],

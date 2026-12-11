@@ -1,18 +1,18 @@
 {
  "motor": "datos_kpi",
  "firma": "— Mapa, Datos y fiabilidad de VisaGlobo",
- "fecha": "2026-12-10",
+ "fecha": "2026-12-11",
  "resultado": {
   "hoy": {
    "premium_registrados": null,
    "enlace_de_pago_activo": false,
-   "noticias_en_el_feed": 34,
-   "paginas_publicadas": 1095
+   "noticias_en_el_feed": 36,
+   "paginas_publicadas": 1119
   },
   "cambio_vs_ultimo": {
    "enlace_de_pago_activo": 0,
-   "noticias_en_el_feed": 0,
-   "paginas_publicadas": 76
+   "noticias_en_el_feed": 2,
+   "paginas_publicadas": 24
   }
  }
 }

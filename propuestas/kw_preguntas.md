@@ -1,6 +1,6 @@
 # Preguntas largas para responder en la web
 
-> Motor `kw_preguntas` · VisaGlobo · 2026-12-10
+> Motor `kw_preguntas` · VisaGlobo · 2026-12-11
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 - [es] ¿Como funciona guías para emigrar legalmente, país por país? → anadir a https://visaglobo.com/guias/es/
@@ -13,8 +13,6 @@
 - [es] ¿Que errores evitar con guía de visados y residencia? → anadir a https://visaglobo.com/guias/es/alemania.html
 - [es] ¿Como funciona guía de visados y residencia? → anadir a https://visaglobo.com/guias/es/portugal.html
 - [es] ¿Que errores evitar con guía de visados y residencia? → anadir a https://visaglobo.com/guias/es/portugal.html
-- [es] ¿Como funciona guía de visados y residencia? → anadir a https://visaglobo.com/guias/es/paises-bajos.html
-- [es] ¿Que errores evitar con guía de visados y residencia? → anadir a https://visaglobo.com/guias/es/paises-bajos.html
 - [es] ¿Como funciona guía de visados y residencia? → anadir a https://visaglobo.com/guias/es/reino-unido.html
 - [es] ¿Que errores evitar con guía de visados y residencia? → anadir a https://visaglobo.com/guias/es/reino-unido.html
 - [es] ¿Como funciona guía de visados y residencia? → anadir a https://visaglobo.com/guias/es/francia.html
@@ -23,10 +21,12 @@
 - [es] ¿Que errores evitar con guía de visados y residencia? → anadir a https://visaglobo.com/guias/es/italia.html
 - [es] ¿Como funciona guía de visados y residencia? → anadir a https://visaglobo.com/guias/es/canada.html
 - [es] ¿Que errores evitar con guía de visados y residencia? → anadir a https://visaglobo.com/guias/es/canada.html
-- [es] ¿Como funciona guía de visados y residencia? → anadir a https://visaglobo.com/guias/es/suiza.html
-- [es] ¿Que errores evitar con guía de visados y residencia? → anadir a https://visaglobo.com/guias/es/suiza.html
 - [es] ¿Como funciona guía de visados y residencia? → anadir a https://visaglobo.com/guias/es/australia.html
 - [es] ¿Que errores evitar con guía de visados y residencia? → anadir a https://visaglobo.com/guias/es/australia.html
+- [es] ¿Como funciona guía de visados y residencia? → anadir a https://visaglobo.com/guias/es/paises-bajos.html
+- [es] ¿Que errores evitar con guía de visados y residencia? → anadir a https://visaglobo.com/guias/es/paises-bajos.html
+- [es] ¿Como funciona guía de visados y residencia? → anadir a https://visaglobo.com/guias/es/suiza.html
+- [es] ¿Que errores evitar con guía de visados y residencia? → anadir a https://visaglobo.com/guias/es/suiza.html
 - [en] How does guides to move abroad legally, country by country work? → anadir a https://visaglobo.com/guias/en/
 - [en] What mistakes should you avoid with guides to move abroad legally, country by country? → anadir a https://visaglobo.com/guias/en/
 - [en] How does visa & residence guide work? → anadir a https://visaglobo.com/guias/en/spain.html
@@ -43,12 +43,12 @@
 - [en] What mistakes should you avoid with visa & residence guide? → anadir a https://visaglobo.com/guias/en/france.html
 - [en] How does visa & residence guide work? → anadir a https://visaglobo.com/guias/en/italy.html
 - [en] What mistakes should you avoid with visa & residence guide? → anadir a https://visaglobo.com/guias/en/italy.html
+- [en] How does visa & residence guide work? → anadir a https://visaglobo.com/guias/en/australia.html
+- [en] What mistakes should you avoid with visa & residence guide? → anadir a https://visaglobo.com/guias/en/australia.html
 - [en] How does visa & residence guide work? → anadir a https://visaglobo.com/guias/en/netherlands.html
 - [en] What mistakes should you avoid with visa & residence guide? → anadir a https://visaglobo.com/guias/en/netherlands.html
 - [en] How does visa & residence guide work? → anadir a https://visaglobo.com/guias/en/switzerland.html
 - [en] What mistakes should you avoid with visa & residence guide? → anadir a https://visaglobo.com/guias/en/switzerland.html
-- [en] How does visa & residence guide work? → anadir a https://visaglobo.com/guias/en/australia.html
-- [en] What mistakes should you avoid with visa & residence guide? → anadir a https://visaglobo.com/guias/en/australia.html
 - [en] How does visa & residence guide work? → anadir a https://visaglobo.com/guias/en/ireland.html
 - [en] What mistakes should you avoid with visa & residence guide? → anadir a https://visaglobo.com/guias/en/ireland.html
 

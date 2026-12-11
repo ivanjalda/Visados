@@ -1,7 +1,7 @@
 {
  "motor": "leg_terminos_cancelacion",
  "firma": "— Sello, Legal y cumplimiento de VisaGlobo",
- "fecha": "2026-12-10",
+ "fecha": "2026-12-11",
  "resultado": {
   "paginas": [
    "condiciones.html",
@@ -14,7 +14,7 @@
    ],
    [
     "Reembolsos o devoluciones",
-    "FALTA"
+    "si"
    ],
    [
     "Renovacion automatica o no",
@@ -41,8 +41,6 @@
     "si"
    ]
   ],
-  "faltan": [
-   "Reembolsos o devoluciones"
-  ]
+  "faltan": []
  }
 }

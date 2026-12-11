@@ -1,10 +1,10 @@
 {
  "motor": "leg_paginas_legales",
  "firma": "— Sello, Legal y cumplimiento de VisaGlobo",
- "fecha": "2026-12-10",
+ "fecha": "2026-12-11",
  "resultado": {
   "paginas_legales_que_faltan": [],
-  "paginas_sin_enlace_legal": 1046,
+  "paginas_sin_enlace_legal": 1070,
   "ejemplos": [
    "guias/en/arriving-in-australia.html",
    "guias/en/arriving-in-canada.html",

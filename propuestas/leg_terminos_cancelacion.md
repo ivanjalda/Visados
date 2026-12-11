@@ -1,6 +1,6 @@
 # Terminos: lo que el cliente necesita saber antes de pagar
 
-> Motor `leg_terminos_cancelacion` · VisaGlobo · 2026-12-10
+> Motor `leg_terminos_cancelacion` · VisaGlobo · 2026-12-11
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 Paginas revisadas: condiciones.html, terms.html
@@ -8,7 +8,7 @@ Paginas revisadas: condiciones.html, terms.html
 | Punto | Estado |
 |---|---|
 | Como cancelar | si |
-| Reembolsos o devoluciones | FALTA |
+| Reembolsos o devoluciones | si |
 | Renovacion automatica o no | si |
 | Cambios de precio con aviso | si |
 | Edad minima | si |

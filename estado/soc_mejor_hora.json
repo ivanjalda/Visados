@@ -1,7 +1,7 @@
 {
  "motor": "soc_mejor_hora",
  "firma": "— Eco, Redes sociales de VisaGlobo",
- "fecha": "2026-12-10",
+ "fecha": "2026-12-11",
  "resultado": {
   "publicaciones_medidas": 0,
   "mejor_hora_utc": null,
@@ -11,6 +11,6 @@
    17,
    23
   ],
-  "clave": "e3ae44be8611"
+  "clave": "301b061ca533"
  }
 }

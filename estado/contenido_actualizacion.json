@@ -1,248 +1,248 @@
 {
  "motor": "contenido_actualizacion",
  "firma": "— Atlas, Editor de guias de VisaGlobo",
- "fecha": "2026-12-10",
+ "fecha": "2026-12-11",
  "resultado": {
-  "con_fecha": 1084,
+  "con_fecha": 1108,
   "cola": [
    {
     "ruta": "guias/es/tps-estados-unidos-por-pais.html",
-    "edad_dias": 268,
-    "entrantes": 31,
+    "edad_dias": 269,
+    "entrantes": 32,
     "fecha": "2026-03-17"
    },
    {
     "ruta": "guias/en/tps-united-states-by-country.html",
-    "edad_dias": 268,
-    "entrantes": 31,
+    "edad_dias": 269,
+    "entrantes": 32,
     "fecha": "2026-03-17"
    },
    {
-    "ruta": "guias/es/suiza.html",
-    "edad_dias": 11,
-    "entrantes": 45,
-    "fecha": "2026-11-29"
-   },
-   {
     "ruta": "guias/es/reino-unido.html",
-    "edad_dias": 11,
-    "entrantes": 45,
+    "edad_dias": 12,
+    "entrantes": 46,
     "fecha": "2026-11-29"
    },
    {
     "ruta": "guias/es/portugal.html",
-    "edad_dias": 11,
+    "edad_dias": 12,
+    "entrantes": 46,
+    "fecha": "2026-11-29"
+   },
+   {
+    "ruta": "guias/es/italia.html",
+    "edad_dias": 12,
+    "entrantes": 46,
+    "fecha": "2026-11-29"
+   },
+   {
+    "ruta": "guias/es/francia.html",
+    "edad_dias": 12,
+    "entrantes": 46,
+    "fecha": "2026-11-29"
+   },
+   {
+    "ruta": "guias/es/estados-unidos.html",
+    "edad_dias": 12,
+    "entrantes": 46,
+    "fecha": "2026-11-29"
+   },
+   {
+    "ruta": "guias/es/espana.html",
+    "edad_dias": 12,
+    "entrantes": 46,
+    "fecha": "2026-11-29"
+   },
+   {
+    "ruta": "guias/es/canada.html",
+    "edad_dias": 12,
+    "entrantes": 46,
+    "fecha": "2026-11-29"
+   },
+   {
+    "ruta": "guias/es/australia.html",
+    "edad_dias": 12,
+    "entrantes": 46,
+    "fecha": "2026-11-29"
+   },
+   {
+    "ruta": "guias/es/alemania.html",
+    "edad_dias": 12,
+    "entrantes": 46,
+    "fecha": "2026-11-29"
+   },
+   {
+    "ruta": "guias/en/united-states.html",
+    "edad_dias": 12,
+    "entrantes": 46,
+    "fecha": "2026-11-29"
+   },
+   {
+    "ruta": "guias/en/united-kingdom.html",
+    "edad_dias": 12,
+    "entrantes": 46,
+    "fecha": "2026-11-29"
+   },
+   {
+    "ruta": "guias/en/spain.html",
+    "edad_dias": 12,
+    "entrantes": 46,
+    "fecha": "2026-11-29"
+   },
+   {
+    "ruta": "guias/en/portugal.html",
+    "edad_dias": 12,
+    "entrantes": 46,
+    "fecha": "2026-11-29"
+   },
+   {
+    "ruta": "guias/en/italy.html",
+    "edad_dias": 12,
+    "entrantes": 46,
+    "fecha": "2026-11-29"
+   },
+   {
+    "ruta": "guias/en/germany.html",
+    "edad_dias": 12,
+    "entrantes": 46,
+    "fecha": "2026-11-29"
+   },
+   {
+    "ruta": "guias/en/france.html",
+    "edad_dias": 12,
+    "entrantes": 46,
+    "fecha": "2026-11-29"
+   },
+   {
+    "ruta": "guias/en/canada.html",
+    "edad_dias": 12,
+    "entrantes": 46,
+    "fecha": "2026-11-29"
+   },
+   {
+    "ruta": "guias/en/australia.html",
+    "edad_dias": 12,
+    "entrantes": 46,
+    "fecha": "2026-11-29"
+   },
+   {
+    "ruta": "guias/es/suiza.html",
+    "edad_dias": 12,
     "entrantes": 45,
     "fecha": "2026-11-29"
    },
    {
     "ruta": "guias/es/paises-bajos.html",
-    "edad_dias": 11,
+    "edad_dias": 12,
     "entrantes": 45,
     "fecha": "2026-11-29"
    },
    {
     "ruta": "guias/es/nueva-zelanda.html",
-    "edad_dias": 11,
+    "edad_dias": 12,
     "entrantes": 45,
     "fecha": "2026-11-29"
    },
    {
-    "ruta": "guias/es/italia.html",
-    "edad_dias": 11,
+    "ruta": "guias/es/japon.html",
+    "edad_dias": 12,
     "entrantes": 45,
     "fecha": "2026-11-29"
    },
    {
     "ruta": "guias/es/irlanda.html",
-    "edad_dias": 11,
+    "edad_dias": 12,
     "entrantes": 45,
     "fecha": "2026-11-29"
    },
    {
-    "ruta": "guias/es/francia.html",
-    "edad_dias": 11,
+    "ruta": "guias/es/emiratos-arabes-unidos.html",
+    "edad_dias": 12,
     "entrantes": 45,
     "fecha": "2026-11-29"
    },
    {
-    "ruta": "guias/es/estados-unidos.html",
-    "edad_dias": 11,
-    "entrantes": 45,
-    "fecha": "2026-11-29"
-   },
-   {
-    "ruta": "guias/es/espana.html",
-    "edad_dias": 11,
-    "entrantes": 45,
-    "fecha": "2026-11-29"
-   },
-   {
-    "ruta": "guias/es/canada.html",
-    "edad_dias": 11,
-    "entrantes": 45,
-    "fecha": "2026-11-29"
-   },
-   {
-    "ruta": "guias/es/australia.html",
-    "edad_dias": 11,
-    "entrantes": 45,
-    "fecha": "2026-11-29"
-   },
-   {
-    "ruta": "guias/es/alemania.html",
-    "edad_dias": 11,
-    "entrantes": 45,
-    "fecha": "2026-11-29"
-   },
-   {
-    "ruta": "guias/en/united-states.html",
-    "edad_dias": 11,
-    "entrantes": 45,
-    "fecha": "2026-11-29"
-   },
-   {
-    "ruta": "guias/en/united-kingdom.html",
-    "edad_dias": 11,
+    "ruta": "guias/en/united-arab-emirates.html",
+    "edad_dias": 12,
     "entrantes": 45,
     "fecha": "2026-11-29"
    },
    {
     "ruta": "guias/en/switzerland.html",
-    "edad_dias": 11,
-    "entrantes": 45,
-    "fecha": "2026-11-29"
-   },
-   {
-    "ruta": "guias/en/spain.html",
-    "edad_dias": 11,
-    "entrantes": 45,
-    "fecha": "2026-11-29"
-   },
-   {
-    "ruta": "guias/en/portugal.html",
-    "edad_dias": 11,
+    "edad_dias": 12,
     "entrantes": 45,
     "fecha": "2026-11-29"
    },
    {
     "ruta": "guias/en/new-zealand.html",
-    "edad_dias": 11,
+    "edad_dias": 12,
     "entrantes": 45,
     "fecha": "2026-11-29"
    },
    {
     "ruta": "guias/en/netherlands.html",
-    "edad_dias": 11,
+    "edad_dias": 12,
     "entrantes": 45,
     "fecha": "2026-11-29"
    },
    {
-    "ruta": "guias/en/italy.html",
-    "edad_dias": 11,
+    "ruta": "guias/en/japan.html",
+    "edad_dias": 12,
     "entrantes": 45,
     "fecha": "2026-11-29"
    },
    {
     "ruta": "guias/en/ireland.html",
-    "edad_dias": 11,
-    "entrantes": 45,
-    "fecha": "2026-11-29"
-   },
-   {
-    "ruta": "guias/en/germany.html",
-    "edad_dias": 11,
-    "entrantes": 45,
-    "fecha": "2026-11-29"
-   },
-   {
-    "ruta": "guias/en/france.html",
-    "edad_dias": 11,
-    "entrantes": 45,
-    "fecha": "2026-11-29"
-   },
-   {
-    "ruta": "guias/en/canada.html",
-    "edad_dias": 11,
-    "entrantes": 45,
-    "fecha": "2026-11-29"
-   },
-   {
-    "ruta": "guias/en/australia.html",
-    "edad_dias": 11,
+    "edad_dias": 12,
     "entrantes": 45,
     "fecha": "2026-11-29"
    },
    {
     "ruta": "guias/es/mexico.html",
-    "edad_dias": 11,
-    "entrantes": 44,
-    "fecha": "2026-11-29"
-   },
-   {
-    "ruta": "guias/es/japon.html",
-    "edad_dias": 11,
-    "entrantes": 44,
-    "fecha": "2026-11-29"
-   },
-   {
-    "ruta": "guias/es/emiratos-arabes-unidos.html",
-    "edad_dias": 11,
+    "edad_dias": 12,
     "entrantes": 44,
     "fecha": "2026-11-29"
    },
    {
     "ruta": "guias/es/chile.html",
-    "edad_dias": 11,
-    "entrantes": 44,
-    "fecha": "2026-11-29"
-   },
-   {
-    "ruta": "guias/es/argentina.html",
-    "edad_dias": 11,
-    "entrantes": 44,
-    "fecha": "2026-11-29"
-   },
-   {
-    "ruta": "guias/en/united-arab-emirates.html",
-    "edad_dias": 11,
-    "entrantes": 44,
-    "fecha": "2026-11-29"
-   },
-   {
-    "ruta": "guias/en/mexico.html",
-    "edad_dias": 11,
-    "entrantes": 44,
-    "fecha": "2026-11-29"
-   },
-   {
-    "ruta": "guias/en/japan.html",
-    "edad_dias": 11,
-    "entrantes": 44,
-    "fecha": "2026-11-29"
-   },
-   {
-    "ruta": "guias/en/chile.html",
-    "edad_dias": 11,
-    "entrantes": 44,
-    "fecha": "2026-11-29"
-   },
-   {
-    "ruta": "guias/en/argentina.html",
-    "edad_dias": 11,
+    "edad_dias": 12,
     "entrantes": 44,
     "fecha": "2026-11-29"
    },
    {
     "ruta": "guias/es/brasil.html",
-    "edad_dias": 11,
-    "entrantes": 43,
+    "edad_dias": 12,
+    "entrantes": 44,
+    "fecha": "2026-11-29"
+   },
+   {
+    "ruta": "guias/es/argentina.html",
+    "edad_dias": 12,
+    "entrantes": 44,
+    "fecha": "2026-11-29"
+   },
+   {
+    "ruta": "guias/en/mexico.html",
+    "edad_dias": 12,
+    "entrantes": 44,
+    "fecha": "2026-11-29"
+   },
+   {
+    "ruta": "guias/en/chile.html",
+    "edad_dias": 12,
+    "entrantes": 44,
     "fecha": "2026-11-29"
    },
    {
     "ruta": "guias/en/brazil.html",
-    "edad_dias": 11,
-    "entrantes": 43,
+    "edad_dias": 12,
+    "entrantes": 44,
+    "fecha": "2026-11-29"
+   },
+   {
+    "ruta": "guias/en/argentina.html",
+    "edad_dias": 12,
+    "entrantes": 44,
     "fecha": "2026-11-29"
    }
   ]

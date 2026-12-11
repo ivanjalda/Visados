@@ -1,6 +1,6 @@
 # Politica de privacidad: puntos habituales
 
-> Motor `leg_privacidad_contenido` · VisaGlobo · 2026-12-10
+> Motor `leg_privacidad_contenido` · VisaGlobo · 2026-12-11
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 Paginas revisadas: privacidad.html, privacy.html
@@ -14,8 +14,8 @@ Paginas revisadas: privacidad.html, privacy.html
 | Terceros o proveedores | si |
 | Cookies o analitica | si |
 | Contacto para ejercer derechos | si |
-| Menores de edad | FALTA |
-| Transferencias internacionales | FALTA |
+| Menores de edad | si |
+| Transferencias internacionales | si |
 
 Esto es una lista de comprobacion de texto, no una revision juridica: el dueno decide con su asesor.
 

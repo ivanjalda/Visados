@@ -1,6 +1,6 @@
 # Cambios oficiales recientes y guias que hay que comprobar
 
-> Motor `visa_normas_a_guias` · VisaGlobo · 2026-12-10
+> Motor `visa_normas_a_guias` · VisaGlobo · 2026-12-11
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 Para cada cambio: abrir la fuente, ver si toca requisitos, tasas o plazos y solo entonces renovar la fecha de comprobacion de las guias.

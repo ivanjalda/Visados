@@ -1,7 +1,7 @@
 {
  "motor": "idiomas_nuevos",
  "firma": "— Atlas, Editor de guias de VisaGlobo",
- "fecha": "2026-12-10",
+ "fecha": "2026-12-12",
  "resultado": {
   "candidatos": [
    {
@@ -42,6 +42,6 @@
     ]
    }
   ],
-  "paginas_en_idioma_base": 548
+  "paginas_en_idioma_base": 573
  }
 }

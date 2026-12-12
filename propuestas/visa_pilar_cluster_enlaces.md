@@ -1,6 +1,6 @@
 # Enlazado entre guia principal y guias hijas
 
-> Motor `visa_pilar_cluster_enlaces` · VisaGlobo · 2026-12-11
+> Motor `visa_pilar_cluster_enlaces` · VisaGlobo · 2026-12-12
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 La guia principal de cada pais debe enlazar a sus guias tipadas y cada guia hija debe volver a la principal.

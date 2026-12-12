@@ -1,7 +1,7 @@
 {
  "motor": "soc_utm",
  "firma": "— Mapa, Datos y fiabilidad de VisaGlobo",
- "fecha": "2026-12-11",
+ "fecha": "2026-12-12",
  "resultado": {
   "enlaces": 90,
   "hoja": [
@@ -276,6 +276,36 @@
     "url": "https://visaglobo.com/guias/en/germany.html?utm_source=telegram&utm_medium=social&utm_campaign=organico"
    },
    {
+    "tema": "Guía de visados y residencia: Países Bajos",
+    "canal": "pinterest",
+    "url": "https://visaglobo.com/guias/es/paises-bajos.html?utm_source=pinterest&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Guía de visados y residencia: Países Bajos",
+    "canal": "tiktok",
+    "url": "https://visaglobo.com/guias/es/paises-bajos.html?utm_source=tiktok&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Guía de visados y residencia: Países Bajos",
+    "canal": "instagram",
+    "url": "https://visaglobo.com/guias/es/paises-bajos.html?utm_source=instagram&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Guía de visados y residencia: Países Bajos",
+    "canal": "facebook",
+    "url": "https://visaglobo.com/guias/es/paises-bajos.html?utm_source=facebook&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Guía de visados y residencia: Países Bajos",
+    "canal": "youtube_shorts",
+    "url": "https://visaglobo.com/guias/es/paises-bajos.html?utm_source=youtube_shorts&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Guía de visados y residencia: Países Bajos",
+    "canal": "telegram",
+    "url": "https://visaglobo.com/guias/es/paises-bajos.html?utm_source=telegram&utm_medium=social&utm_campaign=organico"
+   },
+   {
     "tema": "Guía de visados y residencia: Reino Unido",
     "canal": "pinterest",
     "url": "https://visaglobo.com/guias/es/reino-unido.html?utm_source=pinterest&utm_medium=social&utm_campaign=organico"
@@ -396,64 +426,34 @@
     "url": "https://visaglobo.com/guias/es/canada.html?utm_source=telegram&utm_medium=social&utm_campaign=organico"
    },
    {
-    "tema": "Visa & residence guide: Portugal",
+    "tema": "Guía de visados y residencia: Suiza",
     "canal": "pinterest",
-    "url": "https://visaglobo.com/guias/en/portugal.html?utm_source=pinterest&utm_medium=social&utm_campaign=organico"
+    "url": "https://visaglobo.com/guias/es/suiza.html?utm_source=pinterest&utm_medium=social&utm_campaign=organico"
    },
    {
-    "tema": "Visa & residence guide: Portugal",
+    "tema": "Guía de visados y residencia: Suiza",
     "canal": "tiktok",
-    "url": "https://visaglobo.com/guias/en/portugal.html?utm_source=tiktok&utm_medium=social&utm_campaign=organico"
+    "url": "https://visaglobo.com/guias/es/suiza.html?utm_source=tiktok&utm_medium=social&utm_campaign=organico"
    },
    {
-    "tema": "Visa & residence guide: Portugal",
+    "tema": "Guía de visados y residencia: Suiza",
     "canal": "instagram",
-    "url": "https://visaglobo.com/guias/en/portugal.html?utm_source=instagram&utm_medium=social&utm_campaign=organico"
+    "url": "https://visaglobo.com/guias/es/suiza.html?utm_source=instagram&utm_medium=social&utm_campaign=organico"
    },
    {
-    "tema": "Visa & residence guide: Portugal",
+    "tema": "Guía de visados y residencia: Suiza",
     "canal": "facebook",
-    "url": "https://visaglobo.com/guias/en/portugal.html?utm_source=facebook&utm_medium=social&utm_campaign=organico"
+    "url": "https://visaglobo.com/guias/es/suiza.html?utm_source=facebook&utm_medium=social&utm_campaign=organico"
    },
    {
-    "tema": "Visa & residence guide: Portugal",
+    "tema": "Guía de visados y residencia: Suiza",
     "canal": "youtube_shorts",
-    "url": "https://visaglobo.com/guias/en/portugal.html?utm_source=youtube_shorts&utm_medium=social&utm_campaign=organico"
+    "url": "https://visaglobo.com/guias/es/suiza.html?utm_source=youtube_shorts&utm_medium=social&utm_campaign=organico"
    },
    {
-    "tema": "Visa & residence guide: Portugal",
+    "tema": "Guía de visados y residencia: Suiza",
     "canal": "telegram",
-    "url": "https://visaglobo.com/guias/en/portugal.html?utm_source=telegram&utm_medium=social&utm_campaign=organico"
-   },
-   {
-    "tema": "Guía de visados y residencia: Australia",
-    "canal": "pinterest",
-    "url": "https://visaglobo.com/guias/es/australia.html?utm_source=pinterest&utm_medium=social&utm_campaign=organico"
-   },
-   {
-    "tema": "Guía de visados y residencia: Australia",
-    "canal": "tiktok",
-    "url": "https://visaglobo.com/guias/es/australia.html?utm_source=tiktok&utm_medium=social&utm_campaign=organico"
-   },
-   {
-    "tema": "Guía de visados y residencia: Australia",
-    "canal": "instagram",
-    "url": "https://visaglobo.com/guias/es/australia.html?utm_source=instagram&utm_medium=social&utm_campaign=organico"
-   },
-   {
-    "tema": "Guía de visados y residencia: Australia",
-    "canal": "facebook",
-    "url": "https://visaglobo.com/guias/es/australia.html?utm_source=facebook&utm_medium=social&utm_campaign=organico"
-   },
-   {
-    "tema": "Guía de visados y residencia: Australia",
-    "canal": "youtube_shorts",
-    "url": "https://visaglobo.com/guias/es/australia.html?utm_source=youtube_shorts&utm_medium=social&utm_campaign=organico"
-   },
-   {
-    "tema": "Guía de visados y residencia: Australia",
-    "canal": "telegram",
-    "url": "https://visaglobo.com/guias/es/australia.html?utm_source=telegram&utm_medium=social&utm_campaign=organico"
+    "url": "https://visaglobo.com/guias/es/suiza.html?utm_source=telegram&utm_medium=social&utm_campaign=organico"
    }
   ]
  }

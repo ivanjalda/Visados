@@ -1,19 +1,19 @@
 {
  "motor": "contenido_legibilidad",
  "firma": "— Atlas, Editor de guias de VisaGlobo",
- "fecha": "2026-12-10",
+ "fecha": "2026-12-12",
  "resultado": {
-  "densas": 126,
+  "densas": 134,
   "lista": [
    [
-    199.6,
-    "guias/es/index.html",
-    8
+    242.3,
+    "guias/en/index.html",
+    7
    ],
    [
-    187.3,
-    "guias/en/index.html",
-    9
+    200.9,
+    "guias/es/index.html",
+    8
    ],
    [
     71.8,
@@ -66,14 +66,19 @@
     7
    ],
    [
+    54.1,
+    "guias/en/news-2026-12-11.html",
+    7
+   ],
+   [
     52.0,
     "guias/en/news-2026-12-03.html",
     8
    ],
    [
-    51.0,
+    48.2,
     "guias/en/news-2026-12-10.html",
-    7
+    8
    ],
    [
     47.1,
@@ -151,6 +156,16 @@
     14
    ],
    [
+    36.5,
+    "guias/es/noticias-2026-12-10.html",
+    11
+   ],
+   [
+    36.4,
+    "guias/es/noticias-2026-12-11.html",
+    11
+   ],
+   [
     35.9,
     "guias/en/partner-spouse-visa-spain.html",
     13
@@ -164,6 +179,11 @@
     34.7,
     "guias/es/noticias-2026-12-02.html",
     12
+   ],
+   [
+    34.6,
+    "guias/en/official-immigration-changes.html",
+    16
    ],
    [
     33.9,
@@ -186,16 +206,6 @@
     12
    ],
    [
-    32.5,
-    "guias/es/noticias-2026-12-10.html",
-    12
-   ],
-   [
-    31.8,
-    "guias/en/official-immigration-changes.html",
-    16
-   ],
-   [
     31.7,
     "guias/es/pareja-matrimonio-alemania.html",
     12
@@ -214,6 +224,11 @@
     28.5,
     "guias/es/carnet-extranjero-en-estados-unidos.html",
     50
+   ],
+   [
+    28.0,
+    "guias/es/cambios-oficiales-de-inmigracion.html",
+    21
    ],
    [
     27.5,
@@ -238,21 +253,6 @@
    [
     26.2,
     "guias/es/de-el-salvador-a-espana.html",
-    16
-   ],
-   [
-    26.0,
-    "guias/es/de-venezuela-a-espana.html",
-    16
-   ],
-   [
-    26.0,
-    "guias/es/de-uruguay-a-espana.html",
-    16
-   ],
-   [
-    26.0,
-    "guias/es/de-ucrania-a-espana.html",
     16
    ]
   ]

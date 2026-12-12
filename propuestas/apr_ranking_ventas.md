@@ -1,50 +1,50 @@
 # Ranking de motores de ventas (14 dias)
 
-> Motor `apr_ranking_ventas` · VisaGlobo · 2026-12-11
+> Motor `apr_ranking_ventas` · VisaGlobo · 2026-12-12
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 | Acciones | Hallazgos | Motor | Ejecuciones | Nota |
 |---|---|---|---|---|
-| 150 | 0 | soc_calendario | 5 |  |
-| 100 | 240 | kw_preguntas | 5 |  |
-| 50 | 94 | kw_huecos | 5 |  |
-| 37 | 0 | seo_indexnow | 5 |  |
-| 36 | 1088 | seo_migas_schema | 1 |  |
-| 34 | 0 | seo_twitter_cards | 1 |  |
+| 272 | 0 | seo_indexnow | 6 |  |
+| 180 | 0 | soc_calendario | 6 |  |
+| 156 | 2182 | seo_migas_schema | 2 |  |
+| 154 | 0 | seo_twitter_cards | 2 |  |
+| 120 | 288 | kw_preguntas | 6 |  |
+| 60 | 112 | kw_huecos | 6 |  |
 | 32 | 0 | soc_tiktok | 4 |  |
 | 32 | 0 | soc_pinterest | 4 |  |
 | 32 | 0 | soc_instagram | 4 |  |
 | 32 | 0 | cro_titulares | 4 |  |
 | 25 | 0 | mail_bienvenida | 5 |  |
+| 24 | 70 | seo_og | 6 |  |
 | 24 | 0 | soc_telegram_posts | 4 |  |
 | 24 | 0 | soc_foros | 4 |  |
-| 20 | 60 | seo_og | 5 |  |
 | 20 | 0 | kw_briefs | 5 |  |
 | 20 | 0 | cro_imanes | 4 |  |
 | 20 | 0 | cro_faq_objeciones | 4 |  |
-| 15 | 0 | cro_estacional | 5 |  |
+| 18 | 142 | seo_titulos_arreglo | 2 |  |
+| 18 | 0 | cro_estacional | 6 |  |
+| 12 | 6 | mail_secuencia_pais | 2 |  |
 | 12 | 0 | mail_reactivacion | 4 |  |
 | 10 | 0 | mail_alta_abandonada | 5 |  |
+| 8 | 98 | visa_checklists_documentos | 2 |  |
 | 8 | 0 | com_resenas | 4 |  |
+| 6 | 1908 | visa_pares_sin_guia | 6 |  |
+| 6 | 292 | cro_cta_paginas | 6 |  |
+| 6 | 96 | seo_canibalizacion | 6 |  |
+| 6 | 90 | visa_comparador_destinos | 2 |  |
 | 6 | 18 | seo_paginas_pais_ciudad | 1 |  |
-| 6 | 3 | mail_secuencia_pais | 1 |  |
-| 5 | 1624 | visa_pares_sin_guia | 5 |  |
-| 5 | 242 | cro_cta_paginas | 5 |  |
-| 5 | 80 | seo_canibalizacion | 5 |  |
-| 5 | 0 | soc_utm | 5 |  |
-| 5 | 0 | soc_hashtags | 5 |  |
+| 6 | 6 | soc_carrusel_pasos | 2 |  |
+| 6 | 0 | soc_utm | 6 |  |
+| 6 | 0 | soc_hashtags | 6 |  |
+| 6 | 0 | mail_asuntos | 6 |  |
+| 6 | 0 | cro_prueba_social | 6 |  |
+| 5 | 0 | soc_prensa | 5 |  |
 | 5 | 0 | soc_ganchos | 5 |  |
-| 5 | 0 | mail_asuntos | 5 |  |
-| 5 | 0 | cro_prueba_social | 5 |  |
-| 4 | 49 | visa_checklists_documentos | 1 |  |
-| 4 | 0 | soc_prensa | 4 |  |
 | 4 | 0 | soc_backlinks | 4 |  |
 | 4 | 0 | mail_boletin_semanal | 4 |  |
 | 4 | 0 | cro_paquetes | 4 |  |
 | 4 | 0 | com_respuestas_resenas | 1 |  |
-| 4 | 0 | com_nps | 4 |  |
-| 3 | 45 | visa_comparador_destinos | 1 |  |
-| 3 | 3 | soc_videos_cortos_guion_largo | 1 |  |
 
 _(y 53 mas; la lista completa esta en estado/)_
 

@@ -1,10 +1,40 @@
 {
  "motor": "visa_normas_a_guias",
  "firma": "— Visa, Especialista en visados de VisaGlobo",
- "fecha": "2026-12-11",
+ "fecha": "2026-12-12",
  "resultado": {
-  "cambios_recientes": 4,
+  "cambios_recientes": 6,
   "cola": [
+   {
+    "pais": "US",
+    "fecha": "2026-12-11",
+    "titulo": "Exercise of Time-Limited Authority To Increase the Fiscal Year 2027 Numerical Limitation for the H-2B Temporary Nonagricultural Worker Progr",
+    "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25257/exercise-of-time-limited-authority-to-increase-the-fiscal-year-2027-numerical-limitation-for-the",
+    "guias_a_revisar": [
+     "guias/en/arriving-in-united-states.html",
+     "guias/en/foreign-license-in-the-united-states.html",
+     "guias/en/from-algeria-to-united-states.html",
+     "guias/en/from-argentina-to-united-states.html",
+     "guias/en/from-bolivia-to-united-states.html",
+     "guias/en/from-brazil-to-united-states.html"
+    ],
+    "total_guias": 40
+   },
+   {
+    "pais": "US",
+    "fecha": "2026-12-11",
+    "titulo": "Termination of Family Reunification Parole Processes for Colombians, Cubans, Ecuadorians, Guatemalans, Haitians, Hondurans, and Salvadorans",
+    "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25224/termination-of-family-reunification-parole-processes-for-colombians-cubans-ecuadorians-guatemalans",
+    "guias_a_revisar": [
+     "guias/en/arriving-in-united-states.html",
+     "guias/en/foreign-license-in-the-united-states.html",
+     "guias/en/from-algeria-to-united-states.html",
+     "guias/en/from-argentina-to-united-states.html",
+     "guias/en/from-bolivia-to-united-states.html",
+     "guias/en/from-brazil-to-united-states.html"
+    ],
+    "total_guias": 40
+   },
    {
     "pais": "US",
     "fecha": "2026-12-07",

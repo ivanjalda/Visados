@@ -1,7 +1,7 @@
 {
  "motor": "datos_embudo_real",
  "firma": "— Mapa, Datos y fiabilidad de VisaGlobo",
- "fecha": "2026-12-11",
+ "fecha": "2026-12-12",
  "resultado": {
   "modo": "en seco",
   "falta": "en seco: falta la direccion del servidor (data/analitica.json)"

@@ -1,9 +1,9 @@
 {
  "motor": "soc_reciclaje_contenido",
  "firma": "— Eco, Redes sociales de VisaGlobo",
- "fecha": "2026-12-11",
+ "fecha": "2026-12-12",
  "resultado": {
-  "piezas_en_colas": 11,
+  "piezas_en_colas": 12,
   "elegibles": 0,
   "primera_pieza": "2026-11-29"
  }

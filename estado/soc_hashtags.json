@@ -1,7 +1,7 @@
 {
  "motor": "soc_hashtags",
  "firma": "— Eco, Redes sociales de VisaGlobo",
- "fecha": "2026-12-11",
+ "fecha": "2026-12-12",
  "resultado": {
   "hashtags": {
    "es": [
@@ -10,33 +10,33 @@
     "#legales",
     "#enlaces",
     "#visados",
-    "#residencia",
     "#pasos",
+    "#residencia",
     "#gobierno",
     "#revisados",
     "#documentos",
     "#llegar",
     "#derechos",
+    "#españa",
     "#parejas",
-    "#legalmente",
-    "#españa"
+    "#unidos"
    ],
    "en": [
-    "#routes",
     "#official",
+    "#routes",
     "#legal",
     "#links",
     "#guide",
+    "#steps",
     "#daily",
     "#residence",
-    "#steps",
     "#government",
     "#checked",
     "#documents",
-    "#arrival",
     "#rights",
-    "#partner",
-    "#spain"
+    "#arrival",
+    "#spain",
+    "#united"
    ]
   }
  }

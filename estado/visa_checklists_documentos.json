@@ -1,28 +1,28 @@
 {
  "motor": "visa_checklists_documentos",
  "firma": "— Atlas, Editor de guias de VisaGlobo",
- "fecha": "2026-12-11",
+ "fecha": "2026-12-12",
  "resultado": {
   "hoy": [
    [
-    "guias/es/pareja-matrimonio-reino-unido.html",
-    7,
+    "guias/en/arriving-in-ireland.html",
+    4,
     true
    ],
    [
-    "guias/en/arriving-in-australia.html",
+    "guias/en/arriving-in-mexico.html",
     5,
     true
    ],
    [
-    "guias/en/arriving-in-canada.html",
+    "guias/en/arriving-in-spain.html",
     5,
     true
    ],
    [
-    "guias/en/arriving-in-germany.html",
+    "guias/en/arriving-in-united-kingdom.html",
     5,
-    false
+    true
    ]
   ],
   "candidatas": 49

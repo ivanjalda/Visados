@@ -1,9 +1,9 @@
 {
  "motor": "visa_pilar_cluster_enlaces",
  "firma": "— Visa, Especialista en visados de VisaGlobo",
- "fecha": "2026-12-11",
+ "fecha": "2026-12-12",
  "resultado": {
-  "guias_hijas": 521,
+  "guias_hijas": 533,
   "la_hija_no_enlaza_a_la_principal": 41,
   "la_principal_no_enlaza_a_la_tipada": 7,
   "ejemplos_ida": [

@@ -1,12 +1,12 @@
 {
  "motor": "cro_embudo_pasos",
  "firma": "— Puente, Jefe de conversion de VisaGlobo",
- "fecha": "2026-12-11",
+ "fecha": "2026-12-12",
  "resultado": {
-  "paginas_con_llamada_al_alta": 1069,
+  "paginas_con_llamada_al_alta": 1093,
   "clics_desde_portada_al_alta": 1,
-  "paginas_alcanzables": 1097,
-  "inalcanzables_desde_portada": 22,
+  "paginas_alcanzables": 1121,
+  "inalcanzables_desde_portada": 24,
   "paginas_a_4_o_mas_clics": [
    [
     "guias/en/us-work-visas.html",
@@ -21,23 +21,11 @@
     4
    ],
    [
-    "guias/en/validate-degree-in-canada.html",
-    4
-   ],
-   [
-    "guias/en/validate-degree-in-australia.html",
-    4
-   ],
-   [
     "guias/en/validate-degree-in-united-states.html",
     4
    ],
    [
-    "guias/en/validate-degree-in-mexico.html",
-    4
-   ],
-   [
-    "guias/en/exchange-foreign-license-spain.html",
+    "guias/en/validate-degree-in-canada.html",
     4
    ],
    [
@@ -45,11 +33,23 @@
     4
    ],
    [
-    "guias/en/validate-degree-in-european-union.html",
+    "guias/en/validate-degree-in-mexico.html",
     4
    ],
    [
     "guias/en/validate-degree-in-germany.html",
+    4
+   ],
+   [
+    "guias/en/exchange-foreign-license-spain.html",
+    4
+   ],
+   [
+    "guias/en/validate-degree-in-australia.html",
+    4
+   ],
+   [
+    "guias/en/validate-degree-in-european-union.html",
     4
    ],
    [

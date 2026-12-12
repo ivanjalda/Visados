@@ -1,12 +1,12 @@
 {
  "motor": "soc_calendario",
  "firma": "— Eco, Redes sociales de VisaGlobo",
- "fecha": "2026-12-11",
+ "fecha": "2026-12-12",
  "resultado": {
   "entradas": 30,
   "calendario": [
    {
-    "fecha": "2026-12-12",
+    "fecha": "2026-12-13",
     "canal": "pinterest",
     "idioma": "es",
     "tema": "Guías para emigrar legalmente, país por país",
@@ -17,7 +17,7 @@
     "estado": "borrador"
    },
    {
-    "fecha": "2026-12-13",
+    "fecha": "2026-12-14",
     "canal": "tiktok",
     "idioma": "en",
     "tema": "Visa & residence guide: Spain",
@@ -28,29 +28,29 @@
     "estado": "borrador"
    },
    {
-    "fecha": "2026-12-14",
+    "fecha": "2026-12-15",
     "canal": "instagram",
     "idioma": "es",
-    "tema": "Guía de visados y residencia: Italia",
+    "tema": "Guía de visados y residencia: Francia",
     "gancho": "Lo que casi nadie te explica: Guía de visados y residencia",
     "formato": "carrusel de 5-7 laminas 1080x1350 o reel de 20 s, fotos de aspecto real y logo de la marca en todas",
-    "enlace": "https://visaglobo.com/guias/es/italia.html?utm_source=instagram&utm_medium=social&utm_campaign=cal_202612",
-    "visual": "foto de aspecto real con el logo de VisaGlobo; sin renders planos ni recortes con borde",
-    "estado": "borrador"
-   },
-   {
-    "fecha": "2026-12-15",
-    "canal": "facebook",
-    "idioma": "en",
-    "tema": "Visa & residence guide: Australia",
-    "gancho": "What most people never explain: Visa & residence guide",
-    "formato": "publicacion con imagen real, logo y enlace con UTM",
-    "enlace": "https://visaglobo.com/guias/en/australia.html?utm_source=facebook&utm_medium=social&utm_campaign=cal_202612",
+    "enlace": "https://visaglobo.com/guias/es/francia.html?utm_source=instagram&utm_medium=social&utm_campaign=cal_202612",
     "visual": "foto de aspecto real con el logo de VisaGlobo; sin renders planos ni recortes con borde",
     "estado": "borrador"
    },
    {
     "fecha": "2026-12-16",
+    "canal": "facebook",
+    "idioma": "en",
+    "tema": "Visa & residence guide: Netherlands",
+    "gancho": "What most people never explain: Visa & residence guide",
+    "formato": "publicacion con imagen real, logo y enlace con UTM",
+    "enlace": "https://visaglobo.com/guias/en/netherlands.html?utm_source=facebook&utm_medium=social&utm_campaign=cal_202612",
+    "visual": "foto de aspecto real con el logo de VisaGlobo; sin renders planos ni recortes con borde",
+    "estado": "borrador"
+   },
+   {
+    "fecha": "2026-12-17",
     "canal": "youtube_shorts",
     "idioma": "es",
     "tema": "Guía de visados y residencia: Nueva Zelanda",
@@ -61,7 +61,7 @@
     "estado": "borrador"
    },
    {
-    "fecha": "2026-12-17",
+    "fecha": "2026-12-18",
     "canal": "telegram",
     "idioma": "en",
     "tema": "Visa & residence guide: Brazil",
@@ -72,7 +72,7 @@
     "estado": "borrador"
    },
    {
-    "fecha": "2026-12-18",
+    "fecha": "2026-12-19",
     "canal": "pinterest",
     "idioma": "es",
     "tema": "Boletín de visas de EE. UU. de diciembre de 2026: fechas de familia y empleo",
@@ -83,62 +83,62 @@
     "estado": "borrador"
    },
    {
-    "fecha": "2026-12-19",
+    "fecha": "2026-12-20",
     "canal": "tiktok",
     "idioma": "en",
-    "tema": "Moving to Canada: complete 2026 guide (visas, documents on arrival, rights)",
-    "gancho": "If this is you, read: Moving to Canada",
+    "tema": "US TPS by country: latest official decision (extension or end)",
+    "gancho": "If this is you, read: US TPS by country",
     "formato": "video vertical 9:16 de 15-30 s: gancho en los 2 primeros segundos, subtitulos, imagenes reales y logo en una esquina",
-    "enlace": "https://visaglobo.com/guias/en/move-to-canada.html?utm_source=tiktok&utm_medium=social&utm_campaign=cal_202612",
-    "visual": "foto de aspecto real con el logo de VisaGlobo; sin renders planos ni recortes con borde",
-    "estado": "borrador"
-   },
-   {
-    "fecha": "2026-12-20",
-    "canal": "instagram",
-    "idioma": "es",
-    "tema": "Emigrar a Alemania: guía completa 2026 (visados, documentos al llegar, derechos)",
-    "gancho": "Emigrar a Alemania: lo esencial en 30 segundos",
-    "formato": "carrusel de 5-7 laminas 1080x1350 o reel de 20 s, fotos de aspecto real y logo de la marca en todas",
-    "enlace": "https://visaglobo.com/guias/es/emigrar-a-alemania.html?utm_source=instagram&utm_medium=social&utm_campaign=cal_202612",
+    "enlace": "https://visaglobo.com/guias/en/tps-united-states-by-country.html?utm_source=tiktok&utm_medium=social&utm_campaign=cal_202612",
     "visual": "foto de aspecto real con el logo de VisaGlobo; sin renders planos ni recortes con borde",
     "estado": "borrador"
    },
    {
     "fecha": "2026-12-21",
-    "canal": "facebook",
-    "idioma": "en",
-    "tema": "Living in United Kingdom with your partner: official routes",
-    "gancho": "Living in United Kingdom with your partner: the 30-second version",
-    "formato": "publicacion con imagen real, logo y enlace con UTM",
-    "enlace": "https://visaglobo.com/guias/en/partner-spouse-visa-united-kingdom.html?utm_source=facebook&utm_medium=social&utm_campaign=cal_202612",
+    "canal": "instagram",
+    "idioma": "es",
+    "tema": "Vivir en España con tu pareja: vías oficiales",
+    "gancho": "Vivir en España con tu pareja: lo esencial en 30 segundos",
+    "formato": "carrusel de 5-7 laminas 1080x1350 o reel de 20 s, fotos de aspecto real y logo de la marca en todas",
+    "enlace": "https://visaglobo.com/guias/es/pareja-matrimonio-espana.html?utm_source=instagram&utm_medium=social&utm_campaign=cal_202612",
     "visual": "foto de aspecto real con el logo de VisaGlobo; sin renders planos ni recortes con borde",
     "estado": "borrador"
    },
    {
     "fecha": "2026-12-22",
-    "canal": "youtube_shorts",
-    "idioma": "es",
-    "tema": "Tus derechos si te para la policía o inmigración en Reino Unido",
-    "gancho": "Lo que casi nadie te explica: Tus derechos si te para la policía o inmigración en Reino Unido",
-    "formato": "short vertical de menos de 45 s con titulo claro y logo",
-    "enlace": "https://visaglobo.com/guias/es/derechos-policia-inmigracion-reino-unido.html?utm_source=youtube_shorts&utm_medium=social&utm_campaign=cal_202612",
+    "canal": "facebook",
+    "idioma": "en",
+    "tema": "Arriving in Spain: documents and first days",
+    "gancho": "Arriving in Spain: the 30-second version",
+    "formato": "publicacion con imagen real, logo y enlace con UTM",
+    "enlace": "https://visaglobo.com/guias/en/arriving-in-spain.html?utm_source=facebook&utm_medium=social&utm_campaign=cal_202612",
     "visual": "foto de aspecto real con el logo de VisaGlobo; sin renders planos ni recortes con borde",
     "estado": "borrador"
    },
    {
     "fecha": "2026-12-23",
-    "canal": "telegram",
-    "idioma": "en",
-    "tema": "Living in United States with your partner: official routes",
-    "gancho": "What most people never explain: Living in United States with your partner",
-    "formato": "mensaje corto con enlace; el canal es del propio negocio",
-    "enlace": "https://visaglobo.com/guias/en/partner-spouse-visa-united-states.html?utm_source=telegram&utm_medium=social&utm_campaign=cal_202612",
+    "canal": "youtube_shorts",
+    "idioma": "es",
+    "tema": "Emigrar a Alemania: guía completa 2026 (visados, documentos al llegar, derechos)",
+    "gancho": "Lo que casi nadie te explica: Emigrar a Alemania",
+    "formato": "short vertical de menos de 45 s con titulo claro y logo",
+    "enlace": "https://visaglobo.com/guias/es/emigrar-a-alemania.html?utm_source=youtube_shorts&utm_medium=social&utm_campaign=cal_202612",
     "visual": "foto de aspecto real con el logo de VisaGlobo; sin renders planos ni recortes con borde",
     "estado": "borrador"
    },
    {
     "fecha": "2026-12-24",
+    "canal": "telegram",
+    "idioma": "en",
+    "tema": "Living in Canada with your partner: official routes",
+    "gancho": "What most people never explain: Living in Canada with your partner",
+    "formato": "mensaje corto con enlace; el canal es del propio negocio",
+    "enlace": "https://visaglobo.com/guias/en/partner-spouse-visa-canada.html?utm_source=telegram&utm_medium=social&utm_campaign=cal_202612",
+    "visual": "foto de aspecto real con el logo de VisaGlobo; sin renders planos ni recortes con borde",
+    "estado": "borrador"
+   },
+   {
+    "fecha": "2026-12-25",
     "canal": "pinterest",
     "idioma": "es",
     "tema": "Guía de visados y residencia: Estados Unidos",
@@ -149,7 +149,7 @@
     "estado": "borrador"
    },
    {
-    "fecha": "2026-12-25",
+    "fecha": "2026-12-26",
     "canal": "tiktok",
     "idioma": "en",
     "tema": "Visa & residence guide: Germany",
@@ -160,29 +160,29 @@
     "estado": "borrador"
    },
    {
-    "fecha": "2026-12-26",
+    "fecha": "2026-12-27",
     "canal": "instagram",
     "idioma": "es",
-    "tema": "Guía de visados y residencia: Australia",
+    "tema": "Guía de visados y residencia: Canadá",
     "gancho": "Si te pasa esto, lee: Guía de visados y residencia",
     "formato": "carrusel de 5-7 laminas 1080x1350 o reel de 20 s, fotos de aspecto real y logo de la marca en todas",
-    "enlace": "https://visaglobo.com/guias/es/australia.html?utm_source=instagram&utm_medium=social&utm_campaign=cal_202612",
-    "visual": "foto de aspecto real con el logo de VisaGlobo; sin renders planos ni recortes con borde",
-    "estado": "borrador"
-   },
-   {
-    "fecha": "2026-12-27",
-    "canal": "facebook",
-    "idioma": "en",
-    "tema": "Visa & residence guide: Switzerland",
-    "gancho": "If this is you, read: Visa & residence guide",
-    "formato": "publicacion con imagen real, logo y enlace con UTM",
-    "enlace": "https://visaglobo.com/guias/en/switzerland.html?utm_source=facebook&utm_medium=social&utm_campaign=cal_202612",
+    "enlace": "https://visaglobo.com/guias/es/canada.html?utm_source=instagram&utm_medium=social&utm_campaign=cal_202612",
     "visual": "foto de aspecto real con el logo de VisaGlobo; sin renders planos ni recortes con borde",
     "estado": "borrador"
    },
    {
     "fecha": "2026-12-28",
+    "canal": "facebook",
+    "idioma": "en",
+    "tema": "Visa & residence guide: Australia",
+    "gancho": "If this is you, read: Visa & residence guide",
+    "formato": "publicacion con imagen real, logo y enlace con UTM",
+    "enlace": "https://visaglobo.com/guias/en/australia.html?utm_source=facebook&utm_medium=social&utm_campaign=cal_202612",
+    "visual": "foto de aspecto real con el logo de VisaGlobo; sin renders planos ni recortes con borde",
+    "estado": "borrador"
+   },
+   {
+    "fecha": "2026-12-29",
     "canal": "youtube_shorts",
     "idioma": "es",
     "tema": "Guía de visados y residencia: México",
@@ -193,7 +193,7 @@
     "estado": "borrador"
    },
    {
-    "fecha": "2026-12-29",
+    "fecha": "2026-12-30",
     "canal": "telegram",
     "idioma": "en",
     "tema": "Visa & residence guide: Chile",
@@ -204,7 +204,7 @@
     "estado": "borrador"
    },
    {
-    "fecha": "2026-12-30",
+    "fecha": "2026-12-31",
     "canal": "pinterest",
     "idioma": "es",
     "tema": "Emigrar a España: guía completa 2026 (visados, documentos al llegar, derechos)",
@@ -215,62 +215,62 @@
     "estado": "borrador"
    },
    {
-    "fecha": "2026-12-31",
+    "fecha": "2027-01-01",
     "canal": "tiktok",
     "idioma": "en",
-    "tema": "US Visa Bulletin for December 2026: family and employment dates",
-    "gancho": "What most people never explain: US Visa Bulletin for December 2026",
+    "tema": "Moving to Canada: complete 2026 guide (visas, documents on arrival, rights)",
+    "gancho": "What most people never explain: Moving to Canada",
     "formato": "video vertical 9:16 de 15-30 s: gancho en los 2 primeros segundos, subtitulos, imagenes reales y logo en una esquina",
-    "enlace": "https://visaglobo.com/guias/en/us-visa-bulletin.html?utm_source=tiktok&utm_medium=social&utm_campaign=cal_202612",
-    "visual": "foto de aspecto real con el logo de VisaGlobo; sin renders planos ni recortes con borde",
-    "estado": "borrador"
-   },
-   {
-    "fecha": "2027-01-01",
-    "canal": "instagram",
-    "idioma": "es",
-    "tema": "Vivir en España con tu pareja: vías oficiales",
-    "gancho": "Antes de decidir, mira esto: Vivir en España con tu pareja",
-    "formato": "carrusel de 5-7 laminas 1080x1350 o reel de 20 s, fotos de aspecto real y logo de la marca en todas",
-    "enlace": "https://visaglobo.com/guias/es/pareja-matrimonio-espana.html?utm_source=instagram&utm_medium=social&utm_campaign=cal_202701",
+    "enlace": "https://visaglobo.com/guias/en/move-to-canada.html?utm_source=tiktok&utm_medium=social&utm_campaign=cal_202701",
     "visual": "foto de aspecto real con el logo de VisaGlobo; sin renders planos ni recortes con borde",
     "estado": "borrador"
    },
    {
     "fecha": "2027-01-02",
-    "canal": "facebook",
-    "idioma": "en",
-    "tema": "US work visas: the 11 temporary worker categories and how to apply",
-    "gancho": "Before you decide, check this: US work visas",
-    "formato": "publicacion con imagen real, logo y enlace con UTM",
-    "enlace": "https://visaglobo.com/guias/en/us-work-visas.html?utm_source=facebook&utm_medium=social&utm_campaign=cal_202701",
+    "canal": "instagram",
+    "idioma": "es",
+    "tema": "Tus derechos si te para la policía o inmigración en Estados Unidos",
+    "gancho": "Antes de decidir, mira esto: Tus derechos si te para la policía o inmigración en Estados Unidos",
+    "formato": "carrusel de 5-7 laminas 1080x1350 o reel de 20 s, fotos de aspecto real y logo de la marca en todas",
+    "enlace": "https://visaglobo.com/guias/es/derechos-policia-inmigracion-estados-unidos.html?utm_source=instagram&utm_medium=social&utm_campaign=cal_202701",
     "visual": "foto de aspecto real con el logo de VisaGlobo; sin renders planos ni recortes con borde",
     "estado": "borrador"
    },
    {
     "fecha": "2027-01-03",
-    "canal": "youtube_shorts",
-    "idioma": "es",
-    "tema": "Tus derechos si te para la policía o inmigración en España",
-    "gancho": "Si te pasa esto, lee: Tus derechos si te para la policía o inmigración en España",
-    "formato": "short vertical de menos de 45 s con titulo claro y logo",
-    "enlace": "https://visaglobo.com/guias/es/derechos-policia-inmigracion-espana.html?utm_source=youtube_shorts&utm_medium=social&utm_campaign=cal_202701",
+    "canal": "facebook",
+    "idioma": "en",
+    "tema": "Living in United States with your partner: official routes",
+    "gancho": "Before you decide, check this: Living in United States with your partner",
+    "formato": "publicacion con imagen real, logo y enlace con UTM",
+    "enlace": "https://visaglobo.com/guias/en/partner-spouse-visa-united-states.html?utm_source=facebook&utm_medium=social&utm_campaign=cal_202701",
     "visual": "foto de aspecto real con el logo de VisaGlobo; sin renders planos ni recortes con borde",
     "estado": "borrador"
    },
    {
     "fecha": "2027-01-04",
-    "canal": "telegram",
-    "idioma": "en",
-    "tema": "Arriving in Australia: documents and first days",
-    "gancho": "If this is you, read: Arriving in Australia",
-    "formato": "mensaje corto con enlace; el canal es del propio negocio",
-    "enlace": "https://visaglobo.com/guias/en/arriving-in-australia.html?utm_source=telegram&utm_medium=social&utm_campaign=cal_202701",
+    "canal": "youtube_shorts",
+    "idioma": "es",
+    "tema": "Vivir en Australia con tu pareja: vías oficiales",
+    "gancho": "Si te pasa esto, lee: Vivir en Australia con tu pareja",
+    "formato": "short vertical de menos de 45 s con titulo claro y logo",
+    "enlace": "https://visaglobo.com/guias/es/pareja-matrimonio-australia.html?utm_source=youtube_shorts&utm_medium=social&utm_campaign=cal_202701",
     "visual": "foto de aspecto real con el logo de VisaGlobo; sin renders planos ni recortes con borde",
     "estado": "borrador"
    },
    {
     "fecha": "2027-01-05",
+    "canal": "telegram",
+    "idioma": "en",
+    "tema": "Arriving in Canada: documents and first days",
+    "gancho": "If this is you, read: Arriving in Canada",
+    "formato": "mensaje corto con enlace; el canal es del propio negocio",
+    "enlace": "https://visaglobo.com/guias/en/arriving-in-canada.html?utm_source=telegram&utm_medium=social&utm_campaign=cal_202701",
+    "visual": "foto de aspecto real con el logo de VisaGlobo; sin renders planos ni recortes con borde",
+    "estado": "borrador"
+   },
+   {
+    "fecha": "2027-01-06",
     "canal": "pinterest",
     "idioma": "es",
     "tema": "Guía de visados y residencia: Portugal",
@@ -281,7 +281,7 @@
     "estado": "borrador"
    },
    {
-    "fecha": "2027-01-06",
+    "fecha": "2027-01-07",
     "canal": "tiktok",
     "idioma": "en",
     "tema": "Visa & residence guide: Canada",
@@ -292,18 +292,18 @@
     "estado": "borrador"
    },
    {
-    "fecha": "2027-01-07",
+    "fecha": "2027-01-08",
     "canal": "instagram",
     "idioma": "es",
-    "tema": "Guía de visados y residencia: Suiza",
+    "tema": "Guía de visados y residencia: Australia",
     "gancho": "Lo que casi nadie te explica: Guía de visados y residencia",
     "formato": "carrusel de 5-7 laminas 1080x1350 o reel de 20 s, fotos de aspecto real y logo de la marca en todas",
-    "enlace": "https://visaglobo.com/guias/es/suiza.html?utm_source=instagram&utm_medium=social&utm_campaign=cal_202701",
+    "enlace": "https://visaglobo.com/guias/es/australia.html?utm_source=instagram&utm_medium=social&utm_campaign=cal_202701",
     "visual": "foto de aspecto real con el logo de VisaGlobo; sin renders planos ni recortes con borde",
     "estado": "borrador"
    },
    {
-    "fecha": "2027-01-08",
+    "fecha": "2027-01-09",
     "canal": "facebook",
     "idioma": "en",
     "tema": "Visa & residence guide: Japan",
@@ -314,7 +314,7 @@
     "estado": "borrador"
    },
    {
-    "fecha": "2027-01-09",
+    "fecha": "2027-01-10",
     "canal": "youtube_shorts",
     "idioma": "es",
     "tema": "Guía de visados y residencia: Argentina",
@@ -325,7 +325,7 @@
     "estado": "borrador"
    },
    {
-    "fecha": "2027-01-10",
+    "fecha": "2027-01-11",
     "canal": "telegram",
     "idioma": "en",
     "tema": "Official immigration changes in the US and Spain (last 90 days)",

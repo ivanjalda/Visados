@@ -1,15 +1,11 @@
 {
  "checked": 133,
- "ok": 131,
+ "ok": 132,
  "broken": [
-  {
-   "url": "https://www.ailalawyer.com/",
-   "code": "500"
-  },
   {
    "url": "https://www.gob.mx/public/tramites/detalleTramite.xhtml?homoclave=SEGOB-2021-069-009-A",
    "code": "404"
   }
  ],
- "date": "2026-12-11T23:35:27.310370+00:00"
+ "date": "2026-12-12T22:15:40.994962+00:00"
 }

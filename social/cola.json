@@ -1,18 +1,7 @@
 {
- "actualizado": "2026-12-11T23:36:06.001556+00:00",
+ "actualizado": "2026-12-12T22:16:04.343542+00:00",
  "regla": "auto_con_veto_2h",
  "posts": [
-  {
-   "id": "2026-12-11-news",
-   "date": "2026-12-11",
-   "kind": "news",
-   "image_es": "social/q-2026-12-11-es.png",
-   "image_en": "social/q-2026-12-11-en.png",
-   "caption_es": "«¿Tiene intención de respetar nuestras leyes?»: la nueva pregunta que espera a los viajeros en Japón - VisasNews\n\nFuente: VisasNews. Resumen y guías oficiales en nuestra web.\n\n👉 https://visaglobo.com/?lang=es\n\n#emigrar #inmigracion #visados #latinosenusa #residencia",
-   "caption_en": "«¿Tiene intención de respetar nuestras leyes?»: la nueva pregunta que espera a los viajeros en Japón - VisasNews\n\nSource: VisasNews. Summary and official guides on our site.\n\n👉 https://visaglobo.com/?lang=en\n\n#immigration #moveabroad #visa #immigrants #newcomers",
-   "revisado": true,
-   "estado": {}
-  },
   {
    "id": "2026-12-12-hub",
    "date": "2026-12-12",
@@ -63,8 +52,8 @@
    "kind": "news",
    "image_es": "social/q-2026-12-16-es.png",
    "image_en": "social/q-2026-12-16-en.png",
-   "caption_es": "Mamdani convence a Trump para que otorgue visas a los familiares del derrumbe en Brooklyn y del migrante chino atacado en el metro - EL PAÍS\n\nFuente: EL PAÍS. Resumen y guías oficiales en nuestra web.\n\n👉 https://visaglobo.com/?lang=es\n\n#emigrar #inmigracion #visados #latinosenusa #residencia",
-   "caption_en": "Mamdani convence a Trump para que otorgue visas a los familiares del derrumbe en Brooklyn y del migrante chino atacado en el metro - EL PAÍS\n\nSource: EL PAÍS. Summary and official guides on our site.\n\n👉 https://visaglobo.com/?lang=en\n\n#immigration #moveabroad #visa #immigrants #newcomers",
+   "caption_es": "«¿Tiene intención de respetar nuestras leyes?»: la nueva pregunta que espera a los viajeros en Japón - VisasNews\n\nFuente: VisasNews. Resumen y guías oficiales en nuestra web.\n\n👉 https://visaglobo.com/?lang=es\n\n#emigrar #inmigracion #visados #latinosenusa #residencia",
+   "caption_en": "«¿Tiene intención de respetar nuestras leyes?»: la nueva pregunta que espera a los viajeros en Japón - VisasNews\n\nSource: VisasNews. Summary and official guides on our site.\n\n👉 https://visaglobo.com/?lang=en\n\n#immigration #moveabroad #visa #immigrants #newcomers",
    "revisado": true,
    "estado": {}
   },
@@ -153,6 +142,17 @@
    "image_en": "social/q-2026-12-24-en.png",
    "caption_es": "Emigrar a Australia: la guía completa\n\nVías legales, documentos al llegar, dónde dormir los primeros días y tus derechos. Con enlaces oficiales.\n\n👉 https://visaglobo.com/guias/es/emigrar-a-australia.html\n\n#emigrar #inmigracion #visados #latinosenusa #residencia",
    "caption_en": "Moving to Australia: the complete guide\n\nLegal routes, documents on arrival, where to sleep the first days and your rights. With official links.\n\n👉 https://visaglobo.com/guias/en/move-to-australia.html\n\n#immigration #moveabroad #visa #immigrants #newcomers",
+   "revisado": true,
+   "estado": {}
+  },
+  {
+   "id": "2026-12-25-help",
+   "date": "2026-12-25",
+   "kind": "help",
+   "image_es": "social/q-2026-12-25-es.png",
+   "image_en": "social/q-2026-12-25-en.png",
+   "caption_es": "OISC – asesores de inmigración regulados\n\nProfesionales regulados. Enlace oficial en nuestra web.\n\n👉 https://visaglobo.com/?lang=es#ayuda\n\n#emigrar #inmigracion #visados #latinosenusa #residencia",
+   "caption_en": "OISC – regulated immigration advisers\n\nRegulated professionals. Official link on our site.\n\n👉 https://visaglobo.com/?lang=en#ayuda\n\n#immigration #moveabroad #visa #immigrants #newcomers",
    "revisado": true,
    "estado": {}
   }

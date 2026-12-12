@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-11T23:36:06.001556+00:00",
+ "updated": "2026-12-12T22:16:04.343542+00:00",
  "posts": [
+  {
+   "date": "2026-12-12",
+   "kind": "country",
+   "image_es": "social/2026-12-12-es.png",
+   "image_en": "social/2026-12-12-en.png",
+   "caption_es": "¿Quieres vivir en México?\n\n4 vías legales: Visitante, Residente temporal, Residente permanente, Refugio (COMAR).\n\n👉 https://visaglobo.com/guias/es/mexico.html\n\n#visados #inmigracion #emigrar #extranjeria #residencia #mexico",
+   "caption_en": "Want to live in Mexico?\n\n4 legal routes: Visitor, Temporary resident, Permanent resident, Refugee status (COMAR).\n\n👉 https://visaglobo.com/guias/en/mexico.html\n\n#visa #immigration #moveabroad #expat #residency #mexico",
+   "url_es": "https://visaglobo.com/guias/es/mexico.html",
+   "url_en": "https://visaglobo.com/guias/en/mexico.html",
+   "title_es": "¿Quieres vivir en México?",
+   "title_en": "Want to live in Mexico?"
+  },
   {
    "date": "2026-12-11",
    "kind": "news",

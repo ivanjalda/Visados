@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T23:35:56.991098+00:00",
+ "updated": "2026-12-12T22:15:59.021416+00:00",
  "pairs": [
   "AR-AE",
   "AR-AU",
@@ -74,7 +74,19 @@
   "CL-NZ",
   "CL-PT",
   "CL-US",
+  "CN-AU",
+  "CN-CA",
+  "CN-CH",
+  "CN-DE",
   "CN-ES",
+  "CN-FR",
+  "CN-GB",
+  "CN-IE",
+  "CN-IT",
+  "CN-MX",
+  "CN-NL",
+  "CN-NZ",
+  "CN-PT",
   "CN-US",
   "CO-AE",
   "CO-AR",
@@ -641,8 +653,32 @@
   "https://visaglobo.com/guias/en/from-chile-to-portugal.html",
   "https://visaglobo.com/guias/es/de-chile-a-estados-unidos.html",
   "https://visaglobo.com/guias/en/from-chile-to-united-states.html",
+  "https://visaglobo.com/guias/es/de-china-a-australia.html",
+  "https://visaglobo.com/guias/en/from-china-to-australia.html",
+  "https://visaglobo.com/guias/es/de-china-a-canada.html",
+  "https://visaglobo.com/guias/en/from-china-to-canada.html",
+  "https://visaglobo.com/guias/es/de-china-a-suiza.html",
+  "https://visaglobo.com/guias/en/from-china-to-switzerland.html",
+  "https://visaglobo.com/guias/es/de-china-a-alemania.html",
+  "https://visaglobo.com/guias/en/from-china-to-germany.html",
   "https://visaglobo.com/guias/es/de-china-a-espana.html",
   "https://visaglobo.com/guias/en/from-china-to-spain.html",
+  "https://visaglobo.com/guias/es/de-china-a-francia.html",
+  "https://visaglobo.com/guias/en/from-china-to-france.html",
+  "https://visaglobo.com/guias/es/de-china-a-reino-unido.html",
+  "https://visaglobo.com/guias/en/from-china-to-united-kingdom.html",
+  "https://visaglobo.com/guias/es/de-china-a-irlanda.html",
+  "https://visaglobo.com/guias/en/from-china-to-ireland.html",
+  "https://visaglobo.com/guias/es/de-china-a-italia.html",
+  "https://visaglobo.com/guias/en/from-china-to-italy.html",
+  "https://visaglobo.com/guias/es/de-china-a-mexico.html",
+  "https://visaglobo.com/guias/en/from-china-to-mexico.html",
+  "https://visaglobo.com/guias/es/de-china-a-paises-bajos.html",
+  "https://visaglobo.com/guias/en/from-china-to-netherlands.html",
+  "https://visaglobo.com/guias/es/de-china-a-nueva-zelanda.html",
+  "https://visaglobo.com/guias/en/from-china-to-new-zealand.html",
+  "https://visaglobo.com/guias/es/de-china-a-portugal.html",
+  "https://visaglobo.com/guias/en/from-china-to-portugal.html",
   "https://visaglobo.com/guias/es/de-china-a-estados-unidos.html",
   "https://visaglobo.com/guias/en/from-china-to-united-states.html",
   "https://visaglobo.com/guias/es/de-colombia-a-emiratos-arabes-unidos.html",
@@ -1479,6 +1515,8 @@
   "https://visaglobo.com/guias/en/from-venezuela-to-portugal.html",
   "https://visaglobo.com/guias/es/de-venezuela-a-estados-unidos.html",
   "https://visaglobo.com/guias/en/from-venezuela-to-united-states.html",
+  "https://visaglobo.com/guias/es/noticias-2026-12-12.html",
+  "https://visaglobo.com/guias/en/news-2026-12-12.html",
   "https://visaglobo.com/guias/es/noticias-2026-12-11.html",
   "https://visaglobo.com/guias/en/news-2026-12-11.html",
   "https://visaglobo.com/guias/es/noticias-2026-12-10.html",
@@ -1504,9 +1542,11 @@
   "https://visaglobo.com/guias/es/noticias-2026-11-29.html",
   "https://visaglobo.com/guias/en/news-2026-11-29.html"
  ],
- "remaining": 272,
+ "remaining": 260,
  "quality_issues": [],
  "digests": [
+  "https://visaglobo.com/guias/es/noticias-2026-12-12.html",
+  "https://visaglobo.com/guias/en/news-2026-12-12.html",
   "https://visaglobo.com/guias/es/noticias-2026-12-11.html",
   "https://visaglobo.com/guias/en/news-2026-12-11.html",
   "https://visaglobo.com/guias/es/noticias-2026-12-10.html",
@@ -1532,7 +1572,7 @@
   "https://visaglobo.com/guias/es/noticias-2026-11-29.html",
   "https://visaglobo.com/guias/en/news-2026-11-29.html"
  ],
- "score": 99,
+ "score": 100,
  "log": [
   {
    "date": "2026-11-29",
@@ -1665,6 +1705,17 @@
    ],
    "new_pages": 24,
    "score": 99
+  },
+  {
+   "date": "2026-12-12",
+   "actions": [
+    "+24 páginas nuevas de rutas (CN-CA, CN-DE, CN-GB, CN-IT, CN-PT, CN-AU…)",
+    "Calidad revisada en 1162 páginas, 0 corregidas automáticamente",
+    "Nueva página de noticias del día (español e inglés)",
+    "Puntuación de la web: 100/100 (ayer 99)"
+   ],
+   "new_pages": 24,
+   "score": 100
   }
  ]
 }

@@ -1,11 +1,21 @@
 {
- "updated": "2026-12-11T23:35:57.476696+00:00",
+ "updated": "2026-12-12T22:15:59.451105+00:00",
  "sources": {
   "US": "https://www.federalregister.gov/",
   "ES": "https://www.boe.es/"
  },
  "US": {
   "items": [
+   {
+    "id": "2026-25329",
+    "date": "2026-12-14",
+    "title": "Termination of the Designation of Lebanon for Temporary Protected Status",
+    "type": "Notice",
+    "tag": "TPS",
+    "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25329/termination-of-the-designation-of-lebanon-for-temporary-protected-status",
+    "effective": "2027-02-12",
+    "comments_until": null
+   },
    {
     "id": "2026-25257",
     "date": "2026-12-11",
@@ -148,10 +158,9 @@
    }
   ],
   "ok": true,
-  "checked": "2026-12-11",
+  "checked": "2026-12-12",
   "new_today": [
-   "2026-25257",
-   "2026-25224"
+   "2026-25329"
   ]
  },
  "ES": {
@@ -182,7 +191,7 @@
    }
   ],
   "ok": true,
-  "checked": "2026-12-11",
+  "checked": "2026-12-12",
   "new_today": []
  },
  "plazos": [],
@@ -250,6 +259,15 @@
     "vigor": "2025-09-08",
     "titulo": "Termination of the Designation of Honduras for Temporary Protected Status",
     "url": "https://www.federalregister.gov/documents/2025/07/08/2025-12621/termination-of-the-designation-of-honduras-for-temporary-protected-status"
+   },
+   {
+    "pais": "Lebanon",
+    "accion_es": "fin",
+    "accion_en": "end",
+    "fecha": "2026-12-14",
+    "vigor": "2027-02-12",
+    "titulo": "Termination of the Designation of Lebanon for Temporary Protected Status",
+    "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25329/termination-of-the-designation-of-lebanon-for-temporary-protected-status"
    },
    {
     "pais": "Nepal",
@@ -333,7 +351,7 @@
     "url": "https://www.federalregister.gov/documents/2026/03/03/2026-04179/termination-of-the-designation-of-yemen-for-temporary-protected-status"
    }
   ],
-  "checked": "2026-12-11",
+  "checked": "2026-12-12",
   "ok": true
  }
 }

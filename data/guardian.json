@@ -2,5 +2,7 @@
  "dia": "2026-12-12",
  "relanzados": [],
  "avisados": [],
- "despertados": {}
+ "despertados": {
+  "director-yarvis.yml": 1
+ }
 }

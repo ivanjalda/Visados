@@ -1,43 +1,40 @@
 # Carruseles con los pasos de las guias
 
-> Motor `soc_carrusel_pasos` · VisaGlobo · 2026-12-12
+> Motor `soc_carrusel_pasos` · VisaGlobo · 2026-12-13
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 Entran en el calendario solo tras el filtro de calidad y el aviso de Telegram con «No publicar».
 
-### guias/en/arriving-in-united-kingdom.html (en)
-- 1. Cover: 🇬🇧 Arriving in United Kingdom: documents and first days
-- 2. Step 1: Access your eVisa with a UKVI account
-- 3. Step 2: Get a share code to prove your status
-- 4. Step 3: Apply for your National Insurance number
-- 5. Step 4: Register with a GP surgery
-- 6. Step 5: Learn about Council Tax
-- 7. Official source: www.gov.uk (checked on 2026-12-12)
-- 8. See the guide at visaglobo.com: https://visaglobo.com/guias/en/arriving-in-united-kingdom.html?utm_source=instagram&utm_medium=social&utm_campaign=carrusel
+### guias/en/partner-spouse-visa-canada.html (en)
+- 1. Cover: 🇨🇦 Living in Canada with your partner: official routes
+- 2. Step 1: A genuine relationship, not only for the purpose of getting permanent resident status
+- 3. Step 2: Marriage legally performed in Canada or, if outside Canada, legally recognized both where it took place and…
+- 4. Step 3: Documents as set out in the official IRCC document checklist
+- 5. Official source: www.canada.ca (checked on 2026-12-13)
+- 6. See the guide at visaglobo.com: https://visaglobo.com/guias/en/partner-spouse-visa-canada.html?utm_source=instagram&utm_medium=social&utm_campaign=carrusel
 Visual: fotos de aspecto real y el logo de la marca en todas las laminas; nada de renders planos ni recortes con borde feo.
 Pie: Informational draft: VisaGlobo does not give legal advice; always check the official source before publishing.
 
-### guias/en/arriving-in-united-states.html (en)
-- 1. Cover: 🇺🇸 Arriving in United States: documents and first days
-- 2. Step 1: Request your Social Security number (SSN)
-- 3. Step 2: Get an ITIN if you can't get an SSN
-- 4. Step 3: Get a state driver's license or ID
-- 5. Step 4: Check your health coverage
-- 6. Step 5: Read the official guide for new immigrants
-- 7. Official source: www.ssa.gov (checked on 2026-12-12)
-- 8. See the guide at visaglobo.com: https://visaglobo.com/guias/en/arriving-in-united-states.html?utm_source=instagram&utm_medium=social&utm_campaign=carrusel
+### guias/en/partner-spouse-visa-germany.html (en)
+- 1. Cover: 🇩🇪 Living in Germany with your partner: official routes
+- 2. Step 1: Original marriage certificate (spouse reunion visa)
+- 3. Step 2: For a fiancé(e) visa: proof of filing a notice of intended marriage with the German Registrar's Office…
+- 4. Step 3: Passport copy of the German spouse or fiancé(e) and their registration certificate (Meldebescheinigung)
+- 5. Step 4: Letter of invitation from the spouse or fiancé(e)
+- 6. Step 5: Basic German skills (level A1) when joining a spouse or fiancé(e), with exceptions
+- 7. Official source: [add] (checked on 2026-12-13)
+- 8. See the guide at visaglobo.com: https://visaglobo.com/guias/en/partner-spouse-visa-germany.html?utm_source=instagram&utm_medium=social&utm_campaign=carrusel
 Visual: fotos de aspecto real y el logo de la marca en todas las laminas; nada de renders planos ni recortes con borde feo.
 Pie: Informational draft: VisaGlobo does not give legal advice; always check the official source before publishing.
 
-### guias/en/partner-spouse-visa-australia.html (en)
-- 1. Cover: 🇦🇺 Living in Australia with your partner: official routes
-- 2. Step 1: Written relationship history: how, when and where you first met, how the relationship developed, when you…
-- 3. Step 2: Marriage certificate or other evidence the marriage is valid in Australia; for de facto partners, evidence…
-- 4. Step 3: Shared finances: joint mortgage or lease, joint loans for major assets, joint bank account statements,…
-- 5. Step 4: Shared household: statement on how housework is shared, mail addressed to you both, joint responsibility for…
-- 6. Step 5: Social matters: statements from 2 witnesses aged 18+ who know you and your relationship (Form 888), joint…
-- 7. Official source: immi.homeaffairs.gov.au (checked on 2026-12-12)
-- 8. See the guide at visaglobo.com: https://visaglobo.com/guias/en/partner-spouse-visa-australia.html?utm_source=instagram&utm_medium=social&utm_campaign=carrusel
+### guias/en/partner-spouse-visa-ireland.html (en)
+- 1. Cover: 🇮🇪 Living in Ireland with your partner: official routes
+- 2. Step 1: The responsibility to prove the relationship is genuine rests on the applicant and the sponsor
+- 3. Step 2: Marriage certificate or civil partnership certificate
+- 4. Step 3: If you have not lived together since the marriage: a full account of the relationship history (where and…
+- 5. Step 4: The relationship must include a number of face-to-face meetings (excluding webcam); a relationship developed…
+- 6. Official source: www.gov.ie (checked on 2026-12-13)
+- 7. See the guide at visaglobo.com: https://visaglobo.com/guias/en/partner-spouse-visa-ireland.html?utm_source=instagram&utm_medium=social&utm_campaign=carrusel
 Visual: fotos de aspecto real y el logo de la marca en todas las laminas; nada de renders planos ni recortes con borde feo.
 Pie: Informational draft: VisaGlobo does not give legal advice; always check the official source before publishing.
 

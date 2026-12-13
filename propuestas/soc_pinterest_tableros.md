@@ -1,6 +1,6 @@
 # Tableros de Pinterest por pais
 
-> Motor `soc_pinterest_tableros` · VisaGlobo · 2026-12-10
+> Motor `soc_pinterest_tableros` · VisaGlobo · 2026-12-13
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 Formula de titulo del pin: «[Tipo de guia] en [Pais]: [lo esencial] (2027)» hasta 100 caracteres; descripcion con 2 frases, la palabra clave al principio y el enlace con UTM. Imagen vertical 1000x1500 con foto de aspecto real y el logo.

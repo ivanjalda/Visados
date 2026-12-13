@@ -1,12 +1,12 @@
 {
  "motor": "calidad_fuentes_web",
  "firma": "— Aduana, Calidad tecnica de VisaGlobo",
- "fecha": "2026-12-10",
+ "fecha": "2026-12-13",
  "resultado": {
-  "paginas": 1094,
+  "paginas": 1170,
   "por_carpeta": {
-   "guias/en": 544,
-   "guias/es": 544,
+   "guias/en": 582,
+   "guias/es": 582,
    "(raiz)": 6
   }
  }

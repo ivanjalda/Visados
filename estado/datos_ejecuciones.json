@@ -1,28 +1,28 @@
 {
  "motor": "datos_ejecuciones",
  "firma": "— Mapa, Datos y fiabilidad de VisaGlobo",
- "fecha": "2026-12-12",
+ "fecha": "2026-12-13",
  "resultado": {
   "flujos": {
    "asistente.yml": {
     "nombre": "Asistente virtual (conocimiento)",
-    "ejecuciones": 9,
-    "exitos": 9,
+    "ejecuciones": 11,
+    "exitos": 11,
     "fiabilidad": 1.0,
     "seg_medio": 12.3,
     "racha_fallos": 0,
     "ultima": "success",
-    "ejec_por_dia": 3.96
+    "ejec_por_dia": 3.42
    },
    "director-yarvis.yml": {
     "nombre": "Director (informa a YARVIS)",
-    "ejecuciones": 14,
-    "exitos": 14,
+    "ejecuciones": 17,
+    "exitos": 17,
     "fiabilidad": 1.0,
     "seg_medio": 16.1,
     "racha_fallos": 0,
     "ultima": "success",
-    "ejec_por_dia": 2.73
+    "ejec_por_dia": 2.76
    },
    "homologa_check.yml": {
     "nombre": "Homologa · vigilante de fuentes oficiales (semanal)",
@@ -36,53 +36,53 @@
    },
    "kit-guardian.yml": {
     "nombre": "Guardián (relanza motores que fallaron o se retrasaron)",
-    "ejecuciones": 16,
-    "exitos": 16,
+    "ejecuciones": 21,
+    "exitos": 21,
     "fiabilidad": 1.0,
-    "seg_medio": 14.7,
+    "seg_medio": 15.5,
     "racha_fallos": 0,
     "ultima": "success",
-    "ejec_por_dia": 4.31
+    "ejec_por_dia": 4.42
    },
    "kit-motores.yml": {
     "nombre": "Kit de motores diario (analítica, suscriptores, viralidad, competencia)",
-    "ejecuciones": 6,
-    "exitos": 6,
+    "ejecuciones": 7,
+    "exitos": 7,
     "fiabilidad": 1.0,
-    "seg_medio": 26.8,
+    "seg_medio": 26.0,
     "racha_fallos": 0,
     "ultima": "success",
-    "ejec_por_dia": 1.45
+    "ejec_por_dia": 1.38
    },
    "motores80.yml": {
     "nombre": "Motores del equipo (una vuelta diaria, en paralelo)",
-    "ejecuciones": 4,
-    "exitos": 4,
+    "ejecuciones": 5,
+    "exitos": 5,
     "fiabilidad": 1.0,
-    "seg_medio": 32.5,
+    "seg_medio": 32.2,
     "racha_fallos": 0,
     "ultima": "success",
-    "ejec_por_dia": 3.11
+    "ejec_por_dia": 2.19
    },
    "social_publisher.yml": {
     "nombre": "Publicación diaria con veto",
-    "ejecuciones": 14,
-    "exitos": 14,
+    "ejecuciones": 18,
+    "exitos": 18,
     "fiabilidad": 1.0,
-    "seg_medio": 11.4,
+    "seg_medio": 11.3,
     "racha_fallos": 0,
     "ultima": "success",
-    "ejec_por_dia": 2.9
+    "ejec_por_dia": 3.07
    },
    "visa_update.yml": {
     "nombre": "Motor diario de visados",
     "ejecuciones": 30,
     "exitos": 30,
     "fiabilidad": 1.0,
-    "seg_medio": 82.3,
+    "seg_medio": 81.6,
     "racha_fallos": 0,
     "ultima": "success",
-    "ejec_por_dia": 9.64
+    "ejec_por_dia": 7.39
    }
   },
   "con_problemas": [

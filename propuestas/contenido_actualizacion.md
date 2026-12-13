@@ -1,42 +1,42 @@
 # Cola de renovacion de contenido
 
-> Motor `contenido_actualizacion` · VisaGlobo · 2026-12-12
+> Motor `contenido_actualizacion` · VisaGlobo · 2026-12-13
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 Paginas con la fecha de comprobacion mas antigua y mas visibles por enlaces internos. Para cada una: abrir la fuente oficial, confirmar cifras y plazos y cambiar la fecha solo si se ha comprobado.
 
 | Pagina | Dias sin comprobar | Enlaces entrantes | Fecha |
 |---|---|---|---|
-| guias/es/tps-estados-unidos-por-pais.html | 270 | 33 | 2026-03-17 |
-| guias/en/tps-united-states-by-country.html | 270 | 33 | 2026-03-17 |
-| guias/es/estados-unidos.html | 13 | 47 | 2026-11-29 |
-| guias/es/espana.html | 13 | 47 | 2026-11-29 |
-| guias/en/united-states.html | 13 | 47 | 2026-11-29 |
-| guias/en/spain.html | 13 | 47 | 2026-11-29 |
-| guias/es/suiza.html | 13 | 46 | 2026-11-29 |
-| guias/es/reino-unido.html | 13 | 46 | 2026-11-29 |
-| guias/es/portugal.html | 13 | 46 | 2026-11-29 |
-| guias/es/paises-bajos.html | 13 | 46 | 2026-11-29 |
-| guias/es/nueva-zelanda.html | 13 | 46 | 2026-11-29 |
-| guias/es/japon.html | 13 | 46 | 2026-11-29 |
-| guias/es/italia.html | 13 | 46 | 2026-11-29 |
-| guias/es/irlanda.html | 13 | 46 | 2026-11-29 |
-| guias/es/francia.html | 13 | 46 | 2026-11-29 |
-| guias/es/emiratos-arabes-unidos.html | 13 | 46 | 2026-11-29 |
-| guias/es/canada.html | 13 | 46 | 2026-11-29 |
-| guias/es/australia.html | 13 | 46 | 2026-11-29 |
-| guias/es/alemania.html | 13 | 46 | 2026-11-29 |
-| guias/en/united-kingdom.html | 13 | 46 | 2026-11-29 |
-| guias/en/united-arab-emirates.html | 13 | 46 | 2026-11-29 |
-| guias/en/switzerland.html | 13 | 46 | 2026-11-29 |
-| guias/en/portugal.html | 13 | 46 | 2026-11-29 |
-| guias/en/new-zealand.html | 13 | 46 | 2026-11-29 |
-| guias/en/netherlands.html | 13 | 46 | 2026-11-29 |
-| guias/en/japan.html | 13 | 46 | 2026-11-29 |
-| guias/en/italy.html | 13 | 46 | 2026-11-29 |
-| guias/en/ireland.html | 13 | 46 | 2026-11-29 |
-| guias/en/germany.html | 13 | 46 | 2026-11-29 |
-| guias/en/france.html | 13 | 46 | 2026-11-29 |
+| guias/es/tps-estados-unidos-por-pais.html | 303 | 33 | 2026-02-13 |
+| guias/en/tps-united-states-by-country.html | 303 | 33 | 2026-02-13 |
+| guias/es/suiza.html | 14 | 47 | 2026-11-29 |
+| guias/es/reino-unido.html | 14 | 47 | 2026-11-29 |
+| guias/es/portugal.html | 14 | 47 | 2026-11-29 |
+| guias/es/paises-bajos.html | 14 | 47 | 2026-11-29 |
+| guias/es/nueva-zelanda.html | 14 | 47 | 2026-11-29 |
+| guias/es/italia.html | 14 | 47 | 2026-11-29 |
+| guias/es/irlanda.html | 14 | 47 | 2026-11-29 |
+| guias/es/francia.html | 14 | 47 | 2026-11-29 |
+| guias/es/estados-unidos.html | 14 | 47 | 2026-11-29 |
+| guias/es/espana.html | 14 | 47 | 2026-11-29 |
+| guias/es/canada.html | 14 | 47 | 2026-11-29 |
+| guias/es/australia.html | 14 | 47 | 2026-11-29 |
+| guias/es/alemania.html | 14 | 47 | 2026-11-29 |
+| guias/en/united-states.html | 14 | 47 | 2026-11-29 |
+| guias/en/united-kingdom.html | 14 | 47 | 2026-11-29 |
+| guias/en/switzerland.html | 14 | 47 | 2026-11-29 |
+| guias/en/spain.html | 14 | 47 | 2026-11-29 |
+| guias/en/portugal.html | 14 | 47 | 2026-11-29 |
+| guias/en/new-zealand.html | 14 | 47 | 2026-11-29 |
+| guias/en/netherlands.html | 14 | 47 | 2026-11-29 |
+| guias/en/italy.html | 14 | 47 | 2026-11-29 |
+| guias/en/ireland.html | 14 | 47 | 2026-11-29 |
+| guias/en/germany.html | 14 | 47 | 2026-11-29 |
+| guias/en/france.html | 14 | 47 | 2026-11-29 |
+| guias/en/canada.html | 14 | 47 | 2026-11-29 |
+| guias/en/australia.html | 14 | 47 | 2026-11-29 |
+| guias/es/mexico.html | 14 | 46 | 2026-11-29 |
+| guias/es/japon.html | 14 | 46 | 2026-11-29 |
 
 _(y 10 mas; la lista completa esta en estado/)_
 

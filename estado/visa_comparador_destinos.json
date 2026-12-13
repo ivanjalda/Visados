@@ -1,19 +1,19 @@
 {
  "motor": "visa_comparador_destinos",
  "firma": "— Atlas, Editor de guias de VisaGlobo",
- "fecha": "2026-12-12",
+ "fecha": "2026-12-13",
  "resultado": {
   "hoy": [
    [
-    "Alemania",
+    "Francia",
     "Italia"
    ],
    [
-    "Alemania",
+    "Francia",
     "Portugal"
    ],
    [
-    "Alemania",
+    "Francia",
     "Países Bajos"
    ]
   ],

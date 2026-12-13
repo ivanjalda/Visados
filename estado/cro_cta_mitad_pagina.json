@@ -1,7 +1,7 @@
 {
  "motor": "cro_cta_mitad_pagina",
  "firma": "— Puente, Jefe de conversion de VisaGlobo",
- "fecha": "2026-12-12",
+ "fecha": "2026-12-13",
  "resultado": {
   "paginas": 18,
   "lista": [
@@ -19,7 +19,7 @@
    ],
    [
     "guias/en/index.html",
-    1759,
+    1795,
     1,
     "See the guide at visaglobo.com"
    ],
@@ -109,7 +109,7 @@
    ],
    [
     "guias/es/index.html",
-    1768,
+    1804,
     1,
     "Mira la guia en visaglobo.com"
    ]

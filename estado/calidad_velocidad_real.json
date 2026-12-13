@@ -1,7 +1,7 @@
 {
  "motor": "calidad_velocidad_real",
  "firma": "— Aduana, Calidad tecnica de VisaGlobo",
- "fecha": "2026-12-12",
+ "fecha": "2026-12-13",
  "resultado": {
   "medidas": {
    "https://visaglobo.com/": [
@@ -15,6 +15,10 @@
     },
     {
      "f": "2026-12-12",
+     "error": 429
+    },
+    {
+     "f": "2026-12-13",
      "error": 429
     }
    ],
@@ -51,6 +55,18 @@
    "https://visaglobo.com/guias/en/": [
     {
      "f": "2026-12-12",
+     "error": 429
+    }
+   ],
+   "https://visaglobo.com/guias/es/espana.html": [
+    {
+     "f": "2026-12-13",
+     "error": 429
+    }
+   ],
+   "https://visaglobo.com/guias/es/estados-unidos.html": [
+    {
+     "f": "2026-12-13",
      "error": 429
     }
    ]

@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-12T22:15:40.994962+00:00",
- "seconds": 17.9,
+ "updated": "2026-12-13T21:42:38.417649+00:00",
+ "seconds": 99.2,
  "engines": [
   {
    "id": "data",
@@ -15,16 +15,16 @@
    "es": "Motor de noticias",
    "en": "News engine",
    "ok": true,
-   "detail_es": "36 noticias",
-   "detail_en": "36 news"
+   "detail_es": "6 noticias",
+   "detail_en": "6 news"
   },
   {
    "id": "links",
    "es": "Revisor de enlaces oficiales",
    "en": "Official link checker",
    "ok": false,
-   "detail_es": "132/133 enlaces correctos",
-   "detail_en": "132/133 links working"
+   "detail_es": "130/133 enlaces correctos",
+   "detail_en": "130/133 links working"
   },
   {
    "id": "assistant",
@@ -39,8 +39,8 @@
    "es": "Normas nuevas de inmigración · EE. UU.",
    "en": "New immigration rules · US",
    "ok": true,
-   "detail_es": "Federal Register leído hoy: 1 novedades, 15 en los últimos 90 días",
-   "detail_en": "Federal Register read today: 1 new, 15 in the last 90 days"
+   "detail_es": "Federal Register leído hoy: 0 novedades, 15 en los últimos 90 días",
+   "detail_en": "Federal Register read today: 0 new, 15 in the last 90 days"
   },
   {
    "id": "normas_es",
@@ -87,16 +87,16 @@
    "es": "Escaparate: páginas para Google y Bing",
    "en": "Showcase: pages for Google & Bing",
    "ok": true,
-   "detail_es": "1164 páginas de guías + mapa del sitio",
-   "detail_en": "1164 guide pages + sitemap"
+   "detail_es": "1190 páginas de guías + mapa del sitio",
+   "detail_en": "1190 guide pages + sitemap"
   },
   {
    "id": "social",
    "es": "Distribución: publicación diaria para redes",
    "en": "Distribution: daily social post",
    "ok": true,
-   "detail_es": "Hoy: ¿Quieres vivir en México? · 13 en archivo",
-   "detail_en": "Today: Want to live in Mexico? · 13 archived"
+   "detail_es": "Hoy: Canadá ya acepta la apostilla · 14 en archivo",
+   "detail_en": "Today: Canada now accepts the apostille · 14 archived"
   },
   {
    "id": "search",
@@ -111,8 +111,8 @@
    "es": "Enlazado interno automático",
    "en": "Automatic internal linking",
    "ok": true,
-   "detail_es": "542 guías (rutas y páginas de país) con su bloque «Sigue con tu plan» (542 actualizadas hoy)",
-   "detail_en": "542 guides (routes and country pages) with a «Keep going with your plan» block (542 updated today)"
+   "detail_es": "554 guías (rutas y páginas de país) con su bloque «Sigue con tu plan» (554 actualizadas hoy)",
+   "detail_en": "554 guides (routes and country pages) with a «Keep going with your plan» block (554 updated today)"
   },
   {
    "id": "frescura",
@@ -127,24 +127,24 @@
    "es": "Revisión SEO de cada página",
    "en": "On-page SEO check",
    "ok": true,
-   "detail_es": "1164 páginas revisadas; 0 arregladas solas hoy; 0 con algo pendiente",
-   "detail_en": "1164 pages checked; 0 fixed automatically today; 0 pending"
+   "detail_es": "1190 páginas revisadas; 0 arregladas solas hoy; 0 con algo pendiente",
+   "detail_en": "1190 pages checked; 0 fixed automatically today; 0 pending"
   },
   {
    "id": "enlaces_internos",
    "es": "Enlaces internos rotos",
    "en": "Broken internal links",
    "ok": true,
-   "detail_es": "1170 páginas; 0 enlaces internos rotos",
-   "detail_en": "1170 pages; 0 broken internal links"
+   "detail_es": "1196 páginas; 0 enlaces internos rotos",
+   "detail_en": "1196 pages; 0 broken internal links"
   },
   {
    "id": "accesibilidad",
    "es": "Accesibilidad de cada página",
    "en": "Accessibility of every page",
    "ok": true,
-   "detail_es": "1170 páginas; 0 con algo que mejorar (idioma, texto alternativo, enlaces o botones sin texto)",
-   "detail_en": "1170 pages; 0 to improve (language, alt text, empty links or buttons)"
+   "detail_es": "1196 páginas; 0 con algo que mejorar (idioma, texto alternativo, enlaces o botones sin texto)",
+   "detail_en": "1196 pages; 0 to improve (language, alt text, empty links or buttons)"
   },
   {
    "id": "duplicados",
@@ -167,8 +167,8 @@
    "es": "Salud del mapa del sitio",
    "en": "Sitemap health",
    "ok": true,
-   "detail_es": "1171 direcciones en el mapa; 0 páginas fuera y 0 direcciones sin página",
-   "detail_en": "1171 URLs in the sitemap; 0 pages missing and 0 URLs without a page"
+   "detail_es": "1197 direcciones en el mapa; 0 páginas fuera y 0 direcciones sin página",
+   "detail_en": "1197 URLs in the sitemap; 0 pages missing and 0 URLs without a page"
   },
   {
    "id": "ventas",
@@ -183,26 +183,23 @@
    "es": "Mejora diaria automática",
    "en": "Daily auto-improvement",
    "ok": true,
-   "detail_es": "Hoy +24 páginas · 1008 páginas de rutas · quedan 260 rutas",
-   "detail_en": "Today +24 pages · 1008 route pages · 260 routes left"
+   "detail_es": "Hoy +24 páginas · 1032 páginas de rutas · quedan 248 rutas",
+   "detail_en": "Today +24 pages · 1032 route pages · 248 routes left"
   },
   {
    "id": "maint",
    "es": "Mantenimiento automático",
    "en": "Automatic maintenance",
    "ok": true,
-   "detail_es": "1 arreglos automáticos · 0 avisos · web en línea",
-   "detail_en": "1 auto-fixes · 0 warnings · site online"
+   "detail_es": "0 arreglos automáticos · 0 avisos · web en línea",
+   "detail_en": "0 auto-fixes · 0 warnings · site online"
   }
  ],
- "news_errors": [],
+ "news_errors": [
+  "Google News (es): HTTPError",
+  "Google News (en): HTTPError"
+ ],
  "history": [
-  {
-   "date": "2026-12-06",
-   "ok": true,
-   "news": 40,
-   "broken": 0
-  },
   {
    "date": "2026-12-07",
    "ok": true,
@@ -376,6 +373,12 @@
    "ok": false,
    "news": 36,
    "broken": 1
+  },
+  {
+   "date": "2026-12-13",
+   "ok": false,
+   "news": 6,
+   "broken": 3
   }
  ],
  "totals": {
@@ -384,9 +387,9 @@
   "pairs": 779,
   "rights": 6,
   "legal": 11,
-  "news": 36,
-  "pages": 1164,
-  "posts": 13,
-  "route_pages": 1008
+  "news": 6,
+  "pages": 1190,
+  "posts": 14,
+  "route_pages": 1032
  }
 }

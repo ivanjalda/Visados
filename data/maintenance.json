@@ -1,19 +1,14 @@
 {
- "updated": "2026-12-12T22:16:08.779736+00:00",
+ "updated": "2026-12-13T21:44:30.998152+00:00",
  "broken_streak": {
-  "https://www.gob.mx/public/tramites/detalleTramite.xhtml?homoclave=SEGOB-2021-069-009-A": 3
+  "https://www.gob.mx/public/tramites/detalleTramite.xhtml?homoclave=SEGOB-2021-069-009-A": 4,
+  "https://www.auswaertiges-amt.de/en/visa-service": 1,
+  "https://www.germany.info/resource/blob/977612/1a7e6612a1988f364a5aafcf0d019357/familiy-reunion-german-familymember-data.pdf": 1
  },
- "fixes": [
-  "Enlace recuperado y visible de nuevo: https://www.ailalawyer.com/"
- ],
+ "fixes": [],
  "warnings": [],
  "live": true,
  "history": [
-  {
-   "date": "2026-12-06",
-   "fixes": 3,
-   "warnings": 0
-  },
   {
    "date": "2026-12-07",
    "fixes": 0,
@@ -157,6 +152,11 @@
   {
    "date": "2026-12-12",
    "fixes": 1,
+   "warnings": 0
+  },
+  {
+   "date": "2026-12-13",
+   "fixes": 0,
    "warnings": 0
   }
  ]

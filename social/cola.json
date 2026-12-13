@@ -1,18 +1,7 @@
 {
- "actualizado": "2026-12-12T22:16:04.343542+00:00",
+ "actualizado": "2026-12-13T21:44:27.082129+00:00",
  "regla": "auto_con_veto_2h",
  "posts": [
-  {
-   "id": "2026-12-12-hub",
-   "date": "2026-12-12",
-   "kind": "hub",
-   "image_es": "social/q-2026-12-12-es.png",
-   "image_en": "social/q-2026-12-12-en.png",
-   "caption_es": "Emigrar a España: la guía completa\n\nVías legales, documentos al llegar, dónde dormir los primeros días y tus derechos. Con enlaces oficiales.\n\n👉 https://visaglobo.com/guias/es/emigrar-a-espana.html\n\n#emigrar #inmigracion #visados #latinosenusa #residencia",
-   "caption_en": "Moving to Spain: the complete guide\n\nLegal routes, documents on arrival, where to sleep the first days and your rights. With official links.\n\n👉 https://visaglobo.com/guias/en/move-to-spain.html\n\n#immigration #moveabroad #visa #immigrants #newcomers",
-   "revisado": true,
-   "estado": {}
-  },
   {
    "id": "2026-12-13-homologa",
    "date": "2026-12-13",
@@ -52,8 +41,8 @@
    "kind": "news",
    "image_es": "social/q-2026-12-16-es.png",
    "image_en": "social/q-2026-12-16-en.png",
-   "caption_es": "«¿Tiene intención de respetar nuestras leyes?»: la nueva pregunta que espera a los viajeros en Japón - VisasNews\n\nFuente: VisasNews. Resumen y guías oficiales en nuestra web.\n\n👉 https://visaglobo.com/?lang=es\n\n#emigrar #inmigracion #visados #latinosenusa #residencia",
-   "caption_en": "«¿Tiene intención de respetar nuestras leyes?»: la nueva pregunta que espera a los viajeros en Japón - VisasNews\n\nSource: VisasNews. Summary and official guides on our site.\n\n👉 https://visaglobo.com/?lang=en\n\n#immigration #moveabroad #visa #immigrants #newcomers",
+   "caption_es": "How the government has gripped the migration system in 6 charts\n\nFuente: GOV.UK. Resumen y guías oficiales en nuestra web.\n\n👉 https://visaglobo.com/?lang=es\n\n#emigrar #inmigracion #visados #latinosenusa #residencia",
+   "caption_en": "How the government has gripped the migration system in 6 charts\n\nSource: GOV.UK. Summary and official guides on our site.\n\n👉 https://visaglobo.com/?lang=en\n\n#immigration #moveabroad #visa #immigrants #newcomers",
    "revisado": true,
    "estado": {}
   },
@@ -153,6 +142,17 @@
    "image_en": "social/q-2026-12-25-en.png",
    "caption_es": "OISC – asesores de inmigración regulados\n\nProfesionales regulados. Enlace oficial en nuestra web.\n\n👉 https://visaglobo.com/?lang=es#ayuda\n\n#emigrar #inmigracion #visados #latinosenusa #residencia",
    "caption_en": "OISC – regulated immigration advisers\n\nRegulated professionals. Official link on our site.\n\n👉 https://visaglobo.com/?lang=en#ayuda\n\n#immigration #moveabroad #visa #immigrants #newcomers",
+   "revisado": true,
+   "estado": {}
+  },
+  {
+   "id": "2026-12-26-news",
+   "date": "2026-12-26",
+   "kind": "news",
+   "image_es": "social/q-2026-12-26-es.png",
+   "image_en": "social/q-2026-12-26-en.png",
+   "caption_es": "Home Secretary unveils new rules for migrants settling in the UK\n\nFuente: GOV.UK. Resumen y guías oficiales en nuestra web.\n\n👉 https://visaglobo.com/?lang=es\n\n#emigrar #inmigracion #visados #latinosenusa #residencia",
+   "caption_en": "Home Secretary unveils new rules for migrants settling in the UK\n\nSource: GOV.UK. Summary and official guides on our site.\n\n👉 https://visaglobo.com/?lang=en\n\n#immigration #moveabroad #visa #immigrants #newcomers",
    "revisado": true,
    "estado": {}
   }

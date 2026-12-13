@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T22:15:59.451105+00:00",
+ "updated": "2026-12-13T21:44:17.993412+00:00",
  "sources": {
   "US": "https://www.federalregister.gov/",
   "ES": "https://www.boe.es/"
@@ -158,10 +158,8 @@
    }
   ],
   "ok": true,
-  "checked": "2026-12-12",
-  "new_today": [
-   "2026-25329"
-  ]
+  "checked": "2026-12-13",
+  "new_today": []
  },
  "ES": {
   "items": [
@@ -191,7 +189,7 @@
    }
   ],
   "ok": true,
-  "checked": "2026-12-12",
+  "checked": "2026-12-13",
   "new_today": []
  },
  "plazos": [],
@@ -351,7 +349,7 @@
     "url": "https://www.federalregister.gov/documents/2026/03/03/2026-04179/termination-of-the-designation-of-yemen-for-temporary-protected-status"
    }
   ],
-  "checked": "2026-12-12",
+  "checked": "2026-12-13",
   "ok": true
  }
 }

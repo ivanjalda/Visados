@@ -2,5 +2,7 @@
  "dia": "2026-12-14",
  "relanzados": [],
  "avisados": [],
- "despertados": {}
+ "despertados": {
+  "social_publisher.yml": 1
+ }
 }

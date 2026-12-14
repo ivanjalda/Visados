@@ -1,7 +1,7 @@
 {
  "motor": "soc_hashtags",
  "firma": "— Eco, Redes sociales de VisaGlobo",
- "fecha": "2026-12-13",
+ "fecha": "2026-12-14",
  "resultado": {
   "hashtags": {
    "es": [
@@ -17,9 +17,9 @@
     "#documentos",
     "#llegar",
     "#derechos",
-    "#legalmente",
     "#parejas",
-    "#completa"
+    "#legalmente",
+    "#unidos"
    ],
    "en": [
     "#routes",
@@ -32,11 +32,11 @@
     "#steps",
     "#government",
     "#checked",
+    "#rights",
     "#documents",
     "#arrival",
-    "#rights",
-    "#partner",
-    "#legally"
+    "#united",
+    "#partner"
    ]
   }
  }

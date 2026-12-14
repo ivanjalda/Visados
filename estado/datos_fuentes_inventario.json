@@ -1,135 +1,135 @@
 {
  "motor": "datos_fuentes_inventario",
  "firma": "— Mapa, Datos y fiabilidad de VisaGlobo",
- "fecha": "2026-12-10",
+ "fecha": "2026-12-14",
  "resultado": {
   "dominios_oficiales": 95,
   "otros_dominios": 56,
   "oficiales_top": [
    [
     "help.unhcr.org",
-    985,
-    979
+    1081,
+    1075
    ],
    [
     "travel-europe.europa.eu",
-    576,
-    420
+    628,
+    458
    ],
    [
     "gov.uk",
-    546,
-    71
+    611,
+    81
    ],
    [
     "home-affairs.ec.europa.eu",
-    420,
-    420
+    458,
+    458
    ],
    [
     "canada.ca",
-    154,
-    60
+    166,
+    66
    ],
    [
     "immi.homeaffairs.gov.au",
-    142,
-    60
+    154,
+    66
    ],
    [
     "uscis.gov",
-    126,
-    64
+    138,
+    70
    ],
    [
     "travel.state.gov",
-    120,
-    60
+    132,
+    66
    ],
    [
     "exteriores.gob.es",
-    114,
-    56
-   ],
-   [
-    "mara.gov.au",
-    106,
-    54
-   ],
-   [
-    "immigration.govt.nz",
-    104,
-    52
-   ],
-   [
-    "vistos.mne.gov.pt",
-    104,
-    52
-   ],
-   [
-    "sem.admin.ch",
-    104,
-    52
-   ],
-   [
-    "argentina.gob.ar",
-    100,
-    50
-   ],
-   [
-    "icp.gov.ae",
-    100,
-    50
-   ],
-   [
-    "boe.es",
-    98,
+    122,
     60
    ],
    [
-    "inclusion.gob.es",
-    72,
+    "mara.gov.au",
+    118,
+    60
+   ],
+   [
+    "vistos.mne.gov.pt",
+    116,
     58
    ],
    [
+    "immigration.govt.nz",
+    112,
+    56
+   ],
+   [
+    "sem.admin.ch",
+    112,
+    56
+   ],
+   [
+    "icp.gov.ae",
+    112,
+    56
+   ],
+   [
+    "argentina.gob.ar",
+    108,
+    54
+   ],
+   [
+    "boe.es",
+    102,
+    64
+   ],
+   [
+    "inclusion.gob.es",
+    76,
+    62
+   ],
+   [
     "federalregister.gov",
-    64,
+    72,
     4
    ],
    [
     "ircc.canada.ca",
-    58,
-    56
-   ],
-   [
-    "sede.administracionespublicas.gob.es",
-    58,
-    56
+    64,
+    62
    ],
    [
     "aima.gov.pt",
-    58,
-    54
+    64,
+    60
+   ],
+   [
+    "sede.administracionespublicas.gob.es",
+    62,
+    60
    ],
    [
     "esta.cbp.dhs.gov",
-    54,
-    54
-   ],
-   [
-    "france-visas.gouv.fr",
-    52,
-    52
-   ],
-   [
-    "ind.nl",
-    52,
-    52
+    60,
+    60
    ],
    [
     "justice.gov",
-    52,
-    52
+    58,
+    58
+   ],
+   [
+    "france-visas.gouv.fr",
+    56,
+    56
+   ],
+   [
+    "ind.nl",
+    56,
+    56
    ],
    [
     "diputados.gob.mx",
@@ -160,83 +160,83 @@
   "otros_top": [
    [
     "familylinks.icrc.org",
-    975,
-    975
+    1071,
+    1071
    ],
    [
     "iom.int",
-    974,
-    974
-   ],
-   [
-    "gob.mx",
-    126,
-    56
-   ],
-   [
-    "irishimmigration.ie",
-    124,
-    58
+    1070,
+    1070
    ],
    [
     "make-it-in-germany.com",
-    122,
-    58
+    134,
+    64
+   ],
+   [
+    "gob.mx",
+    134,
+    60
+   ],
+   [
+    "irishimmigration.ie",
+    132,
+    62
    ],
    [
     "college-ic.ca",
-    106,
+    118,
+    60
+   ],
+   [
+    "mofa.go.jp",
+    112,
+    56
+   ],
+   [
+    "gov.br",
+    108,
     54
    ],
    [
     "serviciomigraciones.cl",
-    100,
-    50
-   ],
-   [
-    "mofa.go.jp",
-    100,
-    50
-   ],
-   [
-    "gov.br",
-    96,
-    48
-   ],
-   [
-    "auswaertiges-amt.de",
-    54,
+    108,
     54
    ],
    [
-    "service-public.fr",
-    52,
-    52
+    "auswaertiges-amt.de",
+    60,
+    60
    ],
    [
     "vistoperitalia.esteri.it",
-    52,
-    52
-   ],
-   [
-    "abogacia.es",
-    52,
-    52
-   ],
-   [
-    "cear.es",
-    52,
-    52
+    58,
+    58
    ],
    [
     "ailalawyer.com",
-    52,
-    52
+    58,
+    58
    ],
    [
     "immigrationadvocates.org",
-    52,
-    52
+    58,
+    58
+   ],
+   [
+    "service-public.fr",
+    56,
+    56
+   ],
+   [
+    "abogacia.es",
+    56,
+    56
+   ],
+   [
+    "cear.es",
+    56,
+    56
    ],
    [
     "aclu.org",

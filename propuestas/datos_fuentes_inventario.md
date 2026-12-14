@@ -1,37 +1,37 @@
 # De que fuentes depende el contenido
 
-> Motor `datos_fuentes_inventario` · VisaGlobo · 2026-12-10
+> Motor `datos_fuentes_inventario` · VisaGlobo · 2026-12-14
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 ## Oficiales (95 dominios)
 
 | Dominio | Enlaces | Paginas |
 |---|---|---|
-| help.unhcr.org | 985 | 979 |
-| travel-europe.europa.eu | 576 | 420 |
-| gov.uk | 546 | 71 |
-| home-affairs.ec.europa.eu | 420 | 420 |
-| canada.ca | 154 | 60 |
-| immi.homeaffairs.gov.au | 142 | 60 |
-| uscis.gov | 126 | 64 |
-| travel.state.gov | 120 | 60 |
-| exteriores.gob.es | 114 | 56 |
-| mara.gov.au | 106 | 54 |
-| immigration.govt.nz | 104 | 52 |
-| vistos.mne.gov.pt | 104 | 52 |
-| sem.admin.ch | 104 | 52 |
-| argentina.gob.ar | 100 | 50 |
-| icp.gov.ae | 100 | 50 |
-| boe.es | 98 | 60 |
-| inclusion.gob.es | 72 | 58 |
-| federalregister.gov | 64 | 4 |
-| ircc.canada.ca | 58 | 56 |
-| sede.administracionespublicas.gob.es | 58 | 56 |
-| aima.gov.pt | 58 | 54 |
-| esta.cbp.dhs.gov | 54 | 54 |
-| france-visas.gouv.fr | 52 | 52 |
-| ind.nl | 52 | 52 |
-| justice.gov | 52 | 52 |
+| help.unhcr.org | 1081 | 1075 |
+| travel-europe.europa.eu | 628 | 458 |
+| gov.uk | 611 | 81 |
+| home-affairs.ec.europa.eu | 458 | 458 |
+| canada.ca | 166 | 66 |
+| immi.homeaffairs.gov.au | 154 | 66 |
+| uscis.gov | 138 | 70 |
+| travel.state.gov | 132 | 66 |
+| exteriores.gob.es | 122 | 60 |
+| mara.gov.au | 118 | 60 |
+| vistos.mne.gov.pt | 116 | 58 |
+| immigration.govt.nz | 112 | 56 |
+| sem.admin.ch | 112 | 56 |
+| icp.gov.ae | 112 | 56 |
+| argentina.gob.ar | 108 | 54 |
+| boe.es | 102 | 64 |
+| inclusion.gob.es | 76 | 62 |
+| federalregister.gov | 72 | 4 |
+| ircc.canada.ca | 64 | 62 |
+| aima.gov.pt | 64 | 60 |
+| sede.administracionespublicas.gob.es | 62 | 60 |
+| esta.cbp.dhs.gov | 60 | 60 |
+| justice.gov | 58 | 58 |
+| france-visas.gouv.fr | 56 | 56 |
+| ind.nl | 56 | 56 |
 
 _(y 70 mas; la lista completa esta en estado/)_
 
@@ -39,22 +39,22 @@ _(y 70 mas; la lista completa esta en estado/)_
 
 | Dominio | Enlaces | Paginas |
 |---|---|---|
-| familylinks.icrc.org | 975 | 975 |
-| iom.int | 974 | 974 |
-| gob.mx | 126 | 56 |
-| irishimmigration.ie | 124 | 58 |
-| make-it-in-germany.com | 122 | 58 |
-| college-ic.ca | 106 | 54 |
-| serviciomigraciones.cl | 100 | 50 |
-| mofa.go.jp | 100 | 50 |
-| gov.br | 96 | 48 |
-| auswaertiges-amt.de | 54 | 54 |
-| service-public.fr | 52 | 52 |
-| vistoperitalia.esteri.it | 52 | 52 |
-| abogacia.es | 52 | 52 |
-| cear.es | 52 | 52 |
-| ailalawyer.com | 52 | 52 |
-| immigrationadvocates.org | 52 | 52 |
+| familylinks.icrc.org | 1071 | 1071 |
+| iom.int | 1070 | 1070 |
+| make-it-in-germany.com | 134 | 64 |
+| gob.mx | 134 | 60 |
+| irishimmigration.ie | 132 | 62 |
+| college-ic.ca | 118 | 60 |
+| mofa.go.jp | 112 | 56 |
+| gov.br | 108 | 54 |
+| serviciomigraciones.cl | 108 | 54 |
+| auswaertiges-amt.de | 60 | 60 |
+| vistoperitalia.esteri.it | 58 | 58 |
+| ailalawyer.com | 58 | 58 |
+| immigrationadvocates.org | 58 | 58 |
+| service-public.fr | 56 | 56 |
+| abogacia.es | 56 | 56 |
+| cear.es | 56 | 56 |
 | aclu.org | 34 | 4 |
 | hcch.net | 24 | 18 |
 | bamf.de | 22 | 4 |

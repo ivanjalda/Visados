@@ -1,10 +1,10 @@
 {
  "motor": "calidad_imagenes_dimensiones",
  "firma": "— Aduana, Calidad tecnica de VisaGlobo",
- "fecha": "2026-12-10",
+ "fecha": "2026-12-14",
  "resultado": {
-  "imagenes": 1098,
-  "sin_dimensiones": 1096,
+  "imagenes": 1200,
+  "sin_dimensiones": 1198,
   "top": [
    [
     "index.html",

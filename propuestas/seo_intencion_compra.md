@@ -1,9 +1,9 @@
 # Paginas de intencion de actuar sin camino a la conversion
 
-> Motor `seo_intencion_compra` · VisaGlobo · 2026-12-13
+> Motor `seo_intencion_compra` · VisaGlobo · 2026-12-14
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
-Reparto de intenciones: {'informarse': 637, 'actuar': 532, 'comparar': 2}
+Reparto de intenciones: {'informarse': 649, 'actuar': 544, 'comparar': 2}
 
 Paginas cuyo titulo o encabezados indican que la persona quiere actuar y que no enlazan a la conversion (#planes|#cuenta|premium|#ayuda). Anadir un bloque «siguiente paso» (ver `cro_cross_sell_guias`).
 

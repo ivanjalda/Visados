@@ -1,6 +1,6 @@
 # Bloque de venta cruzada hacia el plan de pago
 
-> Motor `cro_upsell_premium_bloques` · VisaGlobo · 2026-12-10
+> Motor `cro_upsell_premium_bloques` · VisaGlobo · 2026-12-14
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 Solo contiene lo que la web ya dice que incluye el plan; no cita precio (se mantiene [precio vigente]) ni promete resultados.

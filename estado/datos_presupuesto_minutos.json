@@ -1,9 +1,9 @@
 {
  "motor": "datos_presupuesto_minutos",
  "firma": "— Mapa, Datos y fiabilidad de VisaGlobo",
- "fecha": "2026-12-13",
+ "fecha": "2026-12-14",
  "resultado": {
-  "minutos_dia_estimados": 32.2,
+  "minutos_dia_estimados": 30.2,
   "tope": 20,
   "mas_caros": [
    [
@@ -12,23 +12,23 @@
    ],
    [
     "visa_update.yml",
-    10.1
-   ],
-   [
-    "motores80.yml",
-    1.2
+    8.2
    ],
    [
     "kit-guardian.yml",
     1.1
    ],
    [
-    "asistente.yml",
-    0.7
+    "motores80.yml",
+    1.1
    ],
    [
     "director-yarvis.yml",
     0.7
+   ],
+   [
+    "asistente.yml",
+    0.6
    ],
    [
     "kit-motores.yml",

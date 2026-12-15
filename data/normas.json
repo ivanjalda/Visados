@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T01:52:04.896654+00:00",
+ "updated": "2026-12-15T15:50:15.931588+00:00",
  "sources": {
   "US": "https://www.federalregister.gov/",
   "ES": "https://www.boe.es/"
@@ -164,6 +164,14 @@
  "ES": {
   "items": [
    {
+    "id": "BOE-B-2026-41098",
+    "date": "2026-12-15",
+    "title": "Resolución de la Dirección General de Trabajo por la que se anuncia el depósito de la modificación de los estatutos de la federación empresarial denominada Federación Española de Asociaciones de Escuelas de Español Para Extranjeros, en siglas FEDELE, con número de depósito 99000057 (antiguo número de depósito 7680).",
+    "type": "BOE",
+    "tag": "BOE",
+    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41098"
+   },
+   {
     "id": "BOE-A-2026-25630",
     "date": "2026-12-07",
     "title": "Entrada en vigor del Acuerdo entre el Gobierno del Reino de España y el Gobierno de Granada sobre supresión recíproca de visados para titulares de pasaportes diplomáticos, hecho en Nueva York el 22 de septiembre de 2014.",
@@ -190,7 +198,9 @@
   ],
   "ok": true,
   "checked": "2026-12-15",
-  "new_today": []
+  "new_today": [
+   "BOE-B-2026-41098"
+  ]
  },
  "plazos": [],
  "tps": {

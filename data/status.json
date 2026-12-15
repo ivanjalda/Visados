@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-15T01:51:43.821809+00:00",
- "seconds": 20.4,
+ "updated": "2026-12-15T15:49:57.394842+00:00",
+ "seconds": 18.0,
  "engines": [
   {
    "id": "data",
@@ -22,9 +22,9 @@
    "id": "links",
    "es": "Revisor de enlaces oficiales",
    "en": "Official link checker",
-   "ok": false,
-   "detail_es": "132/133 enlaces correctos",
-   "detail_en": "132/133 links working"
+   "ok": true,
+   "detail_es": "133/133 enlaces correctos",
+   "detail_en": "133/133 links working"
   },
   {
    "id": "assistant",
@@ -47,8 +47,8 @@
    "es": "Normas nuevas de inmigración · España",
    "en": "New immigration rules · Spain",
    "ok": true,
-   "detail_es": "BOE leído hoy: 0 novedades, 3 en los últimos 90 días",
-   "detail_en": "BOE read today: 0 new, 3 in the last 90 days"
+   "detail_es": "BOE leído hoy: 1 novedades, 4 en los últimos 90 días",
+   "detail_en": "BOE read today: 1 new, 4 in the last 90 days"
   },
   {
    "id": "plazos",
@@ -75,12 +75,20 @@
    "detail_en": "Bulletin 2026-12 published (10 changes); next month checked daily"
   },
   {
+   "id": "homologa",
+   "es": "Homologa tu título y tu carnet",
+   "en": "Validate your degree and licence",
+   "ok": true,
+   "detail_es": "22 páginas · 68 rutas · enlaces rotos: 6",
+   "detail_en": "22 pages · 68 routes · broken links: 6"
+  },
+  {
    "id": "seo",
    "es": "Escaparate: páginas para Google y Bing",
    "en": "Showcase: pages for Google & Bing",
    "ok": true,
-   "detail_es": "1216 páginas de guías + mapa del sitio",
-   "detail_en": "1216 guide pages + sitemap"
+   "detail_es": "1240 páginas de guías + mapa del sitio",
+   "detail_en": "1240 guide pages + sitemap"
   },
   {
    "id": "social",
@@ -103,8 +111,8 @@
    "es": "Enlazado interno automático",
    "en": "Automatic internal linking",
    "ok": true,
-   "detail_es": "560 guías (rutas y páginas de país) con su bloque «Sigue con tu plan» (560 actualizadas hoy)",
-   "detail_en": "560 guides (routes and country pages) with a «Keep going with your plan» block (560 updated today)"
+   "detail_es": "574 guías (rutas y páginas de país) con su bloque «Sigue con tu plan» (574 actualizadas hoy)",
+   "detail_en": "574 guides (routes and country pages) with a «Keep going with your plan» block (574 updated today)"
   },
   {
    "id": "frescura",
@@ -119,24 +127,24 @@
    "es": "Revisión SEO de cada página",
    "en": "On-page SEO check",
    "ok": true,
-   "detail_es": "1216 páginas revisadas; 0 arregladas solas hoy; 0 con algo pendiente",
-   "detail_en": "1216 pages checked; 0 fixed automatically today; 0 pending"
+   "detail_es": "1240 páginas revisadas; 0 arregladas solas hoy; 0 con algo pendiente",
+   "detail_en": "1240 pages checked; 0 fixed automatically today; 0 pending"
   },
   {
    "id": "enlaces_internos",
    "es": "Enlaces internos rotos",
    "en": "Broken internal links",
    "ok": true,
-   "detail_es": "1222 páginas; 0 enlaces internos rotos",
-   "detail_en": "1222 pages; 0 broken internal links"
+   "detail_es": "1246 páginas; 0 enlaces internos rotos",
+   "detail_en": "1246 pages; 0 broken internal links"
   },
   {
    "id": "accesibilidad",
    "es": "Accesibilidad de cada página",
    "en": "Accessibility of every page",
    "ok": true,
-   "detail_es": "1222 páginas; 0 con algo que mejorar (idioma, texto alternativo, enlaces o botones sin texto)",
-   "detail_en": "1222 pages; 0 to improve (language, alt text, empty links or buttons)"
+   "detail_es": "1246 páginas; 0 con algo que mejorar (idioma, texto alternativo, enlaces o botones sin texto)",
+   "detail_en": "1246 pages; 0 to improve (language, alt text, empty links or buttons)"
   },
   {
    "id": "duplicados",
@@ -159,8 +167,8 @@
    "es": "Salud del mapa del sitio",
    "en": "Sitemap health",
    "ok": true,
-   "detail_es": "1223 direcciones en el mapa; 0 páginas fuera y 0 direcciones sin página",
-   "detail_en": "1223 URLs in the sitemap; 0 pages missing and 0 URLs without a page"
+   "detail_es": "1247 direcciones en el mapa; 0 páginas fuera y 0 direcciones sin página",
+   "detail_en": "1247 URLs in the sitemap; 0 pages missing and 0 URLs without a page"
   },
   {
    "id": "ventas",
@@ -175,34 +183,20 @@
    "es": "Mejora diaria automática",
    "en": "Daily auto-improvement",
    "ok": true,
-   "detail_es": "Hoy +24 páginas · 1056 páginas de rutas · quedan 236 rutas",
-   "detail_en": "Today +24 pages · 1056 route pages · 236 routes left"
+   "detail_es": "Hoy +24 páginas · 1080 páginas de rutas · quedan 224 rutas",
+   "detail_en": "Today +24 pages · 1080 route pages · 224 routes left"
   },
   {
    "id": "maint",
    "es": "Mantenimiento automático",
    "en": "Automatic maintenance",
    "ok": true,
-   "detail_es": "2 arreglos automáticos · 0 avisos · web en línea",
-   "detail_en": "2 auto-fixes · 0 warnings · site online"
-  },
-  {
-   "id": "homologa",
-   "es": "Homologa tu título y tu carnet",
-   "en": "Validate your degree and licence",
-   "ok": true,
-   "detail_es": "22 páginas · 68 rutas · enlaces rotos: 6",
-   "detail_en": "22 pages · 68 routes · broken links: 6"
+   "detail_es": "1 arreglos automáticos · 0 avisos · web en línea",
+   "detail_en": "1 auto-fixes · 0 warnings · site online"
   }
  ],
  "news_errors": [],
  "history": [
-  {
-   "date": "2026-12-07",
-   "ok": true,
-   "news": 40,
-   "broken": 0
-  },
   {
    "date": "2026-12-07",
    "ok": false,
@@ -376,6 +370,12 @@
    "ok": false,
    "news": 36,
    "broken": 1
+  },
+  {
+   "date": "2026-12-15",
+   "ok": true,
+   "news": 36,
+   "broken": 0
   }
  ],
  "totals": {
@@ -385,8 +385,8 @@
   "rights": 6,
   "legal": 11,
   "news": 36,
-  "pages": 1216,
+  "pages": 1240,
   "posts": 15,
-  "route_pages": 1056
+  "route_pages": 1080
  }
 }

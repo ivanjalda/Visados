@@ -1,20 +1,12 @@
 {
- "updated": "2026-12-15T01:52:15.549141+00:00",
- "broken_streak": {
-  "https://www.gob.mx/public/tramites/detalleTramite.xhtml?homoclave=SEGOB-2021-069-009-A": 5
- },
+ "updated": "2026-12-15T15:50:25.683295+00:00",
+ "broken_streak": {},
  "fixes": [
-  "Enlace recuperado y visible de nuevo: https://www.auswaertiges-amt.de/en/visa-service",
-  "Enlace recuperado y visible de nuevo: https://www.germany.info/resource/blob/977612/1a7e6612a1988f364a5aafcf0d019357/familiy-reunion-german-familymember-data.pdf"
+  "Enlace recuperado y visible de nuevo: https://www.gob.mx/public/tramites/detalleTramite.xhtml?homoclave=SEGOB-2021-069-009-A"
  ],
  "warnings": [],
  "live": true,
  "history": [
-  {
-   "date": "2026-12-07",
-   "fixes": 0,
-   "warnings": 0
-  },
   {
    "date": "2026-12-07",
    "fixes": 0,
@@ -158,6 +150,11 @@
   {
    "date": "2026-12-15",
    "fixes": 2,
+   "warnings": 0
+  },
+  {
+   "date": "2026-12-15",
+   "fixes": 1,
    "warnings": 0
   }
  ]

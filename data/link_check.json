@@ -1,11 +1,6 @@
 {
  "checked": 133,
- "ok": 132,
- "broken": [
-  {
-   "url": "https://www.gob.mx/public/tramites/detalleTramite.xhtml?homoclave=SEGOB-2021-069-009-A",
-   "code": "404"
-  }
- ],
- "date": "2026-12-15T01:51:43.821809+00:00"
+ "ok": 133,
+ "broken": [],
+ "date": "2026-12-15T15:49:57.394842+00:00"
 }

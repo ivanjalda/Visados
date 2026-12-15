@@ -60,7 +60,33 @@ def src_html(lang, ids, smap):
     return "<ul>" + "".join(out) + "</ul>"
 
 
-def shell(lang, rel, title, desc, alt_rel, body):
+def plan_block(lang, pais="", es_portal=False):
+    """«Sigue con tu plan» al final de cada página de homologación y carnet (turno 15/12): antes eran un callejón
+    sin salida (sin alta gratis ni Premium). Solo enlaza guías que existen; el aviso de cambios es el mismo que
+    promete la portada para Premium («te avisamos cuando cambie una norma de homologación o de canje»)."""
+    es = lang == "es"
+    folder = os.path.join(ROOT, "guias", lang)
+    pares = []
+    if pais:
+        pares = ([(f"emigrar-a-{pais}", "🧭 Guía completa del país"), (f"al-llegar-a-{pais}", "🛬 Qué hacer al llegar")] if es
+                 else [(f"move-to-{pais}", "🧭 Full country guide"), (f"arriving-in-{pais}", "🛬 What to do on arrival")])
+    if not es_portal:
+        pares.append((HUB[lang], "🎓 Títulos y carnet en otros países" if es else "🎓 Degrees and licences in other countries"))
+    a = "".join(f'<a class="btn" href="{s}.html" style="margin:4px 6px 4px 0">{t}</a>'
+                for s, t in pares if os.path.exists(os.path.join(folder, s + ".html")))
+    txt = ("🔔 <b>¿Te avisamos si cambia una norma que te afecte?</b> Crea gratis tu espacio y guarda tus países. "
+           "Con Premium te avisamos cuando cambie una norma de homologación o de canje de carnet que te afecte. "
+           "Todo lo de esta página sigue siendo gratis." if es else
+           "🔔 <b>Want to know if a rule that affects you changes?</b> Create your free space and save your countries. "
+           "With Premium we alert you when a degree-recognition or licence-exchange rule that affects you changes. "
+           "Everything on this page stays free.")
+    a += (f'<a class="btn p" href="../../?lang={lang}#cuenta" style="margin:4px 6px 4px 0">{"Crear mi espacio gratis" if es else "Create my free space"}</a>'
+          f'<a class="btn" href="../../?lang={lang}#planes" style="margin:4px 6px 4px 0;border-color:var(--gold);color:var(--gold)">{"⭐ Ver plan gratis y Premium" if es else "⭐ See free and Premium plans"}</a>')
+    return (f'<div class="c" data-plan="1" style="margin:22px 0 0;border-color:var(--gold)"><h2 style="margin-top:0">'
+            f'{"Sigue con tu plan" if es else "Keep going with your plan"}</h2><p>{txt}</p>{a}</div>')
+
+
+def shell(lang, rel, title, desc, alt_rel, body, pais="", es_portal=False):
     es, other = lang == "es", ("en" if lang == "es" else "es")
     return f"""<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{h(title)} | {h(BRAND)}</title><meta name="description" content="{h(desc)}"><link rel="canonical" href="{SITE}{rel}">
@@ -71,6 +97,7 @@ def shell(lang, rel, title, desc, alt_rel, body):
 <main class="w"><h1>{h(title)}</h1><p style="color:var(--mut)">{h(desc)}</p>
 <a class="btn" href="../{other}/{alt_rel.split('/')[-1]}">{'English' if es else 'Español'}</a> <a class="btn" href="index.html">{'Todas las guías' if es else 'All guides'}</a> <a class="btn p" href="../../?lang={lang}#homologa">{'Abrir el buscador interactivo' if es else 'Open the interactive finder'}</a>
 {body}
+{plan_block(lang, pais, es_portal)}
 <p class="n" style="margin-top:18px">{h(HOM['disclaimer_' + lang])}</p></main>
 <footer><div class="w">© {datetime.now(timezone.utc).year} {h(G.CFG.get('company', 'Community16 LLC'))} · <a href="mailto:{h(G.CFG.get('contact_email', ''))}">{h(G.CFG.get('contact_email', ''))}</a></div></footer></body></html>"""
 
@@ -130,7 +157,7 @@ def main():
                      else f"Validate your degree in {nm}: steps, documents and official website")
             desc = (f"Cómo homologar o convalidar un título extranjero en {nm}: qué se reconoce, pasos, documentos, apostilla, coste solo si es oficial y enlace a la solicitud oficial."
                     if es else f"How to validate or recognise a foreign degree in {nm}: what is recognised, steps, documents, apostille, cost only when official and the official application link.")
-            write(rel, shell(lang, rel, title, desc, alt, dest_body(lang, d, smap)))
+            write(rel, shell(lang, rel, title, desc, alt, dest_body(lang, d, smap), "" if d["code"] == "EU" else slug(d[lang])))
             urls.append(SITE + rel)
         # carnet España
         rel = f"guias/{lang}/{LIC_ES[lang]}.html"
@@ -138,7 +165,7 @@ def main():
         title = "Canje del carnet de conducir extranjero en España (DGT): países con convenio" if es else "Exchange a foreign driving licence in Spain (DGT): countries with agreements"
         desc = ("Qué países tienen convenio con España para canjear el permiso de conducir, condiciones, plazos de residencia, cómo pedir cita y la web oficial de la DGT."
                 if es else "Which countries have an agreement with Spain for driving licence exchange, conditions, residence limits, how to apply and the official DGT website.")
-        write(rel, shell(lang, rel, title, desc, alt, carnet_es_body(lang)))
+        write(rel, shell(lang, rel, title, desc, alt, carnet_es_body(lang), "espana" if es else "spain"))
         urls.append(SITE + rel)
         # carnet EE. UU.
         rel = f"guias/{lang}/{LIC_US[lang]}.html"
@@ -146,7 +173,7 @@ def main():
         title = "Carnet de conducir extranjero en EE. UU.: validez y canje por estado" if es else "Foreign driver's licence in the U.S.: validity and exchange by state"
         desc = ("Qué se puede conducir con un carnet extranjero en cada estado de EE. UU., cuándo hay que sacar la licencia local, reciprocidad y el enlace oficial del DMV."
                 if es else "What you can drive with a foreign licence in each U.S. state, when you must get a local licence, reciprocity and the official DMV link.")
-        write(rel, shell(lang, rel, title, desc, alt, carnet_us_body(lang)))
+        write(rel, shell(lang, rel, title, desc, alt, carnet_us_body(lang), "estados-unidos" if es else "united-states"))
         urls.append(SITE + rel)
         # portal
         rel = f"guias/{lang}/{HUB[lang]}.html"
@@ -161,7 +188,7 @@ def main():
                 f"<div class='c'><h3>🇺🇸 {'Carnet extranjero en EE. UU.' if es else 'Foreign licence in the U.S.'}</h3><a class='btn' href='{LIC_US[lang]}.html'>{'Ver guía' if es else 'See guide'}</a></div></div>"
                 f"<h2>{HOM['apostille']['title'][lang]}</h2><ul>{''.join('<li>' + h(x) + '</li>' for x in HOM['apostille'][lang])}</ul>"
                 f"<p><a href='{h(HOM['apostille']['url'])}' rel='noopener'>HCCH</a></p>")
-        write(rel, shell(lang, rel, title, desc, alt, body))
+        write(rel, shell(lang, rel, title, desc, alt, body, es_portal=True))
         urls.append(SITE + rel)
     with open(os.path.join(DATA, "homologa_urls.json"), "w", encoding="utf-8") as f:
         json.dump({"updated": datetime.now(timezone.utc).strftime("%Y-%m-%d"), "urls": urls}, f, ensure_ascii=False, indent=1)

@@ -75,14 +75,6 @@
    "detail_en": "Bulletin 2026-12 published (10 changes); next month checked daily"
   },
   {
-   "id": "homologa",
-   "es": "Homologa tu título y tu carnet",
-   "en": "Validate your degree and licence",
-   "ok": true,
-   "detail_es": "22 páginas · 68 rutas · enlaces rotos: 4",
-   "detail_en": "22 pages · 68 routes · broken links: 4"
-  },
-  {
    "id": "seo",
    "es": "Escaparate: páginas para Google y Bing",
    "en": "Showcase: pages for Google & Bing",
@@ -193,6 +185,14 @@
    "ok": true,
    "detail_es": "2 arreglos automáticos · 0 avisos · web en línea",
    "detail_en": "2 auto-fixes · 0 warnings · site online"
+  },
+  {
+   "id": "homologa",
+   "es": "Homologa tu título y tu carnet",
+   "en": "Validate your degree and licence",
+   "ok": true,
+   "detail_es": "22 páginas · 68 rutas · enlaces rotos: 6",
+   "detail_en": "22 pages · 68 routes · broken links: 6"
   }
  ],
  "news_errors": [],

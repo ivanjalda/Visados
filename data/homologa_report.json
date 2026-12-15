@@ -1,38 +1,76 @@
 {
- "checked": "2026-12-09",
+ "checked": "2026-12-15",
  "total": 123,
- "broken_count": 4,
+ "broken_count": 6,
  "broken": [
   {
-   "id": "us_wi",
-   "url": "https://wisconsindot.gov/Pages/dmv/dmv-home.aspx",
-   "http": 404
-  },
-  {
-   "id": "au_dewr",
-   "url": "https://www.dewr.gov.au/assessing-authority-policy-and-assurance/skills-assessment-faqs",
-   "http": "TimeoutError"
-  },
-  {
-   "id": "es_sanidad",
-   "url": "https://www.msps.es/areas/profesionesSanitarias/profesiones/RetornoProfesionales/ProfesionesSanitarias.htm",
+   "id": "es_equiv",
+   "url": "https://www.ciencia.gob.es/Universidades/validate/equivalencia.html",
    "http": "URLError"
   },
   {
-   "id": "au_tra",
-   "url": "https://www.tradesrecognitionaustralia.gov.au/programs/migration-skills-assessment",
-   "http": "TimeoutError"
+   "id": "es_homol",
+   "url": "https://www.ciencia.gob.es/Universidades/validate/homologacion.html",
+   "http": "URLError"
+  },
+  {
+   "id": "es_nuevo",
+   "url": "https://www.ciencia.gob.es/Universidades/validate/nuevo_rd.html",
+   "http": "URLError"
+  },
+  {
+   "id": "es_tasa",
+   "url": "https://www.ciencia.gob.es/Universidades/validate/tasa.html",
+   "http": "URLError"
+  },
+  {
+   "id": "es_guia",
+   "url": "https://www.ciencia.gob.es/dam/jcr:3ecc0925-450b-4348-a1b0-4cc2d626b4bd/GuiaUsuarioHomologacion.pdf",
+   "http": "URLError"
+  },
+  {
+   "id": "us_tn",
+   "url": "https://www.tn.gov/safety/driver-services.html",
+   "http": "URLError"
   }
  ],
- "changed_count": 2,
+ "changed_count": 9,
  "changed": [
+  {
+   "id": "dgt_sede",
+   "url": "https://sede.dgt.gob.es/es/permisos-de-conducir/canjes-de-permisos/canjes-de-permisos-extranjeros/"
+  },
+  {
+   "id": "dgt_g3",
+   "url": "https://sede.dgt.gob.es/es/permisos-de-conducir/canjes-de-permisos/canjes-de-permisos-extranjeros/extracomunitarios/canje-paises-G3-SL-CP/index.html"
+  },
   {
    "id": "dgt_g4",
    "url": "https://sede.dgt.gob.es/es/permisos-de-conducir/canjes-de-permisos/canjes-de-permisos-extranjeros/extracomunitarios/canje-paises-G4-CL-CP/"
   },
   {
+   "id": "us_cgfns_faq",
+   "url": "https://www.cgfns.org/faq/"
+  },
+  {
+   "id": "us_cgfns",
+   "url": "https://www.cgfns.org/services/credentials-evaluation/credentials-evaluation-service-professional-report/"
+  },
+  {
+   "id": "us_cgfns_fee",
+   "url": "https://www.cgfns.org/support/fee-schedule/"
+  },
+  {
    "id": "us_fl2",
    "url": "https://www.flhsmv.gov/driver-licenses-id-cards/driver-license-exams/"
+  },
+  {
+   "id": "au_vetassess",
+   "url": "https://www.vetassess.com.au/"
+  },
+  {
+   "id": "de_zab",
+   "url": "https://zab.kmk.org/de/zeugnisbewertung"
   }
  ],
  "missing_expected": [],
@@ -333,10 +371,10 @@
   },
   {
    "id": "us_wi",
-   "url": "https://wisconsindot.gov/Pages/dmv/dmv-home.aspx",
+   "url": "https://wisconsindot.gov/",
    "status": "verify",
-   "http": 404,
-   "result": "http"
+   "http": 200,
+   "result": "ok"
   },
   {
    "id": "au_ahpra",
@@ -405,43 +443,43 @@
    "id": "es_equiv",
    "url": "https://www.ciencia.gob.es/Universidades/validate/equivalencia.html",
    "status": "verified",
-   "http": 200,
-   "result": "ok"
+   "http": "URLError",
+   "result": "error"
   },
   {
    "id": "es_homol",
    "url": "https://www.ciencia.gob.es/Universidades/validate/homologacion.html",
    "status": "verified",
-   "http": 200,
-   "result": "ok"
+   "http": "URLError",
+   "result": "error"
   },
   {
    "id": "es_nuevo",
    "url": "https://www.ciencia.gob.es/Universidades/validate/nuevo_rd.html",
    "status": "verified",
-   "http": 200,
-   "result": "ok"
+   "http": "URLError",
+   "result": "error"
   },
   {
    "id": "es_tasa",
    "url": "https://www.ciencia.gob.es/Universidades/validate/tasa.html",
    "status": "verified",
-   "http": 200,
-   "result": "ok"
+   "http": "URLError",
+   "result": "error"
   },
   {
    "id": "es_guia",
    "url": "https://www.ciencia.gob.es/dam/jcr:3ecc0925-450b-4348-a1b0-4cc2d626b4bd/GuiaUsuarioHomologacion.pdf",
    "status": "verified",
-   "http": 200,
-   "result": "ok"
+   "http": "URLError",
+   "result": "error"
   },
   {
    "id": "au_dewr",
    "url": "https://www.dewr.gov.au/assessing-authority-policy-and-assurance/skills-assessment-faqs",
    "status": "verified",
-   "http": "TimeoutError",
-   "result": "error"
+   "http": 403,
+   "result": "blocked"
   },
   {
    "id": "us_ar",
@@ -801,13 +839,6 @@
    "result": "blocked"
   },
   {
-   "id": "es_sanidad",
-   "url": "https://www.msps.es/areas/profesionesSanitarias/profesiones/RetornoProfesionales/ProfesionesSanitarias.htm",
-   "status": "verify",
-   "http": "URLError",
-   "result": "error"
-  },
-  {
    "id": "us_nm",
    "url": "https://www.mvd.newmexico.gov/",
    "status": "verify",
@@ -825,8 +856,8 @@
    "id": "us_nh",
    "url": "https://www.nh.gov/safety/divisions/dmv/",
    "status": "verify",
-   "http": 403,
-   "result": "blocked"
+   "http": 200,
+   "result": "ok"
   },
   {
    "id": "us_nj",
@@ -850,6 +881,13 @@
    "result": "ok"
   },
   {
+   "id": "es_sanidad",
+   "url": "https://www.sanidad.gob.es/",
+   "status": "verify",
+   "http": 200,
+   "result": "ok"
+  },
+  {
    "id": "us_sc",
    "url": "https://www.scdmvonline.com/",
    "status": "verify",
@@ -867,15 +905,15 @@
    "id": "us_tn",
    "url": "https://www.tn.gov/safety/driver-services.html",
    "status": "verify",
-   "http": 200,
-   "result": "ok"
+   "http": "URLError",
+   "result": "error"
   },
   {
    "id": "au_tra",
    "url": "https://www.tradesrecognitionaustralia.gov.au/programs/migration-skills-assessment",
    "status": "verified",
-   "http": "TimeoutError",
-   "result": "error"
+   "http": 403,
+   "result": "blocked"
   },
   {
    "id": "au_vetassess",
@@ -900,66 +938,68 @@
   }
  ],
  "fingerprints": {
+  "https://www.ciencia.gob.es/Universidades/validate/equivalencia.html": "1940198f1ba3d907",
+  "https://www.ciencia.gob.es/Universidades/validate/homologacion.html": "9cf68e8ee0243115",
+  "https://www.ciencia.gob.es/Universidades/validate/nuevo_rd.html": "ed0035d1e35893f6",
+  "https://www.ciencia.gob.es/Universidades/validate/tasa.html": "bef7e265baa37da3",
+  "https://www.tn.gov/safety/driver-services.html": "9e2df3fb7263e8b1",
   "https://anabin.kmk.org/": "01471c955c92629c",
-  "https://dds.georgia.gov/": "6dcf4fd8ce04913b",
+  "https://dds.georgia.gov/": "91319d3d11576e14",
   "https://dgair.sep.gob.mx/revalidacion_superior": "415de1ed405c64ae",
   "https://dld.utah.gov/": "026dbc81702aa790",
   "https://dmv.dc.gov/": "eddd87263db9907a",
   "https://dmv.de.gov/": "21a6b6f23ef6773f",
-  "https://dmv.nebraska.gov/": "a408e43e8d0e76e5",
+  "https://dmv.nebraska.gov/": "d5fd7a313aee2f10",
   "https://dmv.nv.gov/": "80599952ae959fea",
   "https://dmv.ny.gov/": "2b9af28cff4b248b",
   "https://dmv.ny.gov/driver-license/drivers-from-other-countries": "02dd5291353e5d13",
   "https://dmv.ny.gov/driver-license/exchange-out-of-state-driver-license": "5401c4b52a0d3868",
-  "https://dmv.ri.gov/": "2e2b74e4f422a18c",
-  "https://dmv.vermont.gov/": "047d54d7cafdcd73",
+  "https://dmv.ri.gov/": "7fa504127acd29f8",
+  "https://dmv.vermont.gov/": "0f82e31de89974c7",
   "https://dojmt.gov/driving/": "0e71ee415e914784",
   "https://dor.mo.gov/driver-license/": "eda68ac44fcaea37",
-  "https://dps.mn.gov/divisions/dvs": "4b4c12d9097bd431",
+  "https://dps.mn.gov/divisions/dvs": "1ab688813a5acb76",
   "https://drive.ky.gov/": "f9da224f1ff2ab6d",
   "https://ec.europa.eu/growth/tools-databases/regprof/home": "4513f3d8f058c5c6",
   "https://employment-social-affairs.ec.europa.eu/policies-and-activities/skills-and-qualifications/recognition-professional-qualifications/automatic-recognition_en": "df635ffbcb64352d",
   "https://employment-social-affairs.ec.europa.eu/policies-and-activities/skills-and-qualifications/recognition-professional-qualifications/getting-recognition-professional-qualifications_en": "a68b42d38f910af1",
-  "https://hidot.hawaii.gov/": "fa70713189fef1be",
+  "https://hidot.hawaii.gov/": "1b792d141588f64a",
   "https://iowadot.gov/mvd": "f9380d881c4f60a2",
   "https://itd.idaho.gov/dmv/": "e73415906a6f6f6b",
-  "https://mva.maryland.gov/": "c876a0691c12d820",
+  "https://mva.maryland.gov/": "dd00ccb8571804dd",
   "https://naces.org/essential-documents-required-for-international-credential-evaluation/": "fb3a51d1df826ea3",
   "https://naces.org/members/": "0222b59e19e55130",
   "https://oklahoma.gov/service.html": "1eee08dcffe60301",
   "https://portal.ct.gov/dmv": "47a8351f35b1860d",
   "https://reports.ncbex.org/charts/chart-4": "6bc611b22ef00ef3",
-  "https://sede.dgt.gob.es/es/permisos-de-conducir/canjes-de-permisos/canjes-de-permisos-extranjeros/": "f61cf2068764afcc",
-  "https://sede.dgt.gob.es/es/permisos-de-conducir/canjes-de-permisos/canjes-de-permisos-extranjeros/extracomunitarios/canje-paises-G3-SL-CP/index.html": "2465ac23bf607920",
-  "https://sede.dgt.gob.es/es/permisos-de-conducir/canjes-de-permisos/canjes-de-permisos-extranjeros/extracomunitarios/canje-paises-G4-CL-CP/": "02e15fa16da34515",
+  "https://sede.dgt.gob.es/es/permisos-de-conducir/canjes-de-permisos/canjes-de-permisos-extranjeros/": "92e35647b97f5711",
+  "https://sede.dgt.gob.es/es/permisos-de-conducir/canjes-de-permisos/canjes-de-permisos-extranjeros/extracomunitarios/canje-paises-G3-SL-CP/index.html": "1edd9a4b9260985b",
+  "https://sede.dgt.gob.es/es/permisos-de-conducir/canjes-de-permisos/canjes-de-permisos-extranjeros/extracomunitarios/canje-paises-G4-CL-CP/": "28c382c71bbde52f",
   "https://transportation.wv.gov/DMV": "76fe85d6bc25d095",
-  "https://universidades.sede.gob.es/procedimientos/portada/ida/3513/idp/1029": "aa1838fb6dfed495",
-  "https://universidades.sede.gob.es/procedimientos/portada/ida/3513/idp/1030": "500ac887ad3dcc57",
-  "https://www.ahpra.gov.au/": "e5876eaef9a4b0e7",
-  "https://www.alea.gov/dps/driver-license": "28ed5fd6d263b8ad",
+  "https://universidades.sede.gob.es/procedimientos/portada/ida/3513/idp/1029": "4d10b56a35043ff8",
+  "https://universidades.sede.gob.es/procedimientos/portada/ida/3513/idp/1030": "354b6dd0c391897f",
+  "https://wisconsindot.gov/": "d5feddb6497413b0",
+  "https://www.ahpra.gov.au/": "a6f76aa457538c67",
+  "https://www.alea.gov/dps/driver-license": "f903425cb05f54db",
   "https://www.anerkennung-in-deutschland.de/": "10728ff475f28e87",
   "https://www.bmv.ohio.gov/": "9bfe7a1bf9f36936",
   "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/documents/education-assessment.html": "ff8b3381c8ace08d",
-  "https://www.cgfns.org/faq/": "59cd4e8797555d55",
-  "https://www.cgfns.org/services/credentials-evaluation/credentials-evaluation-service-professional-report/": "bf695f9328a12dae",
-  "https://www.cgfns.org/support/fee-schedule/": "18187548b41b7f9b",
+  "https://www.cgfns.org/faq/": "335cc8b9552dc579",
+  "https://www.cgfns.org/services/credentials-evaluation/credentials-evaluation-service-professional-report/": "5eb0ecfd409e7978",
+  "https://www.cgfns.org/support/fee-schedule/": "f563adf018d77f57",
   "https://www.cicic.ca/": "f275f1ee2d12ca68",
-  "https://www.ciencia.gob.es/Universidades/validate/equivalencia.html": "1940198f1ba3d907",
-  "https://www.ciencia.gob.es/Universidades/validate/homologacion.html": "9cf68e8ee0243115",
-  "https://www.ciencia.gob.es/Universidades/validate/nuevo_rd.html": "ed0035d1e35893f6",
-  "https://www.ciencia.gob.es/Universidades/validate/tasa.html": "bef7e265baa37da3",
   "https://www.dfa.arkansas.gov/driver-services/": "898744c7fd8e27fe",
   "https://www.dgt.es/nuestros-servicios/permisos-de-conducir/permisos-extranjeros-y-de-fuerzas-y-cuerpos-de-seguridad/canjes-de-permisos/paises-con-convenio-de-canjes/": "bc80d1643d2d62a7",
   "https://www.dgt.es/nuestros-servicios/permisos-de-conducir/permisos-extranjeros-y-de-fuerzas-y-cuerpos-de-seguridad/conducir-con-un-permiso-extranjero/": "5fe9061aeae93975",
   "https://www.dgt.es/nuestros-servicios/permisos-de-conducir/validez-de-tu-permiso-permiso-internacional/": "9b8a388b0c85cd11",
   "https://www.dmv.ca.gov/portal/driver-licenses-identification-cards/driver-licenses-dl/": "b8d73483ec566731",
   "https://www.dmv.pa.gov/": "49c7d3c2fe364467",
-  "https://www.dmv.virginia.gov/": "ccaaeebb5650dbd5",
+  "https://www.dmv.virginia.gov/": "9cd5a5bd432e9b82",
   "https://www.dmv.virginia.gov/licenses-ids/license/applying/exchange-foreign-dl": "916b50cb9579220c",
-  "https://www.dol.wa.gov/": "5f2edce3071d6abe",
+  "https://www.dol.wa.gov/": "1a6959671065bb2b",
   "https://www.dot.nd.gov/driver/driver-license": "6661a128e396eea4",
   "https://www.dot.state.wy.us/home/driver_license_records.html": "7b914bd6bff3e0cf",
-  "https://www.dps.texas.gov/section/driver-license": "366c67dddbccf7f0",
+  "https://www.dps.texas.gov/section/driver-license": "f340c06955e4fe4c",
   "https://www.dps.texas.gov/section/driver-license/moving-texas-guide-driver-licenses-and-ids": "91a07bf107824cd9",
   "https://www.driverservicebureau.dps.ms.gov/": "58b41977a6e72937",
   "https://www.ece.org/": "92693eccd3c601e9",
@@ -973,7 +1013,7 @@
   "https://www.enic.org.uk/individuals/statement-of-comparability/documents-you-need": "687bd336cd4803e8",
   "https://www.expresslane.org/": "4534b0c9ae21d6d4",
   "https://www.flhsmv.gov/": "1a1bb2cf60a73ffc",
-  "https://www.flhsmv.gov/driver-licenses-id-cards/driver-license-exams/": "3718bd7f9c619236",
+  "https://www.flhsmv.gov/driver-licenses-id-cards/driver-license-exams/": "679aaf7696eef750",
   "https://www.gob.mx/public/tramites/detalleTramite.xhtml?homoclave=SEP-18-019": "0968a1fc6ad9dc1d",
   "https://www.gob.mx/sep/acciones-y-programas/revalidacion-de-estudios-del-tipo-superior-sep-18-019": "1497c73889c2b507",
   "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41": "124580b9ebd30f1b",
@@ -985,19 +1025,20 @@
   "https://www.hcch.net/en/instruments/conventions/status-table/authority/?sid=78&cid=41": "75882d7bc5545f78",
   "https://www.hcch.net/en/instruments/conventions/status-table/authority/?sid=90&cid=41": "15c41730a28573e1",
   "https://www.hcch.net/en/instruments/conventions/status-table/authority/?sid=92&cid=41": "9e0fbff1ddd69961",
-  "https://www.in.gov/bmv/": "40b4c057a7b8fed8",
+  "https://www.in.gov/bmv/": "939d72f522341094",
   "https://www.ksrevenue.gov/dovindex.html": "35d308a0bbbbd26a",
   "https://www.maine.gov/sos/bmv/": "f07e1d4d2e7c5ebc",
-  "https://www.mvd.newmexico.gov/": "14e28e8c5e1c8173",
-  "https://www.ncdot.gov/dmv/": "38f3eab3809968fa",
-  "https://www.nj.gov/mvc/": "6095b56077cfa79a",
+  "https://www.mvd.newmexico.gov/": "b6ced06dd53bb73b",
+  "https://www.ncdot.gov/dmv/": "86d4937c41caaa22",
+  "https://www.nh.gov/safety/divisions/dmv/": "ad5641a7533e266c",
+  "https://www.nj.gov/mvc/": "da816cad5b015b9f",
   "https://www.nmc.org.uk/registration/joining-the-register/": "191525290d060518",
   "https://www.oregon.gov/odot/dmv": "561d2c7df247d334",
-  "https://www.scdmvonline.com/": "51ccbff724003adf",
+  "https://www.sanidad.gob.es/": "6c03563dc16ff4ac",
+  "https://www.scdmvonline.com/": "9658e31bac09a8cb",
   "https://www.sd.gov/dps?id=kb_article_view&sysparm_article=KB0043703": "af32c6c29a053d3e",
-  "https://www.tn.gov/safety/driver-services.html": "9e2df3fb7263e8b1",
-  "https://www.vetassess.com.au/": "616199bff43729fc",
-  "https://www.wes.org/": "1ef15d2c9c5232b6",
-  "https://zab.kmk.org/de/zeugnisbewertung": "c20ba81b9959a20d"
+  "https://www.vetassess.com.au/": "fc3be3766377da42",
+  "https://www.wes.org/": "c8ca369f0930b0a3",
+  "https://zab.kmk.org/de/zeugnisbewertung": "0d6ab9f2d01f1c8e"
  }
 }

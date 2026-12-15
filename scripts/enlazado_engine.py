@@ -53,7 +53,43 @@ def bloque(lang, dest, propia=""):
     return f'<div class="c" data-rel="1" style="margin:18px 0"><h2 style="margin-top:0">{tit}</h2>{a}</div>\n'
 
 
+CTA_MID = {"es": ("📋 <b>Convierte esta guía en tu plan.</b> Crea gratis tu espacio: pasos en orden, tu lista de documentos y avisos cuando cambie algo.", "Crear mi plan gratis"),
+           "en": ("📋 <b>Turn this guide into your plan.</b> Create your free space: steps in order, your document checklist and alerts when something changes.", "Create my free plan")}
+
+
+def cta_mitad(p, lang):
+    """Llamada a la acción a mitad de las guías largas (propuesta de Puente, revisada por Claude 15/12)."""
+    s = open(p, encoding="utf-8").read()
+    s0 = re.sub(r'<div class="c" data-cta-mid="1".*?</div>\n?', "", s, count=1, flags=re.S)
+    if 'name="robots" content="noindex' in s0 or "<main" not in s0:
+        return False, False
+    main = s0[s0.index("<main"):s0.index("</main>")] if "</main>" in s0 else ""
+    palabras = len(re.sub(r"<[^>]+>", " ", main).split())
+    if palabras < 900:
+        new = s0
+    else:
+        h2 = [m.start() for m in re.finditer(r"<h2[ >]", s0)]
+        if len(h2) < 2:
+            new = s0
+        else:
+            mid = s0.index("<main") + len(s0[s0.index("<main"):s0.index("</main>")]) // 2
+            pos = min(h2, key=lambda x: abs(x - mid))
+            txt, boton = CTA_MID[lang]
+            caja = (f'<div class="c" data-cta-mid="1" style="margin:18px 0;border-left:3px solid var(--acc)">{txt} '
+                    f'<a class="btn p" href="../../?lang={lang}#cuenta">{boton}</a></div>\n')
+            new = s0[:pos] + caja + s0[pos:]
+    if new != s:
+        with open(p, "w", encoding="utf-8") as f:
+            f.write(new)
+    return "data-cta-mid" in new, new != s
+
+
 def main():
+    con_cta = 0
+    for lang in ("es", "en"):
+        for p in sorted(glob.glob(os.path.join(ROOT, "guias", lang, "*.html"))):
+            puesto, _ = cta_mitad(p, lang)
+            con_cta += puesto
     puestos, cambiados = 0, 0
     for lang, patron, hub in (("es", r"^de-.+-a-(.+)\.html$", HUB_ES), ("en", r"^from-.+-to-(.+)\.html$", HUB_EN)):
         for p in sorted(glob.glob(os.path.join(ROOT, "guias", lang, "*.html"))):
@@ -84,7 +120,7 @@ def main():
     st["engines"] = eng
     with open(st_path, "w", encoding="utf-8") as f:
         json.dump(st, f, ensure_ascii=False, indent=1)
-    print(f"Enlazado: {puestos} guías con bloque, {cambiados} actualizadas")
+    print(f"Enlazado: {puestos} guías con bloque, {cambiados} actualizadas · {con_cta} guías largas con llamada a mitad de página")
 
 
 if __name__ == "__main__":

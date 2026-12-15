@@ -52,6 +52,7 @@ jobs:
         run: python motores/ejecutar.py
       - name: Guardar resultados (reintenta si otro motor subio algo a la vez)
         run: |
+          python scripts/guardia_js.py
           git config user.name "motores-Meridiano"
           git config user.email "motores@users.noreply.github.com"
           git add -A

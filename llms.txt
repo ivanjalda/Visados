@@ -1,0 +1,20 @@
+# VisaGlobo
+
+> Guías de visados y residencia con enlaces oficiales, derechos del inmigrante, directorios de abogados y ayuda gratuita, noticias diarias y comunidad. En español e inglés.
+
+VisaGlobo (https://visaglobo.com/) is a website of Community16 LLC, available in Spanish and English.
+
+## Main pages
+- [VisaGlobo · Visados, residencia y derechos del inmigrante](https://visaglobo.com/)
+- [Guides to move abroad legally, country by country | VisaGlobo](https://visaglobo.com/guias/en/index.html)
+- [Guías para emigrar legalmente, país por país | VisaGlobo](https://visaglobo.com/guias/es/index.html)
+
+## Site map
+- [Mapa del sitio · Site map](https://visaglobo.com/mapa-web.html)
+- [XML sitemap](https://visaglobo.com/sitemap.xml)
+
+## Optional
+- [Política de privacidad | VisaGlobo](https://visaglobo.com/privacidad.html)
+- [Privacy policy | VisaGlobo](https://visaglobo.com/privacy.html)
+- [Condiciones de uso y aviso legal | VisaGlobo](https://visaglobo.com/condiciones.html)
+- [Terms of use and legal notice | VisaGlobo](https://visaglobo.com/terms.html)

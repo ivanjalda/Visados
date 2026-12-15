@@ -5,3 +5,4 @@ Disallow: /motores/
 Allow: /
 
 Sitemap: https://visaglobo.com/sitemap.xml
+Sitemap: https://visaglobo.com/sitemap-c16.xml

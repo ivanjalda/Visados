@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T15:50:15.931588+00:00",
+ "updated": "2026-12-15T16:51:18.912579+00:00",
  "sources": {
   "US": "https://www.federalregister.gov/",
   "ES": "https://www.boe.es/"
@@ -198,9 +198,7 @@
   ],
   "ok": true,
   "checked": "2026-12-15",
-  "new_today": [
-   "BOE-B-2026-41098"
-  ]
+  "new_today": []
  },
  "plazos": [],
  "tps": {

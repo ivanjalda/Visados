@@ -1,17 +1,10 @@
 {
- "updated": "2026-12-15T15:50:25.683295+00:00",
+ "updated": "2026-12-15T16:52:09.392539+00:00",
  "broken_streak": {},
- "fixes": [
-  "Enlace recuperado y visible de nuevo: https://www.gob.mx/public/tramites/detalleTramite.xhtml?homoclave=SEGOB-2021-069-009-A"
- ],
+ "fixes": [],
  "warnings": [],
  "live": true,
  "history": [
-  {
-   "date": "2026-12-07",
-   "fixes": 0,
-   "warnings": 0
-  },
   {
    "date": "2026-12-08",
    "fixes": 1,
@@ -155,6 +148,11 @@
   {
    "date": "2026-12-15",
    "fixes": 1,
+   "warnings": 0
+  },
+  {
+   "date": "2026-12-15",
+   "fixes": 0,
    "warnings": 0
   }
  ]

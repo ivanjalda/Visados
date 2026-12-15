@@ -1,29 +1,7 @@
 {
- "actualizado": "2026-12-13T21:44:27.082129+00:00",
+ "actualizado": "2026-12-15T01:52:10.672336+00:00",
  "regla": "auto_con_veto_2h",
  "posts": [
-  {
-   "id": "2026-12-13-homologa",
-   "date": "2026-12-13",
-   "kind": "homologa",
-   "image_es": "social/q-2026-12-13-es.png",
-   "image_en": "social/q-2026-12-13-en.png",
-   "caption_es": "Canadá ya acepta la apostilla\n\nEl Convenio de la Apostilla entró en vigor para Canadá el 11 de enero de 2024, según la tabla de la HCCH. Verifica siempre la fuente oficial.\n\n👉 https://visaglobo.com/guias/es/homologar-titulo-y-carnet.html\n\n#emigrar #inmigracion #visados #latinosenusa #residencia",
-   "caption_en": "Canada now accepts the apostille\n\nThe Apostille Convention entered into force for Canada on 11 January 2024, according to the HCCH table. Always check the official source.\n\n👉 https://visaglobo.com/guias/en/validate-degree-and-license.html\n\n#immigration #moveabroad #visa #immigrants #newcomers",
-   "revisado": true,
-   "estado": {}
-  },
-  {
-   "id": "2026-12-14-tip",
-   "date": "2026-12-14",
-   "kind": "tip",
-   "image_es": "social/q-2026-12-14-es.png",
-   "image_en": "social/q-2026-12-14-en.png",
-   "caption_es": "Agiliza tus trámites\n\nComprueba la validez del pasaporte: muchos países piden 3 a 6 meses más allá de la estancia.\n\n👉 https://visaglobo.com/?lang=es#recursos\n\n#emigrar #inmigracion #visados #latinosenusa #residencia",
-   "caption_en": "Speed up your paperwork\n\nCheck passport validity: many countries require 3 to 6 months beyond your stay.\n\n👉 https://visaglobo.com/?lang=en#recursos\n\n#immigration #moveabroad #visa #immigrants #newcomers",
-   "revisado": true,
-   "estado": {}
-  },
   {
    "id": "2026-12-15-hub",
    "date": "2026-12-15",
@@ -41,8 +19,8 @@
    "kind": "news",
    "image_es": "social/q-2026-12-16-es.png",
    "image_en": "social/q-2026-12-16-en.png",
-   "caption_es": "How the government has gripped the migration system in 6 charts\n\nFuente: GOV.UK. Resumen y guías oficiales en nuestra web.\n\n👉 https://visaglobo.com/?lang=es\n\n#emigrar #inmigracion #visados #latinosenusa #residencia",
-   "caption_en": "How the government has gripped the migration system in 6 charts\n\nSource: GOV.UK. Summary and official guides on our site.\n\n👉 https://visaglobo.com/?lang=en\n\n#immigration #moveabroad #visa #immigrants #newcomers",
+   "caption_es": "PP derogará la Ley de Memoria Democrática - Parainmigrantes\n\nFuente: Parainmigrantes. Resumen y guías oficiales en nuestra web.\n\n👉 https://visaglobo.com/?lang=es\n\n#emigrar #inmigracion #visados #latinosenusa #residencia",
+   "caption_en": "PP derogará la Ley de Memoria Democrática - Parainmigrantes\n\nSource: Parainmigrantes. Summary and official guides on our site.\n\n👉 https://visaglobo.com/?lang=en\n\n#immigration #moveabroad #visa #immigrants #newcomers",
    "revisado": true,
    "estado": {}
   },
@@ -151,8 +129,30 @@
    "kind": "news",
    "image_es": "social/q-2026-12-26-es.png",
    "image_en": "social/q-2026-12-26-en.png",
-   "caption_es": "Home Secretary unveils new rules for migrants settling in the UK\n\nFuente: GOV.UK. Resumen y guías oficiales en nuestra web.\n\n👉 https://visaglobo.com/?lang=es\n\n#emigrar #inmigracion #visados #latinosenusa #residencia",
-   "caption_en": "Home Secretary unveils new rules for migrants settling in the UK\n\nSource: GOV.UK. Summary and official guides on our site.\n\n👉 https://visaglobo.com/?lang=en\n\n#immigration #moveabroad #visa #immigrants #newcomers",
+   "caption_es": "Changes to UK visa and settlement rules after the 2025 immigration white paper - The House of Commons Library\n\nFuente: The House of Commons Library. Resumen y guías oficiales en nuestra web.\n\n👉 https://visaglobo.com/?lang=es\n\n#emigrar #inmigracion #visados #latinosenusa #residencia",
+   "caption_en": "Changes to UK visa and settlement rules after the 2025 immigration white paper - The House of Commons Library\n\nSource: The House of Commons Library. Summary and official guides on our site.\n\n👉 https://visaglobo.com/?lang=en\n\n#immigration #moveabroad #visa #immigrants #newcomers",
+   "revisado": true,
+   "estado": {}
+  },
+  {
+   "id": "2026-12-27-hub",
+   "date": "2026-12-27",
+   "kind": "hub",
+   "image_es": "social/q-2026-12-27-es.png",
+   "image_en": "social/q-2026-12-27-en.png",
+   "caption_es": "Emigrar a Estados Unidos: la guía completa\n\nVías legales, documentos al llegar, dónde dormir los primeros días y tus derechos. Con enlaces oficiales.\n\n👉 https://visaglobo.com/guias/es/emigrar-a-estados-unidos.html\n\n#emigrar #inmigracion #visados #latinosenusa #residencia",
+   "caption_en": "Moving to the United States: the complete guide\n\nLegal routes, documents on arrival, where to sleep the first days and your rights. With official links.\n\n👉 https://visaglobo.com/guias/en/move-to-united-states.html\n\n#immigration #moveabroad #visa #immigrants #newcomers",
+   "revisado": true,
+   "estado": {}
+  },
+  {
+   "id": "2026-12-28-right",
+   "date": "2026-12-28",
+   "kind": "right",
+   "image_es": "social/q-2026-12-28-es.png",
+   "image_en": "social/q-2026-12-28-en.png",
+   "caption_es": "Declaración Universal de los Derechos Humanos (art. 13 y 14)\n\nDerecho a salir de cualquier país, incluido el propio, y a buscar asilo en caso de persecución.\n\n👉 https://visaglobo.com/?lang=es#derechos\n\n#emigrar #inmigracion #visados #latinosenusa #residencia",
+   "caption_en": "Universal Declaration of Human Rights (arts. 13 and 14)\n\nRight to leave any country, including your own, and to seek asylum from persecution.\n\n👉 https://visaglobo.com/?lang=en#derechos\n\n#immigration #moveabroad #visa #immigrants #newcomers",
    "revisado": true,
    "estado": {}
   }

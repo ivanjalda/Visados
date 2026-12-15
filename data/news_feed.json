@@ -1,11 +1,50 @@
 {
- "updated": "2026-12-13T21:42:38.417649+00:00",
+ "updated": "2026-12-15T01:51:43.821809+00:00",
  "stale": false,
- "errors": [
-  "Google News (es): HTTPError",
-  "Google News (en): HTTPError"
- ],
+ "errors": [],
  "items": [
+  {
+   "title": "‘They moved the goalposts’: how UK plans to change immigration rules are putting lives on hold - The Guardian",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYktleHkzaDVjZ253NFFFeW5pNDhLczMxMDVUQU00VzJVVUg5SWJjMThNOC0wOEp0dGFQaVd3YnhHWmVkaXFpd3FLSFZTWmJpZW80VGpNeDdva0tFc3ZLR0Ffd1J5ZFBwMkpTd1FwbDRMdEdFdGtNWVhtUFRyN0FwcGViZGZhd3p2WEYtcWZFdWduTWdmWFdTR05xNWFGbTFtMmc?oc=5",
+   "date": "Fri, 11 Dec 2026 18:35:00 GMT",
+   "lang": "en",
+   "source": "The Guardian"
+  },
+  {
+   "title": "Changes to UK visa and settlement rules after the 2025 immigration white paper - The House of Commons Library",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBXb3hZSG02UTNOZXFvbVV6aHdkZ1FBcTI5QmlrYnFCX0ZnQ0MyOGFULTlkZ2N1UGloZHd3N0xkT3J6VE1KRFdfN3RxLVV5Q3BEbmhwTVJ2Zld6M2owTTNuZDZnQVZ3cXp5X0ktakVGUEJna29h?oc=5",
+   "date": "Fri, 11 Dec 2026 08:00:00 GMT",
+   "lang": "en",
+   "source": "The House of Commons Library"
+  },
+  {
+   "title": "This Week in Immigration: December 11, 2026 - Boundless Immigration",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9RZUxCTVA5X1pNZllKOHAxcV9WSkQ4NGJPQ1BzMTBzZGFBbWFWdnFQcnd2dE9rS0Z2V0U5ODUyRDc1eFE1RXpES09aaEVURG5PQzJza2VuOWZsZFdYMUNSalM4b0RQa0ljMF93a09Fckctdw?oc=5",
+   "date": "Fri, 11 Dec 2026 08:00:00 GMT",
+   "lang": "en",
+   "source": "Boundless Immigration"
+  },
+  {
+   "title": "La administración Trump endurece las reglas salariales para empresas que contraten trabajadores extranjeros con visa H-1B - Univision",
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPdnBjOTcwMTlRdzB3amVVOEItTnJaYVlTUjJ5QXhZaGd1T1hVb0RKLTJZamw2ZlVnTzBUZ1VRcDNyQzlCOWUyY213VWhpb0xDaUJlOFc3YmZVbjFCREk1QjNtQ2tVV25ULWRjdUZrY0Qtb1U3bTBvcnh4Yk14Z1c5S09XYXFhMV9vR05uRFRVT1FhSkcwcjdQZGwwQlphTDdTeXpZUk1wZnowX2w2Ny16Znh6X0pmd1gzX3EyQmJsekVFX1BJbkJfNHRoWWtSZlNtRDRlVzZkS1g2WkZLa2M2WFluXzNWMkFxNFRRTFhJV2NteTEtSXdRNnpkUEE?oc=5",
+   "date": "Fri, 11 Dec 2026 07:23:41 GMT",
+   "lang": "es",
+   "source": "Univision"
+  },
+  {
+   "title": "United Kingdom: New Immigration Rules Introduce Phased Settlement Reforms, Revised Temporary Shortage List and Transitional Protections - Fragomen",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQNW9SYWxtRHQwZkJYQ2o0X01fZ0lWMXE0aXdleXlsTDRDUHdRbHJUeWF5bEU2a055LUNXYklNakxQX3dINjZMQUszMTg3Y0ZWWThOT1Bpd3o0QlExM0VZUEoybWxuX3I5R1d5Qk8yWEwxQnhmZ09Zc0RGM09OOEZMclJTd21mblFpRVlfb2NROVFUbENCR3VIMjE0bkxlc2o3enBkQ21yQXN0aEVsMG9IcG1ScU12OE9QWkNKdmUzUFR6ZGZRMm1uQU5HY2QwMzFwdGZUWjJGMFhtTWFzY2RKREhmMUZnc3kyV0NaNC1rUnkxV1lnY0ItZ01TZGF5eWdVU3c?oc=5",
+   "date": "Thu, 10 Dec 2026 20:36:31 GMT",
+   "lang": "en",
+   "source": "Fragomen"
+  },
+  {
+   "title": "December Statement of Changes: new UK settlement rules for Skilled Workers - Vanessa Ganguin Immigration Law",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNzlCYjVzNjFRdm1Sb3Y3SEpUYmdFUXpBSUY3SjRHcHltYXJhMmowOE13WVRDZy0tREI2bnBIUWFJTHJRY29KMTBWcFpKU0wxR0E1U1NjeFJEV0c0WFJqM283d25MSDRnb05hT2pxZWFRdEl2aWNiQkhvbUdhLVFTSnktNnFTQjZRTEdEN19HRElrWU1kM2dVcHJUNWNLRDlkU051R2FZekFjRlFtREtV?oc=5",
+   "date": "Thu, 10 Dec 2026 18:36:03 GMT",
+   "lang": "en",
+   "source": "Vanessa Ganguin Immigration Law"
+  },
   {
    "title": "Overseas recruitment tightened as government restores fairness to migration system",
    "url": "https://www.gov.uk/government/news/overseas-recruitment-tightened-as-government-restores-fairness-to-migration-system",
@@ -21,6 +60,34 @@
    "source": "GOV.UK"
   },
   {
+   "title": "New statement of changes to the Immigration Rules introduces first phase of Earned Settlement reforms - Electronic Immigration Network",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZHc3ZmZ3OWsxRFlBdGRpSFdLMHNFam9pZ3g0NTdUOFVoTjlKRk5VSVljQThZNFVXLURzcG1Bczd4eHZqbGJsWHYzcTFyOG04MVQ1elFoU3pKcksyeHQ0aEZhNGdtY3hZZi1aX0c5a2JNTlhOTVNmdkJRN0tRZTBlazc3bUpaSXhUdEVBem5LcWN4b0FDaW9UbTJLcUs5aVYwejVZaHNoR1R2MV9LMVMxSzNiVGlmZG8?oc=5",
+   "date": "Thu, 10 Dec 2026 11:29:15 GMT",
+   "lang": "en",
+   "source": "Electronic Immigration Network"
+  },
+  {
+   "title": "PP derogará la Ley de Memoria Democrática - Parainmigrantes",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1XWHNlZXZYVFM2MHVqU3ZsS3lUSnQ0MU5nZHpRckw3WFhQUFVsdDBpdU05bkxZYVRRN0dPMjJhOWVkZnV6YzJTWmZsc3RfcVJIa1FzX3ZaM09NaWM4QUh5NHBSTWEtZU81MXphUGY3YndCUno2MmY4b3lQcw?oc=5",
+   "date": "Wed, 09 Dec 2026 07:03:00 GMT",
+   "lang": "es",
+   "source": "Parainmigrantes"
+  },
+  {
+   "title": "«¿Tiene intención de respetar nuestras leyes?»: la nueva pregunta que espera a los viajeros en Japón - VisasNews",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQXlTbS1tbHBNNkh1Mm9WY0tXQkl6dU5KTlJrUUw2Z2pMdmRwc09DMXF0c3hONEswRkJKZ21zNFdSRHV0WGdyUm9tM1hSLXdSdjY0ZkJqV2NBVS1FRG5WdXJ4X2Z4dTFPQjNfTzBTRG5ITnhNZm43NkFMYXdjRzFldWp3LVNMQmdrX3ZSMVl1SnVKc2tMYTUxd3d3Q1NvMEQzck5TSHVKeEZsVWhpWTRseFR0M3dOUWZPdEpLTzBn?oc=5",
+   "date": "Tue, 08 Dec 2026 10:20:41 GMT",
+   "lang": "es",
+   "source": "VisasNews"
+  },
+  {
+   "title": "Mamdani convence a Trump para que otorgue visas a los familiares del derrumbe en Brooklyn y del migrante chino atacado en el metro - EL PAÍS",
+   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQTE52MC1QNDUzdFBidUJLRkE4MWNUZUxQVDgwei1SOWZyX2VuVFB4cVV2M0N3Z090Sk1oLWRvdGhsN19hVk1WMTM5a0tMTkN0RFY1VkpYX203UnpSdjJDM1lKM1Z3TjRnNWs0RGhYQ2l1NWVGZmhhdXpycWQxa0RsWWpCd3hDR0RCSEFwVWZLMUhKN0xxazU2SHhwVkc3ZXAybThsUjQxb0NGQmt3dUpqYng4dDJCWVR6clc0UnFQS2ZxMG1BSDhFMElMVVZ3U1VjVlJ2T1pmWmRoQUp6Vzhham1ULTFFTGxLUXBHZUhUUmxXS0ZyUlg0WFYtREdFY2p2d3Q5THplOGc2Z9IBngJBVV95cUxQQWdfOFBEeXBDSXlVYkRDUlFyRGRUWmRROFdiTUxUQ2dRUUk0WFUyUHBOSEJwdkFuc0RDLVV5eS1OVUx3LWd3M0VYaFBBR1FBQk1STm5fajBaWm5aQnVid3RPT3ZzN3hERnl4VGp6bHBibVJYQm1UdndnaTBmdWZhREtlOGZzNDJqVXJsekp5SURaLUtBUzVVT0xHM194UVB6VWNSMXUxZzY5Rmo4ckdWQmhhOTY0QnNtTFF4SEZkaUVPUTkxU2pNYWVfOWRVdWRFdHpVYThfcDJxYXhtNTk3N05hN3VZQ0xxekl6ZnZhSVpmeU52Q19kMzRmREJtanVRNGNhb1E4TEZPdlllUWh1cVI5VmVHOWtSbHd2MzhB?oc=5",
+   "date": "Mon, 07 Dec 2026 23:43:29 GMT",
+   "lang": "es",
+   "source": "EL PAÍS"
+  },
+  {
    "title": "Buckinghamshire New University’s student sponsor licence revoked",
    "url": "https://www.gov.uk/government/news/buckinghamshire-new-universitys-student-sponsor-licence-revoked",
    "date": "2026-12-03T13:01:00+00:00",
@@ -28,11 +95,151 @@
    "source": "GOV.UK"
   },
   {
+   "title": "Green Card en EEUU: estas son las nuevas fechas de prioridad que deben revisar familiares y trabajadores en diciembre - Infobae",
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNcW9BQ1c0bE00Q0MwSkpueWM2TEkzYlQydG5JX1NKLXcxOXNoTzczWnRCTHQ4bk1tdUFXRkFLem1fcFBGbllVbjdydWlZalJOWmhfa0ZydGFUb1M4TC1obWVmYVhoWUcyZ0RJLWhZLU9IVS1rNzhuSXF5Qm9Td0N4dmtoWlNnRjFYUGItVklVRm1Wc3BRT0tSM2NsTTdzS2M0XzhIRTZkby1STGlXOVVkU2tvZXhfMWZ2dXUwS1VIcTJuTlRmQmxKWEZMUW1fMGM1NjZUcDVJZHpDQl92V1RzdnZvTDNqZDR4cEFxaEQzQms3eXRGRnJtNFpFRdIBlgJBVV95cUxNRDFURWFac2dteWhVMExvYjNzamVjV1YyYnRPa1ZZQnB5UkItYWVfaHctQzVkdS1jTU5FLXdPU0ZKazQyRVRvbWYyVlN0dzJpVURRNkpDQmJaNi1oQ1pBdE05NkJWN211OHZKUFpWM1d4TmZmVWdCa2pkRUJ3UjNkRlpSVFJSVzlsVlM3Zjh3aU8tMXFJQndZaXlmU05HZHJlZlBvN3NRYnkxR3ItdHNDaEFQc3RVeUJIQ0Zwdno1dGtyV0hMYTJMUFljeWluY05hNnJCSC1hZUxJZTYxc2EtSzU3b0NvSG0xTmRiU3pkbS1HZjBKWExkM3JnMFNJQ0NGbzg1ekFSS1JHZVRUaHRpOG5pOEpBUQ?oc=5",
+   "date": "Thu, 03 Dec 2026 08:00:00 GMT",
+   "lang": "es",
+   "source": "Infobae"
+  },
+  {
+   "title": "Entran en vigor en EE.UU. las nuevas tarifas de la visa EB-5 para inmigrantes inversionistas - CiberCuba",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVF83dzVKSnZRV0M5U0NxcG9IT3U5X1Q0SU04ajE0T1RfWDlvbW5rS1R1YWJTRUJxWWpNMS11dmVsQzc2WmdWNERLTndTVlFkb0NrWmxLNkQ5Ql90RzM2dC1Wd1Q4QUMwNEJJYmJoY2ZrSC0xamJJU2xBZXBtS1dLQmFOcVNvQ0Z3aFlfX2JYTzF5dXFLU0g1N01VajdybVdMclowMmRhMFI3Mi1sMHNQUDJvNDVKMHPSAbcBQVVfeXFMTlRfN3c1Skp2UVdDOVNDcXBvSE91OV9UNElNOGoxNE9UX1g5b21ua0tUdWFiU0VCcVlqTTEtdXZlbEM3NlpnVjRES053U1ZRZG9Da1psSzZEOUJfdEczNnQtVndUOEFDMDRCSWJiaGNma0gtMWpiSVNsQWVwbUtXS0JhTnFTb0NGd2hZX19iWE8xeXVxS1NINTdNVWo3cm1XTHJaMDJkYTBSNzItbDBzUFAybzQ1SjBz?oc=5",
+   "date": "Tue, 01 Dec 2026 08:00:00 GMT",
+   "lang": "es",
+   "source": "CiberCuba"
+  },
+  {
+   "title": "Jueza federal anula suspensión de visas de inmigrantes para 75 países - Jambalaya News Louisiana",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNWjlWdHZyZm9UMVV2a3ZjdTRackxQRkMyR2RvQ3ZBcTFYYWJhYlR0bTZNY1lsc2tzelE2c1Q4bnVzVWZWWkhPUXBnUzlZUjNHS0daYWdaQXBaN0U2NXVOME5XR3ZORDhRNHVCOXdBbDI1bVpuNTVyWGg5NXgzYlhsMlhzZ2FCR0ItS2FLT2IzeVBudGlDYXBDSlJ0NEFUYy1LXzFCazNUcWRrM0NkMVBwQjJrVDdoOW96VnVVOUlDOFdyU2lkS2VQMld1Z25iUlZsRmpZSQ?oc=5",
+   "date": "Tue, 01 Dec 2026 08:00:00 GMT",
+   "lang": "es",
+   "source": "Jambalaya News Louisiana"
+  },
+  {
+   "title": "El Congreso debate la \"Ley de la Dignidad\", que podría otorgar tarjetas de residencia permanente en medio de las conversaciones sobre la reforma migratoria. - The Haitian Times",
+   "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQUWRnWlA4bUlVT1VWbURxbWtGSmoyUXhwQ2R1Y0xwSXlFemdndUNqd0JCdTVKUjFid1dpMy1rMGxDS3dMZlJ0MUNfUVJLSWR2ZlZRcEV6V09vc2dSMzlWekpqTGxvd2lfd2pQQW5JNEtsNjlqZmNRc0RWNE1ZcF9yRURRbFRuT3p3ZGktUmYzZ1Z6OW9JYTFMQ3E3YW5XVVBSTVNVNV95bThSXy1qQl81eVFWSmsta0pKNmVKSlFQaHlZX2hXd3J0eW5ycU11YXFFV09Mclp4RUd1dlFyb2NSYXpwdjNHT241T1ZMUFdmaEJYSXJEa1o5MVJHQnZlZUlsZUVOYUZWaUpXU3hhUzh4SWticVA4X2JEZWtOUTNDdzlOMmU0V19LWGdWaGV4aERn?oc=5",
+   "date": "Mon, 30 Nov 2026 20:58:49 GMT",
+   "lang": "es",
+   "source": "The Haitian Times"
+  },
+  {
+   "title": "Immigration changes will reset my clock to zero - BBC",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9vb29yYUQ0S0ZGU0dxM0RUQWFGZGp6RTFtVlFnTWthVGVOMFhfSkZLSHZlNVhMSU9WUUNVZEg4YzBLbVBDZHdKbUZnQnNrQk5mRW1fS1FMXzQ4MGM?oc=5",
+   "date": "Mon, 30 Nov 2026 08:00:00 GMT",
+   "lang": "en",
+   "source": "BBC"
+  },
+  {
    "title": "How the government has gripped the migration system in 6 charts",
    "url": "https://www.gov.uk/government/news/how-the-government-has-gripped-the-migration-system-in-6-charts",
    "date": "2026-11-26T15:07:00+00:00",
    "lang": "en",
    "source": "GOV.UK"
+  },
+  {
+   "title": "Ejército en la frontera y visados por puntos: ¿qué propone cada partido sobre inmigración? - La Vanguardia",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOYWFzTmlUYTk1R2Y5VldGaGVRVkJ5TVUyUkc1bklfVUthdHBZYTB6SzJOZkh5bFJKZ3BUeDlNbHdOTGtrOHdyS0xEV2lvX0o4bEtRNVBTSTVrNzhPSXdCYnZ6U1RCQVpsVm95czhkcGVtd3hXVXhMSmtHQVlQNWZOQ1lGTk90UG4tQXQ5Wjd0bGV0REZKakQxOTdkZDZEZ0dwcUhVN2N4SWFQeHRmNWNQWWZlSDhoSm1jeS1nT2U4WWJZdHJHUTZkREl3Y9IB0AFBVV95cUxPanV4aEJEMUF1dmk2WXMweTNmeXFKR0JxcVJqOEswX3oyWVJyX0ljcFdEdjlIX0RLQWtJcURTaS1pak5HYWttTk1DZHhnNDZscWJHbFYtcmFGYlJpZTNRMmFjMjVKb0lFN19xcko1LU1kY1pBdXBjdkJsSDh5YnBwRUg0dlhnMHhkOVFmRHFKdzB0anIySFJFRjkzQ2lZYmRHbk5za0pKOUZPU2hCY1QwMWhnTmhKVmtpaXRwNWV4MzAySEY1Ums2WWJzV0xZOFgt?oc=5",
+   "date": "Wed, 25 Nov 2026 08:00:00 GMT",
+   "lang": "es",
+   "source": "La Vanguardia"
+  },
+  {
+   "title": "¿Qué pasará con la inmigración? Los planes de los partidos para el 29N - Euronews.com",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZGpiXzJxa0tQQUZ1NDhDYmRGOG9aT2gyWGJvYWRRZnlHQ2N2SmM5UlNhdmd3MG5CNHgza2ZadXlyc094VTY3azFxaFFybWxaNUptcmhRdGw1WXlUWTFYYmVqVzAtVW5xWktIYm1IWml3d0JVZzFoUmhVYjZUX29zUmpLWnhkRnhpUkhMN1ZzVm5WUFlNcVE?oc=5",
+   "date": "Mon, 23 Nov 2026 08:00:00 GMT",
+   "lang": "es",
+   "source": "Euronews.com"
+  },
+  {
+   "title": "Inmigración, un debate candente con Ceuta de fondo - La Tribuna de Ciudad Real",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdzFvT3U0a2VPLWZaY1AxdUJFX25MLWlLY1hKWHlYSzN4UXk5NkFkQXRydzEzYnY3Mmh3YjZQOFp5ZzlCX2FHb3YxcUZGQUlaWFhkQVhzMndMRk5QWE4yREU5ZW5JTDM1aU5HUTlYVE5vbDVTdEhFMzRMME50a1hZLXlTdHBwa25yQ2VDMUJRbEUtSkVqcHk2VHVrUEtvYS1DWnZSOXphVmtQNWdVV01YclRHaEJfS05seFEtSENFa3hVSjdidFF0b3Y4bWR1eXZ6NkU5ag?oc=5",
+   "date": "Mon, 23 Nov 2026 08:00:00 GMT",
+   "lang": "es",
+   "source": "La Tribuna de Ciudad Real"
+  },
+  {
+   "title": "Un estudiante español de 22 años es detenido por el ICE en EEUU - El Mundo",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1oVllQN0VROF9XZ0NzUXgxOWxrSl9yNkNpNkhLUlo5QTVyakU2aXJxQXpqOGo3UF9sTFVLbWJ4V0MwMHVLZ2VHUmZDWkdMcWdZalJEM1NsSFR6MGM3MTRtdEdrMFF2M3dNdDRWajJiNVc4Z1RMWmp3YmV6emnSAXxBVV95cUxPclJnbVNscTJYOXlySm5rUC1RWG5QNm9PM0tQMHd5LVk0dDZON3p2SEZZNDlkbDQtbHAtblR6WVpXbm84d093VDVRWUJrOG15a1I3a2ZqREVFSjBjSWRJVi13d3NvdWU3ZFVOLWRBcXlKMzE1RHJkXzNaZGZB?oc=5",
+   "date": "Mon, 23 Nov 2026 08:00:00 GMT",
+   "lang": "es",
+   "source": "El Mundo"
+  },
+  {
+   "title": "H-1B Visa Workers Are Fed Up and Abandoning American Tech Jobs - Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRm9XeVRwWXJ0ZzVzNmw3eklTY05RMWVLdFJ0U0RJb3lCSk14VDhVaFRKbGJlNDFuemRqRFJ4YnZ1WHl3MHM5YVNtaUJHYWxWTnVGOE85cUxKX1MtRnBIWWNuMjVFQkd1MXRZNjViclQ3VHN1bmF2Wl9Sd3ZLZVhjc1E5RzQ4M3ZmcHk3MTMyY3lGU05IMFp5Ny1hbWFvZjhNM3hzQVZqUV9jeVN3MVFaNG40SkU?oc=5",
+   "date": "Fri, 20 Nov 2026 08:00:00 GMT",
+   "lang": "en",
+   "source": "Bloomberg.com"
+  },
+  {
+   "title": "University Lawsuits Stop Two Trump Immigration Policies - Forbes",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWGtUOVJoWTBGTmxIbk1xcFl1Vk5BT1B1Q2MxRjE0WDZQVlhnVFJPOUNMa3BNcjFBSUJwOTJTV3pzTFBjTWM4UURnazRxZHl3X0ZIZEZFSUE2U1NzeFZpU1lFc0p0RU4zcW11OHBMUXBNR0VvTWJuWlZQNTBvUGtPT3NFaVA0Xy1XRzhySF9mY1VIMUk2NjZMUUpMaWt3TGZTV19KYWxZTmRHS1M5eTVZVg?oc=5",
+   "date": "Thu, 19 Nov 2026 08:00:00 GMT",
+   "lang": "en",
+   "source": "Forbes"
+  },
+  {
+   "title": "Juez anula norma del gobierno de Trump que limitaba la permanencia de estudiantes extranjeros - Telemundo Washington DC",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPUS1YdHVwQ0V1LXBCQjJHRzAxbHRBWTdJUmRCWkNyazBPTUlKbGVWUDJwdUwtdkdXRnBOTWQtQUItSmxLT2lrOXh4emxvdnF0ektjUHJDSVRZREdMOTVrVG9fcU5IQU1HbU1jZkhqWTlKYUs1TjRjdHhMYnBMQzJZeTlZOEc3MG9vSFM5UWU5X0NhWUZzeTZhZE1iUlhQWUpOd2pOZ2VJV1JSajhsMTlzOTAtbUNiTWt6VW5OQVlaNGNGdmpIT0dQWURNeGpTYzNfZGlBbUYtS2haT3UyVXczTmZuNmtmejVxU0JLQdIB9AFBVV95cUxOOUhpZDd6TVlMYkpuYUw1Rjc2U1J4dXJDQlR4NzVPS1pBMkw0Wm9oaFZvQ19pcF9ZUVZTTV9MWTFoOE1rSGxyQVNTdDF1S3NHUEpMSXF0Qm55eFN4UDNpTndDbFNERHV3TWcxRXNaRklGc0k1OVlLcHBoOWlZU2VlNmNrZ0V5bkI3STdnVXpCbjJsUzFkdjdZOHY3TnljX2xTbkx3dW9CRkxFSFU4clpqd0VWZHE1WW9MUi1STno3aEdrNTExYzR1VkY3WDdWZ3NXRm9NOU1zWW14RWs2NnJqOWR0TjI4WDlmbnY4My1NTU9lTlQy?oc=5",
+   "date": "Wed, 18 Nov 2026 08:00:00 GMT",
+   "lang": "es",
+   "source": "Telemundo Washington DC"
+  },
+  {
+   "title": "Trump Administration Blocked from Ending ‘Duration of Status’ Immigration Policy - AIP.ORG",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQWpNX1BQV2tUSzhaSDFiLVBXcDhVdUpEbWhYUUd4NzBXSkVUNnRzVmpIN3ZlNVR0VjMwd1VCNDcxY256cDVrazgzY281LXRLS0psUUxVRGpycElEX1FJNHZEQXhaTlhPQ3JHVlppSDZ4TFRJeGc2dHB5cjVMWWxOd3FQNmZWbWNRbXJhVmUxc3pmOFQzUTFmaUNxV3MycUxQMWVHaw?oc=5",
+   "date": "Wed, 18 Nov 2026 08:00:00 GMT",
+   "lang": "en",
+   "source": "AIP.ORG"
+  },
+  {
+   "title": "Federal Judge Blocks Trump’s 2026 F-1 Student Visa Restrictions: What International Students Need to Know - Reddy Neumann Brown PC",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQWUtHazdNS0xkMGRKZUY1dmlYUXNxSWFLNDVlc3Z6T29aNTA1ZHZYRW51Z2Z5UFNFMUZpdi1LUV90T2tCSmtJcXpqbVltRXBUaEgxYUZXSVI2ZEhWT1V1N3VtekFYOWswaFpQeWswSk1FREhVdzRtN0VfQ0JFMkRvUjZNaWdpRnRDV200eUpscDZ0b1diUldpZnh1VWc1c19EakR2Qy04ZmtpT2tvb18wV0pXcmI0Vk93d3RLbGUzTkNiTWFtYkZPWnFoOA?oc=5",
+   "date": "Wed, 18 Nov 2026 08:00:00 GMT",
+   "lang": "en",
+   "source": "Reddy Neumann Brown PC"
+  },
+  {
+   "title": "¿Qué propone el PP para los inmigrantes en las elecciones de España 2026? - Colexret",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZ1h3aFlRaDc3c2Y4OXRhZm1ZT3ZLRG4zREw0akhHTUxYZF9sSGdqUVBLeVVJa2lIRlo5Sk1tWkRUckR5R0hzX2kyQ2NqeUZ3R3VfaVZ5eEl2TUVnbkJvdXozeGdXY2ljY2MxNkI5VlhIWkVSOEYtdEx5Znkza25VSmxGQ19LUQ?oc=5",
+   "date": "Tue, 17 Nov 2026 08:00:00 GMT",
+   "lang": "es",
+   "source": "Colexret"
+  },
+  {
+   "title": "Trump Administration Targets F-1 Students, Creating Turmoil for Them, U.S. Universities, and U.S. Employers - American Immigration Council",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQzJldTJ6cVFhaEpENDdjckRxZWVBYWNZYUpFdTZIa29BYTF6TjlrM3c5ZHBhZi03Nkhhbnh1NVZIR2V2V0I1ZlBtRy1sWUZWTng4elJYbE9iTG5EdlZTRG16ZnR0ajlPWW1tM19vYkFPUHRTZXlSbnQ2QVlnSGxWUmFJQ3hOUDgtb0Jz?oc=5",
+   "date": "Tue, 17 Nov 2026 08:00:00 GMT",
+   "lang": "en",
+   "source": "American Immigration Council"
+  },
+  {
+   "title": "Mexico Announces Updated Guidelines for Visa Issuance - Mexperience",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5iWWdFMllrMUhZTF9JcjVBV3ozYUQzQ0tGY0xDUURJRmlWS2JUNVFhZFVzZUlMeGtKMTdjUHdlYjhWNEVremJXZ1VDVTByT092X3VNQlBMUDd3Sy1HZ1JabEZsYjV5b3dENzUtdWZtaGFub1p2aEZqZDd5dTI?oc=5",
+   "date": "Mon, 16 Nov 2026 08:00:00 GMT",
+   "lang": "en",
+   "source": "Mexperience"
+  },
+  {
+   "title": "Federal judge issues final ruling blocking U.S. plan to limit visa length for grad students, postdocs - STAT",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdTBaeXcwWmpOeWRJQVQwSWdJTTFsay0zZmwyZmhVM2NaMlgxSFFxVWdpSjdldXpkcmFoNlprdTQ4alY3U0dlR2E5SF9salA0SEJqMEtJUWNzVjVtQjVnd09oNkZLbW8tdTlSX2hIOGYtM2R4bS1MTnhqeFhsM1paVWFkZ3ZyYUZlNndVbC1yRVVaSFVlSFBtR3h6bmc1TzJ3ZU9IZ0xZMDZkZi0tNFBoTnpGTVlna2l3VGpTZlZCcw?oc=5",
+   "date": "Mon, 16 Nov 2026 08:00:00 GMT",
+   "lang": "en",
+   "source": "STAT"
+  },
+  {
+   "title": "Update: Immigrant Visa Interviews Canceled Worldwide as Officers Trained on Updated Public Charge Rules - Chodorow Law Offices",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcGFfTXQwNElhbGhwakcwX25FUjdxaEhIRWJuZVNaWmpkdE83WGJGU0F0NDRQTXhGNVN4NmZwVnJIWUp4VTZrei0wX196WWxkOVFqWThvdnJBcjd3NnB5SDBycWJNRE5reXZ1cjc2RTBGd1VVcUJYanh1TkJYYkpHaGNsSmpjNjdEbWJQaHZyM2NOWXlWVFNDWnNxbFUwVkZUTVVCdGNsN1ViNFhZT1lQT3pITUkxaTNBTWRyR3BB?oc=5",
+   "date": "Mon, 16 Nov 2026 08:00:00 GMT",
+   "lang": "en",
+   "source": "Chodorow Law Offices"
+  },
+  {
+   "title": "La mujer que lleva años atrapada en una isla paradisíaca sin poder volver a casa por un problema con su visa - BBC",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBqZGJjSmtrdzRjZkR5Wmp4cWtremtLbDVTcXZCTU9XUjhYWTNJWEIxbDh5QnNsWUhwMlFabzRDQWpQbXQzWWZNeU9YdTdWeHFMSjYxNmlfNG04azNm0gFiQVVfeXFMUFI5OVFNaXE4NzA2R3czOUtLTFF2QldMZEtpQXh2a0N5aUk4Rm4zRTRxLUdQbjkwNUo1dG5kVzkzTlp1N0J6ZG5lRm1uYy1ROURCbXI4Y0VENUZfUTdkY01DYkE?oc=5",
+   "date": "Sun, 15 Nov 2026 08:00:00 GMT",
+   "lang": "es",
+   "source": "BBC"
   },
   {
    "title": "Earned settlement",

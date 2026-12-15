@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-13T21:44:27.082129+00:00",
+ "updated": "2026-12-15T01:52:10.672336+00:00",
  "posts": [
+  {
+   "date": "2026-12-15",
+   "kind": "help",
+   "image_es": "social/2026-12-15-es.png",
+   "image_en": "social/2026-12-15-en.png",
+   "caption_es": "Consejo General de la Abogacía – asistencia jurídica gratuita\n\nServicio gratuito. Enlace oficial en nuestra web.\n\n👉 https://visaglobo.com/?lang=es#ayuda\n\n#visados #inmigracion #emigrar #extranjeria #residencia #immigrationlawyer",
+   "caption_en": "Spanish Bar Council – free legal aid\n\nFree service. Official link on our site.\n\n👉 https://visaglobo.com/?lang=en#ayuda\n\n#visa #immigration #moveabroad #expat #residency #immigrationlawyer",
+   "url_es": "https://visaglobo.com/?lang=es#ayuda",
+   "url_en": "https://visaglobo.com/?lang=en#ayuda",
+   "title_es": "Consejo General de la Abogacía – asistencia jurídica gratuita",
+   "title_en": "Spanish Bar Council – free legal aid"
+  },
   {
    "date": "2026-12-13",
    "kind": "homologa",

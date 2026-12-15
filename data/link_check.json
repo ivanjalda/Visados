@@ -1,19 +1,11 @@
 {
  "checked": 133,
- "ok": 130,
+ "ok": 132,
  "broken": [
-  {
-   "url": "https://www.auswaertiges-amt.de/en/visa-service",
-   "code": "400"
-  },
-  {
-   "url": "https://www.germany.info/resource/blob/977612/1a7e6612a1988f364a5aafcf0d019357/familiy-reunion-german-familymember-data.pdf",
-   "code": "400"
-  },
   {
    "url": "https://www.gob.mx/public/tramites/detalleTramite.xhtml?homoclave=SEGOB-2021-069-009-A",
    "code": "404"
   }
  ],
- "date": "2026-12-13T21:42:38.417649+00:00"
+ "date": "2026-12-15T01:51:43.821809+00:00"
 }

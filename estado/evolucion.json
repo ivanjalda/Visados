@@ -1,10 +1,10 @@
 {
  "motor": "evolucion",
  "firma": "— Astrolabio, Aprendizaje y evolucion de VisaGlobo",
- "fecha": "2026-12-14",
+ "fecha": "2026-12-15",
  "resultado": {
-  "fecha": "2026-12-14",
-  "confianza": "baja",
+  "fecha": "2026-12-15",
+  "confianza": "media",
   "reemplazos": [
    {
     "motor": "calidad_accesibilidad_extra",
@@ -17,7 +17,23 @@
    {
     "motor": "calidad_contraste",
     "puntos": 30.0,
-    "ejecuciones": 5,
+    "ejecuciones": 6,
+    "accion": "sustituir o bajar a semanal",
+    "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
+    "propuesta_reemplazo": null
+   },
+   {
+    "motor": "calidad_og_imagen",
+    "puntos": 30.0,
+    "ejecuciones": 2,
+    "accion": "sustituir o bajar a semanal",
+    "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
+    "propuesta_reemplazo": null
+   },
+   {
+    "motor": "com_asistente_respuestas_nuevas",
+    "puntos": 30.0,
+    "ejecuciones": 2,
     "accion": "sustituir o bajar a semanal",
     "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
     "propuesta_reemplazo": null
@@ -25,7 +41,7 @@
    {
     "motor": "cro_checkout_friccion",
     "puntos": 30.0,
-    "ejecuciones": 5,
+    "ejecuciones": 6,
     "accion": "sustituir o bajar a semanal",
     "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
     "propuesta_reemplazo": null
@@ -41,7 +57,7 @@
    {
     "motor": "datos_embudo_real",
     "puntos": 30.0,
-    "ejecuciones": 5,
+    "ejecuciones": 6,
     "accion": "sustituir o bajar a semanal",
     "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
     "propuesta_reemplazo": null
@@ -49,7 +65,7 @@
    {
     "motor": "leg_afiliados_rel",
     "puntos": 30.0,
-    "ejecuciones": 5,
+    "ejecuciones": 6,
     "accion": "sustituir o bajar a semanal",
     "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
     "propuesta_reemplazo": null
@@ -57,15 +73,7 @@
    {
     "motor": "leg_afirmaciones_absolutas",
     "puntos": 30.0,
-    "ejecuciones": 5,
-    "accion": "sustituir o bajar a semanal",
-    "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
-    "propuesta_reemplazo": null
-   },
-   {
-    "motor": "leg_avisos_pie",
-    "puntos": 30.0,
-    "ejecuciones": 9,
+    "ejecuciones": 6,
     "accion": "sustituir o bajar a semanal",
     "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
     "propuesta_reemplazo": null
@@ -73,7 +81,7 @@
    {
     "motor": "leg_enlaces_legales",
     "puntos": 30.0,
-    "ejecuciones": 9,
+    "ejecuciones": 10,
     "accion": "sustituir o bajar a semanal",
     "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
     "propuesta_reemplazo": null
@@ -81,7 +89,7 @@
    {
     "motor": "leg_formularios_privacidad",
     "puntos": 30.0,
-    "ejecuciones": 5,
+    "ejecuciones": 6,
     "accion": "sustituir o bajar a semanal",
     "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
     "propuesta_reemplazo": null
@@ -89,15 +97,7 @@
    {
     "motor": "leg_frases_prohibidas",
     "puntos": 30.0,
-    "ejecuciones": 9,
-    "accion": "sustituir o bajar a semanal",
-    "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
-    "propuesta_reemplazo": null
-   },
-   {
-    "motor": "seo_anclas_genericas",
-    "puntos": 30.0,
-    "ejecuciones": 2,
+    "ejecuciones": 10,
     "accion": "sustituir o bajar a semanal",
     "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
     "propuesta_reemplazo": null
@@ -105,30 +105,30 @@
   ],
   "nuevos": [
    {
+    "hueco": "«aprendizaje» encuentra problemas casi todos los dias y nadie los corrige",
+    "propuesta": {
+     "id": "aprendizaje_arreglo",
+     "rol": "aprendizaje",
+     "ventas": false,
+     "desc": "Aplica automaticamente la correccion segura del hallazgo de aprendizaje y pasa la puerta de calidad."
+    }
+   },
+   {
+    "hueco": "«leg_paginas_legales» encuentra problemas casi todos los dias y nadie los corrige",
+    "propuesta": {
+     "id": "leg_paginas_legales_arreglo",
+     "rol": "cumplimiento",
+     "ventas": false,
+     "desc": "Aplica automaticamente la correccion segura del hallazgo de leg_paginas_legales y pasa la puerta de calidad."
+    }
+   },
+   {
     "hueco": "«visa_fuente_pais_coherente» encuentra problemas casi todos los dias y nadie los corrige",
     "propuesta": {
      "id": "visa_fuente_pais_coherente_arreglo",
      "rol": "negocio",
      "ventas": false,
      "desc": "Aplica automaticamente la correccion segura del hallazgo de visa_fuente_pais_coherente y pasa la puerta de calidad."
-    }
-   },
-   {
-    "hueco": "«datos_idiomas» encuentra problemas casi todos los dias y nadie los corrige",
-    "propuesta": {
-     "id": "datos_idiomas_arreglo",
-     "rol": "datos",
-     "ventas": false,
-     "desc": "Aplica automaticamente la correccion segura del hallazgo de datos_idiomas y pasa la puerta de calidad."
-    }
-   },
-   {
-    "hueco": "«evolucion» encuentra problemas casi todos los dias y nadie los corrige",
-    "propuesta": {
-     "id": "evolucion_arreglo",
-     "rol": "aprendizaje",
-     "ventas": false,
-     "desc": "Aplica automaticamente la correccion segura del hallazgo de evolucion y pasa la puerta de calidad."
     }
    },
    {
@@ -141,12 +141,12 @@
     }
    },
    {
-    "hueco": "«visa_tasas_sin_fecha» encuentra problemas casi todos los dias y nadie los corrige",
+    "hueco": "«datos_idiomas» encuentra problemas casi todos los dias y nadie los corrige",
     "propuesta": {
-     "id": "visa_tasas_sin_fecha_arreglo",
-     "rol": "negocio",
+     "id": "datos_idiomas_arreglo",
+     "rol": "datos",
      "ventas": false,
-     "desc": "Aplica automaticamente la correccion segura del hallazgo de visa_tasas_sin_fecha y pasa la puerta de calidad."
+     "desc": "Aplica automaticamente la correccion segura del hallazgo de datos_idiomas y pasa la puerta de calidad."
     }
    },
    {

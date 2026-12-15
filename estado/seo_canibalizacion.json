@@ -1,9 +1,9 @@
 {
  "motor": "seo_canibalizacion",
  "firma": "— Brujula, Jefa de SEO de VisaGlobo",
- "fecha": "2026-12-14",
+ "fecha": "2026-12-15",
  "resultado": {
-  "grupos": 16,
+  "grupos": 26,
   "ejemplos": [
    [
     "immigration news visa",
@@ -68,6 +68,13 @@
     ]
    ],
    [
+    "argentina residence spain visas",
+    [
+     "guias/en/from-argentina-to-spain.html",
+     "guias/en/from-spain-to-argentina.html"
+    ]
+   ],
+   [
     "brazil chile residence visas",
     [
      "guias/en/from-brazil-to-chile.html",
@@ -82,10 +89,38 @@
     ]
    ],
    [
+    "brazil residence spain visas",
+    [
+     "guias/en/from-brazil-to-spain.html",
+     "guias/en/from-spain-to-brazil.html"
+    ]
+   ],
+   [
     "chile mexico residence visas",
     [
      "guias/en/from-chile-to-mexico.html",
      "guias/en/from-mexico-to-chile.html"
+    ]
+   ],
+   [
+    "chile residence spain visas",
+    [
+     "guias/en/from-chile-to-spain.html",
+     "guias/en/from-spain-to-chile.html"
+    ]
+   ],
+   [
+    "mexico residence spain visas",
+    [
+     "guias/en/from-mexico-to-spain.html",
+     "guias/en/from-spain-to-mexico.html"
+    ]
+   ],
+   [
+    "spain states united visas",
+    [
+     "guias/en/from-spain-to-united-states.html",
+     "guias/en/from-united-states-to-spain.html"
     ]
    ],
    [
@@ -103,6 +138,13 @@
     ]
    ],
    [
+    "argentina españa residencia visados",
+    [
+     "guias/es/de-argentina-a-espana.html",
+     "guias/es/de-espana-a-argentina.html"
+    ]
+   ],
+   [
     "argentina méxico residencia visados",
     [
      "guias/es/de-argentina-a-mexico.html",
@@ -117,6 +159,13 @@
     ]
    ],
    [
+    "brasil españa residencia visados",
+    [
+     "guias/es/de-brasil-a-espana.html",
+     "guias/es/de-espana-a-brasil.html"
+    ]
+   ],
+   [
     "brasil méxico residencia visados",
     [
      "guias/es/de-brasil-a-mexico.html",
@@ -124,10 +173,24 @@
     ]
    ],
    [
+    "chile españa residencia visados",
+    [
+     "guias/es/de-chile-a-espana.html",
+     "guias/es/de-espana-a-chile.html"
+    ]
+   ],
+   [
     "chile méxico residencia visados",
     [
      "guias/es/de-chile-a-mexico.html",
      "guias/es/de-mexico-a-chile.html"
+    ]
+   ],
+   [
+    "españa estados unidos visados",
+    [
+     "guias/es/de-espana-a-estados-unidos.html",
+     "guias/es/de-estados-unidos-a-espana.html"
     ]
    ]
   ]

@@ -1,7 +1,7 @@
 {
  "motor": "cumplimiento_cambios_normativa",
  "firma": "— Sello, Legal y cumplimiento de VisaGlobo",
- "fecha": "2026-12-14",
+ "fecha": "2026-12-15",
  "resultado": {
   "huellas": {
    "https://immi.homeaffairs.gov.au/": {
@@ -71,8 +71,8 @@
      21891623,
      22076567
     ],
-    "n": 47506,
-    "f": "2026-12-10",
+    "n": 47649,
+    "f": "2026-12-15",
     "fallos": 0
    },
    "https://exteriores.gob.es/es/ServiciosAlCiudadano/PublicacionesOficiales/Los-Visados-en-el-Derecho-Espanol-y-de-la-Union-Europea_web.pdf": {
@@ -143,7 +143,7 @@
      12231168
     ],
     "n": 27777,
-    "f": "2026-12-10",
+    "f": "2026-12-15",
     "fallos": 0
    },
    "https://www.gov.uk/browse/visas-immigration": {
@@ -214,7 +214,7 @@
      464621315
     ],
     "n": 679,
-    "f": "2026-12-10",
+    "f": "2026-12-15",
     "fallos": 0
    },
    "https://www.mara.gov.au/": {
@@ -285,7 +285,7 @@
      2194291849
     ],
     "n": 129,
-    "f": "2026-12-10",
+    "f": "2026-12-15",
     "fallos": 0
    },
    "https://www.gov.uk/find-an-immigration-adviser": {
@@ -356,7 +356,7 @@
      392998945
     ],
     "n": 831,
-    "f": "2026-12-10",
+    "f": "2026-12-15",
     "fallos": 0
    },
    "https://www.gob.mx/inm": {
@@ -427,7 +427,7 @@
      1556639030
     ],
     "n": 143,
-    "f": "2026-12-10",
+    "f": "2026-12-15",
     "fallos": 0
    },
    "https://www.immigration.govt.nz/": {
@@ -472,6 +472,7 @@
      7392300,
      8358255,
      8460750,
+     8461510,
      8592040,
      8975073,
      9030537,
@@ -494,11 +495,10 @@
      11717773,
      11914694,
      12119637,
-     12149449,
-     12267472
+     12149449
     ],
-    "n": 23793,
-    "f": "2026-12-11",
+    "n": 23792,
+    "f": "2026-12-15",
     "fallos": 0
    },
    "https://www.sem.admin.ch/": {

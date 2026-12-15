@@ -1,10 +1,11 @@
 {
  "motor": "cro_cta_flotante_movil",
  "firma": "— Puente, Jefe de conversion de VisaGlobo",
- "fecha": "2026-12-10",
+ "fecha": "2026-12-15",
  "resultado": {
-  "sin_barra": 612,
+  "sin_barra": 678,
   "ejemplos": [
+   "condiciones.html",
    "guias/en/arriving-in-australia.html",
    "guias/en/arriving-in-canada.html",
    "guias/en/arriving-in-germany.html",
@@ -33,8 +34,7 @@
    "guias/en/from-argentina-to-ireland.html",
    "guias/en/from-argentina-to-mexico.html",
    "guias/en/from-argentina-to-portugal.html",
-   "guias/en/from-argentina-to-spain.html",
-   "guias/en/from-argentina-to-united-kingdom.html"
+   "guias/en/from-argentina-to-spain.html"
   ]
  }
 }

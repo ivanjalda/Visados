@@ -1,27 +1,27 @@
 {
  "motor": "visa_checklists_documentos",
  "firma": "— Atlas, Editor de guias de VisaGlobo",
- "fecha": "2026-12-14",
+ "fecha": "2026-12-15",
  "resultado": {
   "hoy": [
    [
-    "guias/en/partner-spouse-visa-ireland.html",
+    "guias/en/partner-spouse-visa-united-states.html",
     4,
     true
    ],
    [
-    "guias/en/partner-spouse-visa-portugal.html",
-    4,
+    "guias/es/al-llegar-a-alemania.html",
+    5,
+    false
+   ],
+   [
+    "guias/es/al-llegar-a-australia.html",
+    5,
     true
    ],
    [
-    "guias/en/partner-spouse-visa-spain.html",
-    4,
-    true
-   ],
-   [
-    "guias/en/partner-spouse-visa-united-kingdom.html",
-    7,
+    "guias/es/al-llegar-a-canada.html",
+    5,
     true
    ]
   ],

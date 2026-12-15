@@ -1,6 +1,6 @@
 # Barra de conversion fija en movil
 
-> Motor `cro_cta_flotante_movil` · VisaGlobo · 2026-12-10
+> Motor `cro_cta_flotante_movil` · VisaGlobo · 2026-12-15
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 Texto ES: «Mira la guia en visaglobo.com» · Texto EN: «See the guide at visaglobo.com». Destino: https://visaglobo.com/?lang=es#planes
@@ -12,7 +12,7 @@ Texto ES: «Mira la guia en visaglobo.com» · Texto EN: «See the guide at visa
 
 No tapar el aviso legal ni el boton del asistente: probar en movil.
 
-Paginas sin barra: 612 (ejemplos: guias/en/arriving-in-australia.html, guias/en/arriving-in-canada.html, guias/en/arriving-in-germany.html, guias/en/arriving-in-ireland.html, guias/en/arriving-in-mexico.html, guias/en/arriving-in-spain.html, guias/en/arriving-in-united-kingdom.html, guias/en/arriving-in-united-states.html)
+Paginas sin barra: 678 (ejemplos: condiciones.html, guias/en/arriving-in-australia.html, guias/en/arriving-in-canada.html, guias/en/arriving-in-germany.html, guias/en/arriving-in-ireland.html, guias/en/arriving-in-mexico.html, guias/en/arriving-in-spain.html, guias/en/arriving-in-united-kingdom.html)
 
 > Borrador informativo: VisaGlobo no ofrece asesoria legal; comprobar siempre la fuente oficial antes de publicar.
 

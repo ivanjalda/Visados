@@ -1,6 +1,6 @@
 # Afiliacion que encaja
 
-> Motor `captacion_afiliacion_lista` · VisaGlobo · 2026-12-10
+> Motor `captacion_afiliacion_lista` · VisaGlobo · 2026-12-15
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 Enlaces de afiliado detectados hoy en la web: **0**.

@@ -1,15 +1,21 @@
 {
  "motor": "apr_ranking_ventas",
  "firma": "— Astrolabio, Aprendizaje y evolucion de VisaGlobo",
- "fecha": "2026-12-14",
+ "fecha": "2026-12-15",
  "resultado": {
   "motores_de_ventas": 93,
   "mudos": [
    "cro_embudo_pasos",
    "visa_destinos_nuevos",
+   "soc_reciclaje_contenido",
    "soc_calidad_filtro",
+   "leg_afirmaciones_absolutas",
    "datos_kpi",
-   "datos_cambios_dia"
+   "datos_embudo_real",
+   "datos_cambios_dia",
+   "cumplimiento_cambios_normativa",
+   "cro_embudo_por_idioma",
+   "cro_checkout_friccion"
   ]
  }
 }

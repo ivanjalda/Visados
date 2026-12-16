@@ -3,7 +3,7 @@
  "repo": "Visados",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-16T17:04:33+00:00",
+ "actualizado": "2026-12-16T23:58:35+00:00",
  "dominio": "visaglobo.com",
  "web": {
   "responde": true,
@@ -65,44 +65,44 @@
   ]
  },
  "ejecuciones": {
+  "c16-seo-diario.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-16T19:58:57Z",
+   "fallos_recientes": 0
+  },
+  "kit-guardian.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-16T19:38:22Z",
+   "fallos_recientes": 0
+  },
+  "motores80.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-16T19:32:42Z",
+   "fallos_recientes": 0
+  },
+  "social_publisher.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-16T18:59:49Z",
+   "fallos_recientes": 0
+  },
   "asistente.yml": {
    "resultado": "success",
-   "fecha": "2026-12-16T16:16:21Z",
+   "fecha": "2026-12-16T17:18:32Z",
+   "fallos_recientes": 0
+  },
+  "visa_update.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-16T17:18:16Z",
+   "fallos_recientes": 0
+  },
+  "director-yarvis.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-16T17:04:38Z",
    "fallos_recientes": 0
   },
   "kit-motores.yml": {
    "resultado": "success",
    "fecha": "2026-12-16T16:03:33Z",
-   "fallos_recientes": 0
-  },
-  "kit-guardian.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-16T08:49:22Z",
-   "fallos_recientes": 0
-  },
-  "social_publisher.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-16T08:06:17Z",
-   "fallos_recientes": 0
-  },
-  "director-yarvis.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-16T05:53:15Z",
-   "fallos_recientes": 0
-  },
-  "motores80.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-16T04:26:40Z",
-   "fallos_recientes": 0
-  },
-  "visa_update.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-16T02:23:07Z",
-   "fallos_recientes": 0
-  },
-  "c16-seo-diario.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-15T15:34:35Z",
    "fallos_recientes": 0
   },
   "kit-predicciones.yml": {

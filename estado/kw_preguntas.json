@@ -16,13 +16,33 @@
    },
    {
     "idioma": "es",
-    "pregunta": "¿Como funciona guía de visados y residencia?",
-    "pagina": "https://visaglobo.com/guias/es/espana.html"
+    "pregunta": "¿Como funciona boletín de visas de ee. uu. de diciembre de 2026?",
+    "pagina": "https://visaglobo.com/guias/es/boletin-de-visas-estados-unidos.html"
    },
    {
     "idioma": "es",
-    "pregunta": "¿Que errores evitar con guía de visados y residencia?",
-    "pagina": "https://visaglobo.com/guias/es/espana.html"
+    "pregunta": "¿Que errores evitar con boletín de visas de ee. uu. de diciembre de 2026?",
+    "pagina": "https://visaglobo.com/guias/es/boletin-de-visas-estados-unidos.html"
+   },
+   {
+    "idioma": "es",
+    "pregunta": "¿Como funciona cambios oficiales de inmigración en ee. uu. y españa (últimos 90 días)?",
+    "pagina": "https://visaglobo.com/guias/es/cambios-oficiales-de-inmigracion.html"
+   },
+   {
+    "idioma": "es",
+    "pregunta": "¿Que errores evitar con cambios oficiales de inmigración en ee. uu. y españa (últimos 90 días)?",
+    "pagina": "https://visaglobo.com/guias/es/cambios-oficiales-de-inmigracion.html"
+   },
+   {
+    "idioma": "es",
+    "pregunta": "¿Como funciona tps en ee. uu. por país?",
+    "pagina": "https://visaglobo.com/guias/es/tps-estados-unidos-por-pais.html"
+   },
+   {
+    "idioma": "es",
+    "pregunta": "¿Que errores evitar con tps en ee. uu. por país?",
+    "pagina": "https://visaglobo.com/guias/es/tps-estados-unidos-por-pais.html"
    },
    {
     "idioma": "es",
@@ -67,16 +87,6 @@
    {
     "idioma": "es",
     "pregunta": "¿Como funciona guía de visados y residencia?",
-    "pagina": "https://visaglobo.com/guias/es/italia.html"
-   },
-   {
-    "idioma": "es",
-    "pregunta": "¿Que errores evitar con guía de visados y residencia?",
-    "pagina": "https://visaglobo.com/guias/es/italia.html"
-   },
-   {
-    "idioma": "es",
-    "pregunta": "¿Como funciona guía de visados y residencia?",
     "pagina": "https://visaglobo.com/guias/es/canada.html"
    },
    {
@@ -113,16 +123,6 @@
     "idioma": "es",
     "pregunta": "¿Que errores evitar con guía de visados y residencia?",
     "pagina": "https://visaglobo.com/guias/es/irlanda.html"
-   },
-   {
-    "idioma": "es",
-    "pregunta": "¿Como funciona guía de visados y residencia?",
-    "pagina": "https://visaglobo.com/guias/es/emiratos-arabes-unidos.html"
-   },
-   {
-    "idioma": "es",
-    "pregunta": "¿Que errores evitar con guía de visados y residencia?",
-    "pagina": "https://visaglobo.com/guias/es/emiratos-arabes-unidos.html"
    },
    {
     "idioma": "en",
@@ -136,13 +136,33 @@
    },
    {
     "idioma": "en",
-    "pregunta": "How does visa & residence guide work?",
-    "pagina": "https://visaglobo.com/guias/en/spain.html"
+    "pregunta": "How does us visa bulletin for december 2026 work?",
+    "pagina": "https://visaglobo.com/guias/en/us-visa-bulletin.html"
    },
    {
     "idioma": "en",
-    "pregunta": "What mistakes should you avoid with visa & residence guide?",
-    "pagina": "https://visaglobo.com/guias/en/spain.html"
+    "pregunta": "What mistakes should you avoid with us visa bulletin for december 2026?",
+    "pagina": "https://visaglobo.com/guias/en/us-visa-bulletin.html"
+   },
+   {
+    "idioma": "en",
+    "pregunta": "How does official immigration changes in the us and spain (last 90 days) work?",
+    "pagina": "https://visaglobo.com/guias/en/official-immigration-changes.html"
+   },
+   {
+    "idioma": "en",
+    "pregunta": "What mistakes should you avoid with official immigration changes in the us and spain (last 90 days)?",
+    "pagina": "https://visaglobo.com/guias/en/official-immigration-changes.html"
+   },
+   {
+    "idioma": "en",
+    "pregunta": "How does us tps by country work?",
+    "pagina": "https://visaglobo.com/guias/en/tps-united-states-by-country.html"
+   },
+   {
+    "idioma": "en",
+    "pregunta": "What mistakes should you avoid with us tps by country?",
+    "pagina": "https://visaglobo.com/guias/en/tps-united-states-by-country.html"
    },
    {
     "idioma": "en",
@@ -187,16 +207,6 @@
    {
     "idioma": "en",
     "pregunta": "How does visa & residence guide work?",
-    "pagina": "https://visaglobo.com/guias/en/italy.html"
-   },
-   {
-    "idioma": "en",
-    "pregunta": "What mistakes should you avoid with visa & residence guide?",
-    "pagina": "https://visaglobo.com/guias/en/italy.html"
-   },
-   {
-    "idioma": "en",
-    "pregunta": "How does visa & residence guide work?",
     "pagina": "https://visaglobo.com/guias/en/netherlands.html"
    },
    {
@@ -233,16 +243,6 @@
     "idioma": "en",
     "pregunta": "What mistakes should you avoid with visa & residence guide?",
     "pagina": "https://visaglobo.com/guias/en/ireland.html"
-   },
-   {
-    "idioma": "en",
-    "pregunta": "How does visa & residence guide work?",
-    "pagina": "https://visaglobo.com/guias/en/united-arab-emirates.html"
-   },
-   {
-    "idioma": "en",
-    "pregunta": "What mistakes should you avoid with visa & residence guide?",
-    "pagina": "https://visaglobo.com/guias/en/united-arab-emirates.html"
    }
   ]
  }

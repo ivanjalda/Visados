@@ -4,12 +4,12 @@
  "fecha": "2026-12-16",
  "resultado": {
   "cifras_reales": [
-   "1299 paginas publicadas en 2 idiomas",
-   "1290 paginas en la seccion /guias"
+   "1323 paginas publicadas en 2 idiomas",
+   "1314 paginas en la seccion /guias"
   ],
   "por_idioma": {
-   "es": 651,
-   "en": 648
+   "es": 663,
+   "en": 660
   }
  }
 }

@@ -5,8 +5,8 @@
 
 Frases verificables (se calculan cada dia de la propia web):
 
-- 1299 paginas publicadas en 2 idiomas
-- 1290 paginas en la seccion /guias
+- 1323 paginas publicadas en 2 idiomas
+- 1314 paginas en la seccion /guias
 
 No se inventan testimonios ni cifras de usuarios. Cuando existan resenas reales, anadirlas aqui con su fuente.
 

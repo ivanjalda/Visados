@@ -3,7 +3,7 @@
  "firma": "— Brujula, Jefa de SEO de VisaGlobo",
  "fecha": "2026-12-16",
  "resultado": {
-  "grupos": 48,
+  "grupos": 54,
   "ejemplos": [
    [
     "immigration news visa",
@@ -152,10 +152,31 @@
     ]
    ],
    [
+    "italy mexico residence visas",
+    [
+     "guias/en/from-italy-to-mexico.html",
+     "guias/en/from-mexico-to-italy.html"
+    ]
+   ],
+   [
     "italy residence spain visas",
     [
      "guias/en/from-italy-to-spain.html",
      "guias/en/from-spain-to-italy.html"
+    ]
+   ],
+   [
+    "italy kingdom united visas",
+    [
+     "guias/en/from-italy-to-united-kingdom.html",
+     "guias/en/from-united-kingdom-to-italy.html"
+    ]
+   ],
+   [
+    "italy states united visas",
+    [
+     "guias/en/from-italy-to-united-states.html",
+     "guias/en/from-united-states-to-italy.html"
     ]
    ],
    [
@@ -170,27 +191,6 @@
     [
      "guias/en/from-mexico-to-united-kingdom.html",
      "guias/en/from-united-kingdom-to-mexico.html"
-    ]
-   ],
-   [
-    "mexico states united visas",
-    [
-     "guias/en/from-mexico-to-united-states.html",
-     "guias/en/from-united-states-to-mexico.html"
-    ]
-   ],
-   [
-    "kingdom spain united visas",
-    [
-     "guias/en/from-spain-to-united-kingdom.html",
-     "guias/en/from-united-kingdom-to-spain.html"
-    ]
-   ],
-   [
-    "spain states united visas",
-    [
-     "guias/en/from-spain-to-united-states.html",
-     "guias/en/from-united-states-to-spain.html"
     ]
    ]
   ]

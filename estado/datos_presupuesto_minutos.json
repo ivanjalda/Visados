@@ -3,12 +3,12 @@
  "firma": "— Mapa, Datos y fiabilidad de VisaGlobo",
  "fecha": "2026-12-16",
  "resultado": {
-  "minutos_dia_estimados": 15.3,
+  "minutos_dia_estimados": 15.0,
   "tope": 20,
   "mas_caros": [
    [
     "visa_update.yml",
-    5.6
+    5.3
    ],
    [
     "homologa_check.yml",

@@ -3,28 +3,124 @@
  "firma": "— Atlas, Editor de guias de VisaGlobo",
  "fecha": "2026-12-16",
  "resultado": {
-  "con_fecha": 1285,
+  "con_fecha": 1311,
   "cola": [
    {
     "ruta": "guias/es/suiza.html",
     "edad_dias": 17,
-    "entrantes": 51,
+    "entrantes": 52,
     "fecha": "2026-11-29"
    },
    {
     "ruta": "guias/es/portugal.html",
     "edad_dias": 17,
-    "entrantes": 51,
+    "entrantes": 52,
     "fecha": "2026-11-29"
    },
    {
     "ruta": "guias/es/paises-bajos.html",
     "edad_dias": 17,
-    "entrantes": 51,
+    "entrantes": 52,
     "fecha": "2026-11-29"
    },
    {
     "ruta": "guias/es/nueva-zelanda.html",
+    "edad_dias": 17,
+    "entrantes": 52,
+    "fecha": "2026-11-29"
+   },
+   {
+    "ruta": "guias/es/irlanda.html",
+    "edad_dias": 17,
+    "entrantes": 52,
+    "fecha": "2026-11-29"
+   },
+   {
+    "ruta": "guias/es/francia.html",
+    "edad_dias": 17,
+    "entrantes": 52,
+    "fecha": "2026-11-29"
+   },
+   {
+    "ruta": "guias/es/canada.html",
+    "edad_dias": 17,
+    "entrantes": 52,
+    "fecha": "2026-11-29"
+   },
+   {
+    "ruta": "guias/es/australia.html",
+    "edad_dias": 17,
+    "entrantes": 52,
+    "fecha": "2026-11-29"
+   },
+   {
+    "ruta": "guias/es/alemania.html",
+    "edad_dias": 17,
+    "entrantes": 52,
+    "fecha": "2026-11-29"
+   },
+   {
+    "ruta": "guias/en/switzerland.html",
+    "edad_dias": 17,
+    "entrantes": 52,
+    "fecha": "2026-11-29"
+   },
+   {
+    "ruta": "guias/en/portugal.html",
+    "edad_dias": 17,
+    "entrantes": 52,
+    "fecha": "2026-11-29"
+   },
+   {
+    "ruta": "guias/en/new-zealand.html",
+    "edad_dias": 17,
+    "entrantes": 52,
+    "fecha": "2026-11-29"
+   },
+   {
+    "ruta": "guias/en/netherlands.html",
+    "edad_dias": 17,
+    "entrantes": 52,
+    "fecha": "2026-11-29"
+   },
+   {
+    "ruta": "guias/en/ireland.html",
+    "edad_dias": 17,
+    "entrantes": 52,
+    "fecha": "2026-11-29"
+   },
+   {
+    "ruta": "guias/en/germany.html",
+    "edad_dias": 17,
+    "entrantes": 52,
+    "fecha": "2026-11-29"
+   },
+   {
+    "ruta": "guias/en/france.html",
+    "edad_dias": 17,
+    "entrantes": 52,
+    "fecha": "2026-11-29"
+   },
+   {
+    "ruta": "guias/en/canada.html",
+    "edad_dias": 17,
+    "entrantes": 52,
+    "fecha": "2026-11-29"
+   },
+   {
+    "ruta": "guias/en/australia.html",
+    "edad_dias": 17,
+    "entrantes": 52,
+    "fecha": "2026-11-29"
+   },
+   {
+    "ruta": "guias/es/reino-unido.html",
+    "edad_dias": 17,
+    "entrantes": 51,
+    "fecha": "2026-11-29"
+   },
+   {
+    "ruta": "guias/es/mexico.html",
     "edad_dias": 17,
     "entrantes": 51,
     "fecha": "2026-11-29"
@@ -42,13 +138,7 @@
     "fecha": "2026-11-29"
    },
    {
-    "ruta": "guias/es/irlanda.html",
-    "edad_dias": 17,
-    "entrantes": 51,
-    "fecha": "2026-11-29"
-   },
-   {
-    "ruta": "guias/es/francia.html",
+    "ruta": "guias/es/estados-unidos.html",
     "edad_dias": 17,
     "entrantes": 51,
     "fecha": "2026-11-29"
@@ -66,19 +156,13 @@
     "fecha": "2026-11-29"
    },
    {
-    "ruta": "guias/es/canada.html",
+    "ruta": "guias/en/united-states.html",
     "edad_dias": 17,
     "entrantes": 51,
     "fecha": "2026-11-29"
    },
    {
-    "ruta": "guias/es/australia.html",
-    "edad_dias": 17,
-    "entrantes": 51,
-    "fecha": "2026-11-29"
-   },
-   {
-    "ruta": "guias/es/alemania.html",
+    "ruta": "guias/en/united-kingdom.html",
     "edad_dias": 17,
     "entrantes": 51,
     "fecha": "2026-11-29"
@@ -90,31 +174,13 @@
     "fecha": "2026-11-29"
    },
    {
-    "ruta": "guias/en/switzerland.html",
-    "edad_dias": 17,
-    "entrantes": 51,
-    "fecha": "2026-11-29"
-   },
-   {
     "ruta": "guias/en/spain.html",
     "edad_dias": 17,
     "entrantes": 51,
     "fecha": "2026-11-29"
    },
    {
-    "ruta": "guias/en/portugal.html",
-    "edad_dias": 17,
-    "entrantes": 51,
-    "fecha": "2026-11-29"
-   },
-   {
-    "ruta": "guias/en/new-zealand.html",
-    "edad_dias": 17,
-    "entrantes": 51,
-    "fecha": "2026-11-29"
-   },
-   {
-    "ruta": "guias/en/netherlands.html",
+    "ruta": "guias/en/mexico.html",
     "edad_dias": 17,
     "entrantes": 51,
     "fecha": "2026-11-29"
@@ -132,54 +198,6 @@
     "fecha": "2026-11-29"
    },
    {
-    "ruta": "guias/en/ireland.html",
-    "edad_dias": 17,
-    "entrantes": 51,
-    "fecha": "2026-11-29"
-   },
-   {
-    "ruta": "guias/en/germany.html",
-    "edad_dias": 17,
-    "entrantes": 51,
-    "fecha": "2026-11-29"
-   },
-   {
-    "ruta": "guias/en/france.html",
-    "edad_dias": 17,
-    "entrantes": 51,
-    "fecha": "2026-11-29"
-   },
-   {
-    "ruta": "guias/en/canada.html",
-    "edad_dias": 17,
-    "entrantes": 51,
-    "fecha": "2026-11-29"
-   },
-   {
-    "ruta": "guias/en/australia.html",
-    "edad_dias": 17,
-    "entrantes": 51,
-    "fecha": "2026-11-29"
-   },
-   {
-    "ruta": "guias/es/reino-unido.html",
-    "edad_dias": 17,
-    "entrantes": 50,
-    "fecha": "2026-11-29"
-   },
-   {
-    "ruta": "guias/es/mexico.html",
-    "edad_dias": 17,
-    "entrantes": 50,
-    "fecha": "2026-11-29"
-   },
-   {
-    "ruta": "guias/es/estados-unidos.html",
-    "edad_dias": 17,
-    "entrantes": 50,
-    "fecha": "2026-11-29"
-   },
-   {
     "ruta": "guias/es/chile.html",
     "edad_dias": 17,
     "entrantes": 50,
@@ -193,24 +211,6 @@
    },
    {
     "ruta": "guias/es/argentina.html",
-    "edad_dias": 17,
-    "entrantes": 50,
-    "fecha": "2026-11-29"
-   },
-   {
-    "ruta": "guias/en/united-states.html",
-    "edad_dias": 17,
-    "entrantes": 50,
-    "fecha": "2026-11-29"
-   },
-   {
-    "ruta": "guias/en/united-kingdom.html",
-    "edad_dias": 17,
-    "entrantes": 50,
-    "fecha": "2026-11-29"
-   },
-   {
-    "ruta": "guias/en/mexico.html",
     "edad_dias": 17,
     "entrantes": 50,
     "fecha": "2026-11-29"
@@ -236,13 +236,13 @@
    {
     "ruta": "guias/es/emigrar-a-estados-unidos.html",
     "edad_dias": 10,
-    "entrantes": 40,
+    "entrantes": 41,
     "fecha": "2026-12-06"
    },
    {
-    "ruta": "guias/es/emigrar-a-espana.html",
+    "ruta": "guias/en/move-to-united-states.html",
     "edad_dias": 10,
-    "entrantes": 40,
+    "entrantes": 41,
     "fecha": "2026-12-06"
    }
   ]

@@ -4,14 +4,14 @@
  "fecha": "2026-12-16",
  "resultado": {
   "es": {
-   "paginas": 649,
-   "con_conversion_pct": 97.1,
+   "paginas": 662,
+   "con_conversion_pct": 99.4,
    "clics_medios_desde_portada": 1.99
   },
   "en": {
-   "paginas": 647,
-   "con_conversion_pct": 97.2,
-   "clics_medios_desde_portada": 2.06
+   "paginas": 660,
+   "con_conversion_pct": 99.5,
+   "clics_medios_desde_portada": 2.08
   }
  }
 }

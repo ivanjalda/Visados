@@ -7,7 +7,7 @@
 - premium registrados: **sin dato todavia**
 - enlace de pago activo: **False**
 - noticias en el feed: **36**
-- paginas publicadas: **1299** (+76 vs ayer)
+- paginas publicadas: **1323** (+100 vs ayer)
 - Premium solo por reserva por correo; el enlace de pago de Stripe espera tu aprobacion (no se toca desde los motores).
 
 ## 2. Cinco acciones principales para ALTAIR
@@ -18,12 +18,11 @@
 5. Preparar contenido para Despues de Navidad: nuevos objetivos de ano (2026-12-26) _(motor cro_estacional)_
 
 ## 3. Aplicado hoy en la web (solo cambios seguros que pasaron la puerta de calidad)
-- Archivos cambiados: **29**; revertidos por la puerta de calidad: **0**
-  - seo_migas_schema: 26
+- Archivos cambiados: **38**; revertidos por la puerta de calidad: **0**
+  - seo_migas_schema: 10
   - seo_og: 2
-  - seo_titulos_arreglo: 2
-  - seo_twitter_cards: 27
-  - seo_x_default: 24
+  - seo_twitter_cards: 8
+  - seo_x_default: 38
 - Precios, pagos, Stripe, descuentos, correos a clientes y publicaciones en redes: **no se tocan**; solo propuestas.
 
 ## 4. Propuestas y borradores pendientes de revision (79)
@@ -38,7 +37,7 @@ Todo lo que redacte una IA de respaldo lo revisa Claude antes de publicarse.
 
 ## 6. Salud de los motores
 - Ejecutados hoy: **70**, con fallo: **0**
-- Tiempo total: 22 s · IA usada: ninguna (plantillas propias)
+- Tiempo total: 28 s · IA usada: ninguna (plantillas propias)
 - Aprendizaje: 120 motores puntuados, confianza media; menos utiles: calidad_accesibilidad_extra, calidad_contraste, calidad_og_imagen, com_asistente_respuestas_nuevas, cro_checkout_friccion, cro_microcopy_botones
 
 — Meridiano, equipo de VisaGlobo · reporta a ALTAIR

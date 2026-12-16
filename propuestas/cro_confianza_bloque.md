@@ -6,10 +6,10 @@
 Cifras calculadas hoy con las propias paginas (no inventadas). Colocar junto a los botones de alta.
 
 ```html
-<ul class="confianza"><li>1298 paginas publicadas</li><li>2 idiomas</li><li>98 fuentes oficiales distintas enlazadas</li><li>ultima fecha de revision visible: 2026-12-16</li></ul>
+<ul class="confianza"><li>1322 paginas publicadas</li><li>2 idiomas</li><li>98 fuentes oficiales distintas enlazadas</li><li>ultima fecha de revision visible: 2026-12-16</li></ul>
 ```
 
-{"paginas": 1298, "idiomas": 2, "fuentes_oficiales_distintas": 98, "ultima_fecha_en_paginas": "2026-12-16"}
+{"paginas": 1322, "idiomas": 2, "fuentes_oficiales_distintas": 98, "ultima_fecha_en_paginas": "2026-12-16"}
 
 > Borrador informativo: VisaGlobo no ofrece asesoria legal; comprobar siempre la fuente oficial antes de publicar.
 

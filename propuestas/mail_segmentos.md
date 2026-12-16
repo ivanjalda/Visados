@@ -14,12 +14,12 @@ Atributos a tener en Brevo: IDIOMA, PLAN, FUENTE (web, telegram), INTERES. Respe
 | Sin confirmar | alta sin confirmar a los 3 dias | recordatorio unico |
 | Idioma ES | atributo IDIOMA = es | todas las comunicaciones en ese idioma |
 | Interes: Guías para emigrar legalmente, país por  (es) | hizo clic en enlaces de guias/es/index.html | contenido de ese tema |
-| Interes: Guía de visados y residencia (es) | hizo clic en enlaces de guias/es/espana.html | contenido de ese tema |
-| Interes: Guía de visados y residencia (es) | hizo clic en enlaces de guias/es/alemania.html | contenido de ese tema |
+| Interes: Boletín de visas de EE. UU. de diciembre (es) | hizo clic en enlaces de guias/es/boletin-de-visas-estados-unidos.html | contenido de ese tema |
+| Interes: Cambios oficiales de inmigración en EE.  (es) | hizo clic en enlaces de guias/es/cambios-oficiales-de-inmigracion.html | contenido de ese tema |
 | Idioma EN | atributo IDIOMA = en | todas las comunicaciones en ese idioma |
 | Interes: Guides to move abroad legally, country b (en) | hizo clic en enlaces de guias/en/index.html | contenido de ese tema |
-| Interes: Visa & residence guide (en) | hizo clic en enlaces de guias/en/spain.html | contenido de ese tema |
-| Interes: Visa & residence guide (en) | hizo clic en enlaces de guias/en/germany.html | contenido de ese tema |
+| Interes: US Visa Bulletin for December 2026 (en) | hizo clic en enlaces de guias/en/us-visa-bulletin.html | contenido de ese tema |
+| Interes: Official immigration changes in the US a (en) | hizo clic en enlaces de guias/en/official-immigration-changes.html | contenido de ese tema |
 
 > Borrador informativo: VisaGlobo no ofrece asesoria legal; comprobar siempre la fuente oficial antes de publicar.
 

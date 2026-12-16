@@ -6,13 +6,13 @@
   "flujos": {
    "asistente.yml": {
     "nombre": "Asistente virtual (conocimiento)",
-    "ejecuciones": 20,
-    "exitos": 20,
+    "ejecuciones": 22,
+    "exitos": 22,
     "fiabilidad": 1.0,
-    "seg_medio": 12.2,
+    "seg_medio": 12.1,
     "racha_fallos": 0,
     "ultima": "success",
-    "ejec_por_dia": 3.13
+    "ejec_por_dia": 3.14
    },
    "c16-seo-diario.yml": {
     "nombre": "C16 SEO diario (IndexNow + mapa del sitio)",
@@ -26,13 +26,13 @@
    },
    "director-yarvis.yml": {
     "nombre": "Director (informa a YARVIS)",
-    "ejecuciones": 22,
-    "exitos": 22,
+    "ejecuciones": 24,
+    "exitos": 24,
     "fiabilidad": 1.0,
-    "seg_medio": 16.5,
+    "seg_medio": 16.3,
     "racha_fallos": 0,
     "ultima": "success",
-    "ejec_por_dia": 2.54
+    "ejec_por_dia": 2.43
    },
    "homologa_check.yml": {
     "nombre": "Homologa · vigilante de fuentes oficiales (semanal)",
@@ -49,20 +49,20 @@
     "ejecuciones": 30,
     "exitos": 30,
     "fiabilidad": 1.0,
-    "seg_medio": 15.8,
+    "seg_medio": 15.9,
     "racha_fallos": 0,
     "ultima": "success",
-    "ejec_por_dia": 4.65
+    "ejec_por_dia": 4.61
    },
    "kit-motores.yml": {
     "nombre": "Kit de motores diario (analítica, suscriptores, viralidad, competencia)",
-    "ejecuciones": 10,
-    "exitos": 10,
+    "ejecuciones": 11,
+    "exitos": 11,
     "fiabilidad": 1.0,
-    "seg_medio": 26.1,
+    "seg_medio": 26.0,
     "racha_fallos": 0,
     "ultima": "success",
-    "ejec_por_dia": 1.21
+    "ejec_por_dia": 1.24
    },
    "kit-predicciones.yml": {
     "nombre": "Previsión semanal (resumen a Telegram)",
@@ -76,33 +76,33 @@
    },
    "motores80.yml": {
     "nombre": "Motores del equipo (una vuelta diaria, en paralelo)",
-    "ejecuciones": 8,
-    "exitos": 8,
+    "ejecuciones": 9,
+    "exitos": 9,
     "fiabilidad": 1.0,
-    "seg_medio": 37.2,
+    "seg_medio": 37.6,
     "racha_fallos": 0,
     "ultima": "success",
-    "ejec_por_dia": 1.47
+    "ejec_por_dia": 1.42
    },
    "social_publisher.yml": {
     "nombre": "Publicación diaria con veto",
-    "ejecuciones": 27,
-    "exitos": 27,
+    "ejecuciones": 30,
+    "exitos": 30,
     "fiabilidad": 1.0,
-    "seg_medio": 11.6,
+    "seg_medio": 11.4,
     "racha_fallos": 0,
     "ultima": "success",
-    "ejec_por_dia": 3.16
+    "ejec_por_dia": 3.28
    },
    "visa_update.yml": {
     "nombre": "Motor diario de visados",
     "ejecuciones": 30,
     "exitos": 30,
     "fiabilidad": 1.0,
-    "seg_medio": 80.3,
+    "seg_medio": 81.3,
     "racha_fallos": 0,
     "ultima": "success",
-    "ejec_por_dia": 4.2
+    "ejec_por_dia": 3.92
    }
   },
   "con_problemas": [

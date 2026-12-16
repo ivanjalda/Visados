@@ -3,7 +3,7 @@
  "repo": "Visados",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-15T11:58:29+00:00",
+ "actualizado": "2026-12-16T05:53:08+00:00",
  "dominio": "visaglobo.com",
  "web": {
   "responde": true,
@@ -36,6 +36,9 @@
   "asistente.yml": [
    "37 5 * * *"
   ],
+  "c16-seo-diario.yml": [
+   "23 10 * * *"
+  ],
   "director-yarvis.yml": [
    "11 */3 * * *"
   ],
@@ -64,7 +67,42 @@
  "ejecuciones": {
   "motores80.yml": {
    "resultado": "success",
-   "fecha": "2026-12-15T06:52:40Z",
+   "fecha": "2026-12-16T04:26:40Z",
+   "fallos_recientes": 0
+  },
+  "asistente.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-16T02:23:22Z",
+   "fallos_recientes": 0
+  },
+  "visa_update.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-16T02:23:07Z",
+   "fallos_recientes": 0
+  },
+  "kit-motores.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-16T01:18:49Z",
+   "fallos_recientes": 0
+  },
+  "kit-guardian.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-15T16:53:40Z",
+   "fallos_recientes": 0
+  },
+  "social_publisher.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-15T16:53:18Z",
+   "fallos_recientes": 0
+  },
+  "c16-seo-diario.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-15T15:34:35Z",
+   "fallos_recientes": 0
+  },
+  "director-yarvis.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-15T11:58:36Z",
    "fallos_recientes": 0
   },
   "kit-predicciones.yml": {
@@ -72,39 +110,9 @@
    "fecha": "2026-12-15T04:04:51Z",
    "fallos_recientes": 0
   },
-  "asistente.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-15T02:51:42Z",
-   "fallos_recientes": 0
-  },
   "homologa_check.yml": {
    "resultado": "success",
    "fecha": "2026-12-15T02:51:29Z",
-   "fallos_recientes": 0
-  },
-  "visa_update.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-15T01:52:22Z",
-   "fallos_recientes": 0
-  },
-  "director-yarvis.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-14T22:56:52Z",
-   "fallos_recientes": 0
-  },
-  "kit-guardian.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-14T22:56:38Z",
-   "fallos_recientes": 0
-  },
-  "social_publisher.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-14T22:56:21Z",
-   "fallos_recientes": 0
-  },
-  "kit-motores.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-14T22:51:12Z",
    "fallos_recientes": 0
   }
  },

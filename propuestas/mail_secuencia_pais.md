@@ -1,9 +1,9 @@
 # Secuencias de correo por pais
 
-> Motor `mail_secuencia_pais` · VisaGlobo · 2026-12-15
+> Motor `mail_secuencia_pais` · VisaGlobo · 2026-12-16
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
-Hoy: Suiza, México, Argentina. Los archivos estan en `propuestas/mail_secuencias/` (variables de Brevo, sin envio automatico). Se completan los 19 paises en una semana.
+Hoy: Chile, Brasil, Nueva Zelanda. Los archivos estan en `propuestas/mail_secuencias/` (variables de Brevo, sin envio automatico). Se completan los 19 paises en una semana.
 
 > Borrador informativo: VisaGlobo no ofrece asesoria legal; comprobar siempre la fuente oficial antes de publicar.
 

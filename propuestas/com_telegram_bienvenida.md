@@ -1,6 +1,6 @@
 # Bienvenida y normas de Telegram
 
-> Motor `com_telegram_bienvenida` · VisaGlobo · 2026-12-10
+> Motor `com_telegram_bienvenida` · VisaGlobo · 2026-12-16
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 ### ES

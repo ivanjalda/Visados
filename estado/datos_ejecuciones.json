@@ -1,28 +1,38 @@
 {
  "motor": "datos_ejecuciones",
  "firma": "— Mapa, Datos y fiabilidad de VisaGlobo",
- "fecha": "2026-12-15",
+ "fecha": "2026-12-16",
  "resultado": {
   "flujos": {
    "asistente.yml": {
     "nombre": "Asistente virtual (conocimiento)",
-    "ejecuciones": 16,
-    "exitos": 16,
+    "ejecuciones": 20,
+    "exitos": 20,
     "fiabilidad": 1.0,
-    "seg_medio": 12.0,
+    "seg_medio": 12.2,
     "racha_fallos": 0,
     "ultima": "success",
-    "ejec_por_dia": 2.96
+    "ejec_por_dia": 3.13
+   },
+   "c16-seo-diario.yml": {
+    "nombre": "C16 SEO diario (IndexNow + mapa del sitio)",
+    "ejecuciones": 1,
+    "exitos": 1,
+    "fiabilidad": 1.0,
+    "seg_medio": 15.0,
+    "racha_fallos": 0,
+    "ultima": "success",
+    "ejec_por_dia": 1.0
    },
    "director-yarvis.yml": {
     "nombre": "Director (informa a YARVIS)",
-    "ejecuciones": 21,
-    "exitos": 21,
+    "ejecuciones": 22,
+    "exitos": 22,
     "fiabilidad": 1.0,
-    "seg_medio": 16.7,
+    "seg_medio": 16.5,
     "racha_fallos": 0,
     "ultima": "success",
-    "ejec_por_dia": 2.59
+    "ejec_por_dia": 2.54
    },
    "homologa_check.yml": {
     "nombre": "Homologa · vigilante de fuentes oficiales (semanal)",
@@ -39,20 +49,20 @@
     "ejecuciones": 30,
     "exitos": 30,
     "fiabilidad": 1.0,
-    "seg_medio": 15.6,
+    "seg_medio": 15.8,
     "racha_fallos": 0,
     "ultima": "success",
-    "ejec_por_dia": 4.48
+    "ejec_por_dia": 4.65
    },
    "kit-motores.yml": {
     "nombre": "Kit de motores diario (analítica, suscriptores, viralidad, competencia)",
-    "ejecuciones": 9,
-    "exitos": 9,
+    "ejecuciones": 10,
+    "exitos": 10,
     "fiabilidad": 1.0,
-    "seg_medio": 26.6,
+    "seg_medio": 26.1,
     "racha_fallos": 0,
     "ultima": "success",
-    "ejec_por_dia": 1.26
+    "ejec_por_dia": 1.21
    },
    "kit-predicciones.yml": {
     "nombre": "Previsión semanal (resumen a Telegram)",
@@ -66,33 +76,33 @@
    },
    "motores80.yml": {
     "nombre": "Motores del equipo (una vuelta diaria, en paralelo)",
-    "ejecuciones": 7,
-    "exitos": 7,
+    "ejecuciones": 8,
+    "exitos": 8,
     "fiabilidad": 1.0,
-    "seg_medio": 35.7,
+    "seg_medio": 37.2,
     "racha_fallos": 0,
     "ultima": "success",
-    "ejec_por_dia": 1.66
+    "ejec_por_dia": 1.47
    },
    "social_publisher.yml": {
     "nombre": "Publicación diaria con veto",
-    "ejecuciones": 25,
-    "exitos": 25,
+    "ejecuciones": 27,
+    "exitos": 27,
     "fiabilidad": 1.0,
-    "seg_medio": 11.8,
+    "seg_medio": 11.6,
     "racha_fallos": 0,
     "ultima": "success",
-    "ejec_por_dia": 3.2
+    "ejec_por_dia": 3.16
    },
    "visa_update.yml": {
     "nombre": "Motor diario de visados",
     "ejecuciones": 30,
     "exitos": 30,
     "fiabilidad": 1.0,
-    "seg_medio": 81.5,
+    "seg_medio": 80.3,
     "racha_fallos": 0,
     "ultima": "success",
-    "ejec_por_dia": 4.9
+    "ejec_por_dia": 4.2
    }
   },
   "con_problemas": [

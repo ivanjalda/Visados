@@ -1,29 +1,29 @@
 # Informe diario al Director — VisaGlobo
 
-**Fecha:** 2026-12-15 · **De:** equipo Meridiano · **Para:** ALTAIR (Direccion de Producto, Contenido y Portafolio) → SIRIUS (CEO) → dueno
+**Fecha:** 2026-12-16 · **De:** equipo Meridiano · **Para:** ALTAIR (Direccion de Producto, Contenido y Portafolio) → SIRIUS (CEO) → dueno
 **Motores:** 152 reales (29 existentes + 51 de la ola 80 + 72 de la ola 150; 93 de los nuevos son de ventas) · detalle en `MOTORES.md`
 
 ## 1. Ventas y clientes nuevos
 - premium registrados: **sin dato todavia**
 - enlace de pago activo: **False**
-- noticias en el feed: **36** (+30 vs ayer)
-- paginas publicadas: **1223** (+26 vs ayer)
+- noticias en el feed: **36**
+- paginas publicadas: **1299** (+76 vs ayer)
 - Premium solo por reserva por correo; el enlace de pago de Stripe espera tu aprobacion (no se toca desde los motores).
 
 ## 2. Cinco acciones principales para ALTAIR
-1. Publicar una 404 util (borrador listo) _(motor cro_404_util)_
-2. Poner captura de contactos en 26 guias largas _(motor cro_captura_email_cobertura)_
-3. Pegar los bloques «sigue con tu plan» en las paginas mas visitadas _(motor cro_cross_sell_guias)_
-4. Poner una llamada a la accion a mitad de 17 guias largas _(motor cro_cta_mitad_pagina)_
-5. Anadir llamada a la accion en condiciones.html _(motor cro_cta_paginas)_
+1. Poner captura de contactos en 18 guias largas _(motor cro_captura_email_cobertura)_
+2. Pegar los bloques «sigue con tu plan» en las paginas mas visitadas _(motor cro_cross_sell_guias)_
+3. Poner una llamada a la accion a mitad de 2 guias largas _(motor cro_cta_mitad_pagina)_
+4. Anadir llamada a la accion en condiciones.html _(motor cro_cta_paginas)_
+5. Preparar contenido para Despues de Navidad: nuevos objetivos de ano (2026-12-26) _(motor cro_estacional)_
 
 ## 3. Aplicado hoy en la web (solo cambios seguros que pasaron la puerta de calidad)
-- Archivos cambiados: **289**; revertidos por la puerta de calidad: **0**
-  - seo_migas_schema: 120
-  - seo_og: 8
-  - seo_titulos_arreglo: 27
-  - seo_twitter_cards: 120
-  - seo_x_default: 120
+- Archivos cambiados: **29**; revertidos por la puerta de calidad: **0**
+  - seo_migas_schema: 26
+  - seo_og: 2
+  - seo_titulos_arreglo: 2
+  - seo_twitter_cards: 27
+  - seo_x_default: 24
 - Precios, pagos, Stripe, descuentos, correos a clientes y publicaciones en redes: **no se tocan**; solo propuestas.
 
 ## 4. Propuestas y borradores pendientes de revision (79)
@@ -37,8 +37,8 @@ Todo lo que redacte una IA de respaldo lo revisa Claude antes de publicarse.
 - Crear una clave gratuita de PageSpeed (Google Cloud, API «PageSpeed Insights») y guardarla como secreto PSI_API_KEY: sin ella Google rechaza las mediciones de velocidad (error 429).
 
 ## 6. Salud de los motores
-- Ejecutados hoy: **77**, con fallo: **0**
-- Tiempo total: 34 s · IA usada: ninguna (plantillas propias)
+- Ejecutados hoy: **70**, con fallo: **0**
+- Tiempo total: 22 s · IA usada: ninguna (plantillas propias)
 - Aprendizaje: 120 motores puntuados, confianza media; menos utiles: calidad_accesibilidad_extra, calidad_contraste, calidad_og_imagen, com_asistente_respuestas_nuevas, cro_checkout_friccion, cro_microcopy_botones
 
 — Meridiano, equipo de VisaGlobo · reporta a ALTAIR

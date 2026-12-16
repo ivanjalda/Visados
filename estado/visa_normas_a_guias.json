@@ -1,9 +1,9 @@
 {
  "motor": "visa_normas_a_guias",
  "firma": "— Visa, Especialista en visados de VisaGlobo",
- "fecha": "2026-12-15",
+ "fecha": "2026-12-16",
  "resultado": {
-  "cambios_recientes": 7,
+  "cambios_recientes": 8,
   "cola": [
    {
     "pais": "US",
@@ -62,6 +62,21 @@
      "guias/en/from-argentina-to-united-states.html",
      "guias/en/from-bolivia-to-united-states.html",
      "guias/en/from-brazil-to-united-states.html"
+    ],
+    "total_guias": 40
+   },
+   {
+    "pais": "ES",
+    "fecha": "2026-12-15",
+    "titulo": "Resolución de la Dirección General de Trabajo por la que se anuncia el depósito de la modificación de los estatutos de la federación empresa",
+    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41098",
+    "guias_a_revisar": [
+     "guias/en/arriving-in-spain.html",
+     "guias/en/exchange-foreign-license-spain.html",
+     "guias/en/from-algeria-to-spain.html",
+     "guias/en/from-argentina-to-spain.html",
+     "guias/en/from-bolivia-to-spain.html",
+     "guias/en/from-brazil-to-spain.html"
     ],
     "total_guias": 40
    },

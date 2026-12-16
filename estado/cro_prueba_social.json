@@ -1,15 +1,15 @@
 {
  "motor": "cro_prueba_social",
  "firma": "— Puente, Jefe de conversion de VisaGlobo",
- "fecha": "2026-12-15",
+ "fecha": "2026-12-16",
  "resultado": {
   "cifras_reales": [
-   "1223 paginas publicadas en 2 idiomas",
-   "1216 paginas en la seccion /guias"
+   "1299 paginas publicadas en 2 idiomas",
+   "1290 paginas en la seccion /guias"
   ],
   "por_idioma": {
-   "es": 612,
-   "en": 611
+   "es": 651,
+   "en": 648
   }
  }
 }

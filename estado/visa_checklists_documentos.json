@@ -1,26 +1,26 @@
 {
  "motor": "visa_checklists_documentos",
  "firma": "— Atlas, Editor de guias de VisaGlobo",
- "fecha": "2026-12-15",
+ "fecha": "2026-12-16",
  "resultado": {
   "hoy": [
    [
-    "guias/en/partner-spouse-visa-united-states.html",
+    "guias/es/al-llegar-a-espana.html",
+    5,
+    true
+   ],
+   [
+    "guias/es/al-llegar-a-estados-unidos.html",
+    5,
+    true
+   ],
+   [
+    "guias/es/al-llegar-a-irlanda.html",
     4,
     true
    ],
    [
-    "guias/es/al-llegar-a-alemania.html",
-    5,
-    false
-   ],
-   [
-    "guias/es/al-llegar-a-australia.html",
-    5,
-    true
-   ],
-   [
-    "guias/es/al-llegar-a-canada.html",
+    "guias/es/al-llegar-a-mexico.html",
     5,
     true
    ]

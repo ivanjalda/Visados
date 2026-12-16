@@ -1,30 +1,14 @@
 {
  "motor": "seo_intencion_compra",
  "firma": "— Brujula, Jefa de SEO de VisaGlobo",
- "fecha": "2026-12-15",
+ "fecha": "2026-12-16",
  "resultado": {
   "reparto": {
-   "informarse": 663,
-   "actuar": 556,
+   "informarse": 702,
+   "actuar": 592,
    "comparar": 2
   },
-  "sin_conversion": 3,
-  "lista": [
-   [
-    "guias/en/exchange-foreign-license-spain.html",
-    "Exchange a foreign driving licence in Spain (DGT): countries with agre",
-    "apply"
-   ],
-   [
-    "guias/es/canje-carnet-conducir-espana.html",
-    "Canje del carnet de conducir extranjero en España (DGT): países con co",
-    "Tasa"
-   ],
-   [
-    "guias/es/homologar-titulo-en-estados-unidos.html",
-    "Homologa tu título universitario en Estados Unidos: pasos, documentos ",
-    "Abogado"
-   ]
-  ]
+  "sin_conversion": 0,
+  "lista": []
  }
 }

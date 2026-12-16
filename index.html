@@ -341,6 +341,17 @@ const tr=(es,en)=>L==="es"?es:en;
 const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
 let L=qs.get("lang")||store.get("gvh_lang",null)||((navigator.language||"es").startsWith("es")?"es":"en");
 if(L!=="es"&&L!=="en")L="es";
+// Pestaña, descripción y canónica de la portada en el idioma del visitante (turno 16/12): antes el visitante
+// de EE. UU. veía en la pestaña y en Google «Visados, residencia y derechos del inmigrante». La canónica solo
+// pasa a ?lang=en con ?lang=en explícito en la dirección (la misma que declara el hreflang inglés).
+function setHead(){try{
+ if(!(location.pathname==="/"||/\/index\.html$/.test(location.pathname)))return;
+ const HD={es:["VisaGlobo · Visados, residencia y derechos del inmigrante","Guías de visados y residencia con enlaces oficiales, derechos del inmigrante, directorios de abogados y ayuda gratuita, noticias diarias y comunidad. En español e inglés."],
+  en:["VisaGlobo · Visas, residency and immigrant rights","Visa and residency guides with official links, immigrant rights, lawyer directories and free help, daily news and community. In English and Spanish."]}[L];
+ document.title=HD[0];const md=document.querySelector('meta[name="description"]');if(md)md.setAttribute("content",HD[1]);
+ const cn=document.querySelector('link[rel="canonical"]');if(cn)cn.setAttribute("href",qs.get("lang")==="en"?"https://visaglobo.com/?lang=en":"https://visaglobo.com/");
+}catch(e){}}
+setHead();
 
 /* HOMOLOGA: título y carnet de conducir */
 Object.assign(T.es,{nav_hom:"Título y carnet",hm_h:"Homologa tu título y tu carnet de conducir",hm_p:"Elige de qué país vienes y adónde vas: qué se reconoce, pasos, documentos, apostilla y la web oficial. Cada regla lleva su fuente y la fecha de revisión.",hm_prem_h:"Premium (opcional)",hm_prem_p:"Con Premium te avisamos cuando cambie una norma de homologación o de canje de carnet que te afecte. Todo lo de esta sección sigue siendo gratis."});
@@ -410,6 +421,7 @@ async function boot(){try{
 }
 function applyLang(){
  document.documentElement.lang=L;store.set("gvh_lang",L);
+ setHead();
  document.querySelectorAll("[data-i]").forEach(e=>{const v=T[L][e.dataset.i];if(v)e.innerHTML=v});
  $("#langBtn").textContent=L==="es"?"EN":"ES";
  {const g=$("#ftGuides");if(g)g.href="guias/"+L+"/index.html";}

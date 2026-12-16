@@ -1,26 +1,15 @@
 {
- "actualizado": "2026-12-15T16:52:06.002424+00:00",
+ "actualizado": "2026-12-16T02:22:53.847885+00:00",
  "regla": "auto_con_veto_2h",
  "posts": [
-  {
-   "id": "2026-12-15-hub",
-   "date": "2026-12-15",
-   "kind": "hub",
-   "image_es": "social/q-2026-12-15-es.png",
-   "image_en": "social/q-2026-12-15-en.png",
-   "caption_es": "Emigrar a Australia: la guía completa\n\nVías legales, documentos al llegar, dónde dormir los primeros días y tus derechos. Con enlaces oficiales.\n\n👉 https://visaglobo.com/guias/es/emigrar-a-australia.html\n\n#emigrar #inmigracion #visados #latinosenusa #residencia",
-   "caption_en": "Moving to Australia: the complete guide\n\nLegal routes, documents on arrival, where to sleep the first days and your rights. With official links.\n\n👉 https://visaglobo.com/guias/en/move-to-australia.html\n\n#immigration #moveabroad #visa #immigrants #newcomers",
-   "revisado": true,
-   "estado": {}
-  },
   {
    "id": "2026-12-16-news",
    "date": "2026-12-16",
    "kind": "news",
    "image_es": "social/q-2026-12-16-es.png",
    "image_en": "social/q-2026-12-16-en.png",
-   "caption_es": "PP derogará la Ley de Memoria Democrática - Parainmigrantes\n\nFuente: Parainmigrantes. Resumen y guías oficiales en nuestra web.\n\n👉 https://visaglobo.com/?lang=es\n\n#emigrar #inmigracion #visados #latinosenusa #residencia",
-   "caption_en": "PP derogará la Ley de Memoria Democrática - Parainmigrantes\n\nSource: Parainmigrantes. Summary and official guides on our site.\n\n👉 https://visaglobo.com/?lang=en\n\n#immigration #moveabroad #visa #immigrants #newcomers",
+   "caption_es": "UK suspends Eritrean visit visas in first-of-its-kind action\n\nFuente: GOV.UK. Resumen y guías oficiales en nuestra web.\n\n👉 https://visaglobo.com/?lang=es\n\n#emigrar #inmigracion #visados #latinosenusa #residencia",
+   "caption_en": "UK suspends Eritrean visit visas in first-of-its-kind action\n\nSource: GOV.UK. Summary and official guides on our site.\n\n👉 https://visaglobo.com/?lang=en\n\n#immigration #moveabroad #visa #immigrants #newcomers",
    "revisado": true,
    "estado": {}
   },
@@ -153,6 +142,17 @@
    "image_en": "social/q-2026-12-28-en.png",
    "caption_es": "Declaración Universal de los Derechos Humanos (art. 13 y 14)\n\nDerecho a salir de cualquier país, incluido el propio, y a buscar asilo en caso de persecución.\n\n👉 https://visaglobo.com/?lang=es#derechos\n\n#emigrar #inmigracion #visados #latinosenusa #residencia",
    "caption_en": "Universal Declaration of Human Rights (arts. 13 and 14)\n\nRight to leave any country, including your own, and to seek asylum from persecution.\n\n👉 https://visaglobo.com/?lang=en#derechos\n\n#immigration #moveabroad #visa #immigrants #newcomers",
+   "revisado": true,
+   "estado": {}
+  },
+  {
+   "id": "2026-12-29-tip",
+   "date": "2026-12-29",
+   "kind": "tip",
+   "image_es": "social/q-2026-12-29-es.png",
+   "image_en": "social/q-2026-12-29-en.png",
+   "caption_es": "Agiliza tus trámites\n\nLegaliza o apostilla tus documentos antes de salir: es lo que más retrasa los expedientes.\n\n👉 https://visaglobo.com/?lang=es#recursos\n\n#emigrar #inmigracion #visados #latinosenusa #residencia",
+   "caption_en": "Speed up your paperwork\n\nLegalise or apostille your documents before leaving: it is the most common cause of delays.\n\n👉 https://visaglobo.com/?lang=en#recursos\n\n#immigration #moveabroad #visa #immigrants #newcomers",
    "revisado": true,
    "estado": {}
   }

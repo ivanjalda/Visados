@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-15T16:50:57.411270+00:00",
- "seconds": 21.1,
+ "updated": "2026-12-16T02:22:20.103816+00:00",
+ "seconds": 24.0,
  "engines": [
   {
    "id": "data",
@@ -39,8 +39,8 @@
    "es": "Normas nuevas de inmigración · EE. UU.",
    "en": "New immigration rules · US",
    "ok": true,
-   "detail_es": "Federal Register leído hoy: 0 novedades, 15 en los últimos 90 días",
-   "detail_en": "Federal Register read today: 0 new, 15 in the last 90 days"
+   "detail_es": "Federal Register leído hoy: 0 novedades, 13 en los últimos 90 días",
+   "detail_en": "Federal Register read today: 0 new, 13 in the last 90 days"
   },
   {
    "id": "normas_es",
@@ -87,16 +87,16 @@
    "es": "Escaparate: páginas para Google y Bing",
    "en": "Showcase: pages for Google & Bing",
    "ok": true,
-   "detail_es": "1264 páginas de guías + mapa del sitio",
-   "detail_en": "1264 guide pages + sitemap"
+   "detail_es": "1290 páginas de guías + mapa del sitio",
+   "detail_en": "1290 guide pages + sitemap"
   },
   {
    "id": "social",
    "es": "Distribución: publicación diaria para redes",
    "en": "Distribution: daily social post",
    "ok": true,
-   "detail_es": "Hoy: Consejo General de la Abogacía – asistencia jurídica gratuit · 15 en archivo",
-   "detail_en": "Today: Spanish Bar Council – free legal aid · 15 archived"
+   "detail_es": "Hoy: UK suspends Eritrean visit visas in first-of-its-kind action · 16 en archivo",
+   "detail_en": "Today: UK suspends Eritrean visit visas in first-of-its-kind action · 16 archived"
   },
   {
    "id": "search",
@@ -111,8 +111,8 @@
    "es": "Enlazado interno automático",
    "en": "Automatic internal linking",
    "ok": true,
-   "detail_es": "586 guías (rutas y páginas de país) con su bloque «Sigue con tu plan» (586 actualizadas hoy)",
-   "detail_en": "586 guides (routes and country pages) with a «Keep going with your plan» block (586 updated today)"
+   "detail_es": "592 guías (rutas y páginas de país) con su bloque «Sigue con tu plan» (592 actualizadas hoy)",
+   "detail_en": "592 guides (routes and country pages) with a «Keep going with your plan» block (592 updated today)"
   },
   {
    "id": "frescura",
@@ -127,24 +127,24 @@
    "es": "Revisión SEO de cada página",
    "en": "On-page SEO check",
    "ok": true,
-   "detail_es": "1264 páginas revisadas; 0 arregladas solas hoy; 0 con algo pendiente",
-   "detail_en": "1264 pages checked; 0 fixed automatically today; 0 pending"
+   "detail_es": "1290 páginas revisadas; 0 arregladas solas hoy; 0 con algo pendiente",
+   "detail_en": "1290 pages checked; 0 fixed automatically today; 0 pending"
   },
   {
    "id": "enlaces_internos",
    "es": "Enlaces internos rotos",
    "en": "Broken internal links",
    "ok": true,
-   "detail_es": "1270 páginas; 0 enlaces internos rotos",
-   "detail_en": "1270 pages; 0 broken internal links"
+   "detail_es": "1296 páginas; 0 enlaces internos rotos",
+   "detail_en": "1296 pages; 0 broken internal links"
   },
   {
    "id": "accesibilidad",
    "es": "Accesibilidad de cada página",
    "en": "Accessibility of every page",
    "ok": true,
-   "detail_es": "1270 páginas; 0 con algo que mejorar (idioma, texto alternativo, enlaces o botones sin texto)",
-   "detail_en": "1270 pages; 0 to improve (language, alt text, empty links or buttons)"
+   "detail_es": "1296 páginas; 0 con algo que mejorar (idioma, texto alternativo, enlaces o botones sin texto)",
+   "detail_en": "1296 pages; 0 to improve (language, alt text, empty links or buttons)"
   },
   {
    "id": "duplicados",
@@ -167,8 +167,8 @@
    "es": "Salud del mapa del sitio",
    "en": "Sitemap health",
    "ok": true,
-   "detail_es": "1271 direcciones en el mapa; 0 páginas fuera y 0 direcciones sin página",
-   "detail_en": "1271 URLs in the sitemap; 0 pages missing and 0 URLs without a page"
+   "detail_es": "1297 direcciones en el mapa; 0 páginas fuera y 0 direcciones sin página",
+   "detail_en": "1297 URLs in the sitemap; 0 pages missing and 0 URLs without a page"
   },
   {
    "id": "ventas",
@@ -183,8 +183,8 @@
    "es": "Mejora diaria automática",
    "en": "Daily auto-improvement",
    "ok": true,
-   "detail_es": "Hoy +24 páginas · 1104 páginas de rutas · quedan 212 rutas",
-   "detail_en": "Today +24 pages · 1104 route pages · 212 routes left"
+   "detail_es": "Hoy +24 páginas · 1128 páginas de rutas · quedan 200 rutas",
+   "detail_en": "Today +24 pages · 1128 route pages · 200 routes left"
   },
   {
    "id": "maint",
@@ -197,12 +197,6 @@
  ],
  "news_errors": [],
  "history": [
-  {
-   "date": "2026-12-08",
-   "ok": false,
-   "news": 40,
-   "broken": 1
-  },
   {
    "date": "2026-12-08",
    "ok": false,
@@ -376,6 +370,12 @@
    "ok": true,
    "news": 36,
    "broken": 0
+  },
+  {
+   "date": "2026-12-16",
+   "ok": true,
+   "news": 36,
+   "broken": 0
   }
  ],
  "totals": {
@@ -385,8 +385,8 @@
   "rights": 6,
   "legal": 11,
   "news": 36,
-  "pages": 1264,
-  "posts": 15,
-  "route_pages": 1104
+  "pages": 1290,
+  "posts": 16,
+  "route_pages": 1128
  }
 }

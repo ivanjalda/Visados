@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-15T16:52:06.002424+00:00",
+ "updated": "2026-12-16T02:22:53.847885+00:00",
  "posts": [
+  {
+   "date": "2026-12-16",
+   "kind": "news",
+   "image_es": "social/2026-12-16-es.png",
+   "image_en": "social/2026-12-16-en.png",
+   "caption_es": "UK suspends Eritrean visit visas in first-of-its-kind action\n\nFuente: GOV.UK. Resumen y guías oficiales en nuestra web.\n\n👉 https://visaglobo.com/?lang=es\n\n#visados #inmigracion #emigrar #extranjeria #residencia #visanews",
+   "caption_en": "UK suspends Eritrean visit visas in first-of-its-kind action\n\nSource: GOV.UK. Summary and official guides on our site.\n\n👉 https://visaglobo.com/?lang=en\n\n#visa #immigration #moveabroad #expat #residency #visanews",
+   "url_es": "https://visaglobo.com/?lang=es",
+   "url_en": "https://visaglobo.com/?lang=en",
+   "title_es": "UK suspends Eritrean visit visas in first-of-its-kind action",
+   "title_en": "UK suspends Eritrean visit visas in first-of-its-kind action"
+  },
   {
    "date": "2026-12-15",
    "kind": "help",

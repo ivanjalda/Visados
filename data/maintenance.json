@@ -1,15 +1,12 @@
 {
- "updated": "2026-12-16T02:22:58.675213+00:00",
- "broken_streak": {},
+ "updated": "2026-12-16T17:18:06.355253+00:00",
+ "broken_streak": {
+  "https://exteriores.gob.es/es/ServiciosAlCiudadano/PublicacionesOficiales/Los-Visados-en-el-Derecho-Espanol-y-de-la-Union-Europea_web.pdf": 1
+ },
  "fixes": [],
  "warnings": [],
  "live": true,
  "history": [
-  {
-   "date": "2026-12-08",
-   "fixes": 1,
-   "warnings": 0
-  },
   {
    "date": "2026-12-08",
    "fixes": 0,
@@ -147,6 +144,11 @@
   },
   {
    "date": "2026-12-15",
+   "fixes": 0,
+   "warnings": 0
+  },
+  {
+   "date": "2026-12-16",
    "fixes": 0,
    "warnings": 0
   },

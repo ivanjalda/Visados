@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16T02:22:20.103816+00:00",
- "seconds": 24.0,
+ "updated": "2026-12-16T17:17:31.180763+00:00",
+ "seconds": 25.3,
  "engines": [
   {
    "id": "data",
@@ -22,9 +22,9 @@
    "id": "links",
    "es": "Revisor de enlaces oficiales",
    "en": "Official link checker",
-   "ok": true,
-   "detail_es": "133/133 enlaces correctos",
-   "detail_en": "133/133 links working"
+   "ok": false,
+   "detail_es": "132/133 enlaces correctos",
+   "detail_en": "132/133 links working"
   },
   {
    "id": "assistant",
@@ -87,8 +87,8 @@
    "es": "Escaparate: páginas para Google y Bing",
    "en": "Showcase: pages for Google & Bing",
    "ok": true,
-   "detail_es": "1290 páginas de guías + mapa del sitio",
-   "detail_en": "1290 guide pages + sitemap"
+   "detail_es": "1314 páginas de guías + mapa del sitio",
+   "detail_en": "1314 guide pages + sitemap"
   },
   {
    "id": "social",
@@ -111,8 +111,8 @@
    "es": "Enlazado interno automático",
    "en": "Automatic internal linking",
    "ok": true,
-   "detail_es": "592 guías (rutas y páginas de país) con su bloque «Sigue con tu plan» (592 actualizadas hoy)",
-   "detail_en": "592 guides (routes and country pages) with a «Keep going with your plan» block (592 updated today)"
+   "detail_es": "608 guías (rutas y páginas de país) con su bloque «Sigue con tu plan» (608 actualizadas hoy)",
+   "detail_en": "608 guides (routes and country pages) with a «Keep going with your plan» block (608 updated today)"
   },
   {
    "id": "frescura",
@@ -127,24 +127,24 @@
    "es": "Revisión SEO de cada página",
    "en": "On-page SEO check",
    "ok": true,
-   "detail_es": "1290 páginas revisadas; 0 arregladas solas hoy; 0 con algo pendiente",
-   "detail_en": "1290 pages checked; 0 fixed automatically today; 0 pending"
+   "detail_es": "1314 páginas revisadas; 0 arregladas solas hoy; 0 con algo pendiente",
+   "detail_en": "1314 pages checked; 0 fixed automatically today; 0 pending"
   },
   {
    "id": "enlaces_internos",
    "es": "Enlaces internos rotos",
    "en": "Broken internal links",
    "ok": true,
-   "detail_es": "1296 páginas; 0 enlaces internos rotos",
-   "detail_en": "1296 pages; 0 broken internal links"
+   "detail_es": "1320 páginas; 0 enlaces internos rotos",
+   "detail_en": "1320 pages; 0 broken internal links"
   },
   {
    "id": "accesibilidad",
    "es": "Accesibilidad de cada página",
    "en": "Accessibility of every page",
    "ok": true,
-   "detail_es": "1296 páginas; 0 con algo que mejorar (idioma, texto alternativo, enlaces o botones sin texto)",
-   "detail_en": "1296 pages; 0 to improve (language, alt text, empty links or buttons)"
+   "detail_es": "1320 páginas; 0 con algo que mejorar (idioma, texto alternativo, enlaces o botones sin texto)",
+   "detail_en": "1320 pages; 0 to improve (language, alt text, empty links or buttons)"
   },
   {
    "id": "duplicados",
@@ -167,8 +167,8 @@
    "es": "Salud del mapa del sitio",
    "en": "Sitemap health",
    "ok": true,
-   "detail_es": "1297 direcciones en el mapa; 0 páginas fuera y 0 direcciones sin página",
-   "detail_en": "1297 URLs in the sitemap; 0 pages missing and 0 URLs without a page"
+   "detail_es": "1321 direcciones en el mapa; 0 páginas fuera y 0 direcciones sin página",
+   "detail_en": "1321 URLs in the sitemap; 0 pages missing and 0 URLs without a page"
   },
   {
    "id": "ventas",
@@ -183,8 +183,8 @@
    "es": "Mejora diaria automática",
    "en": "Daily auto-improvement",
    "ok": true,
-   "detail_es": "Hoy +24 páginas · 1128 páginas de rutas · quedan 200 rutas",
-   "detail_en": "Today +24 pages · 1128 route pages · 200 routes left"
+   "detail_es": "Hoy +24 páginas · 1152 páginas de rutas · quedan 188 rutas",
+   "detail_en": "Today +24 pages · 1152 route pages · 188 routes left"
   },
   {
    "id": "maint",
@@ -197,12 +197,6 @@
  ],
  "news_errors": [],
  "history": [
-  {
-   "date": "2026-12-08",
-   "ok": false,
-   "news": 40,
-   "broken": 1
-  },
   {
    "date": "2026-12-08",
    "ok": false,
@@ -376,6 +370,12 @@
    "ok": true,
    "news": 36,
    "broken": 0
+  },
+  {
+   "date": "2026-12-16",
+   "ok": false,
+   "news": 36,
+   "broken": 1
   }
  ],
  "totals": {
@@ -385,8 +385,8 @@
   "rights": 6,
   "legal": 11,
   "news": 36,
-  "pages": 1290,
+  "pages": 1314,
   "posts": 16,
-  "route_pages": 1128
+  "route_pages": 1152
  }
 }

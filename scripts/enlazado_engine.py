@@ -48,9 +48,15 @@ def bloque(lang, dest, propia=""):
     # Siempre: índice de guías y los planes (alta gratis y Premium) en la portada, en el idioma de la página
     if os.path.exists(os.path.join(folder, "index.html")):
         a += f'<a class="btn" href="index.html" style="margin:4px 6px 4px 0">{"📚 Todas las guías" if lang == "es" else "📚 All guides"}</a>'
-    a += (f'<a class="btn p" href="../../?lang={lang}#planes" style="margin:4px 6px 4px 0">'
+    # Alta gratis directa (turno 16/12 20:13): antes el bloque solo llevaba a los planes y la guía no tenía
+    # botón de alta; ahora, como las noticias y las páginas de homologación, «Crear mi espacio gratis» va primero.
+    txt = ("Recibe gratis los cambios que afectan a tu ruta: crea tu espacio con tu plan paso a paso, tu lista de documentos y tus avisos."
+           if lang == "es" else "Get the changes that affect your route for free: create your space with your step-by-step plan, document checklist and alerts.")
+    alta = (f'<p style="margin:0 0 8px">{txt}</p><a class="btn p" href="../../?lang={lang}#cuenta" style="margin:4px 6px 4px 0">'
+            f'{"Crear mi espacio gratis" if lang == "es" else "Create my free space"}</a>')
+    a += (f'<a class="btn" href="../../?lang={lang}#planes" style="margin:4px 6px 4px 0">'
           f'{"⭐ Avisos diarios: plan gratis y Premium" if lang == "es" else "⭐ Daily alerts: free and Premium plans"}</a>')
-    return f'<div class="c" data-rel="1" style="margin:18px 0"><h2 style="margin-top:0">{tit}</h2>{a}</div>\n'
+    return f'<div class="c" data-rel="1" style="margin:18px 0"><h2 style="margin-top:0">{tit}</h2>{alta}<p style="margin:12px 0 4px">{a}</p></div>\n'
 
 
 CTA_MID = {"es": ("📋 <b>Convierte esta guía en tu plan.</b> Crea gratis tu espacio: pasos en orden, tu lista de documentos y avisos cuando cambie algo.", "Crear mi plan gratis"),

@@ -138,10 +138,75 @@ def build_digest(news):
 <link rel="icon" href="../../logo.svg"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet"><style>{G.CSS}</style></head><body>
 <header><div class="w"><a class="b" href="../../?lang={lang}"><img src="../../logo.svg" alt="{G.h(G.BRAND)}">{G.h(G.BRAND)}</a></div></header>
 <main class="w"><h1>{G.h(title)}</h1><p class="n">{G.h(note)}</p><div class="c"><ol>{lis}</ol></div>
-<p><a class="btn p" href="../../?lang={lang}">{'Ir a las guías oficiales' if lang == 'es' else 'Go to official guides'}</a></p></main>
+{news_next_html(lang)}</main>
 <footer><div class="w">© {NOW.year} {G.h(G.CFG.get('company', 'Community16 LLC'))}</div></footer></body></html>""")
         urls.append(G.SITE + rel)
+    patch_news_archive()
     return urls
+
+
+NEWS_MARK = "<!--vg-news-next-->"
+NEWS_LINKS = {
+    "es": [("cambios-oficiales-de-inmigracion.html", "🏛️ Cambios oficiales de inmigración, con su fuente"),
+           ("boletin-de-visas-estados-unidos.html", "📅 Boletín de visas de EE. UU. (fechas de prioridad)"),
+           ("tps-estados-unidos-por-pais.html", "🛡️ TPS en EE. UU. por país"),
+           ("index.html", "📚 Todas las guías por país")],
+    "en": [("official-immigration-changes.html", "🏛️ Official immigration changes, with their source"),
+           ("us-visa-bulletin.html", "📅 U.S. Visa Bulletin (priority dates)"),
+           ("tps-united-states-by-country.html", "🛡️ TPS in the U.S. by country"),
+           ("index.html", "📚 All guides by country")],
+}
+
+
+def news_next_html(lang):
+    """Final de la página diaria de noticias: qué significa para ti (guías oficiales), alta gratis y Premium.
+    Antes solo había un botón a la portada: quien llegaba por una noticia no tenía camino al alta."""
+    es = lang == "es"
+    links = [(f, t) for f, t in NEWS_LINKS[lang] if os.path.exists(os.path.join(ROOT, "guias", lang, f))]
+    head = "¿Te afecta? Compruébalo en la fuente oficial" if es else "Does it affect you? Check the official source"
+    box = ("Recibe gratis los cambios que afectan a tu ruta: crea tu espacio con tu plan paso a paso, tu lista de documentos y tus avisos."
+           if es else "Get the changes that affect your route for free: create your space with your step-by-step plan, document checklist and alerts.")
+    note = ("Los titulares son de sus medios y fuentes; la fuente oficial siempre manda. VisaGlobo no sustituye a un abogado colegiado."
+            if es else "Headlines belong to their outlets and sources; the official source always prevails. VisaGlobo is not a substitute for a licensed attorney.")
+    email = G.CFG.get("contact_email", "info@visaglobo.com")
+    return (NEWS_MARK
+            + f'<div class="c" style="margin-top:18px"><h2>{G.h(head)}</h2><ul>'
+            + "".join(f'<li><a href="{G.h(f)}">{G.h(t)}</a></li>' for f, t in links) + "</ul></div>"
+            + f'<div class="c" style="border-color:var(--acc);margin-top:18px"><b>{G.h(box)}</b><br>'
+            + f'<a class="btn p" style="margin-top:10px" href="../../?lang={lang}#cuenta">{"Crear mi espacio gratis" if es else "Create my free space"}</a> '
+            + f'<a class="btn" style="margin-top:10px" href="../../?lang={lang}#planes">{"⭐ Avisos diarios: plan gratis y Premium" if es else "⭐ Daily alerts: free plan and Premium"}</a></div>'
+            + f'<p class="n" style="margin-top:14px">{G.h(note)} · <a href="mailto:{G.h(email)}">{G.h(email)}</a></p>')
+
+
+def patch_news_archive():
+    """Pone el mismo final (y el enlace entre la versión ES y EN del mismo día) en las páginas de noticias ya
+    publicadas. Idempotente: si la página ya lleva la marca, no se toca."""
+    n = 0
+    for lang, pre, other, opre in (("es", "noticias", "en", "news"), ("en", "news", "es", "noticias")):
+        folder = os.path.join(ROOT, "guias", lang)
+        if not os.path.isdir(folder):
+            continue
+        for fn in sorted(os.listdir(folder)):
+            m = re.match(pre + r"-(\d{4}-\d\d-\d\d)\.html$", fn)
+            if not m:
+                continue
+            p = os.path.join(folder, fn)
+            html = open(p, encoding="utf-8").read()
+            orig = html
+            if NEWS_MARK not in html:
+                html, k = re.subn(r'<p><a class="btn p" href="\.\./\.\./\?lang=(?:es|en)">[^<]*</a></p></main>',
+                                  lambda _m: news_next_html(lang) + "</main>", html, count=1)
+                if not k:
+                    html = html.replace("</main>", news_next_html(lang) + "</main>", 1)
+            ofn = f"{opre}-{m.group(1)}.html"
+            if 'hreflang=' not in html and os.path.exists(os.path.join(ROOT, "guias", other, ofn)):
+                alt = (f'<link rel="alternate" hreflang="{lang}" href="{G.SITE}guias/{lang}/{fn}">'
+                       f'<link rel="alternate" hreflang="{other}" href="{G.SITE}guias/{other}/{ofn}">')
+                html = html.replace('<link rel="icon"', alt + '<link rel="icon"', 1)
+            if html != orig:
+                open(p, "w", encoding="utf-8").write(html)
+                n += 1
+    return n
 
 
 def site_score(pages, news, links):

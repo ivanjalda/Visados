@@ -27,6 +27,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
 NOW = datetime.now(timezone.utc)
+# Año de las guías completas: desde el 15/12 ya se busca el año siguiente («move to Canada 2027»). El © sigue con el año real.
+GUIDE_YEAR = NOW.year + 1 if (NOW.month == 12 and NOW.day >= 15) else NOW.year
 TODAY = NOW.strftime("%Y-%m-%d")
 INDEXNOW_KEY = "c16visa7f3a9d2e41b8"
 
@@ -342,8 +344,8 @@ def build_hubs(countries):
             rel = f"guias/{lang}/{HUB[lang]}-{slug(d[lang])}.html"
             orel = f"guias/{other}/{HUB[other]}-{slug(d[other])}.html"
             es = lang == "es"
-            title = (f"Emigrar a {c}: guía completa {NOW.year} (visados, documentos al llegar, derechos)" if es
-                     else f"Moving to {c}: complete {NOW.year} guide (visas, documents on arrival, rights)")
+            title = (f"Emigrar a {c}: guía completa {GUIDE_YEAR} (visados, documentos al llegar, derechos)" if es
+                     else f"Moving to {c}: complete {GUIDE_YEAR} guide (visas, documents on arrival, rights)")
             desc = (f"Todo para emigrar legalmente a {c}: vías legales, qué documentos sacar al llegar, dónde dormir los primeros días, tus derechos y vías para parejas. Con enlaces oficiales."
                     if es else f"Everything to move legally to {c}: legal routes, documents to get on arrival, where to sleep the first days, your rights and partner routes. With official links.")
             routes = d.get("routes_" + lang, [])

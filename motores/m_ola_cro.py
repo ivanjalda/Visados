@@ -313,7 +313,8 @@ def cro_embudo_por_idioma(ctx):
 
 @motor("cro_captura_email_cobertura", "conversion", "Lista las guias con contenido que no ofrecen ningun formulario ni enlace de suscripcion o aviso (cada visita sin captura es un contacto perdido) y propone donde ponerlo.", ventas=True)
 def cro_captura_email_cobertura(ctx):
-    rx = re.compile(r"suscri|subscribe|newsletter|bolet[ií]n|alerta|alert|telegram|<form|type=\"email\"", re.I)
+    # «avisos» y «#cuenta» = el alta gratis con avisos de cambios que ya llevan las guías (antes salían como falsos «sin captura»)
+    rx = re.compile(r"suscri|subscribe|newsletter|bolet[ií]n|alerta|alert|aviso|telegram|#cuenta|<form|type=\"email\"", re.I)
     sin = [p for p in grandes(ctx, 500) if not rx.search(crudo(ctx, p))]
     por = Counter(p.ruta.rsplit("/", 1)[0] if "/" in p.ruta else "(raiz)" for p in sin)
     ctx.estado("cro_captura_email_cobertura", {"sin_captura": len(sin), "por_carpeta": dict(por.most_common(10))})

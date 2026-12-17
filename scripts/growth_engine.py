@@ -689,11 +689,100 @@ def build_work_visas():
 <main class="w"><h1>{h(title)}</h1><p style="color:var(--mut)">{h(desc)}</p>
 <a class="btn" href="../{other}/{WORK_SLUG[other]}.html">{'English' if es else 'Español'}</a> <a class="btn" href="{'emigrar-a-estados-unidos' if es else 'move-to-united-states'}.html">{'Guía completa de EE. UU.' if es else 'Full US guide'}</a>
 <h2>{'Los tipos de visado de trabajo temporal' if es else 'Temporary worker visa categories'}</h2>
-<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;font-size:14px">{rows}</table></div>
+<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;font-size:14px">{rows}</table></div>{h1b_link(lang)}
 <div class="c" style="margin-top:16px">{tn} <a href="https://www.uscis.gov/working-in-the-united-states/temporary-workers/tn-usmca-professionals" rel="noopener">uscis.gov · TN</a></div>
 <h2>{'Cómo se consigue, paso a paso' if es else 'How it works, step by step'}</h2><ol style="padding-left:20px">{li}</ol>
 <div class="c" style="margin-top:16px;border-left:3px solid #e5534b">{alerta}</div>
 <p style="margin-top:16px">{'Fuentes oficiales' if es else 'Official sources'}: <a href="{WORK_SRC}" rel="noopener">travel.state.gov · Temporary Worker Visas</a> · <a href="https://www.uscis.gov/working-in-the-united-states/temporary-nonimmigrant-workers" rel="noopener">uscis.gov · Temporary Workers</a> ({'comprobadas el' if es else 'checked on'} 2026-12-10).</p>
+{cta_html(lang)}<p class="n" style="margin-top:18px">{h(TX[lang]['note'])}</p></main>
+<footer><div class="w">© {NOW.year} {h(CFG.get('company', 'Community16 LLC'))} · <a href="mailto:{h(CFG.get('contact_email', ''))}">{h(CFG.get('contact_email', ''))}</a></div></footer></body></html>""")
+        urls.append(SITE + rel)
+    return urls
+
+
+# ---------- H-1B: sorteo y cupo (turno 17/12 19:13; datos de uscis.gov comprobados el 2026-12-17) ----------
+H1B_SLUG = {"es": "h-1b-sorteo-y-cupo", "en": "h-1b-lottery-and-cap"}
+H1B_CHECKED = "2026-12-17"
+H1B_SRC = [("uscis.gov · H-1B Cap Season", "https://www.uscis.gov/working-in-the-united-states/temporary-workers/h-1b-specialty-occupations/h-1b-cap-season"),
+           ("uscis.gov · H-1B Electronic Registration Process", "https://www.uscis.gov/working-in-the-united-states/temporary-workers/h-1b-specialty-occupations/h-1b-electronic-registration-process")]
+H1B_HIST = [("2024", "758.994", "188.400", "758,994", "188,400"), ("2025", "470.342", "135.137", "470,342", "135,137"),
+            ("2026", "343.981", "120.141", "343,981", "120,141")]  # año fiscal, inscripciones válidas, seleccionadas (tabla oficial de USCIS)
+
+
+def h1b_link(lang):
+    """Botón a la guía H-1B (para la página de visados de trabajo)."""
+    es = lang == "es"
+    return (f'<p style="margin-top:12px"><a class="btn p" href="{H1B_SLUG[lang]}.html">'
+            + ("🎟️ H-1B: cómo funciona el sorteo y el cupo" if es else "🎟️ H-1B: how the lottery and cap work") + "</a></p>")
+
+
+def build_h1b():
+    urls = []
+    for lang in ("es", "en"):
+        es, other = lang == "es", ("en" if lang == "es" else "es")
+        title = ("Visado H-1B: cómo funciona el sorteo, el cupo de 85.000 y la selección por nivel salarial" if es
+                 else "H-1B visa: how the lottery, the 85,000 cap and wage-level selection work")
+        desc = ("El sorteo del H-1B explicado con datos oficiales de USCIS: cupo de 65.000 + 20.000 con máster de EE. UU., quién se inscribe, la selección por nivel salarial desde el año fiscal 2027, fechas y cifras reales."
+                if es else "The H-1B lottery explained with official USCIS data: 65,000 + 20,000 US master's cap, who registers, wage-level weighted selection from fiscal year 2027, dates and real numbers.")
+        cupo = ("<b>El cupo anual:</b> el Congreso fija <b>65.000</b> visados H-1B al año (el «cupo general»; de ellos se reservan hasta 6.800 para el H-1B1 de Chile y Singapur) y <b>20.000</b> más para quien tiene un <b>máster o doctorado de una universidad de EE. UU.</b> Algunos empleadores no cuentan para el cupo, por ejemplo las universidades de EE. UU."
+                if es else "<b>The annual cap:</b> Congress sets <b>65,000</b> H-1B visas a year (the «regular cap»; up to 6,800 are set aside for H-1B1 from Chile and Singapore) plus <b>20,000</b> for people with a <b>master's degree or higher from a US university</b>. Some employers are cap-exempt, for example US institutions of higher education.")
+        pasos = ([("Inscripción del empleador", "Tú no te inscribes: lo hace el empleador de EE. UU. desde una cuenta de organización de USCIS, con tu pasaporte y pagando la tasa de inscripción por cada candidato. Solo una inscripción por empleador y persona: si hay duplicados, USCIS anula todas."),
+                  ("Plazo de inscripción", "Dura al menos 14 días cada año. Para el año fiscal 2027 fue del 4 de marzo (12:00, hora del Este) al 19 de marzo de 2026 (17:00). No hace falta inscribirse el primer día: el sorteo se hace después del cierre."),
+                  ("Sorteo por nivel salarial", "Desde el año fiscal 2027, si hay más inscripciones que plazas, cada persona entra en el sorteo según el nivel salarial oficial (OEWS) de su oferta: nivel IV, 4 veces; nivel III, 3; nivel II, 2; nivel I, 1. Cada persona cuenta una sola vez para el cupo."),
+                  ("Petición I-129", "Si te seleccionan, el empleador recibe el aviso y puede presentar la petición I-129 desde el 1 de abril, con fecha de inicio el 1 de octubre o después."),
+                  ("Visado y entrada", "Con la petición aprobada, pides el visado en el consulado de EE. UU. de tu país, o cambias de estatus si ya estás legalmente en EE. UU.")]
+                 if es else
+                 [("Employer registration", "You do not register yourself: the US employer does it from a USCIS organizational account, with your passport details and a registration fee per candidate. Only one registration per employer per person: duplicates void them all."),
+                  ("Registration period", "At least 14 days each year. For fiscal year 2027 it ran from March 4 (noon Eastern) to March 19, 2026 (5 p.m.). No need to register on day one: the selection happens after it closes."),
+                  ("Wage-level weighted selection", "From fiscal year 2027, if there are more registrations than slots, each person enters the draw by the official OEWS wage level of the offer: level IV, 4 times; level III, 3; level II, 2; level I, 1. Each person counts only once toward the cap."),
+                  ("Form I-129 petition", "If selected, the employer gets a notice and can file Form I-129 from April 1, with a start date of October 1 or later."),
+                  ("Visa and entry", "With an approved petition you apply at the US consulate in your country, or change status if you are already lawfully in the US.")])
+        li = "".join(f"<li style='margin:8px 0'><b>{h(a)}.</b> {h(b)}</li>" for a, b in pasos)
+        hist = "".join(f"<tr><th>{y}</th><td>{h(a if es else c)}</td><td>{h(b if es else d)}</td></tr>" for y, a, b, c, d in H1B_HIST)
+        hist_t = (f"<h2>{'Cifras reales de los últimos sorteos' if es else 'Real numbers from recent lotteries'}</h2>"
+                  f"<div style='overflow-x:auto'><table style='width:100%;border-collapse:collapse;font-size:14px'><tr><th>{'Año fiscal' if es else 'Fiscal year'}</th>"
+                  f"<th>{'Inscripciones válidas' if es else 'Eligible registrations'}</th><th>{'Seleccionadas' if es else 'Selected'}</th></tr>{hist}</table></div>"
+                  f"<p style='color:var(--mut);font-size:14px'>{'Para el año fiscal 2027, USCIS ya ha recibido peticiones suficientes para cubrir los 65.000 y los 20.000.' if es else 'For fiscal year 2027, USCIS has already received enough petitions to reach both the 65,000 and the 20,000 caps.'}</p>")
+        pago = ("<b>El pago de 100.000 $:</b> el Gobierno quiso cobrar 100.000 $ en ciertas peticiones H-1B. El 8 de junio de 2026 un tribunal federal de Massachusetts anuló las instrucciones que lo aplicaban, y el 24 de julio de 2026 el Tribunal de Apelaciones del Primer Circuito rechazó suspender esa decisión. USCIS dice que cumple la orden mientras estudia sus siguientes pasos y que, si se levanta, volverá a cobrarlo. Es un asunto judicial abierto: compruébalo en uscis.gov antes de decidir."
+                if es else "<b>The $100,000 payment:</b> the government sought a $100,000 payment on certain H-1B petitions. On June 8, 2026 a federal court in Massachusetts vacated the guidance implementing it, and on July 24, 2026 the First Circuit denied a stay of that ruling. USCIS says it is complying while it considers next steps and that it still plans to collect the payment if the order is lifted. This is an open court matter: check uscis.gov before deciding.")
+        prox = ("<b>¿Y el próximo sorteo?</b> En los últimos años la inscripción ha abierto en marzo. USCIS anuncia las fechas oficiales del año fiscal 2028 en su web; aquí las pondremos en cuanto se publiquen. Si buscas trabajo con H-1B, ahora es el momento de hablar con el empleador para que prepare su cuenta de organización."
+                if es else "<b>What about the next lottery?</b> In recent years registration has opened in March. USCIS announces the official fiscal year 2028 dates on its website; we will add them here as soon as they are published. If you are job hunting with H-1B, now is the time to talk to the employer so it can set up its organizational account.")
+        alerta = ("<b>Cuidado con las estafas:</b> nadie puede venderte ni garantizarte una plaza del sorteo. Solo el empleador inscribe, firmando bajo pena de perjurio que la oferta de trabajo es real; inscribirse varias veces o con datos falsos anula la inscripción y puede acabar en investigación."
+                  if es else "<b>Beware of scams:</b> nobody can sell or guarantee you a lottery slot. Only the employer registers, attesting under penalty of perjury that the job offer is real; duplicate or false registrations are voided and may be investigated.")
+        faq = ([("¿Puedo inscribirme yo mismo en el sorteo H-1B?", "No. Solo el empleador de EE. UU. (o su abogado) inscribe al candidato desde una cuenta de organización de USCIS."),
+                ("¿Cuántos visados H-1B hay al año?", "65.000 del cupo general más 20.000 para titulados con máster o doctorado de una universidad de EE. UU."),
+                ("¿Qué cambia desde el año fiscal 2027?", "El sorteo pondera por nivel salarial: una oferta de nivel IV entra 4 veces, nivel III 3, nivel II 2 y nivel I 1."),
+                ("¿Hay que pagar 100.000 $?", "A 17/12/2026, un tribunal anuló las instrucciones que aplicaban ese pago y USCIS dice que cumple la orden. Es un asunto judicial abierto: confírmalo en uscis.gov.")]
+               if es else
+               [("Can I register myself for the H-1B lottery?", "No. Only the US employer (or its attorney) registers the candidate from a USCIS organizational account."),
+                ("How many H-1B visas are there per year?", "65,000 under the regular cap plus 20,000 for people with a master's degree or higher from a US university."),
+                ("What changes from fiscal year 2027?", "The lottery is weighted by wage level: a level IV offer enters 4 times, level III 3, level II 2 and level I 1."),
+                ("Do I have to pay $100,000?", "As of December 17, 2026, a court vacated the guidance implementing that payment and USCIS says it is complying. It is an open court matter: confirm at uscis.gov.")])
+        ld = {"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": lang,
+              "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]}
+        faq_h = "".join(f"<h3>{h(q)}</h3><p>{h(a)}</p>" for q, a in faq)
+        work = WORK_SLUG[lang]
+        mid = (f'<div class="c" style="border-color:var(--acc);margin-top:18px"><b>{h("🎟️ ¿Vas a por el H-1B? Crea tu espacio gratis y te avisamos cuando USCIS publique las fechas del próximo sorteo y de cualquier cambio oficial." if es else "🎟️ Going for H-1B? Create your free space and we will alert you when USCIS publishes the next lottery dates and any official change.")}</b><br>'
+               f'<a class="btn p" style="margin-top:10px" href="../../?lang={lang}#cuenta">{"Crear mi espacio gratis" if es else "Create my free space"}</a></div>')
+        src = " · ".join(f'<a href="{u}" rel="noopener">{h(t)}</a>' for t, u in H1B_SRC)
+        rel = f"guias/{lang}/{H1B_SLUG[lang]}.html"
+        write(rel, f"""<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{h(title)} | {h(BRAND)}</title><meta name="description" content="{h(desc)}"><link rel="canonical" href="{SITE}{rel}">
+<link rel="alternate" hreflang="{lang}" href="{SITE}{rel}"><link rel="alternate" hreflang="{other}" href="{SITE}guias/{other}/{H1B_SLUG[other]}.html"><link rel="icon" href="../../logo.svg">
+<meta property="og:title" content="{h(title)}"><meta property="og:description" content="{h(desc)}"><meta property="og:image" content="{SITE}logo.png">
+<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet"><style>{CSS} td,th{{border-bottom:1px solid var(--line);padding:8px 6px;text-align:center}}</style></head><body>
+<header><div class="w"><a class="b" href="../../?lang={lang}"><img src="../../logo.svg" alt="{h(BRAND)}">{h(BRAND)}</a></div></header>
+<main class="w"><h1>{h(title)}</h1><p style="color:var(--mut)">{h(desc)}</p>
+<a class="btn" href="../{other}/{H1B_SLUG[other]}.html">{'English' if es else 'Español'}</a> <a class="btn" href="{work}.html">{'Todos los visados de trabajo' if es else 'All US work visas'}</a>
+<div class="c" style="margin-top:18px">{cupo}</div>
+<h2>{'Cómo funciona, paso a paso' if es else 'How it works, step by step'}</h2><ol style="padding-left:20px">{li}</ol>
+{mid}{hist_t}
+<div class="c" style="margin-top:16px;border-left:3px solid var(--gold)">{pago}</div>
+<div class="c" style="margin-top:16px">{prox}</div>
+<div class="c" style="margin-top:16px;border-left:3px solid #e5534b">{alerta}</div>
+<h2>{'Preguntas frecuentes' if es else 'Frequently asked questions'}</h2>{faq_h}
+<p style="margin-top:16px">{'Fuentes oficiales' if es else 'Official sources'}: {src} ({'comprobadas el' if es else 'checked on'} {H1B_CHECKED}).</p>
 {cta_html(lang)}<p class="n" style="margin-top:18px">{h(TX[lang]['note'])}</p></main>
 <footer><div class="w">© {NOW.year} {h(CFG.get('company', 'Community16 LLC'))} · <a href="mailto:{h(CFG.get('contact_email', ''))}">{h(CFG.get('contact_email', ''))}</a></div></footer></body></html>""")
         urls.append(SITE + rel)
@@ -960,6 +1049,7 @@ def main():
     urls += build_normas()  # cambios oficiales de inmigración (motores 14 y 15)
     urls += build_tps()  # TPS por país (motor 22)
     urls += build_work_visas()  # visado de trabajo en EE. UU.
+    urls += build_h1b()  # H-1B: sorteo y cupo (turno 17/12 19:13)
     urls += (load("homologa_urls.json", {}) or {}).get("urls", [])  # homologa título y carnet (motor 25)
     urls += build_index(countries)  # índice de todas las guías (EE. UU. primero)
     build_sitemap(urls)

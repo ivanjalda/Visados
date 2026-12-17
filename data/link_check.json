@@ -1,11 +1,6 @@
 {
  "checked": 133,
- "ok": 132,
- "broken": [
-  {
-   "url": "https://exteriores.gob.es/es/ServiciosAlCiudadano/PublicacionesOficiales/Los-Visados-en-el-Derecho-Espanol-y-de-la-Union-Europea_web.pdf",
-   "code": "503"
-  }
- ],
- "date": "2026-12-16T17:17:31.180763+00:00"
+ "ok": 133,
+ "broken": [],
+ "date": "2026-12-17T13:10:35.157828+00:00"
 }

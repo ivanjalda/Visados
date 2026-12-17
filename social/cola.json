@@ -1,18 +1,7 @@
 {
- "actualizado": "2026-12-16T17:18:02.409797+00:00",
+ "actualizado": "2026-12-17T13:11:03.354509+00:00",
  "regla": "auto_con_veto_2h",
  "posts": [
-  {
-   "id": "2026-12-16-news",
-   "date": "2026-12-16",
-   "kind": "news",
-   "image_es": "social/q-2026-12-16-es.png",
-   "image_en": "social/q-2026-12-16-en.png",
-   "caption_es": "UK suspends Eritrean visit visas in first-of-its-kind action\n\nFuente: GOV.UK. Resumen y guías oficiales en nuestra web.\n\n👉 https://visaglobo.com/?lang=es\n\n#emigrar #inmigracion #visados #latinosenusa #residencia",
-   "caption_en": "UK suspends Eritrean visit visas in first-of-its-kind action\n\nSource: GOV.UK. Summary and official guides on our site.\n\n👉 https://visaglobo.com/?lang=en\n\n#immigration #moveabroad #visa #immigrants #newcomers",
-   "revisado": true,
-   "estado": {}
-  },
   {
    "id": "2026-12-17-country",
    "date": "2026-12-17",
@@ -153,6 +142,17 @@
    "image_en": "social/q-2026-12-29-en.png",
    "caption_es": "Agiliza tus trámites\n\nLegaliza o apostilla tus documentos antes de salir: es lo que más retrasa los expedientes.\n\n👉 https://visaglobo.com/?lang=es#recursos\n\n#emigrar #inmigracion #visados #latinosenusa #residencia",
    "caption_en": "Speed up your paperwork\n\nLegalise or apostille your documents before leaving: it is the most common cause of delays.\n\n👉 https://visaglobo.com/?lang=en#recursos\n\n#immigration #moveabroad #visa #immigrants #newcomers",
+   "revisado": true,
+   "estado": {}
+  },
+  {
+   "id": "2026-12-30-hub",
+   "date": "2026-12-30",
+   "kind": "hub",
+   "image_es": "social/q-2026-12-30-es.png",
+   "image_en": "social/q-2026-12-30-en.png",
+   "caption_es": "Emigrar a España: la guía completa\n\nVías legales, documentos al llegar, dónde dormir los primeros días y tus derechos. Con enlaces oficiales.\n\n👉 https://visaglobo.com/guias/es/emigrar-a-espana.html\n\n#emigrar #inmigracion #visados #latinosenusa #residencia",
+   "caption_en": "Moving to Spain: the complete guide\n\nLegal routes, documents on arrival, where to sleep the first days and your rights. With official links.\n\n👉 https://visaglobo.com/guias/en/move-to-spain.html\n\n#immigration #moveabroad #visa #immigrants #newcomers",
    "revisado": true,
    "estado": {}
   }

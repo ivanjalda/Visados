@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-16T17:18:02.409797+00:00",
+ "updated": "2026-12-17T13:11:03.354509+00:00",
  "posts": [
+  {
+   "date": "2026-12-17",
+   "kind": "country",
+   "image_es": "social/2026-12-17-es.png",
+   "image_en": "social/2026-12-17-en.png",
+   "caption_es": "¿Quieres vivir en Argentina?\n\n5 vías legales: Turista, Residencia MERCOSUR, Trabajo, Estudio.\n\n👉 https://visaglobo.com/guias/es/argentina.html\n\n#visados #inmigracion #emigrar #extranjeria #residencia #argentina",
+   "caption_en": "Want to live in Argentina?\n\n5 legal routes: Tourist, MERCOSUR residence, Work, Study.\n\n👉 https://visaglobo.com/guias/en/argentina.html\n\n#visa #immigration #moveabroad #expat #residency #argentina",
+   "url_es": "https://visaglobo.com/guias/es/argentina.html",
+   "url_en": "https://visaglobo.com/guias/en/argentina.html",
+   "title_es": "¿Quieres vivir en Argentina?",
+   "title_en": "Want to live in Argentina?"
+  },
   {
    "date": "2026-12-16",
    "kind": "news",

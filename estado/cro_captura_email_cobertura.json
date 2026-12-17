@@ -1,11 +1,9 @@
 {
  "motor": "cro_captura_email_cobertura",
  "firma": "— Puente, Jefe de conversion de VisaGlobo",
- "fecha": "2026-12-16",
+ "fecha": "2026-12-17",
  "resultado": {
-  "sin_captura": 18,
-  "por_carpeta": {
-   "guias/es": 18
-  }
+  "sin_captura": 0,
+  "por_carpeta": {}
  }
 }

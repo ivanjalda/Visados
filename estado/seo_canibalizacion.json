@@ -1,9 +1,9 @@
 {
  "motor": "seo_canibalizacion",
  "firma": "— Brujula, Jefa de SEO de VisaGlobo",
- "fecha": "2026-12-16",
+ "fecha": "2026-12-17",
  "resultado": {
-  "grupos": 54,
+  "grupos": 68,
   "ejemplos": [
    [
     "immigration news visa",
@@ -61,6 +61,13 @@
     ]
    ],
    [
+    "argentina italy residence visas",
+    [
+     "guias/en/from-argentina-to-italy.html",
+     "guias/en/from-italy-to-argentina.html"
+    ]
+   ],
+   [
     "argentina mexico residence visas",
     [
      "guias/en/from-argentina-to-mexico.html",
@@ -96,6 +103,13 @@
     ]
    ],
    [
+    "brazil italy residence visas",
+    [
+     "guias/en/from-brazil-to-italy.html",
+     "guias/en/from-italy-to-brazil.html"
+    ]
+   ],
+   [
     "brazil mexico residence visas",
     [
      "guias/en/from-brazil-to-mexico.html",
@@ -121,6 +135,13 @@
     [
      "guias/en/from-brazil-to-united-states.html",
      "guias/en/from-united-states-to-brazil.html"
+    ]
+   ],
+   [
+    "chile italy residence visas",
+    [
+     "guias/en/from-chile-to-italy.html",
+     "guias/en/from-italy-to-chile.html"
     ]
    ],
    [
@@ -152,45 +173,24 @@
     ]
    ],
    [
-    "italy mexico residence visas",
+    "france italy residence visas",
     [
-     "guias/en/from-italy-to-mexico.html",
-     "guias/en/from-mexico-to-italy.html"
+     "guias/en/from-france-to-italy.html",
+     "guias/en/from-italy-to-france.html"
     ]
    ],
    [
-    "italy residence spain visas",
+    "france residence spain visas",
     [
-     "guias/en/from-italy-to-spain.html",
-     "guias/en/from-spain-to-italy.html"
+     "guias/en/from-france-to-spain.html",
+     "guias/en/from-spain-to-france.html"
     ]
    ],
    [
-    "italy kingdom united visas",
+    "france kingdom united visas",
     [
-     "guias/en/from-italy-to-united-kingdom.html",
-     "guias/en/from-united-kingdom-to-italy.html"
-    ]
-   ],
-   [
-    "italy states united visas",
-    [
-     "guias/en/from-italy-to-united-states.html",
-     "guias/en/from-united-states-to-italy.html"
-    ]
-   ],
-   [
-    "mexico residence spain visas",
-    [
-     "guias/en/from-mexico-to-spain.html",
-     "guias/en/from-spain-to-mexico.html"
-    ]
-   ],
-   [
-    "kingdom mexico united visas",
-    [
-     "guias/en/from-mexico-to-united-kingdom.html",
-     "guias/en/from-united-kingdom-to-mexico.html"
+     "guias/en/from-france-to-united-kingdom.html",
+     "guias/en/from-united-kingdom-to-france.html"
     ]
    ]
   ]

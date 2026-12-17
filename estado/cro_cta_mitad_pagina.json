@@ -1,19 +1,13 @@
 {
  "motor": "cro_cta_mitad_pagina",
  "firma": "— Puente, Jefe de conversion de VisaGlobo",
- "fecha": "2026-12-16",
+ "fecha": "2026-12-17",
  "resultado": {
-  "paginas": 2,
+  "paginas": 1,
   "lista": [
    [
-    "guias/es/boletin-de-visas-estados-unidos.html",
-    944,
-    1,
-    "Mira la guia en visaglobo.com"
-   ],
-   [
     "mapa-web.html",
-    11574,
+    12604,
     0,
     "Mira la guia en visaglobo.com"
    ]

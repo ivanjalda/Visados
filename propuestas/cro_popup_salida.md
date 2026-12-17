@@ -1,6 +1,6 @@
 # Aviso de salida con recurso gratuito
 
-> Motor `cro_popup_salida` · VisaGlobo · 2026-12-10
+> Motor `cro_popup_salida` · VisaGlobo · 2026-12-17
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 Sin cuenta atras, sin «ultima oportunidad» y sin descuentos: solo un recurso util.
@@ -10,13 +10,13 @@ Oferta por pagina:
 | Pagina | Idioma | Texto de la oferta |
 |---|---|---|
 | guias/es/index.html | es | Lista de pasos de «Guías para emigrar legalmente, país por país» para guardar (gratis) |
-| guias/es/espana.html | es | Lista de pasos de «Guía de visados y residencia» para guardar (gratis) |
-| guias/es/estados-unidos.html | es | Lista de pasos de «Guía de visados y residencia» para guardar (gratis) |
-| guias/es/alemania.html | es | Lista de pasos de «Guía de visados y residencia» para guardar (gratis) |
+| guias/es/boletin-de-visas-estados-unidos.html | es | Lista de pasos de «Boletín de visas de EE. UU. de diciembre de 2026» para guardar (gratis) |
+| guias/es/cambios-oficiales-de-inmigracion.html | es | Lista de pasos de «Cambios oficiales de inmigración en EE. UU. y España (últimos 90 días)» para guardar (gratis) |
+| guias/es/tps-estados-unidos-por-pais.html | es | Lista de pasos de «TPS en EE. UU. por país» para guardar (gratis) |
 | guias/en/index.html | en | Step-by-step checklist for “Guides to move abroad legally, country by country” (free) |
-| guias/en/spain.html | en | Step-by-step checklist for “Visa & residence guide” (free) |
-| guias/en/united-states.html | en | Step-by-step checklist for “Visa & residence guide” (free) |
-| guias/en/germany.html | en | Step-by-step checklist for “Visa & residence guide” (free) |
+| guias/en/us-visa-bulletin.html | en | Step-by-step checklist for “US Visa Bulletin for December 2026” (free) |
+| guias/en/official-immigration-changes.html | en | Step-by-step checklist for “Official immigration changes in the US and Spain (last 90 days)” (free) |
+| guias/en/tps-united-states-by-country.html | en | Step-by-step checklist for “US TPS by country” (free) |
 
 Codigo base (sustituir {OFERTA} por el texto de la pagina):
 

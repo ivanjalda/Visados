@@ -1,6 +1,6 @@
 # Titulos por acortar o ampliar
 
-> Motor `seo_titulos_arreglo` · VisaGlobo · 2026-12-16
+> Motor `seo_titulos_arreglo` · VisaGlobo · 2026-12-17
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 Titulos largos (se cortan en Google a unos 60-65 caracteres):
@@ -16,14 +16,14 @@ Titulos largos (se cortan en Google a unos 60-65 caracteres):
 | guias/en/from-philippines-to-united-arab-emirates.html | 71 | From Philippines to United Arab Emirates: visas & residence / VisaGlobo | From Philippines to United Arab Emirates: visas & residence |
 | guias/en/from-united-kingdom-to-united-arab-emirates.html | 74 | From United Kingdom to United Arab Emirates: visas & residence / VisaGlobo | From United Kingdom to United Arab Emirates: visas & residence |
 | guias/en/from-united-states-to-united-arab-emirates.html | 73 | From United States to United Arab Emirates: visas & residence / VisaGlobo | From United States to United Arab Emirates: visas & residence |
-| guias/en/move-to-australia.html | 90 | Moving to Australia: complete 2026 guide (visas, documents on arrival, rights)… | Moving to Australia: complete 2026 guide (visas, documents… |
-| guias/en/move-to-canada.html | 87 | Moving to Canada: complete 2026 guide (visas, documents on arrival, rights) /… | Moving to Canada: complete 2026 guide (visas, documents on… |
-| guias/en/move-to-germany.html | 88 | Moving to Germany: complete 2026 guide (visas, documents on arrival, rights) /… | Moving to Germany: complete 2026 guide (visas, documents on… |
-| guias/en/move-to-ireland.html | 88 | Moving to Ireland: complete 2026 guide (visas, documents on arrival, rights) /… | Moving to Ireland: complete 2026 guide (visas, documents on… |
-| guias/en/move-to-mexico.html | 87 | Moving to Mexico: complete 2026 guide (visas, documents on arrival, rights) /… | Moving to Mexico: complete 2026 guide (visas, documents on… |
-| guias/en/move-to-spain.html | 86 | Moving to Spain: complete 2026 guide (visas, documents on arrival, rights) /… | Moving to Spain: complete 2026 guide (visas, documents on… |
-| guias/en/move-to-united-kingdom.html | 99 | Moving to the United Kingdom: complete 2026 guide (visas, documents on… | Moving to the United Kingdom: complete 2026 guide (visas,… |
-| guias/en/move-to-united-states.html | 98 | Moving to the United States: complete 2026 guide (visas, documents on arrival,… | Moving to the United States: complete 2026 guide (visas,… |
+| guias/en/move-to-australia.html | 90 | Moving to Australia: complete 2027 guide (visas, documents on arrival, rights)… | Moving to Australia: complete 2027 guide (visas, documents… |
+| guias/en/move-to-canada.html | 87 | Moving to Canada: complete 2027 guide (visas, documents on arrival, rights) /… | Moving to Canada: complete 2027 guide (visas, documents on… |
+| guias/en/move-to-germany.html | 88 | Moving to Germany: complete 2027 guide (visas, documents on arrival, rights) /… | Moving to Germany: complete 2027 guide (visas, documents on… |
+| guias/en/move-to-ireland.html | 88 | Moving to Ireland: complete 2027 guide (visas, documents on arrival, rights) /… | Moving to Ireland: complete 2027 guide (visas, documents on… |
+| guias/en/move-to-mexico.html | 87 | Moving to Mexico: complete 2027 guide (visas, documents on arrival, rights) /… | Moving to Mexico: complete 2027 guide (visas, documents on… |
+| guias/en/move-to-spain.html | 86 | Moving to Spain: complete 2027 guide (visas, documents on arrival, rights) /… | Moving to Spain: complete 2027 guide (visas, documents on… |
+| guias/en/move-to-united-kingdom.html | 99 | Moving to the United Kingdom: complete 2027 guide (visas, documents on… | Moving to the United Kingdom: complete 2027 guide (visas,… |
+| guias/en/move-to-united-states.html | 98 | Moving to the United States: complete 2027 guide (visas, documents on arrival,… | Moving to the United States: complete 2027 guide (visas,… |
 | guias/en/official-immigration-changes.html | 75 | Official immigration changes in the US and Spain (last 90 days) / VisaGlobo | Official immigration changes in the US and Spain (last 90… |
 | guias/en/partner-spouse-visa-united-kingdom.html | 71 | Living in United Kingdom with your partner: official routes / VisaGlobo | Living in United Kingdom with your partner: official routes |
 | guias/en/rights-police-immigration-united-kingdom.html | 75 | Your rights if police or immigration stop you in United Kingdom / VisaGlobo | Your rights if police or immigration stop you in United… |

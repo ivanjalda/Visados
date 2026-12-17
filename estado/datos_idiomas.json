@@ -1,11 +1,11 @@
 {
  "motor": "datos_idiomas",
  "firma": "— Mapa, Datos y fiabilidad de VisaGlobo",
- "fecha": "2026-12-16",
+ "fecha": "2026-12-17",
  "resultado": {
   "paginas_por_idioma": {
-   "es": 663,
-   "en": 660
+   "es": 676,
+   "en": 673
   },
   "sin_version_en_otro_idioma": 2,
   "ejemplos": [

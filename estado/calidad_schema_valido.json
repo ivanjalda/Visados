@@ -1,9 +1,9 @@
 {
  "motor": "calidad_schema_valido",
  "firma": "— Aduana, Calidad tecnica de VisaGlobo",
- "fecha": "2026-12-16",
+ "fecha": "2026-12-17",
  "resultado": {
-  "bloques": 94,
+  "bloques": 206,
   "rotos": 0,
   "lista": []
  }

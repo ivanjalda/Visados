@@ -1,10 +1,25 @@
 {
  "motor": "visa_normas_a_guias",
  "firma": "— Visa, Especialista en visados de VisaGlobo",
- "fecha": "2026-12-16",
+ "fecha": "2026-12-17",
  "resultado": {
-  "cambios_recientes": 8,
+  "cambios_recientes": 9,
   "cola": [
+   {
+    "pais": "US",
+    "fecha": "2026-12-17",
+    "titulo": "Termination of the Designation of Sudan for Temporary Protected Status",
+    "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25758/termination-of-the-designation-of-sudan-for-temporary-protected-status",
+    "guias_a_revisar": [
+     "guias/en/arriving-in-united-states.html",
+     "guias/en/foreign-license-in-the-united-states.html",
+     "guias/en/from-algeria-to-united-states.html",
+     "guias/en/from-argentina-to-united-states.html",
+     "guias/en/from-bolivia-to-united-states.html",
+     "guias/en/from-brazil-to-united-states.html"
+    ],
+    "total_guias": 40
+   },
    {
     "pais": "US",
     "fecha": "2026-12-14",

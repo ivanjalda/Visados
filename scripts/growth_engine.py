@@ -462,6 +462,15 @@ def _bul_table(t, lang):
             f'<tr><th></th>{head}</tr>{body}</table></div>')
 
 
+def bul_cta_html(lang):
+    """Alta gratis a mitad del boletín: quien espera su fecha de prioridad vuelve cada mes (sin precios ni promesas)."""
+    es = lang == "es"
+    t = ("📅 ¿Esperas tu fecha de prioridad? Esta página se actualiza con cada boletín oficial. Crea tu espacio gratis y recibe avisos gratis de los cambios oficiales que afectan a tu ruta."
+         if es else "📅 Waiting for your priority date? This page is updated with every official bulletin. Create your free space and get free alerts about official changes that affect your path.")
+    return (f'<div class="c" style="border-color:var(--acc);margin-top:18px"><b>{h(t)}</b><br>'
+            f'<a class="btn p" style="margin-top:10px" href="../../?lang={lang}#cuenta">{"Crear mi espacio gratis" if es else "Create my free space"}</a></div>')
+
+
 def build_bulletin():
     b = load("boletin_visas.json", {}) or {}
     key = b.get("latest")
@@ -499,7 +508,7 @@ def build_bulletin():
 <header><div class="w"><a class="b" href="../../?lang={lang}"><img src="../../logo.svg" alt="{h(BRAND)}">{h(BRAND)}</a></div></header>
 <main class="w"><h1>{h(title)}</h1><p style="color:var(--mut)">{h(desc)}</p>
 <a class="btn" href="../{other}/{BUL_SLUG[other]}.html">{'English' if es else 'Español'}</a> <a class="btn" href="index.html">{'Todas las guías' if es else 'All guides'}</a>
-<div class="c" style="margin-top:18px">{how}</div>{ch}{tables}
+<div class="c" style="margin-top:18px">{how}</div>{ch}{bul_cta_html(lang)}{tables}
 <p style="margin-top:16px">{'Fuente oficial' if es else 'Official source'}: <a href="{h(data['url'])}" rel="noopener">travel.state.gov · Visa Bulletin</a> ({'leído el' if es else 'read on'} {h(data.get('fetched', ''))}).</p>
 {cta_html(lang)}<p class="n" style="margin-top:18px">{h(TX[lang]['note'])}</p></main>
 <footer><div class="w">© {NOW.year} {h(CFG.get('company', 'Community16 LLC'))} · <a href="mailto:{h(CFG.get('contact_email', ''))}">{h(CFG.get('contact_email', ''))}</a></div></footer></body></html>""")

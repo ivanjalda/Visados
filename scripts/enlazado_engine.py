@@ -25,9 +25,9 @@ ES = [("emigrar-a-{d}", "🧭 Guía completa del país"), ("al-llegar-a-{d}", "�
 EN = [("move-to-{d}", "🧭 Full country guide"), ("arriving-in-{d}", "🛬 What to do on arrival"),
       ("rights-police-immigration-{d}", "🪪 Your rights with police or immigration"),
       ("partner-spouse-visa-{d}", "💍 If you go with your partner")]
-US_ES = [("visado-de-trabajo-en-estados-unidos", "💼 Visado de trabajo en EE. UU."), ("h-1b-sorteo-y-cupo", "🎟️ H-1B: sorteo y cupo"), ("boletin-de-visas-estados-unidos", "🟢 Boletín de visas de este mes"), ("tps-estados-unidos-por-pais", "🛡️ TPS por país"),
+US_ES = [("visado-de-trabajo-en-estados-unidos", "💼 Visado de trabajo en EE. UU."), ("h-1b-sorteo-y-cupo", "🎟️ H-1B: sorteo y cupo"), ("esta-o-visado-b1-b2", "✈️ ESTA o visado B-1/B-2"), ("boletin-de-visas-estados-unidos", "🟢 Boletín de visas de este mes"), ("tps-estados-unidos-por-pais", "🛡️ TPS por país"),
          ("cambios-oficiales-de-inmigracion", "📜 Normas nuevas y tasas")]
-US_EN = [("us-work-visas", "💼 US work visas"), ("h-1b-lottery-and-cap", "🎟️ H-1B lottery and cap"), ("us-visa-bulletin", "🟢 This month’s Visa Bulletin"), ("tps-united-states-by-country", "🛡️ TPS by country"),
+US_EN = [("us-work-visas", "💼 US work visas"), ("h-1b-lottery-and-cap", "🎟️ H-1B lottery and cap"), ("esta-vs-b1-b2-visa", "✈️ ESTA vs B-1/B-2 visa"), ("us-visa-bulletin", "🟢 This month’s Visa Bulletin"), ("tps-united-states-by-country", "🛡️ TPS by country"),
          ("official-immigration-changes", "📜 New rules and fees")]
 
 

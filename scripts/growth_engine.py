@@ -1054,6 +1054,100 @@ def ping_indexnow(urls):
         print("IndexNow:", e)
         return False
 
+ESTA_SLUG = {"es": "esta-o-visado-b1-b2", "en": "esta-vs-b1-b2-visa"}
+ESTA_CHECKED = "2026-12-18"
+ESTA_SRC = [("travel.state.gov · Visitor Visa", "https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visitor.html"),
+            ("USA.gov · Visa Waiver Program and ESTA", "https://www.usa.gov/visa-waiver-esta"),
+            ("esta.cbp.dhs.gov · ESTA (CBP)", "https://esta.cbp.dhs.gov/")]
+
+
+def build_esta():
+    """ESTA o visado B-1/B-2: cuál necesitas para viajar a EE. UU. (turno 18/12 18:13)."""
+    urls = []
+    for lang in ("es", "en"):
+        es, other = lang == "es", ("en" if lang == "es" else "es")
+        title = ("ESTA o visado B-1/B-2: cuál necesitas para viajar a Estados Unidos" if es
+                 else "ESTA vs B-1/B-2 visa: which one you need to visit the United States")
+        desc = ("Diferencias entre el ESTA (Programa de Exención de Visado) y el visado de visitante B-1/B-2, con datos oficiales: quién puede usar cada uno, cuánto tiempo, qué se puede hacer y cómo pedirlo."
+                if es else "The differences between ESTA (Visa Waiver Program) and the B-1/B-2 visitor visa, with official data: who can use each, for how long, what you can do and how to apply.")
+        intro = ("<b>En corto:</b> si tu país está en el <b>Programa de Exención de Visado</b> y vas por turismo o negocios <b>90 días o menos</b>, normalmente te basta el <b>ESTA</b>, que se pide por internet. Si tu país no está en el programa, si te deniegan el ESTA o si necesitas quedarte más tiempo, necesitas el <b>visado de visitante B-1/B-2</b>, con formulario DS-160 y, por lo general, entrevista en el consulado. Ninguno de los dos permite trabajar ni estudiar."
+                 if es else "<b>In short:</b> if your country is in the <b>Visa Waiver Program</b> and you travel for tourism or business for <b>90 days or less</b>, ESTA, applied for online, is usually enough. If your country is not in the program, if your ESTA is denied or if you need to stay longer, you need the <b>B-1/B-2 visitor visa</b>, with Form DS-160 and, in general, a consular interview. Neither one lets you work or study.")
+        rows = ([("Quién puede", "Ciudadanos de los países del Programa de Exención de Visado (lista en dhs.gov)", "Cualquier nacionalidad"),
+                 ("Para qué", "Turismo o negocios", "B-1: negocios (reuniones, congresos, contratos, herencias) · B-2: turismo, visitas, tratamiento médico"),
+                 ("Tiempo por visita", "Hasta 90 días", "Lo decide el agente de frontera al entrar"),
+                 ("Cómo se pide", "Por internet en esta.cbp.dhs.gov", "Formulario DS-160 y, por lo general, entrevista en el consulado"),
+                 ("Coste", "40,27 $ en total (USA.gov)", "Tasa de solicitud de 185 $ (no reembolsable) y, según nacionalidad, tasa de emisión"),
+                 ("Validez", "Normalmente 2 años, o hasta que caduque el pasaporte", "Según el visado concedido"),
+                 ("Plazo de respuesta", "Hasta 72 horas", "Según la cita del consulado")]
+                if es else
+                [("Who can use it", "Citizens of Visa Waiver Program countries (list at dhs.gov)", "Any nationality"),
+                 ("Purpose", "Tourism or business", "B-1: business (meetings, conferences, contracts, estates) · B-2: tourism, visiting, medical treatment"),
+                 ("Time per visit", "Up to 90 days", "Set by the border officer at entry"),
+                 ("How to apply", "Online at esta.cbp.dhs.gov", "Form DS-160 and, in general, a consular interview"),
+                 ("Cost", "$40.27 total (USA.gov)", "$185 application fee (non-refundable) and, depending on nationality, an issuance fee"),
+                 ("Validity", "Usually 2 years, or until your passport expires", "Depends on the visa issued"),
+                 ("Response time", "Up to 72 hours", "Depends on the consulate appointment")])
+        tr = "".join(f"<tr><th style='text-align:left'>{h(a)}</th><td>{h(b)}</td><td>{h(c)}</td></tr>" for a, b, c in rows)
+        tabla = (f"<h2>{'ESTA y visado B-1/B-2, lado a lado' if es else 'ESTA and B-1/B-2 visa, side by side'}</h2>"
+                 f"<div style='overflow-x:auto'><table style='width:100%;border-collapse:collapse;font-size:14px'><tr><th></th><th>ESTA</th><th>{'Visado B-1/B-2' if es else 'B-1/B-2 visa'}</th></tr>{tr}</table></div>")
+        no = ("<b>Lo que no se puede hacer con un visado de visitante:</b> estudiar, trabajar, actuar cobrando o ante público que paga, entrar como tripulante de barco o avión, trabajar como prensa extranjera ni quedarse a vivir. El turismo de parto tampoco está permitido. Sí se permiten cursos cortos de ocio que no cuenten para un título y participar sin cobrar en eventos musicales o deportivos de aficionados."
+              if es else "<b>What you cannot do on a visitor visa:</b> study, work, give paid performances or perform before a paying audience, arrive as a ship or aircraft crewmember, work as foreign press, or live permanently in the US. Birth tourism is not allowed either. Short recreational courses that do not count toward a degree, and unpaid participation in amateur music or sports events, are allowed.")
+        pasos = ([("Comprueba tu país", "Mira en dhs.gov si tu nacionalidad está en el Programa de Exención de Visado. Si no está, ve directamente al visado B-1/B-2."),
+                  ("Pide el ESTA solo en la web oficial", "Solicítalo en esta.cbp.dhs.gov (o la app oficial de CBP). Hay webs que cobran más por hacer lo mismo: el coste oficial total es de 40,27 $. La respuesta puede tardar hasta 72 horas, así que no lo dejes para el último día."),
+                  ("Si no puedes usar el ESTA, pide el B-1/B-2", "Rellena el DS-160 en internet (con tu foto) e imprime la hoja de confirmación, paga la tasa de 185 $ si te corresponde y pide cita en el consulado de EE. UU. de tu país para la entrevista."),
+                  ("En la frontera", "Ni el ESTA ni el visado garantizan la entrada: el agente de CBP decide al llegar. Lleva tu billete de vuelta, dónde te alojas y con qué medios cuentas.")]
+                 if es else
+                 [("Check your country", "See at dhs.gov whether your nationality is in the Visa Waiver Program. If it is not, go straight to the B-1/B-2 visa."),
+                  ("Apply for ESTA only on the official site", "Apply at esta.cbp.dhs.gov (or the official CBP app). Some websites charge more to do the same thing: the official total cost is $40.27. The answer can take up to 72 hours, so do not leave it to the last day."),
+                  ("If you cannot use ESTA, apply for B-1/B-2", "Complete Form DS-160 online (with your photo) and print the confirmation page, pay the $185 fee if it applies to you and book an interview at the US consulate in your country."),
+                  ("At the border", "Neither ESTA nor a visa guarantees entry: the CBP officer decides on arrival. Carry your return ticket, where you will stay and how you will support yourself.")])
+        li = "".join(f"<li style='margin:8px 0'><b>{h(a)}.</b> {h(b)}</li>" for a, b in pasos)
+        emig = ("<b>¿Quieres vivir o trabajar en EE. UU.?</b> El ESTA y el visado de visitante no sirven para eso. Mira las vías legales para trabajar (H-1B, L-1, O-1 y otras) o la guía completa para emigrar a Estados Unidos."
+                if es else "<b>Want to live or work in the US?</b> ESTA and the visitor visa are not for that. See the legal routes to work (H-1B, L-1, O-1 and more) or the full guide to moving to the United States.")
+        alerta = ("<b>Cuidado con las estafas:</b> nadie puede garantizarte un ESTA ni un visado. Solo CBP aprueba el ESTA y solo el consulado concede el visado. Usa siempre webs que terminen en .gov."
+                  if es else "<b>Beware of scams:</b> nobody can guarantee you an ESTA or a visa. Only CBP approves ESTA and only the consulate issues a visa. Always use websites ending in .gov.")
+        faq = ([("¿Necesito visado para viajar a EE. UU. como turista?", "Si tu país está en el Programa de Exención de Visado y vas 90 días o menos por turismo o negocios, normalmente basta con el ESTA. Si no, necesitas el visado B-1/B-2."),
+                ("¿Cuánto cuesta el ESTA?", "Según USA.gov, el coste total es de 40,27 $. Pídelo solo en esta.cbp.dhs.gov."),
+                ("¿Cuánto tiempo puedo quedarme con el ESTA?", "Hasta 90 días por visita. El ESTA suele valer 2 años para varios viajes, o hasta que caduque tu pasaporte."),
+                ("¿Puedo trabajar o estudiar con el ESTA o el visado B-1/B-2?", "No. Para trabajar o estudiar necesitas el visado correspondiente (por ejemplo, de trabajo o de estudiante).")]
+               if es else
+               [("Do I need a visa to visit the US as a tourist?", "If your country is in the Visa Waiver Program and you stay 90 days or less for tourism or business, ESTA is usually enough. Otherwise you need a B-1/B-2 visa."),
+                ("How much does ESTA cost?", "According to USA.gov, the total cost is $40.27. Apply only at esta.cbp.dhs.gov."),
+                ("How long can I stay with ESTA?", "Up to 90 days per visit. ESTA is usually valid for 2 years for multiple trips, or until your passport expires."),
+                ("Can I work or study on ESTA or a B-1/B-2 visa?", "No. To work or study you need the right visa (for example, a work or student visa).")])
+        ld = {"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": lang,
+              "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]}
+        faq_h = "".join(f"<h3>{h(q)}</h3><p>{h(a)}</p>" for q, a in faq)
+        work = WORK_SLUG[lang]
+        move = "emigrar-a-estados-unidos" if es else "move-to-united-states"
+        mid = (f'<div class="c" style="border-color:var(--acc);margin-top:18px"><b>{h("✈️ ¿Preparas tu viaje o tu mudanza a EE. UU.? Crea tu espacio gratis y te avisamos de cualquier cambio oficial en el ESTA, los visados y las tasas." if es else "✈️ Planning your trip or move to the US? Create your free space and we will alert you to any official change in ESTA, visas and fees.")}</b><br>'
+               f'<a class="btn p" style="margin-top:10px" href="../../?lang={lang}#cuenta">{"Crear mi espacio gratis" if es else "Create my free space"}</a></div>')
+        src = " · ".join(f'<a href="{u}" rel="noopener">{h(t)}</a>' for t, u in ESTA_SRC)
+        rel = f"guias/{lang}/{ESTA_SLUG[lang]}.html"
+        write(rel, f"""<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{h(title)} | {h(BRAND)}</title><meta name="description" content="{h(desc)}"><link rel="canonical" href="{SITE}{rel}">
+<link rel="alternate" hreflang="{lang}" href="{SITE}{rel}"><link rel="alternate" hreflang="{other}" href="{SITE}guias/{other}/{ESTA_SLUG[other]}.html"><link rel="icon" href="../../logo.svg">
+<meta property="og:title" content="{h(title)}"><meta property="og:description" content="{h(desc)}"><meta property="og:image" content="{SITE}logo.png">
+<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet"><style>{CSS} td,th{{border-bottom:1px solid var(--line);padding:8px 6px;text-align:center;vertical-align:top}}</style></head><body>
+<header><div class="w"><a class="b" href="../../?lang={lang}"><img src="../../logo.svg" alt="{h(BRAND)}">{h(BRAND)}</a></div></header>
+<main class="w"><h1>{h(title)}</h1><p style="color:var(--mut)">{h(desc)}</p>
+<a class="btn" href="../{other}/{ESTA_SLUG[other]}.html">{'English' if es else 'Español'}</a> <a class="btn" href="{move}.html">{'Guía para emigrar a EE. UU.' if es else 'Moving to the US guide'}</a>
+<div class="c" style="margin-top:18px">{intro}</div>
+{tabla}
+<div class="c" style="margin-top:16px;border-left:3px solid var(--gold)">{no}</div>
+<h2>{'Qué hacer, paso a paso' if es else 'What to do, step by step'}</h2><ol style="padding-left:20px">{li}</ol>
+{mid}
+<div class="c" style="margin-top:16px">{emig}<p style="margin-top:12px"><a class="btn p" href="{work}.html">{'💼 Visados de trabajo en EE. UU.' if es else '💼 US work visas'}</a> <a class="btn" href="{move}.html">{'🧭 Emigrar a Estados Unidos' if es else '🧭 Move to the United States'}</a></p></div>
+<div class="c" style="margin-top:16px;border-left:3px solid #e5534b">{alerta}</div>
+<h2>{'Preguntas frecuentes' if es else 'Frequently asked questions'}</h2>{faq_h}
+<p style="margin-top:16px">{'Fuentes oficiales' if es else 'Official sources'}: {src} ({'comprobadas el' if es else 'checked on'} {ESTA_CHECKED}).</p>
+{cta_html(lang)}<p class="n" style="margin-top:18px">{h(TX[lang]['note'])}</p></main>
+<footer><div class="w">© {NOW.year} {h(CFG.get('company', 'Community16 LLC'))} · <a href="mailto:{h(CFG.get('contact_email', ''))}">{h(CFG.get('contact_email', ''))}</a></div></footer></body></html>""")
+        urls.append(SITE + rel)
+    return urls
+
+
 
 def main():
     countries, guides, news = load("countries.json"), load("global_guides.json"), load("news_feed.json")
@@ -1067,6 +1161,7 @@ def main():
     urls += build_tps()  # TPS por país (motor 22)
     urls += build_work_visas()  # visado de trabajo en EE. UU.
     urls += build_h1b()  # H-1B: sorteo y cupo (turno 17/12 19:13)
+    urls += build_esta()  # ESTA o visado B-1/B-2 (turno 18/12 18:13)
     urls += (load("homologa_urls.json", {}) or {}).get("urls", [])  # homologa título y carnet (motor 25)
     urls += build_index(countries)  # índice de todas las guías (EE. UU. primero)
     build_sitemap(urls)

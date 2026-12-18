@@ -1,18 +1,7 @@
 {
- "actualizado": "2026-12-17T13:11:03.354509+00:00",
+ "actualizado": "2026-12-18T12:51:10.627503+00:00",
  "regla": "auto_con_veto_2h",
  "posts": [
-  {
-   "id": "2026-12-17-country",
-   "date": "2026-12-17",
-   "kind": "country",
-   "image_es": "social/q-2026-12-17-es.png",
-   "image_en": "social/q-2026-12-17-en.png",
-   "caption_es": "¿Quieres vivir en Argentina?\n\n5 vías legales: Turista, Residencia MERCOSUR, Trabajo, Estudio.\n\n👉 https://visaglobo.com/guias/es/argentina.html\n\n#emigrar #inmigracion #visados #latinosenusa #residencia",
-   "caption_en": "Want to live in Argentina?\n\n5 legal routes: Tourist, MERCOSUR residence, Work, Study.\n\n👉 https://visaglobo.com/guias/en/argentina.html\n\n#immigration #moveabroad #visa #immigrants #newcomers",
-   "revisado": true,
-   "estado": {}
-  },
   {
    "id": "2026-12-18-hub",
    "date": "2026-12-18",
@@ -107,8 +96,8 @@
    "kind": "news",
    "image_es": "social/q-2026-12-26-es.png",
    "image_en": "social/q-2026-12-26-en.png",
-   "caption_es": "Es falso que una nueva norma garantice residencia permanente a inmigrantes que tengan hijos en EEUU - Yahoo\n\nFuente: Yahoo. Resumen y guías oficiales en nuestra web.\n\n👉 https://visaglobo.com/?lang=es\n\n#emigrar #inmigracion #visados #latinosenusa #residencia",
-   "caption_en": "Es falso que una nueva norma garantice residencia permanente a inmigrantes que tengan hijos en EEUU - Yahoo\n\nSource: Yahoo. Summary and official guides on our site.\n\n👉 https://visaglobo.com/?lang=en\n\n#immigration #moveabroad #visa #immigrants #newcomers",
+   "caption_es": "Australian Migration Changes In 2026: What You Need To Know - Legal 500\n\nFuente: Legal 500. Resumen y guías oficiales en nuestra web.\n\n👉 https://visaglobo.com/?lang=es\n\n#emigrar #inmigracion #visados #latinosenusa #residencia",
+   "caption_en": "Australian Migration Changes In 2026: What You Need To Know - Legal 500\n\nSource: Legal 500. Summary and official guides on our site.\n\n👉 https://visaglobo.com/?lang=en\n\n#immigration #moveabroad #visa #immigrants #newcomers",
    "revisado": true,
    "estado": {}
   },
@@ -153,6 +142,17 @@
    "image_en": "social/q-2026-12-30-en.png",
    "caption_es": "Emigrar a España: la guía completa\n\nVías legales, documentos al llegar, dónde dormir los primeros días y tus derechos. Con enlaces oficiales.\n\n👉 https://visaglobo.com/guias/es/emigrar-a-espana.html\n\n#emigrar #inmigracion #visados #latinosenusa #residencia",
    "caption_en": "Moving to Spain: the complete guide\n\nLegal routes, documents on arrival, where to sleep the first days and your rights. With official links.\n\n👉 https://visaglobo.com/guias/en/move-to-spain.html\n\n#immigration #moveabroad #visa #immigrants #newcomers",
+   "revisado": true,
+   "estado": {}
+  },
+  {
+   "id": "2026-12-31-news",
+   "date": "2026-12-31",
+   "kind": "news",
+   "image_es": "social/q-2026-12-31-es.png",
+   "image_en": "social/q-2026-12-31-en.png",
+   "caption_es": "Es falso que una nueva norma garantice residencia permanente a inmigrantes que tengan hijos en EEUU - Yahoo\n\nFuente: Yahoo. Resumen y guías oficiales en nuestra web.\n\n👉 https://visaglobo.com/?lang=es\n\n#emigrar #inmigracion #visados #latinosenusa #residencia",
+   "caption_en": "Es falso que una nueva norma garantice residencia permanente a inmigrantes que tengan hijos en EEUU - Yahoo\n\nSource: Yahoo. Summary and official guides on our site.\n\n👉 https://visaglobo.com/?lang=en\n\n#immigration #moveabroad #visa #immigrants #newcomers",
    "revisado": true,
    "estado": {}
   }

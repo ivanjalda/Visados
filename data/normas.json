@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T13:10:53.398345+00:00",
+ "updated": "2026-12-18T12:51:01.787991+00:00",
  "sources": {
   "US": "https://www.federalregister.gov/",
   "ES": "https://www.boe.es/"
@@ -148,13 +148,19 @@
    }
   ],
   "ok": true,
-  "checked": "2026-12-17",
-  "new_today": [
-   "2026-25758"
-  ]
+  "checked": "2026-12-18",
+  "new_today": []
  },
  "ES": {
   "items": [
+   {
+    "id": "BOE-A-2026-26530",
+    "date": "2026-12-18",
+    "title": "Acuerdo de 1 de diciembre de 2026, de la Comisión Permanente del Consejo General del Poder Judicial, por el que se publica el Acuerdo de la Sala de Gobierno de la Audiencia Nacional de 26 de octubre de 2026, en relación con el Acuerdo gubernativo del Presidente de la Sala de lo Contencioso-Administrativo de 21 de octubre de 2026, sobre la modificación del reparto vigente en dicha Sala respecto de las medidas cautelares referidas a materia de protección internacional.",
+    "type": "BOE",
+    "tag": "BOE",
+    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26530"
+   },
    {
     "id": "BOE-B-2026-41098",
     "date": "2026-12-15",
@@ -189,8 +195,10 @@
    }
   ],
   "ok": true,
-  "checked": "2026-12-17",
-  "new_today": []
+  "checked": "2026-12-18",
+  "new_today": [
+   "BOE-A-2026-26530"
+  ]
  },
  "plazos": [],
  "tps": {
@@ -349,7 +357,7 @@
     "url": "https://www.federalregister.gov/documents/2026/03/03/2026-04179/termination-of-the-designation-of-yemen-for-temporary-protected-status"
    }
   ],
-  "checked": "2026-12-17",
+  "checked": "2026-12-18",
   "ok": true
  }
 }

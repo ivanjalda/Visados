@@ -91,7 +91,23 @@ CSS = """:root{--bg:#0b1118;--card:#131f2c;--line:#1f3042;--txt:#e7eef6;--mut:#8
 a{color:var(--acc)}.w{width:100%;max-width:none;margin:0 auto;padding:0 clamp(16px,3vw,48px)}p,li{max-width:110ch}header,footer{border-bottom:1px solid var(--line);padding:14px 0}
 footer{border-top:1px solid var(--line);border-bottom:0;margin-top:40px;color:var(--mut);font-size:14px}.b{display:flex;gap:10px;align-items:center;color:var(--txt);text-decoration:none;font-weight:800}
 .b img{width:30px}main{padding:24px 0}h1{font-size:clamp(28px,4vw,40px);margin:8px 0}h2{font-size:20px;margin:26px 0 6px}.n{color:var(--mut);font-size:14px}
-nav.l a{margin-right:16px}"""
+nav.l a{margin-right:16px}
+.cta{background:var(--card);border:1px solid var(--acc);border-radius:14px;padding:18px 20px;margin-top:32px;max-width:110ch}.cta p{margin:6px 0 14px;color:var(--mut)}
+.btn{display:inline-block;background:var(--acc);color:#04140d;font-weight:800;text-decoration:none;border-radius:10px;padding:10px 16px;margin:4px 8px 4px 0}.btn.s{background:transparent;color:var(--acc);border:1px solid var(--acc)}"""
+
+
+# Llamada a la acción al final de cada página legal (motor cro_cta_paginas: quien lee las condiciones o la
+# privacidad suele estar decidiendo si confía; se le deja el siguiente paso a mano, sin urgencia ni precios).
+CTA = {
+    "es": ('<div class="cta"><b>¿Empiezas tu plan para emigrar?</b><p>Crea tu espacio gratis: guarda tu ruta, '
+           'sigue tu plan de llegada y recibe avisos gratis cuando cambie algo oficial que te afecte. '
+           'Sin tarjeta y sin pedirte documentos.</p><a class="btn" href="./?lang=es#cuenta">Crear mi espacio gratis</a> '
+           '<a class="btn s" href="./?lang=es#planes">Ver planes gratis y Premium</a></div>'),
+    "en": ('<div class="cta"><b>Starting your plan to move abroad?</b><p>Create your free space: save your route, '
+           'follow your arrival plan and get free alerts when an official change affects you. '
+           'No card and no documents needed.</p><a class="btn" href="./?lang=en#cuenta">Create my free space</a> '
+           '<a class="btn s" href="./?lang=en#planes">See free and Premium plans</a></div>'),
+}
 
 
 def page(kind, lang):
@@ -106,6 +122,7 @@ def page(kind, lang):
 <header><div class="w"><a class="b" href="./?lang={lang}"><img src="logo.svg" alt="VisaGlobo">VisaGlobo</a></div></header>
 <main class="w"><h1>{t}</h1><p class="n">{'Última actualización' if lang == 'es' else 'Last updated'}: {FECHA[lang]} · <a href="{alt}">{'English' if lang == 'es' else 'Español'}</a></p>
 {BODY[kind][lang]}
+{CTA[lang]}
 <nav class="l" style="margin-top:30px">{links}</nav></main>
 <footer><div class="w">© {YEAR} {CO} · {ADDR} · {M}</div></footer></body></html>"""
 

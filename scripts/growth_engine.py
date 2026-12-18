@@ -471,6 +471,23 @@ def bul_cta_html(lang):
             f'<a class="btn p" style="margin-top:10px" href="../../?lang={lang}#cuenta">{"Crear mi espacio gratis" if es else "Create my free space"}</a></div>')
 
 
+def bul_next_html(yy, mm, lang):
+    """Aviso del próximo boletín (turno 18/12 09:13): a mitad de mes la gente ya busca el del mes siguiente
+    («Visa Bulletin January 2027»). Si aún no está cargado, se dice tal cual y se ofrece el alta gratis.
+    Solo sale si el boletín cargado es el del mes en curso (o anterior): nunca anuncia uno que ya tenemos."""
+    ny, nm = (yy + 1, 1) if mm == 12 else (yy, mm + 1)
+    if (NOW.year, NOW.month) > (ny, nm):
+        return ""
+    es = lang == "es"
+    mes = f"{MESES[lang][nm - 1]} de {ny}" if es else f"{MESES[lang][nm - 1]} {ny}"
+    t = (f"🔜 Boletín de visas de {mes}: todavía no está en esta página. El Departamento de Estado suele publicarlo a mediados del mes anterior y lo añadiremos aquí cuando esté publicado. "
+         "Mientras tanto, siguen valiendo las fechas de esta página. Crea tu espacio gratis para recibir los cambios oficiales que afectan a tu ruta."
+         if es else f"🔜 Visa Bulletin for {mes}: not on this page yet. The State Department usually publishes it in the middle of the previous month and we will add it here once it is out. "
+         "Until then, the dates on this page still apply. Create your free space to get the official changes that affect your path.")
+    return (f'<div class="c" data-next-bul="1" style="margin-top:18px"><b>{h(t)}</b><br>'
+            f'<a class="btn p" style="margin-top:10px" href="../../?lang={lang}#cuenta">{"Crear mi espacio gratis" if es else "Create my free space"}</a></div>')
+
+
 def build_bulletin():
     b = load("boletin_visas.json", {}) or {}
     key = b.get("latest")
@@ -508,7 +525,7 @@ def build_bulletin():
 <header><div class="w"><a class="b" href="../../?lang={lang}"><img src="../../logo.svg" alt="{h(BRAND)}">{h(BRAND)}</a></div></header>
 <main class="w"><h1>{h(title)}</h1><p style="color:var(--mut)">{h(desc)}</p>
 <a class="btn" href="../{other}/{BUL_SLUG[other]}.html">{'English' if es else 'Español'}</a> <a class="btn" href="index.html">{'Todas las guías' if es else 'All guides'}</a>
-<div class="c" style="margin-top:18px">{how}</div>{ch}{bul_cta_html(lang)}{tables}
+{bul_next_html(yy, mm, lang)}<div class="c" style="margin-top:18px">{how}</div>{ch}{bul_cta_html(lang)}{tables}
 <p style="margin-top:16px">{'Fuente oficial' if es else 'Official source'}: <a href="{h(data['url'])}" rel="noopener">travel.state.gov · Visa Bulletin</a> ({'leído el' if es else 'read on'} {h(data.get('fetched', ''))}).</p>
 {cta_html(lang)}<p class="n" style="margin-top:18px">{h(TX[lang]['note'])}</p></main>
 <footer><div class="w">© {NOW.year} {h(CFG.get('company', 'Community16 LLC'))} · <a href="mailto:{h(CFG.get('contact_email', ''))}">{h(CFG.get('contact_email', ''))}</a></div></footer></body></html>""")

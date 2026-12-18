@@ -3,7 +3,7 @@
  "repo": "Visados",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-18T00:28:55+00:00",
+ "actualizado": "2026-12-18T09:27:47+00:00",
  "dominio": "visaglobo.com",
  "web": {
   "responde": true,
@@ -67,17 +67,17 @@
  "ejecuciones": {
   "kit-guardian.yml": {
    "resultado": "success",
-   "fecha": "2026-12-17T23:41:31Z",
+   "fecha": "2026-12-18T05:52:47Z",
    "fallos_recientes": 0
   },
   "social_publisher.yml": {
    "resultado": "success",
-   "fecha": "2026-12-17T23:41:12Z",
+   "fecha": "2026-12-18T05:38:14Z",
    "fallos_recientes": 0
   },
   "director-yarvis.yml": {
    "resultado": "success",
-   "fecha": "2026-12-17T19:42:01Z",
+   "fecha": "2026-12-18T00:29:01Z",
    "fallos_recientes": 0
   },
   "c16-seo-diario.yml": {

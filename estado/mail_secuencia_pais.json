@@ -1,12 +1,12 @@
 {
  "motor": "mail_secuencia_pais",
  "firma": "— Correo, Email y retencion de VisaGlobo",
- "fecha": "2026-12-17",
+ "fecha": "2026-12-18",
  "resultado": {
   "hoy": [
-   "Japón",
-   "Emiratos Árabes Unidos",
-   "España"
+   "Estados Unidos",
+   "Reino Unido",
+   "Canadá"
   ],
   "paises": 19
  }

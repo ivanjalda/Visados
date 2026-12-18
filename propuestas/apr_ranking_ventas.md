@@ -1,50 +1,50 @@
 # Ranking de motores de ventas (14 dias)
 
-> Motor `apr_ranking_ventas` · VisaGlobo · 2026-12-17
+> Motor `apr_ranking_ventas` · VisaGlobo · 2026-12-18
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 | Acciones | Hallazgos | Motor | Ejecuciones | Nota |
 |---|---|---|---|---|
-| 600 | 0 | seo_indexnow | 12 |  |
-| 392 | 9340 | seo_migas_schema | 8 |  |
-| 387 | 0 | seo_twitter_cards | 8 |  |
-| 360 | 0 | soc_calendario | 12 |  |
-| 240 | 576 | kw_preguntas | 12 |  |
-| 120 | 220 | kw_huecos | 12 |  |
-| 53 | 576 | seo_titulos_arreglo | 8 |  |
-| 48 | 24 | mail_secuencia_pais | 8 |  |
-| 42 | 124 | seo_og | 12 |  |
+| 767 | 0 | seo_indexnow | 13 |  |
+| 512 | 10650 | seo_migas_schema | 9 |  |
+| 507 | 0 | seo_twitter_cards | 9 |  |
+| 390 | 0 | soc_calendario | 13 |  |
+| 260 | 624 | kw_preguntas | 13 |  |
+| 130 | 238 | kw_huecos | 13 |  |
+| 85 | 651 | seo_titulos_arreglo | 9 |  |
+| 54 | 27 | mail_secuencia_pais | 9 |  |
+| 52 | 135 | seo_og | 13 |  |
 | 40 | 0 | soc_tiktok | 5 |  |
 | 40 | 0 | soc_pinterest | 5 |  |
 | 40 | 0 | soc_instagram | 5 |  |
 | 40 | 0 | cro_titulares | 5 |  |
-| 36 | 0 | cro_estacional | 12 |  |
-| 32 | 392 | visa_checklists_documentos | 8 |  |
+| 39 | 0 | cro_estacional | 13 |  |
+| 36 | 441 | visa_checklists_documentos | 9 |  |
 | 30 | 0 | soc_telegram_posts | 5 |  |
 | 30 | 0 | soc_foros | 5 |  |
-| 25 | 0 | mail_bienvenida | 5 |  |
+| 30 | 0 | mail_bienvenida | 6 |  |
+| 27 | 405 | visa_comparador_destinos | 9 |  |
+| 27 | 27 | soc_carrusel_pasos | 9 |  |
+| 25 | 0 | kw_briefs | 6 |  |
 | 25 | 0 | cro_imanes | 5 |  |
 | 25 | 0 | cro_faq_objeciones | 5 |  |
-| 24 | 360 | visa_comparador_destinos | 8 |  |
-| 24 | 24 | soc_carrusel_pasos | 8 |  |
-| 20 | 0 | kw_briefs | 5 |  |
-| 16 | 16 | soc_noticias_a_posts | 8 |  |
+| 19 | 19 | soc_noticias_a_posts | 9 |  |
 | 15 | 0 | mail_reactivacion | 5 |  |
-| 12 | 3312 | visa_pares_sin_guia | 12 |  |
-| 12 | 558 | cro_cta_paginas | 12 |  |
-| 12 | 272 | seo_canibalizacion | 12 |  |
+| 13 | 3488 | visa_pares_sin_guia | 13 |  |
+| 13 | 565 | cro_cta_paginas | 13 |  |
+| 13 | 340 | seo_canibalizacion | 13 |  |
+| 13 | 0 | soc_utm | 13 |  |
+| 13 | 0 | soc_hashtags | 13 |  |
+| 13 | 0 | mail_asuntos | 13 |  |
+| 13 | 0 | cro_prueba_social | 13 |  |
 | 12 | 36 | seo_paginas_pais_ciudad | 2 |  |
-| 12 | 0 | soc_utm | 12 |  |
-| 12 | 0 | soc_hashtags | 12 |  |
-| 12 | 0 | mail_asuntos | 12 |  |
-| 12 | 0 | cro_prueba_social | 12 |  |
-| 10 | 0 | mail_alta_abandonada | 5 |  |
+| 12 | 0 | mail_alta_abandonada | 6 |  |
 | 10 | 0 | com_resenas | 5 |  |
-| 8 | 9476 | contenido_actualizacion | 8 |  |
-| 8 | 464 | visa_huecos_tipo_guia | 8 |  |
-| 8 | 384 | visa_pilar_cluster_enlaces | 8 |  |
-| 8 | 192 | cro_captura_email_cobertura | 8 |  |
-| 8 | 111 | cro_cta_mitad_pagina | 8 |  |
+| 9 | 10813 | contenido_actualizacion | 9 |  |
+| 9 | 522 | visa_huecos_tipo_guia | 9 |  |
+| 9 | 432 | visa_pilar_cluster_enlaces | 9 |  |
+| 9 | 112 | cro_cta_mitad_pagina | 9 |  |
+| 9 | 108 | cro_cross_sell_guias | 9 |  |
 
 _(y 53 mas; la lista completa esta en estado/)_
 

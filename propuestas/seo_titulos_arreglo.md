@@ -1,6 +1,6 @@
 # Titulos por acortar o ampliar
 
-> Motor `seo_titulos_arreglo` · VisaGlobo · 2026-12-17
+> Motor `seo_titulos_arreglo` · VisaGlobo · 2026-12-18
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 Titulos largos (se cortan en Google a unos 60-65 caracteres):
@@ -16,6 +16,7 @@ Titulos largos (se cortan en Google a unos 60-65 caracteres):
 | guias/en/from-philippines-to-united-arab-emirates.html | 71 | From Philippines to United Arab Emirates: visas & residence / VisaGlobo | From Philippines to United Arab Emirates: visas & residence |
 | guias/en/from-united-kingdom-to-united-arab-emirates.html | 74 | From United Kingdom to United Arab Emirates: visas & residence / VisaGlobo | From United Kingdom to United Arab Emirates: visas & residence |
 | guias/en/from-united-states-to-united-arab-emirates.html | 73 | From United States to United Arab Emirates: visas & residence / VisaGlobo | From United States to United Arab Emirates: visas & residence |
+| guias/en/h-1b-lottery-and-cap.html | 84 | H-1B visa: how the lottery, the 85,000 cap and wage-level selection work /… | H-1B visa: how the lottery, the 85,000 cap and wage-level… |
 | guias/en/move-to-australia.html | 90 | Moving to Australia: complete 2027 guide (visas, documents on arrival, rights)… | Moving to Australia: complete 2027 guide (visas, documents… |
 | guias/en/move-to-canada.html | 87 | Moving to Canada: complete 2027 guide (visas, documents on arrival, rights) /… | Moving to Canada: complete 2027 guide (visas, documents on… |
 | guias/en/move-to-germany.html | 88 | Moving to Germany: complete 2027 guide (visas, documents on arrival, rights) /… | Moving to Germany: complete 2027 guide (visas, documents on… |
@@ -46,9 +47,8 @@ Titulos largos (se cortan en Google a unos 60-65 caracteres):
 | guias/es/cambios-oficiales-de-inmigracion.html | 82 | Cambios oficiales de inmigración en EE. UU. y España (últimos 90 días) /… | Cambios oficiales de inmigración en EE. UU. y España… |
 | guias/es/canje-carnet-conducir-espana.html | 88 | Canje del carnet de conducir extranjero en España (DGT): países con convenio /… | Canje del carnet de conducir extranjero en España (DGT):… |
 | guias/es/carnet-extranjero-en-estados-unidos.html | 80 | Carnet de conducir extranjero en EE. UU.: validez y canje por estado / VisaGlobo | Carnet de conducir extranjero en EE. UU.: validez y canje… |
-| guias/es/de-argentina-a-emiratos-arabes-unidos.html | 71 | De Argentina a Emiratos Árabes Unidos: visados y residencia / VisaGlobo | De Argentina a Emiratos Árabes Unidos: visados y residencia |
 
-_(y 35 mas; la lista completa esta en estado/)_
+_(y 37 mas; la lista completa esta en estado/)_
 
 Titulos muy cortos (pierden palabras clave):
 

@@ -1,9 +1,9 @@
 {
  "motor": "seo_canibalizacion",
  "firma": "— Brujula, Jefa de SEO de VisaGlobo",
- "fecha": "2026-12-17",
+ "fecha": "2026-12-18",
  "resultado": {
-  "grupos": 68,
+  "grupos": 78,
   "ejemplos": [
    [
     "immigration news visa",
@@ -61,6 +61,13 @@
     ]
    ],
    [
+    "argentina france residence visas",
+    [
+     "guias/en/from-argentina-to-france.html",
+     "guias/en/from-france-to-argentina.html"
+    ]
+   ],
+   [
     "argentina italy residence visas",
     [
      "guias/en/from-argentina-to-italy.html",
@@ -103,6 +110,13 @@
     ]
    ],
    [
+    "brazil france residence visas",
+    [
+     "guias/en/from-brazil-to-france.html",
+     "guias/en/from-france-to-brazil.html"
+    ]
+   ],
+   [
     "brazil italy residence visas",
     [
      "guias/en/from-brazil-to-italy.html",
@@ -138,6 +152,13 @@
     ]
    ],
    [
+    "chile france residence visas",
+    [
+     "guias/en/from-chile-to-france.html",
+     "guias/en/from-france-to-chile.html"
+    ]
+   ],
+   [
     "chile italy residence visas",
     [
      "guias/en/from-chile-to-italy.html",
@@ -170,27 +191,6 @@
     [
      "guias/en/from-chile-to-united-states.html",
      "guias/en/from-united-states-to-chile.html"
-    ]
-   ],
-   [
-    "france italy residence visas",
-    [
-     "guias/en/from-france-to-italy.html",
-     "guias/en/from-italy-to-france.html"
-    ]
-   ],
-   [
-    "france residence spain visas",
-    [
-     "guias/en/from-france-to-spain.html",
-     "guias/en/from-spain-to-france.html"
-    ]
-   ],
-   [
-    "france kingdom united visas",
-    [
-     "guias/en/from-france-to-united-kingdom.html",
-     "guias/en/from-united-kingdom-to-france.html"
     ]
    ]
   ]

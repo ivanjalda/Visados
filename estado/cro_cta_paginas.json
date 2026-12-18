@@ -1,34 +1,10 @@
 {
  "motor": "cro_cta_paginas",
  "firma": "— Puente, Jefe de conversion de VisaGlobo",
- "fecha": "2026-12-17",
+ "fecha": "2026-12-18",
  "resultado": {
-  "sin_cta": 7,
+  "sin_cta": 1,
   "mas_visibles": [
-   [
-    "condiciones.html",
-    5
-   ],
-   [
-    "cookies.html",
-    5
-   ],
-   [
-    "privacidad.html",
-    5
-   ],
-   [
-    "cookie-policy.html",
-    4
-   ],
-   [
-    "privacy.html",
-    4
-   ],
-   [
-    "terms.html",
-    4
-   ],
    [
     "mapa-web.html",
     1

@@ -1,26 +1,26 @@
 {
  "motor": "visa_checklists_documentos",
  "firma": "— Atlas, Editor de guias de VisaGlobo",
- "fecha": "2026-12-17",
+ "fecha": "2026-12-18",
  "resultado": {
   "hoy": [
    [
-    "guias/es/al-llegar-a-reino-unido.html",
-    5,
-    true
-   ],
-   [
-    "guias/es/emigrar-a-alemania.html",
+    "guias/es/emigrar-a-espana.html",
     4,
     true
    ],
    [
-    "guias/es/emigrar-a-australia.html",
-    5,
+    "guias/es/emigrar-a-estados-unidos.html",
+    4,
     true
    ],
    [
-    "guias/es/emigrar-a-canada.html",
+    "guias/es/emigrar-a-irlanda.html",
+    4,
+    true
+   ],
+   [
+    "guias/es/emigrar-a-mexico.html",
     5,
     true
    ]

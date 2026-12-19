@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T12:51:01.787991+00:00",
+ "updated": "2026-12-19T12:14:49.507398+00:00",
  "sources": {
   "US": "https://www.federalregister.gov/",
   "ES": "https://www.boe.es/"
@@ -148,11 +148,19 @@
    }
   ],
   "ok": true,
-  "checked": "2026-12-18",
+  "checked": "2026-12-19",
   "new_today": []
  },
  "ES": {
   "items": [
+   {
+    "id": "BOE-A-2026-26630",
+    "date": "2026-12-19",
+    "title": "Resolución de 10 de diciembre de 2026, de la Subsecretaría, por la que se publica la Adenda de modificación y prórroga del Convenio entre la Agencia Estatal de Administración Digital, la Secretaría de Estado de Función Pública, la Secretaría de Estado de Migraciones, y la Secretaría de Estado de Política Territorial, para el uso y soporte de los servicios digitales y servicio telefónico 060 para el cumplimiento de las previsiones del Real Decreto 316/2026, de 14 de abril, relativo al Reglamento de la Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social.",
+    "type": "BOE",
+    "tag": "BOE",
+    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26630"
+   },
    {
     "id": "BOE-A-2026-26530",
     "date": "2026-12-18",
@@ -195,9 +203,9 @@
    }
   ],
   "ok": true,
-  "checked": "2026-12-18",
+  "checked": "2026-12-19",
   "new_today": [
-   "BOE-A-2026-26530"
+   "BOE-A-2026-26630"
   ]
  },
  "plazos": [],
@@ -357,7 +365,7 @@
     "url": "https://www.federalregister.gov/documents/2026/03/03/2026-04179/termination-of-the-designation-of-yemen-for-temporary-protected-status"
    }
   ],
-  "checked": "2026-12-18",
+  "checked": "2026-12-19",
   "ok": true
  }
 }

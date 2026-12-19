@@ -1,15 +1,15 @@
 {
  "motor": "cro_embudo_por_idioma",
  "firma": "— Puente, Jefe de conversion de VisaGlobo",
- "fecha": "2026-12-18",
+ "fecha": "2026-12-19",
  "resultado": {
   "es": {
-   "paginas": 689,
+   "paginas": 703,
    "con_conversion_pct": 99.9,
    "clics_medios_desde_portada": 2.0
   },
   "en": {
-   "paginas": 687,
+   "paginas": 701,
    "con_conversion_pct": 100.0,
    "clics_medios_desde_portada": 2.02
   }

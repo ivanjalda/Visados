@@ -1,9 +1,9 @@
 {
  "motor": "visa_tasas_sin_fecha",
  "firma": "— Visa, Especialista en visados de VisaGlobo",
- "fecha": "2026-12-18",
+ "fecha": "2026-12-19",
  "resultado": {
-  "paginas_con_importes": 5,
+  "paginas_con_importes": 6,
   "sin_fecha_o_fuente": 1,
   "lista": [
    [

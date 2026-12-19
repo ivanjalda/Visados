@@ -1,7 +1,7 @@
 {
  "motor": "kw_preguntas",
  "firma": "— Brujula, Jefa de SEO de VisaGlobo",
- "fecha": "2026-12-18",
+ "fecha": "2026-12-19",
  "resultado": {
   "preguntas": [
    {
@@ -47,26 +47,6 @@
    {
     "idioma": "es",
     "pregunta": "¿Como funciona guía de visados y residencia?",
-    "pagina": "https://visaglobo.com/guias/es/espana.html"
-   },
-   {
-    "idioma": "es",
-    "pregunta": "¿Que errores evitar con guía de visados y residencia?",
-    "pagina": "https://visaglobo.com/guias/es/espana.html"
-   },
-   {
-    "idioma": "es",
-    "pregunta": "¿Como funciona guía de visados y residencia?",
-    "pagina": "https://visaglobo.com/guias/es/alemania.html"
-   },
-   {
-    "idioma": "es",
-    "pregunta": "¿Que errores evitar con guía de visados y residencia?",
-    "pagina": "https://visaglobo.com/guias/es/alemania.html"
-   },
-   {
-    "idioma": "es",
-    "pregunta": "¿Como funciona guía de visados y residencia?",
     "pagina": "https://visaglobo.com/guias/es/portugal.html"
    },
    {
@@ -123,6 +103,26 @@
     "idioma": "es",
     "pregunta": "¿Que errores evitar con guía de visados y residencia?",
     "pagina": "https://visaglobo.com/guias/es/irlanda.html"
+   },
+   {
+    "idioma": "es",
+    "pregunta": "¿Como funciona guía de visados y residencia?",
+    "pagina": "https://visaglobo.com/guias/es/nueva-zelanda.html"
+   },
+   {
+    "idioma": "es",
+    "pregunta": "¿Que errores evitar con guía de visados y residencia?",
+    "pagina": "https://visaglobo.com/guias/es/nueva-zelanda.html"
+   },
+   {
+    "idioma": "es",
+    "pregunta": "¿Como funciona guía de visados y residencia?",
+    "pagina": "https://visaglobo.com/guias/es/espana.html"
+   },
+   {
+    "idioma": "es",
+    "pregunta": "¿Que errores evitar con guía de visados y residencia?",
+    "pagina": "https://visaglobo.com/guias/es/espana.html"
    },
    {
     "idioma": "en",
@@ -167,26 +167,6 @@
    {
     "idioma": "en",
     "pregunta": "How does visa & residence guide work?",
-    "pagina": "https://visaglobo.com/guias/en/spain.html"
-   },
-   {
-    "idioma": "en",
-    "pregunta": "What mistakes should you avoid with visa & residence guide?",
-    "pagina": "https://visaglobo.com/guias/en/spain.html"
-   },
-   {
-    "idioma": "en",
-    "pregunta": "How does visa & residence guide work?",
-    "pagina": "https://visaglobo.com/guias/en/germany.html"
-   },
-   {
-    "idioma": "en",
-    "pregunta": "What mistakes should you avoid with visa & residence guide?",
-    "pagina": "https://visaglobo.com/guias/en/germany.html"
-   },
-   {
-    "idioma": "en",
-    "pregunta": "How does visa & residence guide work?",
     "pagina": "https://visaglobo.com/guias/en/portugal.html"
    },
    {
@@ -243,6 +223,26 @@
     "idioma": "en",
     "pregunta": "What mistakes should you avoid with visa & residence guide?",
     "pagina": "https://visaglobo.com/guias/en/ireland.html"
+   },
+   {
+    "idioma": "en",
+    "pregunta": "How does visa & residence guide work?",
+    "pagina": "https://visaglobo.com/guias/en/new-zealand.html"
+   },
+   {
+    "idioma": "en",
+    "pregunta": "What mistakes should you avoid with visa & residence guide?",
+    "pagina": "https://visaglobo.com/guias/en/new-zealand.html"
+   },
+   {
+    "idioma": "en",
+    "pregunta": "How does visa & residence guide work?",
+    "pagina": "https://visaglobo.com/guias/en/spain.html"
+   },
+   {
+    "idioma": "en",
+    "pregunta": "What mistakes should you avoid with visa & residence guide?",
+    "pagina": "https://visaglobo.com/guias/en/spain.html"
    }
   ]
  }

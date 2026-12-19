@@ -1,7 +1,7 @@
 {
  "motor": "cumplimiento_cambios_normativa",
  "firma": "— Sello, Legal y cumplimiento de VisaGlobo",
- "fecha": "2026-12-18",
+ "fecha": "2026-12-19",
  "resultado": {
   "huellas": {
    "https://immi.homeaffairs.gov.au/": {
@@ -2202,7 +2202,7 @@
      182394719
     ],
     "n": 1616,
-    "f": "2026-12-14",
+    "f": "2026-12-19",
     "fallos": 0
    },
    "https://www.gov.uk/government/news/costs-cut-prime-minister-secures-deal-with-eu-to-cut-costs-keep-prices-down-and-create-opportunities-for-young-people-worth-up-to-17-billion-per-year": {
@@ -2273,7 +2273,7 @@
      174569297
     ],
     "n": 1569,
-    "f": "2026-12-14",
+    "f": "2026-12-19",
     "fallos": 0
    },
    "https://www.gov.uk/government/news/uk-security-minister-visits-pakistan-to-strengthen-security-partnership": {
@@ -2344,7 +2344,7 @@
      444597492
     ],
     "n": 768,
-    "f": "2026-12-14",
+    "f": "2026-12-19",
     "fallos": 0
    },
    "https://www.gov.uk/government/speeches/budget-2026-speech": {
@@ -2415,7 +2415,7 @@
      40035260
     ],
     "n": 7739,
-    "f": "2026-12-14",
+    "f": "2026-12-19",
     "fallos": 0
    },
    "https://www.gov.uk/government/news/budget-2026-breathing-space-for-today-hope-for-the-future": {
@@ -2486,7 +2486,7 @@
      60277170
     ],
     "n": 4732,
-    "f": "2026-12-14",
+    "f": "2026-12-19",
     "fallos": 0
    },
    "https://www.gov.uk/government/news/joint-ministerial-statement-on-the-risk-of-famine-in-sudan": {
@@ -2557,7 +2557,7 @@
      207044369
     ],
     "n": 1327,
-    "f": "2026-12-14",
+    "f": "2026-12-19",
     "fallos": 0
    },
    "https://www.gov.uk/government/speeches/russias-recruitment-of-foreign-fighters-is-exploitative-uk-statement-to-the-osce": {
@@ -2628,7 +2628,7 @@
      238077416
     ],
     "n": 1226,
-    "f": "2026-12-14",
+    "f": "2026-12-19",
     "fallos": 0
    },
    "https://www.gov.uk/government/speeches/skills-minister-jacqui-smith-speech-at-uk-enic-conference": {
@@ -2699,7 +2699,7 @@
      120725401
     ],
     "n": 2433,
-    "f": "2026-12-14",
+    "f": "2026-12-19",
     "fallos": 0
    },
    "https://www.diputados.gob.mx/LeyesBiblio/pdf/CPEUM.pdf": {
@@ -2770,12 +2770,11 @@
      9101052
     ],
     "n": 33659,
-    "f": "2026-12-14",
+    "f": "2026-12-19",
     "fallos": 0
    },
    "https://www.ahpra.gov.au/": {
     "k": [
-     1418710,
      1741901,
      6446329,
      9640895,
@@ -2791,8 +2790,10 @@
      23079265,
      24171543,
      24508452,
+     25504416,
      26835164,
      27637424,
+     28950708,
      33407819,
      34002820,
      34220438,
@@ -2810,6 +2811,7 @@
      54335402,
      56267576,
      60908101,
+     62090104,
      63005640,
      63396756,
      64594638,
@@ -2836,12 +2838,10 @@
      93541072,
      95723325,
      96781850,
-     99093519,
-     99643336,
-     101049009
+     99093519
     ],
-    "n": 4352,
-    "f": "2026-12-14",
+    "n": 4400,
+    "f": "2026-12-19",
     "fallos": 0
    },
    "https://www.uscis.gov/scams-fraud-and-misconduct": {

@@ -1,7 +1,7 @@
 {
  "motor": "calidad_velocidad_real",
  "firma": "— Aduana, Calidad tecnica de VisaGlobo",
- "fecha": "2026-12-18",
+ "fecha": "2026-12-19",
  "resultado": {
   "medidas": {
    "https://visaglobo.com/": [
@@ -43,6 +43,10 @@
     },
     {
      "f": "2026-12-18",
+     "error": 429
+    },
+    {
+     "f": "2026-12-19",
      "error": 429
     }
    ],
@@ -147,6 +151,18 @@
    "https://visaglobo.com/guias/es/cambios-oficiales-de-inmigracion.html": [
     {
      "f": "2026-12-18",
+     "error": 429
+    }
+   ],
+   "https://visaglobo.com/guias/en/official-immigration-changes.html": [
+    {
+     "f": "2026-12-19",
+     "error": 429
+    }
+   ],
+   "https://visaglobo.com/guias/es/tps-estados-unidos-por-pais.html": [
+    {
+     "f": "2026-12-19",
      "error": 429
     }
    ]

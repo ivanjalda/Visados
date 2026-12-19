@@ -1,12 +1,13 @@
 # Titulos por acortar o ampliar
 
-> Motor `seo_titulos_arreglo` · VisaGlobo · 2026-12-18
+> Motor `seo_titulos_arreglo` · VisaGlobo · 2026-12-19
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 Titulos largos (se cortan en Google a unos 60-65 caracteres):
 
 | Pagina | Largo | Titulo actual | Version corta propuesta |
 |---|---|---|---|
+| guias/en/esta-vs-b1-b2-visa.html | 79 | ESTA vs B-1/B-2 visa: which one you need to visit the United States / VisaGlobo | ESTA vs B-1/B-2 visa: which one you need to visit the United… |
 | guias/en/exchange-foreign-license-spain.html | 88 | Exchange a foreign driving licence in Spain (DGT): countries with agreements /… | Exchange a foreign driving licence in Spain (DGT): countries… |
 | guias/en/foreign-license-in-the-united-states.html | 80 | Foreign driver's licence in the U.S.: validity and exchange by state / VisaGlobo | Foreign driver's licence in the U.S.: validity and exchange… |
 | guias/en/from-dominican-republic-to-united-arab-emirates.html | 78 | From Dominican Republic to United Arab Emirates: visas & residence / VisaGlobo | From Dominican Republic to United Arab Emirates: visas &… |
@@ -46,9 +47,8 @@ Titulos largos (se cortan en Google a unos 60-65 caracteres):
 | guias/es/boletin-de-visas-estados-unidos.html | 88 | Boletín de visas de EE. UU. de diciembre de 2026: fechas de familia y empleo /… | Boletín de visas de EE. UU. de diciembre de 2026: fechas de… |
 | guias/es/cambios-oficiales-de-inmigracion.html | 82 | Cambios oficiales de inmigración en EE. UU. y España (últimos 90 días) /… | Cambios oficiales de inmigración en EE. UU. y España… |
 | guias/es/canje-carnet-conducir-espana.html | 88 | Canje del carnet de conducir extranjero en España (DGT): países con convenio /… | Canje del carnet de conducir extranjero en España (DGT):… |
-| guias/es/carnet-extranjero-en-estados-unidos.html | 80 | Carnet de conducir extranjero en EE. UU.: validez y canje por estado / VisaGlobo | Carnet de conducir extranjero en EE. UU.: validez y canje… |
 
-_(y 37 mas; la lista completa esta en estado/)_
+_(y 39 mas; la lista completa esta en estado/)_
 
 Titulos muy cortos (pierden palabras clave):
 

@@ -1,10 +1,10 @@
 {
  "motor": "leg_paginas_legales",
  "firma": "— Sello, Legal y cumplimiento de VisaGlobo",
- "fecha": "2026-12-18",
+ "fecha": "2026-12-19",
  "resultado": {
   "paginas_legales_que_faltan": [],
-  "paginas_sin_enlace_legal": 1327,
+  "paginas_sin_enlace_legal": 1355,
   "ejemplos": [
    "404.html",
    "guias/en/arriving-in-australia.html",
@@ -14,6 +14,7 @@
    "guias/en/arriving-in-spain.html",
    "guias/en/arriving-in-united-kingdom.html",
    "guias/en/arriving-in-united-states.html",
+   "guias/en/esta-vs-b1-b2-visa.html",
    "guias/en/exchange-foreign-license-spain.html",
    "guias/en/foreign-license-in-the-united-states.html",
    "guias/en/from-algeria-to-argentina.html",
@@ -29,8 +30,7 @@
    "guias/en/from-algeria-to-mexico.html",
    "guias/en/from-algeria-to-netherlands.html",
    "guias/en/from-algeria-to-new-zealand.html",
-   "guias/en/from-algeria-to-portugal.html",
-   "guias/en/from-algeria-to-spain.html"
+   "guias/en/from-algeria-to-portugal.html"
   ]
  }
 }

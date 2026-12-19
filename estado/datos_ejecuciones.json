@@ -1,38 +1,38 @@
 {
  "motor": "datos_ejecuciones",
  "firma": "— Mapa, Datos y fiabilidad de VisaGlobo",
- "fecha": "2026-12-18",
+ "fecha": "2026-12-19",
  "resultado": {
   "flujos": {
    "asistente.yml": {
     "nombre": "Asistente virtual (conocimiento)",
-    "ejecuciones": 26,
-    "exitos": 26,
+    "ejecuciones": 28,
+    "exitos": 28,
     "fiabilidad": 1.0,
-    "seg_medio": 12.9,
+    "seg_medio": 13.2,
     "racha_fallos": 0,
     "ultima": "success",
-    "ejec_por_dia": 2.95
+    "ejec_por_dia": 2.86
    },
    "c16-seo-diario.yml": {
     "nombre": "C16 SEO diario (IndexNow + mapa del sitio)",
-    "ejecuciones": 3,
-    "exitos": 3,
+    "ejecuciones": 4,
+    "exitos": 4,
     "fiabilidad": 1.0,
-    "seg_medio": 19.7,
+    "seg_medio": 19.0,
     "racha_fallos": 0,
     "ultima": "success",
-    "ejec_por_dia": 1.46
+    "ejec_por_dia": 1.32
    },
    "director-yarvis.yml": {
     "nombre": "Director (informa a YARVIS)",
     "ejecuciones": 30,
     "exitos": 30,
     "fiabilidad": 1.0,
-    "seg_medio": 16.3,
+    "seg_medio": 17.3,
     "racha_fallos": 0,
     "ultima": "success",
-    "ejec_por_dia": 2.6
+    "ejec_por_dia": 2.79
    },
    "homologa_check.yml": {
     "nombre": "Homologa · vigilante de fuentes oficiales (semanal)",
@@ -47,22 +47,22 @@
    "kit-guardian.yml": {
     "nombre": "Guardián (relanza motores que fallaron o se retrasaron)",
     "ejecuciones": 30,
-    "exitos": 30,
-    "fiabilidad": 1.0,
-    "seg_medio": 17.5,
+    "exitos": 29,
+    "fiabilidad": 0.97,
+    "seg_medio": 29.7,
     "racha_fallos": 0,
     "ultima": "success",
-    "ejec_por_dia": 8.06
+    "ejec_por_dia": 11.73
    },
    "kit-motores.yml": {
     "nombre": "Kit de motores diario (analítica, suscriptores, viralidad, competencia)",
-    "ejecuciones": 13,
-    "exitos": 13,
+    "ejecuciones": 14,
+    "exitos": 14,
     "fiabilidad": 1.0,
-    "seg_medio": 26.2,
+    "seg_medio": 26.4,
     "racha_fallos": 0,
     "ultima": "success",
-    "ejec_por_dia": 1.22
+    "ejec_por_dia": 1.2
    },
    "kit-predicciones.yml": {
     "nombre": "Previsión semanal (resumen a Telegram)",
@@ -76,33 +76,33 @@
    },
    "motores80.yml": {
     "nombre": "Motores del equipo (una vuelta diaria, en paralelo)",
-    "ejecuciones": 11,
-    "exitos": 11,
+    "ejecuciones": 12,
+    "exitos": 12,
     "fiabilidad": 1.0,
-    "seg_medio": 41.5,
+    "seg_medio": 42.8,
     "racha_fallos": 0,
     "ultima": "success",
-    "ejec_por_dia": 1.4
+    "ejec_por_dia": 1.36
    },
    "social_publisher.yml": {
     "nombre": "Publicación diaria con veto",
     "ejecuciones": 30,
     "exitos": 30,
     "fiabilidad": 1.0,
-    "seg_medio": 12.5,
+    "seg_medio": 12.9,
     "racha_fallos": 0,
     "ultima": "success",
-    "ejec_por_dia": 4.35
+    "ejec_por_dia": 4.72
    },
    "visa_update.yml": {
     "nombre": "Motor diario de visados",
     "ejecuciones": 30,
     "exitos": 30,
     "fiabilidad": 1.0,
-    "seg_medio": 79.3,
+    "seg_medio": 77.4,
     "racha_fallos": 0,
     "ultima": "success",
-    "ejec_por_dia": 3.21
+    "ejec_por_dia": 2.91
    }
   },
   "con_problemas": [

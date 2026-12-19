@@ -1,10 +1,10 @@
 {
  "motor": "visa_pares_sin_guia",
  "firma": "— Visa, Especialista en visados de VisaGlobo",
- "fecha": "2026-12-18",
+ "fecha": "2026-12-19",
  "resultado": {
   "pares": 764,
-  "sin_guia": 164,
+  "sin_guia": 152,
   "ejemplos": [
    "CA-ES",
    "CA-US",
@@ -43,9 +43,9 @@
    "CR-NZ",
    "CR-JP",
    "CR-AE",
-   "DE-US",
-   "DE-GB",
-   "DE-CA"
+   "DE-AR",
+   "DE-CL",
+   "DE-BR"
   ]
  }
 }

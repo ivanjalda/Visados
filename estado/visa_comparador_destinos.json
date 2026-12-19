@@ -1,20 +1,20 @@
 {
  "motor": "visa_comparador_destinos",
  "firma": "— Atlas, Editor de guias de VisaGlobo",
- "fecha": "2026-12-18",
+ "fecha": "2026-12-19",
  "resultado": {
   "hoy": [
    [
     "Estados Unidos",
-    "Reino Unido"
+    "Alemania"
    ],
    [
     "Estados Unidos",
-    "Canadá"
+    "Francia"
    ],
    [
     "Estados Unidos",
-    "Australia"
+    "Italia"
    ]
   ],
   "pares_posibles": 45

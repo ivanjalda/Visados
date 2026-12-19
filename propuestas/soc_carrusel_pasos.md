@@ -1,43 +1,42 @@
 # Carruseles con los pasos de las guias
 
-> Motor `soc_carrusel_pasos` · VisaGlobo · 2026-12-18
+> Motor `soc_carrusel_pasos` · VisaGlobo · 2026-12-19
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 Entran en el calendario solo tras el filtro de calidad y el aviso de Telegram con «No publicar».
 
-### guias/es/al-llegar-a-canada.html (es)
-- 1. Portada: 🇨🇦 Qué hacer al llegar a Canadá: documentos y primeros días
-- 2. Paso 1: Solicita tu número de seguro social (SIN)
-- 3. Paso 2: Pide la tarjeta sanitaria de tu provincia
-- 4. Paso 3: Infórmate sobre impuestos y ayudas
-- 5. Paso 4: Usa los servicios gratuitos para recién llegados
-- 6. Paso 5: Encuentra servicios cerca de ti
-- 7. Fuente oficial: www.canada.ca (comprobado el 2026-12-18)
-- 8. Mira la guia en visaglobo.com: https://visaglobo.com/guias/es/al-llegar-a-canada.html?utm_source=instagram&utm_medium=social&utm_campaign=carrusel
+### guias/es/al-llegar-a-irlanda.html (es)
+- 1. Portada: 🇮🇪 Qué hacer al llegar a Irlanda: documentos y primeros días
+- 2. Paso 1: Registra tu permiso de inmigración (IRP)
+- 3. Paso 2: Pide tu número PPS
+- 4. Paso 3: Conoce tu acceso a la sanidad pública
+- 5. Paso 4: Solicita la tarjeta médica o de visitas al GP
+- 6. Fuente oficial: www.gov.ie (comprobado el 2026-12-19)
+- 7. Mira la guia en visaglobo.com: https://visaglobo.com/guias/es/al-llegar-a-irlanda.html?utm_source=instagram&utm_medium=social&utm_campaign=carrusel
 Visual: fotos de aspecto real y el logo de la marca en todas las laminas; nada de renders planos ni recortes con borde feo.
 Pie: Borrador informativo: VisaGlobo no ofrece asesoria legal; comprobar siempre la fuente oficial antes de publicar.
 
-### guias/es/al-llegar-a-espana.html (es)
-- 1. Portada: 🇪🇸 Qué hacer al llegar a España: documentos y primeros días
-- 2. Paso 1: Consigue tu NIE
-- 3. Paso 2: Pide cita para la TIE y otros trámites de extranjería
-- 4. Paso 3: Empadrónate en tu ayuntamiento
-- 5. Paso 4: Pide tu número de la Seguridad Social
-- 6. Paso 5: Saca tu tarjeta sanitaria
-- 7. Fuente oficial: www.exteriores.gob.es (comprobado el 2026-12-18)
-- 8. Mira la guia en visaglobo.com: https://visaglobo.com/guias/es/al-llegar-a-espana.html?utm_source=instagram&utm_medium=social&utm_campaign=carrusel
+### guias/es/al-llegar-a-mexico.html (es)
+- 1. Portada: 🇲🇽 Qué hacer al llegar a México: documentos y primeros días
+- 2. Paso 1: Canjea tu visa por la tarjeta de residente
+- 3. Paso 2: Obtén tu CURP de extranjero
+- 4. Paso 3: Inscríbete en el RFC si lo necesitas
+- 5. Paso 4: Avisa al INM si cambias de domicilio o trabajo
+- 6. Paso 5: Si necesitas protección, pide refugio
+- 7. Fuente oficial: www.gob.mx (comprobado el 2026-12-19)
+- 8. Mira la guia en visaglobo.com: https://visaglobo.com/guias/es/al-llegar-a-mexico.html?utm_source=instagram&utm_medium=social&utm_campaign=carrusel
 Visual: fotos de aspecto real y el logo de la marca en todas las laminas; nada de renders planos ni recortes con borde feo.
 Pie: Borrador informativo: VisaGlobo no ofrece asesoria legal; comprobar siempre la fuente oficial antes de publicar.
 
-### guias/es/al-llegar-a-estados-unidos.html (es)
-- 1. Portada: 🇺🇸 Qué hacer al llegar a Estados Unidos: documentos y primeros días
-- 2. Paso 1: Solicita tu número de Seguro Social (SSN)
-- 3. Paso 2: Pide un ITIN si no puedes tener SSN
-- 4. Paso 3: Consigue licencia de conducir o ID estatal
-- 5. Paso 4: Revisa tu seguro médico
-- 6. Paso 5: Lee la guía oficial para nuevos inmigrantes
-- 7. Fuente oficial: www.ssa.gov (comprobado el 2026-12-18)
-- 8. Mira la guia en visaglobo.com: https://visaglobo.com/guias/es/al-llegar-a-estados-unidos.html?utm_source=instagram&utm_medium=social&utm_campaign=carrusel
+### guias/es/al-llegar-a-reino-unido.html (es)
+- 1. Portada: 🇬🇧 Qué hacer al llegar a Reino Unido: documentos y primeros días
+- 2. Paso 1: Activa tu eVisa con una cuenta UKVI
+- 3. Paso 2: Consigue un código para demostrar tu estatus
+- 4. Paso 3: Pide tu número de National Insurance
+- 5. Paso 4: Regístrate con un médico de cabecera (GP)
+- 6. Paso 5: Infórmate del Council Tax
+- 7. Fuente oficial: www.gov.uk (comprobado el 2026-12-19)
+- 8. Mira la guia en visaglobo.com: https://visaglobo.com/guias/es/al-llegar-a-reino-unido.html?utm_source=instagram&utm_medium=social&utm_campaign=carrusel
 Visual: fotos de aspecto real y el logo de la marca en todas las laminas; nada de renders planos ni recortes con borde feo.
 Pie: Borrador informativo: VisaGlobo no ofrece asesoria legal; comprobar siempre la fuente oficial antes de publicar.
 

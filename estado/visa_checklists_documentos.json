@@ -1,27 +1,27 @@
 {
  "motor": "visa_checklists_documentos",
  "firma": "— Atlas, Editor de guias de VisaGlobo",
- "fecha": "2026-12-18",
+ "fecha": "2026-12-19",
  "resultado": {
   "hoy": [
    [
-    "guias/es/emigrar-a-espana.html",
+    "guias/es/emigrar-a-reino-unido.html",
     4,
     true
    ],
    [
-    "guias/es/emigrar-a-estados-unidos.html",
+    "guias/es/homologar-titulo-en-alemania.html",
+    4,
+    false
+   ],
+   [
+    "guias/es/homologar-titulo-en-australia.html",
     4,
     true
    ],
    [
-    "guias/es/emigrar-a-irlanda.html",
+    "guias/es/homologar-titulo-en-canada.html",
     4,
-    true
-   ],
-   [
-    "guias/es/emigrar-a-mexico.html",
-    5,
     true
    ]
   ],

@@ -1,9 +1,9 @@
 {
  "motor": "visa_fuente_pais_coherente",
  "firma": "— Visa, Especialista en visados de VisaGlobo",
- "fecha": "2026-12-18",
+ "fecha": "2026-12-19",
  "resultado": {
-  "coherentes": 1306,
+  "coherentes": 1330,
   "fuente_de_otro_pais": 4,
   "sin_fuente_oficial": 8,
   "ejemplos": [

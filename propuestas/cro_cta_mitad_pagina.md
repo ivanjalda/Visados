@@ -1,13 +1,13 @@
 # Guias largas con pocas llamadas a la accion
 
-> Motor `cro_cta_mitad_pagina` · VisaGlobo · 2026-12-19
+> Motor `cro_cta_mitad_pagina` · VisaGlobo · 2026-12-20
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 Insertar tras el 50 % del contenido un bloque con el texto indicado (sin urgencia) y el enlace de conversion.
 
 | Pagina | Palabras | Enlaces de conversion | Texto propuesto |
 |---|---|---|---|
-| mapa-web.html | 13063 | 0 | Mira la guia en visaglobo.com |
+| mapa-web.html | 13385 | 0 | Mira la guia en visaglobo.com |
 
 > Borrador informativo: VisaGlobo no ofrece asesoria legal; comprobar siempre la fuente oficial antes de publicar.
 

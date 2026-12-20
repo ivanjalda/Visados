@@ -1,28 +1,28 @@
 {
  "motor": "visa_checklists_documentos",
  "firma": "— Atlas, Editor de guias de VisaGlobo",
- "fecha": "2026-12-19",
+ "fecha": "2026-12-20",
  "resultado": {
   "hoy": [
    [
-    "guias/es/emigrar-a-reino-unido.html",
+    "guias/es/homologar-titulo-en-espana.html",
+    6,
+    true
+   ],
+   [
+    "guias/es/homologar-titulo-en-estados-unidos.html",
+    5,
+    true
+   ],
+   [
+    "guias/es/homologar-titulo-en-mexico.html",
     4,
     true
    ],
    [
-    "guias/es/homologar-titulo-en-alemania.html",
+    "guias/es/homologar-titulo-en-reino-unido.html",
     4,
     false
-   ],
-   [
-    "guias/es/homologar-titulo-en-australia.html",
-    4,
-    true
-   ],
-   [
-    "guias/es/homologar-titulo-en-canada.html",
-    4,
-    true
    ]
   ],
   "candidatas": 49

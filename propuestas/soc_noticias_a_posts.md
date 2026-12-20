@@ -1,6 +1,6 @@
 # Borradores de publicaciones sobre cambios oficiales
 
-> Motor `soc_noticias_a_posts` · VisaGlobo · 2026-12-19
+> Motor `soc_noticias_a_posts` · VisaGlobo · 2026-12-20
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 Tono neutro: se cuenta el cambio y se remite a la fuente; no se interpreta ni se aconseja. Imagen con logo.

@@ -1,11 +1,11 @@
 {
- "fecha": "2026-12-19",
- "segundos": 24.7,
- "motores_ejecutados": 75,
+ "fecha": "2026-12-20",
+ "segundos": 27.3,
+ "motores_ejecutados": 76,
  "fallos": [],
- "aplicados_total": 99,
+ "aplicados_total": 81,
  "ia_usada": {
-  "groq": 4
+  "groq": 3
  },
  "motores": {
   "apr_ranking_ventas": {
@@ -14,7 +14,7 @@
    "h": 11,
    "a": 1,
    "ap": 0,
-   "s": 0.51
+   "s": 0.17
   },
   "aprendizaje": {
    "ok": true,
@@ -30,11 +30,19 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.22
+   "s": 0.32
+  },
+  "calidad_fuentes_web": {
+   "ok": true,
+   "resumen": "1429 paginas con fuentes de Google sin optimizar",
+   "h": 1429,
+   "a": 1,
+   "ap": 0,
+   "s": 0.01
   },
   "calidad_schema_valido": {
    "ok": true,
-   "resumen": "122 bloques JSON-LD revisados; 0 con error",
+   "resumen": "124 bloques JSON-LD revisados; 0 con error",
    "h": 0,
    "a": 0,
    "ap": 0,
@@ -46,31 +54,23 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.72
+   "s": 0.7
   },
-  "captacion_directorios": {
+  "com_respuestas_resenas": {
    "ok": true,
-   "resumen": "5 verificaciones pendientes de 5",
-   "h": 5,
-   "a": 1,
+   "resumen": "respuestas tipo a resenas en 2 idiomas",
+   "h": 0,
+   "a": 4,
    "ap": 0,
    "s": 0.0
   },
   "contenido_actualizacion": {
    "ok": true,
-   "resumen": "1393 paginas con fecha; la mas urgente: guias/es/suiza.html",
-   "h": 1393,
+   "resumen": "1419 paginas con fecha; la mas urgente: guias/es/canada.html",
+   "h": 1419,
    "a": 1,
    "ap": 0,
-   "s": 0.11
-  },
-  "contenido_legibilidad": {
-   "ok": true,
-   "resumen": "162 paginas con frases largas (media >24 palabras)",
-   "h": 162,
-   "a": 1,
-   "ap": 0,
-   "s": 0.23
+   "s": 0.01
   },
   "cro_captura_email_cobertura": {
    "ok": true,
@@ -86,15 +86,15 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.05
+   "s": 0.0
   },
   "cro_confianza_bloque": {
    "ok": true,
-   "resumen": "cifras de confianza: 1404 paginas, 98 fuentes oficiales",
+   "resumen": "cifras de confianza: 1430 paginas, 98 fuentes oficiales",
    "h": 0,
    "a": 1,
    "ap": 0,
-   "s": 0.15
+   "s": 0.19
   },
   "cro_cross_sell_guias": {
    "ok": true,
@@ -110,7 +110,7 @@
    "h": 1,
    "a": 1,
    "ap": 0,
-   "s": 0.08
+   "s": 0.0
   },
   "cro_cta_paginas": {
    "ok": true,
@@ -118,7 +118,7 @@
    "h": 1,
    "a": 1,
    "ap": 0,
-   "s": 2.31
+   "s": 5.6
   },
   "cro_embudo_pasos": {
    "ok": true,
@@ -126,7 +126,7 @@
    "h": 3,
    "a": 0,
    "ap": 0,
-   "s": 2.5
+   "s": 5.73
   },
   "cro_embudo_por_idioma": {
    "ok": true,
@@ -134,7 +134,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.02
+   "s": 0.04
   },
   "cro_estacional": {
    "ok": true,
@@ -142,23 +142,23 @@
    "h": 0,
    "a": 3,
    "ap": 0,
-   "s": 0.11
+   "s": 0.23
   },
-  "cro_pagina_gracias": {
+  "cro_faq_objeciones": {
    "ok": true,
-   "resumen": "no hay pagina de gracias; borradores ES/EN en propuestas/landings/",
-   "h": 1,
-   "a": 2,
-   "ap": 0,
-   "s": 0.13
-  },
-  "cro_paquetes": {
-   "ok": true,
-   "resumen": "propuesta de estructura de planes (IA)",
+   "resumen": "5 objeciones preparadas (IA)",
    "h": 0,
-   "a": 1,
+   "a": 5,
    "ap": 0,
-   "s": 7.16
+   "s": 9.63
+  },
+  "cro_imanes": {
+   "ok": true,
+   "resumen": "5 imanes de captacion propuestos (IA)",
+   "h": 0,
+   "a": 5,
+   "ap": 0,
+   "s": 8.69
   },
   "cro_prueba_social": {
    "ok": true,
@@ -166,23 +166,23 @@
    "h": 0,
    "a": 1,
    "ap": 0,
-   "s": 0.26
+   "s": 0.3
   },
   "cumplimiento_cambios_normativa": {
    "ok": true,
-   "resumen": "43 fuentes oficiales vigiladas (12 hoy, 0 nuevas); 0 con cambios y 0 rotas",
-   "h": 0,
-   "a": 0,
+   "resumen": "43 fuentes oficiales vigiladas (12 hoy, 0 nuevas); 1 con cambios y 0 rotas",
+   "h": 1,
+   "a": 1,
    "ap": 0,
-   "s": 17.77
+   "s": 18.06
   },
   "datos_cambios_dia": {
    "ok": true,
-   "resumen": "1405 paginas: 28 nuevas, 75 cambiadas, 0 borradas desde la ultima vez",
+   "resumen": "1431 paginas: 26 nuevas, 3 cambiadas, 0 borradas desde la ultima vez",
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.16
+   "s": 0.04
   },
   "datos_ejecuciones": {
    "ok": true,
@@ -190,7 +190,7 @@
    "h": 1,
    "a": 1,
    "ap": 0,
-   "s": 7.93
+   "s": 8.17
   },
   "datos_embudo_real": {
    "ok": true,
@@ -202,7 +202,7 @@
   },
   "datos_idiomas": {
    "ok": true,
-   "resumen": "{'es': 704, 'en': 701}; 2 de 1405 paginas sin enlace a su version en el otro idioma",
+   "resumen": "{'es': 717, 'en': 714}; 2 de 1431 paginas sin enlace a su version en el otro idioma",
    "h": 2,
    "a": 1,
    "ap": 0,
@@ -214,29 +214,21 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.23
+   "s": 0.06
   },
   "datos_presupuesto_minutos": {
    "ok": true,
-   "resumen": "18.8 min/dia estimados en todos los flujos (tope 20; repositorio publico: minutos gratis)",
+   "resumen": "19.4 min/dia estimados en todos los flujos (tope 20; repositorio publico: minutos gratis)",
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 7.91
+   "s": 8.25
   },
   "evolucion": {
    "ok": true,
    "resumen": "12 sustituciones y 6 motores nuevos propuestos (confianza media)",
    "h": 12,
    "a": 18,
-   "ap": 0,
-   "s": 2.06
-  },
-  "idiomas_nuevos": {
-   "ok": true,
-   "resumen": "idioma siguiente propuesto: frances (9 puntos)",
-   "h": 4,
-   "a": 1,
    "ap": 0,
    "s": 0.0
   },
@@ -254,7 +246,7 @@
    "h": 18,
    "a": 10,
    "ap": 0,
-   "s": 0.38
+   "s": 0.41
   },
   "kw_preguntas": {
    "ok": true,
@@ -262,7 +254,7 @@
    "h": 48,
    "a": 20,
    "ap": 0,
-   "s": 2.55
+   "s": 5.77
   },
   "leg_afiliados_rel": {
    "ok": true,
@@ -270,7 +262,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.08
+   "s": 0.18
   },
   "leg_afirmaciones_absolutas": {
    "ok": true,
@@ -278,7 +270,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.34
+   "s": 0.44
   },
   "leg_avisos_pie": {
    "ok": true,
@@ -286,7 +278,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.01
+   "s": 0.02
   },
   "leg_enlaces_legales": {
    "ok": true,
@@ -302,7 +294,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.12
+   "s": 0.18
   },
   "leg_frases_prohibidas": {
    "ok": true,
@@ -310,23 +302,23 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.29
+   "s": 0.3
   },
   "leg_fuentes": {
    "ok": true,
-   "resumen": "30 de 1396 paginas sin enlace a fuente oficial",
-   "h": 30,
+   "resumen": "31 de 1422 paginas sin enlace a fuente oficial",
+   "h": 31,
    "a": 1,
    "ap": 0,
-   "s": 0.11
+   "s": 0.03
   },
   "leg_paginas_legales": {
    "ok": true,
-   "resumen": "faltan: ninguna; 1355 paginas sin enlace a lo legal",
-   "h": 1355,
+   "resumen": "faltan: ninguna; 1381 paginas sin enlace a lo legal",
+   "h": 1381,
    "a": 1,
    "ap": 0,
-   "s": 0.15
+   "s": 0.08
   },
   "leg_privacidad_contenido": {
    "ok": true,
@@ -334,7 +326,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.01
+   "s": 0.0
   },
   "leg_terminos_cancelacion": {
    "ok": true,
@@ -350,7 +342,15 @@
    "h": 0,
    "a": 1,
    "ap": 0,
-   "s": 0.04
+   "s": 0.03
+  },
+  "mail_reactivacion": {
+   "ok": true,
+   "resumen": "3 correos de reactivacion (plantilla)",
+   "h": 0,
+   "a": 3,
+   "ap": 0,
+   "s": 3.11
   },
   "mail_secuencia_pais": {
    "ok": true,
@@ -358,15 +358,23 @@
    "h": 3,
    "a": 6,
    "ap": 0,
-   "s": 0.01
+   "s": 0.04
+  },
+  "seo_anclas_genericas": {
+   "ok": true,
+   "resumen": "0 enlaces internos con texto generico",
+   "h": 0,
+   "a": 0,
+   "ap": 0,
+   "s": 0.05
   },
   "seo_canibalizacion": {
    "ok": true,
-   "resumen": "88 grupos de paginas que compiten entre si",
-   "h": 88,
+   "resumen": "104 grupos de paginas que compiten entre si",
+   "h": 104,
    "a": 1,
    "ap": 0,
-   "s": 0.01
+   "s": 0.06
   },
   "seo_indexnow": {
    "ok": true,
@@ -374,22 +382,22 @@
    "h": 0,
    "a": 26,
    "ap": 0,
-   "s": 1.86
+   "s": 1.69
   },
   "seo_intencion_compra": {
    "ok": true,
-   "resumen": "0 paginas de intencion de actuar sin conversion; reparto {'informarse': 761, 'actuar': 641, 'comparar': 2}",
+   "resumen": "0 paginas de intencion de actuar sin conversion; reparto {'informarse': 775, 'actuar': 653, 'comparar': 2}",
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.13
+   "s": 0.06
   },
   "seo_migas_schema": {
    "ok": true,
-   "resumen": "32 paginas con migas de pan; 1334 candidatas pendientes",
-   "h": 1366,
+   "resumen": "26 paginas con migas de pan; 1358 candidatas pendientes",
+   "h": 1384,
    "a": 0,
-   "ap": 32,
+   "ap": 26,
    "s": 0.01
   },
   "seo_og": {
@@ -398,15 +406,7 @@
    "h": 9,
    "a": 0,
    "ap": 2,
-   "s": 0.65
-  },
-  "seo_paginas_pais_ciudad": {
-   "ok": true,
-   "resumen": "6 borradores de pagina nueva (de 18 huecos)",
-   "h": 18,
-   "a": 6,
-   "ap": 0,
-   "s": 0.68
+   "s": 0.81
   },
   "seo_robots": {
    "ok": true,
@@ -422,23 +422,31 @@
    "h": 79,
    "a": 1,
    "ap": 0,
-   "s": 0.05
+   "s": 0.08
   },
   "seo_twitter_cards": {
    "ok": true,
-   "resumen": "33 paginas con tarjeta de X; 1396 con imagen social",
+   "resumen": "27 paginas con tarjeta de X; 1422 con imagen social",
    "h": 0,
    "a": 0,
-   "ap": 33,
-   "s": 0.02
+   "ap": 27,
+   "s": 0.06
   },
   "seo_x_default": {
    "ok": true,
-   "resumen": "32 paginas con x-default; 1296 pendientes",
-   "h": 1328,
+   "resumen": "26 paginas con x-default; 1320 pendientes",
+   "h": 1346,
    "a": 0,
-   "ap": 32,
-   "s": 0.01
+   "ap": 26,
+   "s": 0.02
+  },
+  "soc_backlinks": {
+   "ok": true,
+   "resumen": "4 tipos de objetivo de enlaces (IA)",
+   "h": 0,
+   "a": 1,
+   "ap": 0,
+   "s": 2.15
   },
   "soc_calendario": {
    "ok": true,
@@ -446,7 +454,7 @@
    "h": 0,
    "a": 30,
    "ap": 0,
-   "s": 2.35
+   "s": 5.53
   },
   "soc_calidad_filtro": {
    "ok": true,
@@ -454,7 +462,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 2.22
+   "s": 5.34
   },
   "soc_carrusel_pasos": {
    "ok": true,
@@ -462,15 +470,7 @@
    "h": 3,
    "a": 3,
    "ap": 0,
-   "s": 0.0
-  },
-  "soc_foros": {
-   "ok": true,
-   "resumen": "borradores para 5 comunidades (IA)",
-   "h": 0,
-   "a": 6,
-   "ap": 0,
-   "s": 3.42
+   "s": 0.01
   },
   "soc_hashtags": {
    "ok": true,
@@ -478,7 +478,7 @@
    "h": 0,
    "a": 1,
    "ap": 0,
-   "s": 2.28
+   "s": 0.19
   },
   "soc_mejor_hora": {
    "ok": true,
@@ -494,23 +494,31 @@
    "h": 3,
    "a": 3,
    "ap": 0,
-   "s": 0.0
+   "s": 0.01
   },
-  "soc_reciclaje_contenido": {
+  "soc_pinterest_tableros": {
    "ok": true,
-   "resumen": "19 piezas en las colas, 0 con mas de 60 dias (primera: 2026-11-29)",
-   "h": 0,
-   "a": 0,
+   "resumen": "19 tableros por pais con descripcion bilingue",
+   "h": 19,
+   "a": 1,
    "ap": 0,
    "s": 0.01
   },
-  "soc_telegram_posts": {
+  "soc_reciclaje_contenido": {
    "ok": true,
-   "resumen": "12 ideas para Telegram (IA)",
+   "resumen": "20 piezas en las colas, 0 con mas de 60 dias (primera: 2026-11-29)",
    "h": 0,
-   "a": 6,
+   "a": 0,
    "ap": 0,
-   "s": 2.08
+   "s": 0.0
+  },
+  "soc_tiktok": {
+   "ok": true,
+   "resumen": "16 ideas para TikTok (plantilla)",
+   "h": 0,
+   "a": 8,
+   "ap": 0,
+   "s": 7.22
   },
   "soc_utm": {
    "ok": true,
@@ -518,7 +526,7 @@
    "h": 0,
    "a": 1,
    "ap": 0,
-   "s": 0.97
+   "s": 0.14
   },
   "visa_checklists_documentos": {
    "ok": true,
@@ -526,7 +534,7 @@
    "h": 49,
    "a": 4,
    "ap": 0,
-   "s": 0.01
+   "s": 0.07
   },
   "visa_comparador_destinos": {
    "ok": true,
@@ -534,7 +542,7 @@
    "h": 45,
    "a": 3,
    "ap": 0,
-   "s": 0.01
+   "s": 0.02
   },
   "visa_destinos_nuevos": {
    "ok": true,
@@ -542,15 +550,15 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.11
+   "s": 0.0
   },
   "visa_fuente_pais_coherente": {
    "ok": true,
-   "resumen": "1330 guias coherentes, 4 con fuente de otro pais, 8 sin fuente oficial",
+   "resumen": "1354 guias coherentes, 4 con fuente de otro pais, 8 sin fuente oficial",
    "h": 12,
    "a": 1,
    "ap": 0,
-   "s": 0.56
+   "s": 0.9
   },
   "visa_huecos_tipo_guia": {
    "ok": true,
@@ -570,19 +578,19 @@
   },
   "visa_pares_sin_guia": {
    "ok": true,
-   "resumen": "152 de 764 rutas sin guia propia",
-   "h": 152,
+   "resumen": "140 de 764 rutas sin guia propia",
+   "h": 140,
    "a": 1,
    "ap": 0,
-   "s": 0.04
+   "s": 0.01
   },
   "visa_pilar_cluster_enlaces": {
    "ok": true,
-   "resumen": "653 guias hijas; 41 sin enlace de vuelta y 7 sin enlace de ida",
+   "resumen": "665 guias hijas; 41 sin enlace de vuelta y 7 sin enlace de ida",
    "h": 48,
    "a": 1,
    "ap": 0,
-   "s": 2.12
+   "s": 3.08
   },
   "visa_tasas_sin_fecha": {
    "ok": true,
@@ -590,15 +598,15 @@
    "h": 1,
    "a": 1,
    "ap": 0,
-   "s": 0.05
+   "s": 0.07
   },
   "visa_verificado_vencido": {
    "ok": true,
-   "resumen": "0 guias con verificacion anterior a 2026-10-20",
+   "resumen": "0 guias con verificacion anterior a 2026-10-21",
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.03
+   "s": 0.0
   },
   "web_correo_marca": {
    "ok": true,

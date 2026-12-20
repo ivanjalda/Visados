@@ -1,9 +1,9 @@
 {
  "motor": "seo_canibalizacion",
  "firma": "— Brujula, Jefa de SEO de VisaGlobo",
- "fecha": "2026-12-19",
+ "fecha": "2026-12-20",
  "resultado": {
-  "grupos": 88,
+  "grupos": 104,
   "ejemplos": [
    [
     "immigration news visa",
@@ -68,6 +68,13 @@
     ]
    ],
    [
+    "argentina germany residence visas",
+    [
+     "guias/en/from-argentina-to-germany.html",
+     "guias/en/from-germany-to-argentina.html"
+    ]
+   ],
+   [
     "argentina italy residence visas",
     [
      "guias/en/from-argentina-to-italy.html",
@@ -117,6 +124,13 @@
     ]
    ],
    [
+    "brazil germany residence visas",
+    [
+     "guias/en/from-brazil-to-germany.html",
+     "guias/en/from-germany-to-brazil.html"
+    ]
+   ],
+   [
     "brazil italy residence visas",
     [
      "guias/en/from-brazil-to-italy.html",
@@ -159,6 +173,13 @@
     ]
    ],
    [
+    "chile germany residence visas",
+    [
+     "guias/en/from-chile-to-germany.html",
+     "guias/en/from-germany-to-chile.html"
+    ]
+   ],
+   [
     "chile italy residence visas",
     [
      "guias/en/from-chile-to-italy.html",
@@ -170,27 +191,6 @@
     [
      "guias/en/from-chile-to-mexico.html",
      "guias/en/from-mexico-to-chile.html"
-    ]
-   ],
-   [
-    "chile residence spain visas",
-    [
-     "guias/en/from-chile-to-spain.html",
-     "guias/en/from-spain-to-chile.html"
-    ]
-   ],
-   [
-    "chile kingdom united visas",
-    [
-     "guias/en/from-chile-to-united-kingdom.html",
-     "guias/en/from-united-kingdom-to-chile.html"
-    ]
-   ],
-   [
-    "chile states united visas",
-    [
-     "guias/en/from-chile-to-united-states.html",
-     "guias/en/from-united-states-to-chile.html"
     ]
    ]
   ]

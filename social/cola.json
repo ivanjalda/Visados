@@ -1,18 +1,7 @@
 {
- "actualizado": "2026-12-19T12:14:56.214606+00:00",
+ "actualizado": "2026-12-20T12:23:26.578212+00:00",
  "regla": "auto_con_veto_2h",
  "posts": [
-  {
-   "id": "2026-12-19-tip",
-   "date": "2026-12-19",
-   "kind": "tip",
-   "image_es": "social/q-2026-12-19-es.png",
-   "image_en": "social/q-2026-12-19-en.png",
-   "caption_es": "Agiliza tus trámites\n\nDesconfía de quien garantice un visado o pida pagos fuera de los canales oficiales.\n\n👉 https://visaglobo.com/?lang=es#recursos\n\n#emigrar #inmigracion #visados #latinosenusa #residencia",
-   "caption_en": "Speed up your paperwork\n\nBe wary of anyone guaranteeing a visa or asking for payments outside official channels.\n\n👉 https://visaglobo.com/?lang=en#recursos\n\n#immigration #moveabroad #visa #immigrants #newcomers",
-   "revisado": true,
-   "estado": {}
-  },
   {
    "id": "2026-12-20-homologa",
    "date": "2026-12-20",
@@ -85,8 +74,8 @@
    "kind": "news",
    "image_es": "social/q-2026-12-26-es.png",
    "image_en": "social/q-2026-12-26-en.png",
-   "caption_es": "La orden de Trump sobre el derecho a la ciudadanía por nacimiento afectaría de manera grave a los latinos - Brennan Center for Justice\n\nFuente: Brennan Center for Justice. Resumen y guías oficiales en nuestra web.\n\n👉 https://visaglobo.com/?lang=es\n\n#emigrar #inmigracion #visados #latinosenusa #residencia",
-   "caption_en": "La orden de Trump sobre el derecho a la ciudadanía por nacimiento afectaría de manera grave a los latinos - Brennan Center for Justice\n\nSource: Brennan Center for Justice. Summary and official guides on our site.\n\n👉 https://visaglobo.com/?lang=en\n\n#immigration #moveabroad #visa #immigrants #newcomers",
+   "caption_es": "This Week in Immigration: December 18, 2026 - Boundless Immigration\n\nFuente: Boundless Immigration. Resumen y guías oficiales en nuestra web.\n\n👉 https://visaglobo.com/?lang=es\n\n#emigrar #inmigracion #visados #latinosenusa #residencia",
+   "caption_en": "This Week in Immigration: December 18, 2026 - Boundless Immigration\n\nSource: Boundless Immigration. Summary and official guides on our site.\n\n👉 https://visaglobo.com/?lang=en\n\n#immigration #moveabroad #visa #immigrants #newcomers",
    "revisado": true,
    "estado": {}
   },
@@ -140,8 +129,8 @@
    "kind": "news",
    "image_es": "social/q-2026-12-31-es.png",
    "image_en": "social/q-2026-12-31-en.png",
-   "caption_es": "El registro automático para el reclutamiento militar comienza el 18 de diciembre, con mucho en juego para los inmigrantes - immigration-analytics.com\n\nFuente: immigration-analytics.com. Resumen y guías oficiales en nuestra web.\n\n👉 https://visaglobo.com/?lang=es\n\n#emigrar #inmigracion #visados #latinosenusa #residencia",
-   "caption_en": "El registro automático para el reclutamiento militar comienza el 18 de diciembre, con mucho en juego para los inmigrantes - immigration-analytics.com\n\nSource: immigration-analytics.com. Summary and official guides on our site.\n\n👉 https://visaglobo.com/?lang=en\n\n#immigration #moveabroad #visa #immigrants #newcomers",
+   "caption_es": "La orden de Trump sobre el derecho a la ciudadanía por nacimiento afectaría de manera grave a los latinos - Brennan Center for Justice\n\nFuente: Brennan Center for Justice. Resumen y guías oficiales en nuestra web.\n\n👉 https://visaglobo.com/?lang=es\n\n#emigrar #inmigracion #visados #latinosenusa #residencia",
+   "caption_en": "La orden de Trump sobre el derecho a la ciudadanía por nacimiento afectaría de manera grave a los latinos - Brennan Center for Justice\n\nSource: Brennan Center for Justice. Summary and official guides on our site.\n\n👉 https://visaglobo.com/?lang=en\n\n#immigration #moveabroad #visa #immigrants #newcomers",
    "revisado": true,
    "estado": {}
   },
@@ -153,6 +142,17 @@
    "image_en": "social/q-2027-01-01-en.png",
    "caption_es": "¿Quieres vivir en Nueva Zelanda?\n\n5 vías legales: Visitante / NZeTA, Working Holiday, Trabajo cualificado, Estudio.\n\n👉 https://visaglobo.com/guias/es/nueva-zelanda.html\n\n#emigrar #inmigracion #visados #latinosenusa #residencia",
    "caption_en": "Want to live in New Zealand?\n\n5 legal routes: Visitor / NZeTA, Working Holiday, Skilled work, Study.\n\n👉 https://visaglobo.com/guias/en/new-zealand.html\n\n#immigration #moveabroad #visa #immigrants #newcomers",
+   "revisado": true,
+   "estado": {}
+  },
+  {
+   "id": "2027-01-02-hub",
+   "date": "2027-01-02",
+   "kind": "hub",
+   "image_es": "social/q-2027-01-02-es.png",
+   "image_en": "social/q-2027-01-02-en.png",
+   "caption_es": "Emigrar a Australia: la guía completa\n\nVías legales, documentos al llegar, dónde dormir los primeros días y tus derechos. Con enlaces oficiales.\n\n👉 https://visaglobo.com/guias/es/emigrar-a-australia.html\n\n#emigrar #inmigracion #visados #latinosenusa #residencia",
+   "caption_en": "Moving to Australia: the complete guide\n\nLegal routes, documents on arrival, where to sleep the first days and your rights. With official links.\n\n👉 https://visaglobo.com/guias/en/move-to-australia.html\n\n#immigration #moveabroad #visa #immigrants #newcomers",
    "revisado": true,
    "estado": {}
   }

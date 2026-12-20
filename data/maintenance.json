@@ -1,18 +1,16 @@
 {
- "updated": "2026-12-19T12:15:01.457822+00:00",
+ "updated": "2026-12-20T12:23:31.281010+00:00",
  "broken_streak": {
-  "https://www.auswaertiges-amt.de/en/visa-service": 1,
-  "https://www.germany.info/resource/blob/977612/1a7e6612a1988f364a5aafcf0d019357/familiy-reunion-german-familymember-data.pdf": 1
+  "https://www.auswaertiges-amt.de/en/visa-service": 2,
+  "https://www.germany.info/resource/blob/977612/1a7e6612a1988f364a5aafcf0d019357/familiy-reunion-german-familymember-data.pdf": 2
  },
- "fixes": [],
+ "fixes": [
+  "Enlace caído 2 días, ocultado en la web: https://www.auswaertiges-amt.de/en/visa-service",
+  "Enlace caído 2 días, ocultado en la web: https://www.germany.info/resource/blob/977612/1a7e6612a1988f364a5aafcf0d019357/familiy-reunion-german-familymember-data.pdf"
+ ],
  "warnings": [],
  "live": true,
  "history": [
-  {
-   "date": "2026-12-08",
-   "fixes": 0,
-   "warnings": 0
-  },
   {
    "date": "2026-12-08",
    "fixes": 0,
@@ -156,6 +154,11 @@
   {
    "date": "2026-12-19",
    "fixes": 0,
+   "warnings": 0
+  },
+  {
+   "date": "2026-12-20",
+   "fixes": 2,
    "warnings": 0
   }
  ]

@@ -2,5 +2,8 @@
  "dia": "2026-12-21",
  "relanzados": [],
  "avisados": [],
- "despertados": {}
+ "despertados": {
+  "social_publisher.yml": 1,
+  "visa_update.yml": 1
+ }
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T14:59:51.998071+00:00",
+ "updated": "2026-12-21T15:29:12.409986+00:00",
  "pairs": [
   "AR-AE",
   "AR-AU",
@@ -504,7 +504,19 @@
   "PY-NZ",
   "PY-PT",
   "PY-US",
+  "RO-AU",
+  "RO-CA",
+  "RO-CH",
+  "RO-DE",
   "RO-ES",
+  "RO-FR",
+  "RO-GB",
+  "RO-IE",
+  "RO-IT",
+  "RO-MX",
+  "RO-NL",
+  "RO-PT",
+  "RO-US",
   "RU-AE",
   "RU-AR",
   "RU-AU",
@@ -1645,8 +1657,32 @@
   "https://visaglobo.com/guias/en/from-paraguay-to-portugal.html",
   "https://visaglobo.com/guias/es/de-paraguay-a-estados-unidos.html",
   "https://visaglobo.com/guias/en/from-paraguay-to-united-states.html",
+  "https://visaglobo.com/guias/es/de-rumania-a-australia.html",
+  "https://visaglobo.com/guias/en/from-romania-to-australia.html",
+  "https://visaglobo.com/guias/es/de-rumania-a-canada.html",
+  "https://visaglobo.com/guias/en/from-romania-to-canada.html",
+  "https://visaglobo.com/guias/es/de-rumania-a-suiza.html",
+  "https://visaglobo.com/guias/en/from-romania-to-switzerland.html",
+  "https://visaglobo.com/guias/es/de-rumania-a-alemania.html",
+  "https://visaglobo.com/guias/en/from-romania-to-germany.html",
   "https://visaglobo.com/guias/es/de-rumania-a-espana.html",
   "https://visaglobo.com/guias/en/from-romania-to-spain.html",
+  "https://visaglobo.com/guias/es/de-rumania-a-francia.html",
+  "https://visaglobo.com/guias/en/from-romania-to-france.html",
+  "https://visaglobo.com/guias/es/de-rumania-a-reino-unido.html",
+  "https://visaglobo.com/guias/en/from-romania-to-united-kingdom.html",
+  "https://visaglobo.com/guias/es/de-rumania-a-irlanda.html",
+  "https://visaglobo.com/guias/en/from-romania-to-ireland.html",
+  "https://visaglobo.com/guias/es/de-rumania-a-italia.html",
+  "https://visaglobo.com/guias/en/from-romania-to-italy.html",
+  "https://visaglobo.com/guias/es/de-rumania-a-mexico.html",
+  "https://visaglobo.com/guias/en/from-romania-to-mexico.html",
+  "https://visaglobo.com/guias/es/de-rumania-a-paises-bajos.html",
+  "https://visaglobo.com/guias/en/from-romania-to-netherlands.html",
+  "https://visaglobo.com/guias/es/de-rumania-a-portugal.html",
+  "https://visaglobo.com/guias/en/from-romania-to-portugal.html",
+  "https://visaglobo.com/guias/es/de-rumania-a-estados-unidos.html",
+  "https://visaglobo.com/guias/en/from-romania-to-united-states.html",
   "https://visaglobo.com/guias/es/de-rusia-a-emiratos-arabes-unidos.html",
   "https://visaglobo.com/guias/en/from-russia-to-united-arab-emirates.html",
   "https://visaglobo.com/guias/es/de-rusia-a-argentina.html",
@@ -1954,7 +1990,7 @@
   "https://visaglobo.com/guias/es/noticias-2026-11-29.html",
   "https://visaglobo.com/guias/en/news-2026-11-29.html"
  ],
- "remaining": 128,
+ "remaining": 116,
  "quality_issues": [],
  "digests": [
   "https://visaglobo.com/guias/es/noticias-2026-12-21.html",
@@ -2000,7 +2036,7 @@
   "https://visaglobo.com/guias/es/noticias-2026-11-29.html",
   "https://visaglobo.com/guias/en/news-2026-11-29.html"
  ],
- "score": 100,
+ "score": 99,
  "log": [
   {
    "date": "2026-11-29",
@@ -2225,13 +2261,13 @@
   {
    "date": "2026-12-21",
    "actions": [
-    "+24 páginas nuevas de rutas (PT-FR, PT-MX, PT-CH, PT-NL, PT-IE, PT-NZ…)",
-    "Calidad revisada en 1446 páginas, 0 corregidas automáticamente",
+    "+24 páginas nuevas de rutas (RO-US, RO-CA, RO-DE, RO-GB, RO-IT, RO-PT…)",
+    "Calidad revisada en 1472 páginas, 0 corregidas automáticamente",
     "Nueva página de noticias del día (español e inglés)",
-    "Puntuación de la web: 100/100 (ayer 99)"
+    "Puntuación de la web: 99/100 (ayer 100)"
    ],
    "new_pages": 24,
-   "score": 100
+   "score": 99
   }
  ]
 }

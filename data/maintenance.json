@@ -1,18 +1,14 @@
 {
- "updated": "2026-12-21T15:00:09.763987+00:00",
- "broken_streak": {},
- "fixes": [
-  "Enlace recuperado y visible de nuevo: https://www.auswaertiges-amt.de/en/visa-service",
-  "Enlace recuperado y visible de nuevo: https://www.germany.info/resource/blob/977612/1a7e6612a1988f364a5aafcf0d019357/familiy-reunion-german-familymember-data.pdf"
- ],
+ "updated": "2026-12-21T15:29:28.683094+00:00",
+ "broken_streak": {
+  "https://www.germany.info/resource/blob/977612/1a7e6612a1988f364a5aafcf0d019357/familiy-reunion-german-familymember-data.pdf": 1,
+  "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?artigo_id=920A0186&ficha=1&nid=920&pagina=1&tabela=leis": 1,
+  "https://www.auswaertiges-amt.de/en/visa-service": 1
+ },
+ "fixes": [],
  "warnings": [],
  "live": true,
  "history": [
-  {
-   "date": "2026-12-08",
-   "fixes": 1,
-   "warnings": 0
-  },
   {
    "date": "2026-12-08",
    "fixes": 0,
@@ -156,6 +152,11 @@
   {
    "date": "2026-12-21",
    "fixes": 2,
+   "warnings": 0
+  },
+  {
+   "date": "2026-12-21",
+   "fixes": 0,
    "warnings": 0
   }
  ]

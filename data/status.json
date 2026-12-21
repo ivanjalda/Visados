@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-20T12:22:54.308106+00:00",
- "seconds": 22.1,
+ "updated": "2026-12-21T14:59:33.453593+00:00",
+ "seconds": 18.4,
  "engines": [
   {
    "id": "data",
@@ -15,16 +15,16 @@
    "es": "Motor de noticias",
    "en": "News engine",
    "ok": true,
-   "detail_es": "35 noticias",
-   "detail_en": "35 news"
+   "detail_es": "36 noticias",
+   "detail_en": "36 news"
   },
   {
    "id": "links",
    "es": "Revisor de enlaces oficiales",
    "en": "Official link checker",
-   "ok": false,
-   "detail_es": "131/133 enlaces correctos",
-   "detail_en": "131/133 links working"
+   "ok": true,
+   "detail_es": "133/133 enlaces correctos",
+   "detail_en": "133/133 links working"
   },
   {
    "id": "assistant",
@@ -87,16 +87,16 @@
    "es": "Escaparate: páginas para Google y Bing",
    "en": "Showcase: pages for Google & Bing",
    "ok": true,
-   "detail_es": "1422 páginas de guías + mapa del sitio",
-   "detail_en": "1422 guide pages + sitemap"
+   "detail_es": "1448 páginas de guías + mapa del sitio",
+   "detail_en": "1448 guide pages + sitemap"
   },
   {
    "id": "social",
    "es": "Distribución: publicación diaria para redes",
    "en": "Distribution: daily social post",
    "ok": true,
-   "detail_es": "Hoy: ¿Sabías que el Departamento de Educación de EE. UU. no evalú · 20 en archivo",
-   "detail_en": "Today: Did you know the U.S. Department of Education does not evalu · 20 archived"
+   "detail_es": "Hoy: Miller despliega sus unidades de integridad de visados EE. U · 21 en archivo",
+   "detail_en": "Today: Miller despliega sus unidades de integridad de visados EE. U · 21 archived"
   },
   {
    "id": "search",
@@ -111,8 +111,8 @@
    "es": "Enlazado interno automático",
    "en": "Automatic internal linking",
    "ok": true,
-   "detail_es": "654 guías (rutas y páginas de país) con su bloque «Sigue con tu plan» (654 actualizadas hoy)",
-   "detail_en": "654 guides (routes and country pages) with a «Keep going with your plan» block (654 updated today)"
+   "detail_es": "660 guías (rutas y páginas de país) con su bloque «Sigue con tu plan» (660 actualizadas hoy)",
+   "detail_en": "660 guides (routes and country pages) with a «Keep going with your plan» block (660 updated today)"
   },
   {
    "id": "frescura",
@@ -127,24 +127,24 @@
    "es": "Revisión SEO de cada página",
    "en": "On-page SEO check",
    "ok": true,
-   "detail_es": "1422 páginas revisadas; 0 arregladas solas hoy; 0 con algo pendiente",
-   "detail_en": "1422 pages checked; 0 fixed automatically today; 0 pending"
+   "detail_es": "1448 páginas revisadas; 0 arregladas solas hoy; 0 con algo pendiente",
+   "detail_en": "1448 pages checked; 0 fixed automatically today; 0 pending"
   },
   {
    "id": "enlaces_internos",
    "es": "Enlaces internos rotos",
    "en": "Broken internal links",
    "ok": true,
-   "detail_es": "1428 páginas; 0 enlaces internos rotos",
-   "detail_en": "1428 pages; 0 broken internal links"
+   "detail_es": "1454 páginas; 0 enlaces internos rotos",
+   "detail_en": "1454 pages; 0 broken internal links"
   },
   {
    "id": "accesibilidad",
    "es": "Accesibilidad de cada página",
    "en": "Accessibility of every page",
    "ok": true,
-   "detail_es": "1428 páginas; 0 con algo que mejorar (idioma, texto alternativo, enlaces o botones sin texto)",
-   "detail_en": "1428 pages; 0 to improve (language, alt text, empty links or buttons)"
+   "detail_es": "1454 páginas; 0 con algo que mejorar (idioma, texto alternativo, enlaces o botones sin texto)",
+   "detail_en": "1454 pages; 0 to improve (language, alt text, empty links or buttons)"
   },
   {
    "id": "duplicados",
@@ -167,8 +167,8 @@
    "es": "Salud del mapa del sitio",
    "en": "Sitemap health",
    "ok": true,
-   "detail_es": "1429 direcciones en el mapa; 0 páginas fuera y 0 direcciones sin página",
-   "detail_en": "1429 URLs in the sitemap; 0 pages missing and 0 URLs without a page"
+   "detail_es": "1455 direcciones en el mapa; 0 páginas fuera y 0 direcciones sin página",
+   "detail_en": "1455 URLs in the sitemap; 0 pages missing and 0 URLs without a page"
   },
   {
    "id": "ventas",
@@ -183,8 +183,8 @@
    "es": "Mejora diaria automática",
    "en": "Daily auto-improvement",
    "ok": true,
-   "detail_es": "Hoy +24 páginas · 1248 páginas de rutas · quedan 140 rutas",
-   "detail_en": "Today +24 pages · 1248 route pages · 140 routes left"
+   "detail_es": "Hoy +24 páginas · 1272 páginas de rutas · quedan 128 rutas",
+   "detail_en": "Today +24 pages · 1272 route pages · 128 routes left"
   },
   {
    "id": "maint",
@@ -197,12 +197,6 @@
  ],
  "news_errors": [],
  "history": [
-  {
-   "date": "2026-12-08",
-   "ok": false,
-   "news": 40,
-   "broken": 1
-  },
   {
    "date": "2026-12-08",
    "ok": true,
@@ -376,6 +370,12 @@
    "ok": false,
    "news": 35,
    "broken": 2
+  },
+  {
+   "date": "2026-12-21",
+   "ok": true,
+   "news": 36,
+   "broken": 0
   }
  ],
  "totals": {
@@ -384,9 +384,9 @@
   "pairs": 779,
   "rights": 6,
   "legal": 11,
-  "news": 35,
-  "pages": 1422,
-  "posts": 20,
-  "route_pages": 1248
+  "news": 36,
+  "pages": 1448,
+  "posts": 21,
+  "route_pages": 1272
  }
 }

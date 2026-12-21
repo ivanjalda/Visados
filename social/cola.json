@@ -1,18 +1,7 @@
 {
- "actualizado": "2026-12-20T12:23:26.578212+00:00",
+ "actualizado": "2026-12-21T15:00:02.711539+00:00",
  "regla": "auto_con_veto_2h",
  "posts": [
-  {
-   "id": "2026-12-20-homologa",
-   "date": "2026-12-20",
-   "kind": "homologa",
-   "image_es": "social/q-2026-12-20-es.png",
-   "image_en": "social/q-2026-12-20-en.png",
-   "caption_es": "¿Sabías que el Departamento de Educación de EE. UU. no evalúa títulos extranjeros?\n\nPara trabajar o estudiar en EE. UU., la mayoría pide un informe de una evaluadora de credenciales, como las que forman NACES. Verifica siempre la fuente oficial.\n\n👉 https://visaglobo.com/guias/es/homologar-titulo-y-carnet.html\n\n#emigrar #inmigracion #visados #latinosenusa #residencia",
-   "caption_en": "Did you know the U.S. Department of Education does not evaluate foreign degrees?\n\nTo work or study in the U.S., most employers and schools ask for a report from a credential evaluator, such as NACES members. Always check the official source.\n\n👉 https://visaglobo.com/guias/en/validate-degree-and-license.html\n\n#immigration #moveabroad #visa #immigrants #newcomers",
-   "revisado": true,
-   "estado": {}
-  },
   {
    "id": "2026-12-21-hub",
    "date": "2026-12-21",
@@ -153,6 +142,17 @@
    "image_en": "social/q-2027-01-02-en.png",
    "caption_es": "Emigrar a Australia: la guía completa\n\nVías legales, documentos al llegar, dónde dormir los primeros días y tus derechos. Con enlaces oficiales.\n\n👉 https://visaglobo.com/guias/es/emigrar-a-australia.html\n\n#emigrar #inmigracion #visados #latinosenusa #residencia",
    "caption_en": "Moving to Australia: the complete guide\n\nLegal routes, documents on arrival, where to sleep the first days and your rights. With official links.\n\n👉 https://visaglobo.com/guias/en/move-to-australia.html\n\n#immigration #moveabroad #visa #immigrants #newcomers",
+   "revisado": true,
+   "estado": {}
+  },
+  {
+   "id": "2027-01-03-homologa",
+   "date": "2027-01-03",
+   "kind": "homologa",
+   "image_es": "social/q-2027-01-03-es.png",
+   "image_en": "social/q-2027-01-03-en.png",
+   "caption_es": "Novedad en España: nuevo Real Decreto para reconocer títulos extranjeros\n\nEl RD 1074/2026 entra en vigor el 17 de enero de 2027. Si ya tienes una solicitud en trámite, no presentes otra. Verifica siempre la fuente oficial.\n\n👉 https://visaglobo.com/guias/es/homologar-titulo-y-carnet.html\n\n#emigrar #inmigracion #visados #latinosenusa #residencia",
+   "caption_en": "New in Spain: new royal decree for recognising foreign degrees\n\nRD 1074/2026 enters into force on 17 January 2027. If you already have an application in progress, do not file another. Always check the official source.\n\n👉 https://visaglobo.com/guias/en/validate-degree-and-license.html\n\n#immigration #moveabroad #visa #immigrants #newcomers",
    "revisado": true,
    "estado": {}
   }
